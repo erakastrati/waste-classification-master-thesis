@@ -13,13 +13,19 @@ from tensorflow.keras.models import load_model
 
 from src.corrected_baselines.evidence import (
     HistoryStore,
+    RunTiming,
     build_evaluation,
     capture_warnings,
+    finalize_completed_run,
+    mark_run_stopped,
+    selected_checkpoint_record,
     write_json,
     write_predictions,
     write_run_header,
-    write_status,
 )
+from src.corrected_baselines.protocol import refuse_existing_run
+from src.corrected_baselines.snapshot import capture_source_snapshot
+from src.retraining.image_content_reference import assert_image_content_reference
 from src.retraining.data import (
     load_batch,
     load_split,
@@ -34,13 +40,13 @@ from src.retraining.model import (
     compile_phase2,
     make_callbacks,
 )
+from src.retraining.frozen_split_2026_11_21 import clean_run_directory
 from src.retraining.protocol import (
     BATCH_SIZE,
     PHASE1_EPOCHS,
     PHASE2_EPOCHS,
     PROTECTED_PREFIXES,
     PROJECT_ROOT,
-    run_directory,
 )
 
 
@@ -49,8 +55,7 @@ def _guard_output(run_dir):
     for prefix in PROTECTED_PREFIXES:
         if relative.startswith(prefix):
             raise RuntimeError(f"Refusing to write into protected path {relative}")
-    if run_dir.exists():
-        raise RuntimeError(f"Run directory already exists: {run_dir}")
+    refuse_existing_run(run_dir)
 
 
 def _best_row(records, phase):
@@ -84,6 +89,7 @@ def select_published(run_dir, records):
         "global_epoch": chosen["global_epoch"],
         "val_accuracy": chosen["val_accuracy"],
         "tie_rule": "equal val_accuracy keeps phase 1",
+        **selected_checkpoint_record(run_dir, published, source_path=source),
     }
     write_json(run_dir / "selection.json", selection)
     return selection
@@ -135,7 +141,8 @@ def run(experiment, training_seed, approve_training=False):
             "Full training is not approved. Call run(..., approve_training=True) "
             "only after the preflight has been accepted."
         )
-    run_dir = run_directory(experiment, training_seed)
+    assert_image_content_reference()
+    run_dir = clean_run_directory(experiment, training_seed)
     _guard_output(run_dir)
     train_paths, train_labels, val_paths, val_labels = load_split()
     train_ds = training_dataset(train_paths, train_labels, training_seed)
@@ -146,11 +153,15 @@ def run(experiment, training_seed, approve_training=False):
     records = []
 
     run_dir.mkdir(parents=True)
+    clock = None
     try:
         with capture_warnings(run_dir / "warnings.txt"):
             write_run_header(run_dir, experiment, training_seed, train_paths, val_paths)
+            capture_source_snapshot(run_dir)
+            clock = RunTiming(run_dir / "timing.json")
             store = HistoryStore(run_dir / "history.json", experiment, training_seed)
             store.start_phase(1)
+            clock.start_phase(1)
             compile_phase1(model, base)
             checkpoint, early_stopping = make_callbacks(run_dir, 1)
             history1 = model.fit(
@@ -166,8 +177,10 @@ def run(experiment, training_seed, approve_training=False):
                 ],
                 verbose=2,
             )
+            clock.end_phase(1)
             phase1_epochs_ran = len(history1.history["loss"])
             store.start_phase(2)
+            clock.start_phase(2)
             compile_phase2(model, base)
             checkpoint, early_stopping = make_callbacks(run_dir, 2)
             model.fit(
@@ -183,6 +196,7 @@ def run(experiment, training_seed, approve_training=False):
                 ],
                 verbose=2,
             )
+            clock.end_phase(2)
             selection = select_published(run_dir, records)
             published = load_model(run_dir / "published.keras")
             evaluation = _write_evaluation(
@@ -194,14 +208,13 @@ def run(experiment, training_seed, approve_training=False):
                 val_labels,
                 selection,
             )
-            write_status(run_dir / "status.json", "completed")
-            return evaluation
-    except Exception as exc:
-        if run_dir.exists():
-            try:
-                write_status(run_dir / "status.json", "failed", exception=exc)
-            except Exception:
-                pass
+        clock.finish()
+        finalize_completed_run(run_dir, experiment)
+        return evaluation
+    except BaseException as exc:
+        if clock is not None:
+            clock.finish()
+        mark_run_stopped(run_dir, exc)
         if run_dir.exists() and not any(run_dir.iterdir()):
             run_dir.rmdir()
         raise

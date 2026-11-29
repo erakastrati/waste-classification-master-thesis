@@ -8,21 +8,30 @@ study, the 78-image set, or the 600-image set.
 
 from pathlib import Path
 
+from src.retraining.frozen_split_2026_11_21 import (
+    FREEZE_ID,
+    FROZEN_EXPECTED_VAL_COUNTS as EXPECTED_VAL_COUNTS,
+    FROZEN_EXPECTED_VAL_N as EXPECTED_VAL_N,
+    FROZEN_MANIFEST_DIR as MANIFEST_DIR,
+    FROZEN_TRAIN_MANIFEST as TRAIN_MANIFEST,
+    FROZEN_TRAIN_SHA256 as TRAIN_TXT_SHA256,
+    FROZEN_VAL_MANIFEST as VAL_MANIFEST,
+    FROZEN_VAL_SHA256 as VAL_TXT_SHA256,
+    HISTORICAL_VAL_SHA256 as HISTORICAL_VAL_TXT_SHA256,
+)
 from src.retraining.protocol import (
     BATCH_SIZE,
     CLASS_NAMES,
     CLASS_TO_INDEX,
     EXPECTED_TRAIN_COUNTS,
     EXPECTED_TRAIN_N,
-    EXPECTED_VAL_COUNTS,
-    EXPECTED_VAL_N,
+    EXPECTED_VAL_COUNTS as HISTORICAL_EXPECTED_VAL_COUNTS,
+    EXPECTED_VAL_N as HISTORICAL_EXPECTED_VAL_N,
     IMAGE_SIZE,
-    MANIFEST_DIR,
+    MANIFEST_DIR as HISTORICAL_MANIFEST_DIR,
     P038_PATHS,
     PROJECT_ROOT,
-    TRAIN_MANIFEST,
     TRAINING_SEEDS,
-    VAL_MANIFEST,
 )
 
 LOSS = "sparse_categorical_crossentropy"
@@ -34,13 +43,12 @@ PHASE2_LEARNING_RATE = 1e-5
 UNFREEZE_LAST_N = 30
 EARLY_STOPPING_PATIENCE = 5
 
-TRAIN_TXT_SHA256 = "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549"
-VAL_TXT_SHA256 = "b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5"
-
+COMPARISON_NAME = FREEZE_ID
 COMPARISON_DIR = PROJECT_ROOT / "results/retraining_2026/comparison"
 REPORT_NOTE = (
-    "VALIDATION accuracy on the corrected 501-image TrashNet split. "
-    "This split also selects the EXP-002, EXP-003, and EXP-004 checkpoints, "
+    "VALIDATION accuracy on the frozen 492-image TrashNet split "
+    f"{FREEZE_ID}. The historical 501-image manifest is rejected. "
+    "This split selects the clean EXP-002, EXP-003, and EXP-004 checkpoints, "
     "and it is the only score available for the EXP-001 weights after epoch 10. "
     "It is not independent test accuracy. The historical 78-image set is excluded. "
     "The 600-image real-world set stays held out and is not scored here."
@@ -99,7 +107,8 @@ PROTECTED_PREFIXES = (
 )
 
 CORRECTIONS = (
-    "Membership is trashnet_seed42_dedup, 2016 training and 501 validation images. "
+    "Membership is the frozen 2016/492 photograph-level split. "
+    "The historical 501-image validation manifest is rejected. "
     "The original Keras split of 2022 and 505 is not used.",
     "keras.utils.set_random_seed(training_seed) runs before the model is built. "
     "The original scripts did not seed Python, NumPy, or TensorFlow.",
@@ -122,14 +131,42 @@ def run_directory(experiment, training_seed):
     return PROJECT_ROOT / "experiments" / experiment / "runs" / f"seed_{training_seed}"
 
 
+def refuse_existing_run(run_dir):
+    """A clean run directory is created once. An existing directory is kept."""
+    if Path(run_dir).exists():
+        raise RuntimeError(f"Refusing to overwrite an existing run directory: {run_dir}")
+    return Path(run_dir)
+
+
 def assert_safe_output(path):
     resolved = Path(path).resolve()
     root = PROJECT_ROOT.resolve()
-    relative = resolved.relative_to(root).as_posix()
+    try:
+        relative = resolved.relative_to(root).as_posix()
+    except ValueError as exc:
+        raise RuntimeError(f"Refusing to write outside the repository: {path}") from exc
+    blocked = (
+        "results/retraining_2026/comparison",
+        "results/retraining_2026/audit/experiment_registry",
+    )
+    for prefix in blocked:
+        if relative == prefix or relative.startswith(prefix + "/"):
+            raise RuntimeError(f"Refusing to write into historical evidence: {relative}")
+    parts = relative.split("/")
+    if (
+        len(parts) >= 4
+        and parts[0] == "experiments"
+        and parts[1] in {"EXP-001", "EXP-002", "EXP-003", "EXP-004"}
+        and parts[2] == "runs"
+        and not parts[3].endswith("_freeze_2026_11_21")
+    ):
+        raise RuntimeError(f"Refusing to write into a historical run directory: {relative}")
     allowed = (
         relative.startswith("experiments/EXP-001/")
         or relative.startswith("experiments/EXP-002/")
-        or relative.startswith("results/retraining_2026/comparison/")
+        or relative.startswith("experiments/EXP-003/")
+        or relative.startswith("experiments/EXP-004/")
+        or relative.startswith(f"results/retraining_2026/summaries/{COMPARISON_NAME}/")
         or relative.startswith("results/retraining_2026/audit/")
     )
     if not allowed:

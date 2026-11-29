@@ -17,6 +17,8 @@ from src.corrected_baselines.protocol import (
     EXPECTED_VAL_COUNTS,
     EXPECTED_VAL_N,
     FORBIDDEN_MARKERS,
+    COMPARISON_NAME,
+    PROJECT_ROOT,
     REPORT_NOTE,
     SELECTION_RULE,
     TRAINING_SEEDS,
@@ -26,8 +28,10 @@ from src.corrected_baselines.protocol import (
 
 
 def assert_validation_record(record):
-    if record.get("comparison") != "corrected_trashnet_seed42_dedup":
-        raise RuntimeError("Record is not part of the corrected comparison")
+    if record.get("comparison") == "corrected_trashnet_seed42_dedup":
+        raise RuntimeError("Refusing a historical 501-image comparison record")
+    if record.get("comparison") != COMPARISON_NAME:
+        raise RuntimeError("Record is not part of the frozen 2016/492 comparison")
     if record.get("metric_set") != "VALIDATION":
         raise RuntimeError("Record is not labeled VALIDATION")
     if record.get("independent_test_set") is not False:
@@ -57,7 +61,7 @@ def aggregate(records_by_experiment):
     if tuple(records_by_experiment) != ALL_EXPERIMENTS and set(records_by_experiment) != set(ALL_EXPERIMENTS):
         raise RuntimeError(f"The comparison requires {ALL_EXPERIMENTS}")
     summary = {
-        "comparison": "corrected_trashnet_seed42_dedup",
+        "comparison": COMPARISON_NAME,
         "metric_set": "VALIDATION",
         "independent_test_set": False,
         "standard_deviation": "sample, ddof=1",
@@ -111,43 +115,94 @@ def aggregate(records_by_experiment):
     return summary
 
 
+def clean_summary_directory(experiment, training_seed):
+    """Return the frozen-split directory. Historical seed folders are not a fallback."""
+    from src.retraining.frozen_split_2026_11_21 import clean_run_directory
+
+    clean = clean_run_directory(experiment, training_seed)
+    historical = run_directory(experiment, training_seed)
+    if clean.resolve() == historical.resolve() or not clean.name.endswith("_freeze_2026_11_21"):
+        raise RuntimeError(f"Refusing historical seed directory {historical}")
+    return clean
+
+
 def load_completed_runs():
+    """Load twelve completed clean runs. A missing or failed run stops the summary."""
+    from src.corrected_baselines.evidence import assert_run_integrity
+
     loaded = {}
     for experiment in ALL_EXPERIMENTS:
         rows = []
         for seed in TRAINING_SEEDS:
-            path = run_directory(experiment, seed) / "evaluation.json"
-            if not path.is_file():
+            run_dir = clean_summary_directory(experiment, seed)
+            if not run_dir.is_dir():
                 raise FileNotFoundError(
-                    f"Corrected validation file is missing: {path}. "
-                    "The 600-image set is not a substitute."
+                    f"Clean frozen-split run is missing: {run_dir}. "
+                    "Historical seed directories are not a substitute."
                 )
-            rows.append(assert_validation_record(json.loads(path.read_text())))
+            evaluation = assert_run_integrity(run_dir, experiment, require_completed=True)
+            rows.append(assert_validation_record(evaluation))
         loaded[experiment] = rows
     return loaded
 
 
-def write_summary():
+HISTORICAL_SUMMARY_PATH = COMPARISON_DIR / "summary.json"
+CLEAN_SUMMARY_PATH = (
+    PROJECT_ROOT / "results/retraining_2026/summaries" / COMPARISON_NAME / "summary.json"
+)
+CLEAN_PER_CLASS_DIR = CLEAN_SUMMARY_PATH.parent / "per_class"
+
+
+def clean_per_class_path(experiment, training_seed):
+    """Clean per-class scores. The historical comparison directory is refused."""
+    if experiment not in ALL_EXPERIMENTS or training_seed not in TRAINING_SEEDS:
+        raise ValueError("Unknown corrected run")
+    return assert_safe_output(
+        CLEAN_PER_CLASS_DIR / f"{experiment}_seed_{training_seed}.json"
+    )
+
+
+def refuse_historical_summary_destination(path):
+    """Reject the completed 501-image summary. Reading that file stays allowed."""
+    resolved = Path(path).resolve()
+    if resolved == HISTORICAL_SUMMARY_PATH.resolve():
+        raise RuntimeError(
+            "Refusing to overwrite the historical 501-image summary "
+            f"{HISTORICAL_SUMMARY_PATH.relative_to(PROJECT_ROOT).as_posix()}"
+        )
+    return resolved
+
+
+def write_summary(destination=None):
+    """Write the clean 492-image summary. The historical summary.json is refused."""
+    destination = CLEAN_SUMMARY_PATH if destination is None else Path(destination)
+    refuse_historical_summary_destination(destination)
     summary = aggregate(load_completed_runs())
-    destination = assert_safe_output(COMPARISON_DIR / "summary.json")
+    destination = assert_safe_output(destination)
+    refuse_historical_summary_destination(destination)
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(json.dumps(summary, indent=2) + "\n")
     return destination
 
 
 def score_selected_checkpoint(experiment, training_seed):
-    """Score one selected checkpoint on the 501-image validation manifest.
+    """Score one selected checkpoint on the frozen 492-image validation manifest.
 
-    This is the post-training path for per-class metrics. It is not called
-    by preflight, and it has no input other than the corrected validation list.
+    Historical 501-image checkpoints are not scored. This function is not called
+    by the non-training preflight.
     """
+    from src.retraining.frozen_split_2026_11_21 import clean_run_directory
+
     if experiment not in ALL_EXPERIMENTS or training_seed not in TRAINING_SEEDS:
         raise ValueError("Unknown corrected run")
-    checkpoint = run_directory(experiment, training_seed) / EVALUATED_FILE[experiment]
+    historical = run_directory(experiment, training_seed) / EVALUATED_FILE[experiment]
+    checkpoint = clean_run_directory(experiment, training_seed) / EVALUATED_FILE[experiment]
+    if historical.resolve() == checkpoint.resolve():
+        raise RuntimeError("Clean scoring path aliases a historical run")
     if not checkpoint.is_file():
         raise FileNotFoundError(
-            f"Selected checkpoint does not exist yet: {checkpoint}. "
-            "Refusing to score any other dataset."
+            "No frozen-split checkpoint exists. "
+            f"Refusing to score the historical file {historical}."
         )
     from tensorflow.keras.applications.efficientnet import preprocess_input as efficientnet_preprocess
     from tensorflow.keras.models import load_model
@@ -177,9 +232,7 @@ def score_selected_checkpoint(experiment, training_seed):
     metrics = build_evaluation(
         experiment, training_seed, val_labels, probabilities, val_loss, {"file": checkpoint.name}
     )
-    destination = assert_safe_output(
-        COMPARISON_DIR / "per_class" / f"{experiment}_seed_{training_seed}.json"
-    )
+    destination = clean_per_class_path(experiment, training_seed)
     destination.parent.mkdir(parents=True, exist_ok=True)
     write_predictions(destination.with_name(f"{experiment}_seed_{training_seed}.csv"), val_paths, val_labels, probabilities)
     destination.write_text(json.dumps(assert_validation_record(metrics), indent=2) + "\n")

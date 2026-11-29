@@ -37,10 +37,12 @@ from src.corrected_baselines.protocol import (
     BATCH_SIZE,
     CLASS_NAMES,
     COMPARISON_DIR,
+    COMPARISON_NAME,
     EXPECTED_TRAIN_COUNTS,
     EXPECTED_TRAIN_N,
     EXPECTED_VAL_COUNTS,
     EXPECTED_VAL_N,
+    HISTORICAL_MANIFEST_DIR,
     MANIFEST_DIR,
     P038_PATHS,
     PHASE1_EPOCHS,
@@ -154,6 +156,9 @@ def protected_paths():
         root / "results/seed_study/summary.json",
         root / "results/retraining_2026/manifests/trashnet_seed42_dedup/train.txt",
         root / "results/retraining_2026/manifests/trashnet_seed42_dedup/val.txt",
+        root / "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/train.txt",
+        root / "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/val.txt",
+        root / "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/freeze_record.json",
     ]
     paths.extend(sorted((root / "src/retraining").glob("*.py")))
     return paths
@@ -168,7 +173,7 @@ def directory_listing(relative):
 
 def fake_record(experiment, seed, accuracy):
     return {
-        "comparison": "corrected_trashnet_seed42_dedup",
+        "comparison": COMPARISON_NAME,
         "metric_set": "VALIDATION",
         "independent_test_set": False,
         "n_validation": EXPECTED_VAL_N,
@@ -231,7 +236,7 @@ def main():
     )
     ok &= check("path overlap", sorted(set(train_paths) & set(val_paths)) == [], "0")
 
-    with (MANIFEST_DIR / "exclusions.csv").open(newline="") as handle:
+    with (HISTORICAL_MANIFEST_DIR / "exclusions.csv").open(newline="") as handle:
         rows = list(csv.DictReader(handle))
     excluded = [row["path"] for row in rows]
     retained = [row["retained_path"] for row in rows]
@@ -287,12 +292,13 @@ def main():
     )
     cnn_batch, cnn_labels = load_batch(train_paths[:BATCH_SIZE], train_labels[:BATCH_SIZE], cnn_preprocess)
     mobile_batch, mobile_labels = load_batch(val_paths[:BATCH_SIZE], val_labels[:BATCH_SIZE], mobilenet_preprocess)
-    partial, partial_labels = load_batch(val_paths[-21:], val_labels[-21:], cnn_preprocess)
+    remainder = len(val_paths) % BATCH_SIZE
+    partial, partial_labels = load_batch(val_paths[-remainder:], val_labels[-remainder:], cnn_preprocess)
     ok &= check(
         "batch shapes",
         cnn_batch.shape == (32, 224, 224, 3)
         and mobile_batch.shape == (32, 224, 224, 3)
-        and partial.shape == (21, 224, 224, 3)
+        and partial.shape == (remainder, 224, 224, 3)
         and cnn_batch.dtype == np.float32
         and list(cnn_labels) == train_labels[:32]
         and list(mobile_labels) == val_labels[:32]
@@ -302,7 +308,7 @@ def main():
     ok &= check(
         "steps per epoch",
         steps_per_epoch(EXPECTED_TRAIN_N) == 63 and steps_per_epoch(EXPECTED_VAL_N) == 16,
-        "63 training, 16 validation",
+        "63 training, 16 validation steps for 492 images",
     )
     orders = epoch_orders(len(train_paths), 42)
     first = next(orders)
@@ -325,7 +331,7 @@ def main():
     perfect = validation_metrics(val_labels, val_labels)
     ok &= check(
         "per-class support matches the validation manifest",
-        perfect["n_validation"] == 501
+        perfect["n_validation"] == EXPECTED_VAL_N
         and perfect["accuracy"] == 1
         and {name: item["support"] for name, item in perfect["per_class"].items()} == EXPECTED_VAL_COUNTS
         and perfect["metric_set"] == "VALIDATION"

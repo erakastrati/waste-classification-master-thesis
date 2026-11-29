@@ -17,11 +17,14 @@ from src.retraining.data import (
     load_split,
 )
 from src.retraining.model import build_model, compile_phase1, compile_phase2, make_callbacks
+from src.retraining.frozen_split_2026_11_21 import (
+    FROZEN_EXPECTED_VAL_N,
+    FREEZE_ID,
+)
 from src.retraining.protocol import (
     BATCH_SIZE,
     CLASS_NAMES,
     EXPECTED_TRAIN_N,
-    EXPECTED_VAL_N,
     EXPERIMENTS,
     MANIFEST_DIR,
     P038_PATHS,
@@ -121,7 +124,7 @@ def main():
     assert_expected_counts(train_paths, val_paths)
     ok = True
     ok &= check("train count", len(train_paths) == EXPECTED_TRAIN_N, str(len(train_paths)))
-    ok &= check("val count", len(val_paths) == EXPECTED_VAL_N, str(len(val_paths)))
+    ok &= check("val count", len(val_paths) == FROZEN_EXPECTED_VAL_N, str(len(val_paths)))
     ok &= check(
         "class counts",
         class_counts(train_paths) | {"val_" + key: value for key, value in class_counts(val_paths).items()}
@@ -166,17 +169,18 @@ def main():
     ok &= check(
         "same split for both experiments",
         all(item[1] and item[2] and item[3] and item[4] for item in same_lists),
-        "both experiments read trashnet_seed42_dedup",
+        f"both experiments read {FREEZE_ID}",
     )
 
     train_batch_x, train_batch_y = load_batch(train_paths[:BATCH_SIZE], train_labels[:BATCH_SIZE])
     val_batch_x, val_batch_y = load_batch(val_paths[:BATCH_SIZE], val_labels[:BATCH_SIZE])
-    partial_x, partial_y = load_batch(val_paths[-21:], val_labels[-21:])
+    remainder = len(val_paths) % BATCH_SIZE
+    partial_x, partial_y = load_batch(val_paths[-remainder:], val_labels[-remainder:])
     ok &= check(
         "batch shapes",
         train_batch_x.shape == (32, 224, 224, 3)
         and val_batch_x.shape == (32, 224, 224, 3)
-        and partial_x.shape == (21, 224, 224, 3)
+        and partial_x.shape == (remainder, 224, 224, 3)
         and train_batch_x.dtype == np.float32
         and train_batch_y.dtype == np.int32,
         f"train {train_batch_x.shape} {train_batch_x.dtype} val {val_batch_x.shape} partial {partial_x.shape}",

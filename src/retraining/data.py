@@ -10,17 +10,16 @@ import numpy as np
 import tensorflow as tf
 from tensorflow.keras.applications.efficientnet import preprocess_input
 
+from src.retraining.frozen_split_2026_11_21 import (
+    FROZEN_EXPECTED_TRAIN_COUNTS,
+    FROZEN_EXPECTED_VAL_COUNTS,
+    read_frozen_split,
+)
 from src.retraining.protocol import (
     BATCH_SIZE,
     CLASS_TO_INDEX,
-    EXPECTED_TRAIN_COUNTS,
-    EXPECTED_TRAIN_N,
-    EXPECTED_VAL_COUNTS,
-    EXPECTED_VAL_N,
     IMAGE_SIZE,
     PROJECT_ROOT,
-    TRAIN_MANIFEST,
-    VAL_MANIFEST,
 )
 
 
@@ -38,15 +37,19 @@ def read_manifest(path):
 
 
 def load_split():
-    train_paths, train_labels = read_manifest(TRAIN_MANIFEST)
-    val_paths, val_labels = read_manifest(VAL_MANIFEST)
-    if len(train_paths) != EXPECTED_TRAIN_N or len(val_paths) != EXPECTED_VAL_N:
-        raise ValueError(
-            f"Manifest sizes are {len(train_paths)} and {len(val_paths)}, "
-            f"expected {EXPECTED_TRAIN_N} and {EXPECTED_VAL_N}"
-        )
-    if train_paths != sorted(train_paths) or val_paths != sorted(val_paths):
-        raise ValueError("Manifests are not in sorted path order")
+    """Load the frozen 2016/492 split. The 501-image manifest is refused."""
+    train_paths, val_paths = read_frozen_split()
+    train_labels = []
+    val_labels = []
+    for relative, destination in (
+        (train_paths, train_labels),
+        (val_paths, val_labels),
+    ):
+        for path in relative:
+            class_name = path.split("/")[2]
+            if class_name not in CLASS_TO_INDEX:
+                raise ValueError(f"Path is outside the six-class table: {path}")
+            destination.append(CLASS_TO_INDEX[class_name])
     return train_paths, train_labels, val_paths, val_labels
 
 
@@ -55,9 +58,9 @@ def class_counts(paths):
 
 
 def assert_expected_counts(train_paths, val_paths):
-    if class_counts(train_paths) != EXPECTED_TRAIN_COUNTS:
+    if class_counts(train_paths) != FROZEN_EXPECTED_TRAIN_COUNTS:
         raise ValueError(f"Training counts {class_counts(train_paths)}")
-    if class_counts(val_paths) != EXPECTED_VAL_COUNTS:
+    if class_counts(val_paths) != FROZEN_EXPECTED_VAL_COUNTS:
         raise ValueError(f"Validation counts {class_counts(val_paths)}")
 
 

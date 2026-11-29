@@ -31,6 +31,7 @@ from src.corrected_baselines.protocol import (
     ALL_EXPERIMENTS,
     EXPECTED_TRAIN_COUNTS,
     EXPECTED_VAL_COUNTS,
+    EXPECTED_VAL_N,
     PROJECT_ROOT,
     TRAIN_MANIFEST,
     VAL_MANIFEST,
@@ -70,7 +71,7 @@ def main():
         and provenance["val_class_counts"] == EXPECTED_VAL_COUNTS
         and provenance["training_seed_redraws_split"] is False
         and provenance["n_train"] == 2016
-        and provenance["n_validation"] == 501,
+        and provenance["n_validation"] == EXPECTED_VAL_N,
         provenance["train_manifest"],
     )
     configs = {experiment: configuration(experiment, 123) for experiment in ALL_EXPERIMENTS}
@@ -142,7 +143,7 @@ def main():
     )
     ok &= check(
         "paired predictions support McNemar",
-        contingency["n"] == 501
+        contingency["n"] == EXPECTED_VAL_N
         and contingency["left_only_correct"] == 1
         and contingency["right_only_correct"] == 0
         and contingency["mcnemar_exact_p"] == 1.0
@@ -192,8 +193,10 @@ def main():
         and "write_run_header" in baseline
         and "write_run_header" in efficient
         and "capture_warnings" in baseline
-        and 'write_status(run_dir / "status.json", "failed"' in baseline
-        and 'write_status(run_dir / "status.json", "failed"' in efficient
+        and "mark_run_stopped" in baseline
+        and "mark_run_stopped" in efficient
+        and "finalize_completed_run" in baseline
+        and "finalize_completed_run" in efficient
         and "on_record=store.adopt" in efficient
         and trainer_uses_shared_exp002_callbacks(),
         "both trainers",

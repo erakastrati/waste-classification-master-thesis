@@ -1,4 +1,10 @@
-"""Constants for the approved corrected EXP-003 and EXP-004 protocol."""
+"""Constants for the historical corrected EXP-003 and EXP-004 protocol.
+
+EXPECTED_VAL_N and the manifest paths below record the completed 501-image
+runs. The active clean rerun reads
+src.retraining.frozen_split_2026_11_21 and does not use these validation
+counts.
+"""
 
 from pathlib import Path
 
@@ -6,6 +12,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 MANIFEST_DIR = PROJECT_ROOT / "results/retraining_2026/manifests/trashnet_seed42_dedup"
 TRAIN_MANIFEST = MANIFEST_DIR / "train.txt"
 VAL_MANIFEST = MANIFEST_DIR / "val.txt"
+HISTORICAL_VAL_SHA256 = "b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5"
 
 CLASS_NAMES = ("cardboard", "glass", "metal", "paper", "plastic", "trash")
 CLASS_TO_INDEX = {name: index for index, name in enumerate(CLASS_NAMES)}

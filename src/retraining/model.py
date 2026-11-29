@@ -112,6 +112,8 @@ class EpochLog(keras.callbacks.Callback):
 
     def on_epoch_end(self, epoch, logs=None):
         logs = logs or {}
+        from src.corrected_baselines.evidence import optimizer_learning_rate
+
         row = {
             "phase": self.phase,
             "epoch_in_phase": int(epoch) + 1,
@@ -120,6 +122,7 @@ class EpochLog(keras.callbacks.Callback):
             "accuracy": float(logs["accuracy"]),
             "val_loss": float(logs["val_loss"]),
             "val_accuracy": float(logs["val_accuracy"]),
+            "learning_rate": optimizer_learning_rate(self.model),
         }
         self.records.append(row)
         if self.on_record is not None:

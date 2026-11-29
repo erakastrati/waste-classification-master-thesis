@@ -1,0 +1,58 @@
+{
+  "experiment": "EXP-007",
+  "formula": "N / (K * n_c)",
+  "total_training_images": 5603,
+  "number_of_classes": 6,
+  "manifest_sha256": "275a18612d3d49c5f46f3d57d7a419e7fafc13c55fb848bb746550a44c46cfa5",
+  "validation_weighted": false,
+  "classes": [
+    {
+      "index": 0,
+      "class_name": "cardboard",
+      "count": 784,
+      "numerator": 5603,
+      "denominator": 4704,
+      "weight": 1.1911139455782314
+    },
+    {
+      "index": 1,
+      "class_name": "glass",
+      "count": 820,
+      "numerator": 5603,
+      "denominator": 4920,
+      "weight": 1.1388211382113822
+    },
+    {
+      "index": 2,
+      "class_name": "metal",
+      "count": 1117,
+      "numerator": 5603,
+      "denominator": 6702,
+      "weight": 0.8360190987764846
+    },
+    {
+      "index": 3,
+      "class_name": "paper",
+      "count": 971,
+      "numerator": 5603,
+      "denominator": 5826,
+      "weight": 0.9617233093031239
+    },
+    {
+      "index": 4,
+      "class_name": "plastic",
+      "count": 1306,
+      "numerator": 5603,
+      "denominator": 7836,
+      "weight": 0.7150331801939765
+    },
+    {
+      "index": 5,
+      "class_name": "trash",
+      "count": 605,
+      "numerator": 5603,
+      "denominator": 3630,
+      "weight": 1.543526170798898
+    }
+  ]
+}

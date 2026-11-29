@@ -1,0 +1,94 @@
+{
+  "experiment": "EXP-008",
+  "status": "frozen",
+  "created_at": "2026-11-26T22:08:03.492153+00:00",
+  "candidate_images": 11651,
+  "training_images": 11325,
+  "validation_images": 492,
+  "source_counts": {
+    "TrashNet": 2016,
+    "TACO": 3652,
+    "Household": 5657
+  },
+  "source_percentages": {
+    "TrashNet": 17.801324503311257,
+    "TACO": 32.24724061810155,
+    "Household": 49.9514348785872
+  },
+  "class_counts": {
+    "cardboard": 1037,
+    "glass": 1271,
+    "metal": 1688,
+    "paper": 1650,
+    "plastic": 5043,
+    "trash": 636
+  },
+  "source_class_counts": {
+    "TrashNet": {
+      "cardboard": 323,
+      "glass": 400,
+      "metal": 327,
+      "paper": 471,
+      "plastic": 385,
+      "trash": 110
+    },
+    "TACO": {
+      "cardboard": 272,
+      "glass": 166,
+      "metal": 462,
+      "paper": 206,
+      "plastic": 2020,
+      "trash": 526
+    },
+    "Household": {
+      "cardboard": 442,
+      "glass": 705,
+      "metal": 899,
+      "paper": 973,
+      "plastic": 2638,
+      "trash": 0
+    }
+  },
+  "exact_duplicate_groups": 298,
+  "exact_redundant_copies_excluded": 326,
+  "exact_training_duplicate_groups": 0,
+  "exact_train_validation_overlap": 0,
+  "decoded_pixel_train_validation_overlap": 0,
+  "retained_decoded_pixel_duplicate_groups": 0,
+  "manifest_sha256": "4c45ad1a434eca0e4d7f68d8b2a0e22fd2ced29dd9d63c5e0787a68176c2826a",
+  "class_weights_sha256": "4da63b936953c407ff266c33db1e7d51e0511256ae78e1a0aa5e5b7336ea6725",
+  "excluded_manifest_sha256": "22e941786e2fa585317cabd4ee4432098329bb7a25cab5fbdd6a1e894e3819a2",
+  "train_split_sha256": "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549",
+  "validation_split_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "source_manifest_hashes": {
+    "TACO": "4b98e1019a069f16a952c9bb1f5efe4a38e0479040e62173b560f551cb9b8553",
+    "Household": "d7cbcb05285746327a1ece0ffef0127abffb89ec58441f92f4f4f649dfadd843"
+  },
+  "audit_inventory_sha256": "837cf8511e4052516fad1b513baa85217182e9aa12676e98188398a89f98a837",
+  "audit_exact_groups_sha256": "55c5c020f51a83f882f8db3d94dc9be6e4a786d63c635ab06c14e111b14de53e",
+  "audit_report_sha256": "5a4bc0d7c861c85daed7929c49605631d0b118944eaa34ebef4f605acd20c4a2",
+  "inventory_binding_verified": true,
+  "perceptual_audit_binding_verified": true,
+  "taco_replay": true,
+  "realwaste_replay": false,
+  "class_weights_calculated": true,
+  "oversampling": false,
+  "undersampling": false,
+  "training_steps": 354,
+  "validation_steps": 16,
+  "frozen": true,
+  "training_authorized": false,
+  "held_out_600_authorized": false,
+  "limitations": [
+    "No confirmed validation copies identified under the applied audit methods.",
+    "Exact deduplication does not establish perceptual independence.",
+    "1116 strong SIFT training-pair candidates remain.",
+    "Same-object independence is not established.",
+    "Ten unclear TACO crops remain included.",
+    "Three-source replay differs from previous Design A."
+  ],
+  "frozen_at": "2026-11-26T22:10:31.973301+00:00",
+  "perceptual_audit_binding_sha256": "e0324a99b2d3e7cba8e88ae5b2ce7d566f6e9a1e8ef98779ae90848c9016c849",
+  "retained_strong_training_pair_candidates": 1116,
+  "training_redundancy_policy": "exact_duplicates_removed_only"
+}

@@ -1,0 +1,130 @@
+{
+  "class_weight_audit": {
+    "capped": false,
+    "counts_by_class": {
+      "cardboard": 765,
+      "glass": 1106,
+      "metal": 1226,
+      "paper": 1208,
+      "plastic": 2060,
+      "trash": 110
+    },
+    "enabled": true,
+    "formula": "total_training_images / (6 * training_count[class])",
+    "interpretation": "Trash has 110 training images, 1.70 percent of 6475. Its weight is 9.81060606060606, the unmodified value of 6475/(6*110). A trash example therefore contributes 18.727273 times as much as a plastic example to the summed weighted loss before division by the batch size. About one batch in two contains a trash image at batch size 32. The weighted training loss is not comparable to the unweighted validation loss. Precision, recall, F1, and the confusion matrix are computed from hard predictions and do not include the class weight. The EXP-005 weighting comparison does not estimate this EXP-008 effect.",
+    "keras_reduction": "sum_over_batch_size",
+    "modified": false,
+    "total_training_images": 6475,
+    "trash_to_plastic_weight_ratio": 18.727272727272727,
+    "trash_weight": {
+      "class": "trash",
+      "count": 110,
+      "denominator": 660,
+      "index": 5,
+      "numerator": 6475,
+      "weight": 9.81060606060606,
+      "weight_repr": "9.81060606060606"
+    },
+    "unweighted_arm": false,
+    "validation_loss": "unweighted",
+    "validation_metrics": "unweighted",
+    "weights": [
+      {
+        "class": "cardboard",
+        "count": 765,
+        "denominator": 4590,
+        "index": 0,
+        "numerator": 6475,
+        "weight": 1.4106753812636166,
+        "weight_repr": "1.4106753812636166"
+      },
+      {
+        "class": "glass",
+        "count": 1106,
+        "denominator": 6636,
+        "index": 1,
+        "numerator": 6475,
+        "weight": 0.9757383966244726,
+        "weight_repr": "0.9757383966244726"
+      },
+      {
+        "class": "metal",
+        "count": 1226,
+        "denominator": 7356,
+        "index": 2,
+        "numerator": 6475,
+        "weight": 0.8802338227297444,
+        "weight_repr": "0.8802338227297444"
+      },
+      {
+        "class": "paper",
+        "count": 1208,
+        "denominator": 7248,
+        "index": 3,
+        "numerator": 6475,
+        "weight": 0.8933498896247241,
+        "weight_repr": "0.8933498896247241"
+      },
+      {
+        "class": "plastic",
+        "count": 2060,
+        "denominator": 12360,
+        "index": 4,
+        "numerator": 6475,
+        "weight": 0.5238673139158576,
+        "weight_repr": "0.5238673139158576"
+      },
+      {
+        "class": "trash",
+        "count": 110,
+        "denominator": 660,
+        "index": 5,
+        "numerator": 6475,
+        "weight": 9.81060606060606,
+        "weight_repr": "9.81060606060606"
+      }
+    ],
+    "weights_by_class": {
+      "cardboard": 1.4106753812636166,
+      "glass": 0.9757383966244726,
+      "metal": 0.8802338227297444,
+      "paper": 0.8933498896247241,
+      "plastic": 0.5238673139158576,
+      "trash": 9.81060606060606
+    }
+  },
+  "combined_counts": {
+    "cardboard": 765,
+    "glass": 1106,
+    "metal": 1226,
+    "paper": 1208,
+    "plastic": 2060,
+    "trash": 110
+  },
+  "combined_train_n": 6475,
+  "cross_class_rules": {
+    "coca_cola_contour_bottles": "keep glass path; exclude plastic path",
+    "mixed_object_composite": "exclude both paths",
+    "pet_water_bottles": "keep plastic path; exclude glass path"
+  },
+  "design": "A",
+  "household_disk_n": 4750,
+  "household_exclude_n": 291,
+  "household_keep_counts": {
+    "cardboard": 442,
+    "glass": 706,
+    "metal": 899,
+    "paper": 737,
+    "plastic": 1675,
+    "trash": 0
+  },
+  "household_keep_n": 4459,
+  "image_files_deleted": false,
+  "original_provenance_modified": false,
+  "original_provenance_sha256": "b762280e67e8677ab256bee08f8cd0a4bbcededbd88d0474d9d5749ceb6a6721",
+  "policy_version": "exp008-household-v1",
+  "realwaste_replay": false,
+  "same_class_rule": "keep the lexicographically smallest project-relative path",
+  "taco_replay": false,
+  "trashnet_train_n": 2016
+}

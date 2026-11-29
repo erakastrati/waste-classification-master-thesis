@@ -1,0 +1,34 @@
+{
+  "experiment": "EXP-007",
+  "status": "frozen",
+  "training_images": 5603,
+  "validation_images": 492,
+  "class_counts": {
+    "cardboard": 784,
+    "glass": 820,
+    "metal": 1117,
+    "paper": 971,
+    "plastic": 1306,
+    "trash": 605
+  },
+  "manifest_sha256": "275a18612d3d49c5f46f3d57d7a419e7fafc13c55fb848bb746550a44c46cfa5",
+  "realwaste_manifest_sha256": "e44a6a015c30f25dd0cf6902ace43c5053f4ae4b1d661b7a7b769acff75a737f",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "exact_train_validation_overlap": 0,
+  "exact_training_duplicate_groups": 0,
+  "perceptual_audit_binding_verified": true,
+  "training_authorized": false,
+  "held_out_600_authorized": false,
+  "frozen": true,
+  "frozen_at": "2026-11-26T20:42:37.307622+00:00",
+  "audit_inventory_sha256": "837cf8511e4052516fad1b513baa85217182e9aa12676e98188398a89f98a837",
+  "audit_report_sha256": "5a4bc0d7c861c85daed7929c49605631d0b118944eaa34ebef4f605acd20c4a2",
+  "class_weights_calculated": true,
+  "class_weights_sha256": "3e767a8349698f7987edad6329ad285c9cf27d58275832070af9f70a7dabd716",
+  "limitations": [
+    "No confirmed RealWaste validation copies under the audited methods.",
+    "Residual perceptual duplication risk remains.",
+    "Same-object independence is not established.",
+    "The original audit decision is preserved."
+  ]
+}

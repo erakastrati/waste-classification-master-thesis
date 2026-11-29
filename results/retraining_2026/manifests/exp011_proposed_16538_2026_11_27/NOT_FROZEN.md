@@ -1,0 +1,1 @@
+This directory is the versioned 16,538-image EXP-011 training list. It is not frozen. Do not train from it until F10 freeze and a separate training grant. The 16,578-image CSV remains invalid historical evidence.

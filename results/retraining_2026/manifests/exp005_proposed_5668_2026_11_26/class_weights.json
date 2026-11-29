@@ -1,0 +1,56 @@
+{
+  "formula": "N / (6 * n_c)",
+  "manifest_sha256": "c28dce98b40b405ea0c86420884bc06ceefb44926dbc184658f3821808fb2e6c",
+  "total_training_images": 5668,
+  "weights": [
+    {
+      "index": 0,
+      "class": "cardboard",
+      "count": 595,
+      "numerator": 5668,
+      "denominator": 3570,
+      "weight": 1.5876750700280111
+    },
+    {
+      "index": 1,
+      "class": "glass",
+      "count": 566,
+      "numerator": 5668,
+      "denominator": 3396,
+      "weight": 1.6690223792697292
+    },
+    {
+      "index": 2,
+      "class": "metal",
+      "count": 789,
+      "numerator": 5668,
+      "denominator": 4734,
+      "weight": 1.1972961554710604
+    },
+    {
+      "index": 3,
+      "class": "paper",
+      "count": 677,
+      "numerator": 5668,
+      "denominator": 4062,
+      "weight": 1.395371738060069
+    },
+    {
+      "index": 4,
+      "class": "plastic",
+      "count": 2405,
+      "numerator": 5668,
+      "denominator": 14430,
+      "weight": 0.3927927927927928
+    },
+    {
+      "index": 5,
+      "class": "trash",
+      "count": 636,
+      "numerator": 5668,
+      "denominator": 3816,
+      "weight": 1.4853249475890986
+    }
+  ],
+  "validation": "unweighted"
+}

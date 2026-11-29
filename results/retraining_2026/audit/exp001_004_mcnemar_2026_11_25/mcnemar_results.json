@@ -1,0 +1,210 @@
+{
+  "alpha": 0.05,
+  "family_size": 6,
+  "results": [
+    {
+      "comparison": "EXP-003 vs EXP-004",
+      "model_a": "EXP-003",
+      "model_b": "EXP-004",
+      "seed": 42,
+      "a_both_correct": 430,
+      "b_a_correct_b_incorrect": 13,
+      "c_a_incorrect_b_correct": 16,
+      "d_both_incorrect": 33,
+      "total": 492,
+      "correct_a": 443,
+      "correct_b": 446,
+      "accuracy_a": 0.9004065040650406,
+      "accuracy_b": 0.9065040650406504,
+      "accuracy_difference_b_minus_a": 0.0060975609756097615,
+      "accuracy_difference_percentage_points": 0.6097560975609756,
+      "discordant_pairs": 29,
+      "p_value_exact": {
+        "numerator": "23859587",
+        "denominator": "33554432",
+        "float": 0.711071103811264
+      },
+      "p_value_scipy": 0.711071103811264,
+      "p_value_abs_difference": 0.0,
+      "scipy_note": "scipy.stats.binomtest two-sided, p=0.5, called on both discordant counts",
+      "holm_adjusted_p_value": {
+        "numerator": "1",
+        "denominator": "1",
+        "float": 1.0
+      },
+      "alpha": 0.05,
+      "significant_at_0_05": false,
+      "decision": "do not reject the McNemar null hypothesis"
+    },
+    {
+      "comparison": "EXP-003 vs EXP-004",
+      "model_a": "EXP-003",
+      "model_b": "EXP-004",
+      "seed": 123,
+      "a_both_correct": 436,
+      "b_a_correct_b_incorrect": 9,
+      "c_a_incorrect_b_correct": 11,
+      "d_both_incorrect": 36,
+      "total": 492,
+      "correct_a": 445,
+      "correct_b": 447,
+      "accuracy_a": 0.9044715447154471,
+      "accuracy_b": 0.9085365853658537,
+      "accuracy_difference_b_minus_a": 0.004065040650406582,
+      "accuracy_difference_percentage_points": 0.4065040650406504,
+      "discordant_pairs": 20,
+      "p_value_exact": {
+        "numerator": "215955",
+        "denominator": "262144",
+        "float": 0.8238029479980469
+      },
+      "p_value_scipy": 0.8238029479980469,
+      "p_value_abs_difference": 0.0,
+      "scipy_note": "scipy.stats.binomtest two-sided, p=0.5, called on both discordant counts",
+      "holm_adjusted_p_value": {
+        "numerator": "1",
+        "denominator": "1",
+        "float": 1.0
+      },
+      "alpha": 0.05,
+      "significant_at_0_05": false,
+      "decision": "do not reject the McNemar null hypothesis"
+    },
+    {
+      "comparison": "EXP-003 vs EXP-004",
+      "model_a": "EXP-003",
+      "model_b": "EXP-004",
+      "seed": 456,
+      "a_both_correct": 436,
+      "b_a_correct_b_incorrect": 13,
+      "c_a_incorrect_b_correct": 10,
+      "d_both_incorrect": 33,
+      "total": 492,
+      "correct_a": 449,
+      "correct_b": 446,
+      "accuracy_a": 0.9126016260162602,
+      "accuracy_b": 0.9065040650406504,
+      "accuracy_difference_b_minus_a": -0.0060975609756097615,
+      "accuracy_difference_percentage_points": -0.6097560975609756,
+      "discordant_pairs": 23,
+      "p_value_exact": {
+        "numerator": "1421113",
+        "denominator": "2097152",
+        "float": 0.6776394844055176
+      },
+      "p_value_scipy": 0.6776394844055176,
+      "p_value_abs_difference": 0.0,
+      "scipy_note": "scipy.stats.binomtest two-sided, p=0.5, called on both discordant counts",
+      "holm_adjusted_p_value": {
+        "numerator": "1",
+        "denominator": "1",
+        "float": 1.0
+      },
+      "alpha": 0.05,
+      "significant_at_0_05": false,
+      "decision": "do not reject the McNemar null hypothesis"
+    },
+    {
+      "comparison": "EXP-002 vs EXP-003",
+      "model_a": "EXP-002",
+      "model_b": "EXP-003",
+      "seed": 42,
+      "a_both_correct": 409,
+      "b_a_correct_b_incorrect": 16,
+      "c_a_incorrect_b_correct": 34,
+      "d_both_incorrect": 33,
+      "total": 492,
+      "correct_a": 425,
+      "correct_b": 443,
+      "accuracy_a": 0.8638211382113821,
+      "accuracy_b": 0.9004065040650406,
+      "accuracy_difference_b_minus_a": 0.03658536585365857,
+      "accuracy_difference_percentage_points": 3.658536585365854,
+      "discordant_pairs": 50,
+      "p_value_exact": {
+        "numerator": "8639411571051",
+        "denominator": "562949953421312",
+        "float": 0.015346677832630107
+      },
+      "p_value_scipy": 0.015346677832630107,
+      "p_value_abs_difference": 0.0,
+      "scipy_note": "scipy.stats.binomtest two-sided, p=0.5, called on both discordant counts",
+      "holm_adjusted_p_value": {
+        "numerator": "43197057855255",
+        "denominator": "562949953421312",
+        "float": 0.07673338916315053
+      },
+      "alpha": 0.05,
+      "significant_at_0_05": false,
+      "decision": "do not reject the McNemar null hypothesis"
+    },
+    {
+      "comparison": "EXP-002 vs EXP-003",
+      "model_a": "EXP-002",
+      "model_b": "EXP-003",
+      "seed": 123,
+      "a_both_correct": 409,
+      "b_a_correct_b_incorrect": 18,
+      "c_a_incorrect_b_correct": 36,
+      "d_both_incorrect": 29,
+      "total": 492,
+      "correct_a": 427,
+      "correct_b": 445,
+      "accuracy_a": 0.8678861788617886,
+      "accuracy_b": 0.9044715447154471,
+      "accuracy_difference_b_minus_a": 0.03658536585365846,
+      "accuracy_difference_percentage_points": 3.658536585365854,
+      "discordant_pairs": 54,
+      "p_value_exact": {
+        "numerator": "89325866461673",
+        "denominator": "4503599627370496",
+        "float": 0.019834326728068286
+      },
+      "p_value_scipy": 0.01983432672806828,
+      "p_value_abs_difference": 6.938893903907228e-18,
+      "scipy_note": "scipy.stats.binomtest two-sided, p=0.5, called on both discordant counts",
+      "holm_adjusted_p_value": {
+        "numerator": "89325866461673",
+        "denominator": "1125899906842624",
+        "float": 0.07933730691227314
+      },
+      "alpha": 0.05,
+      "significant_at_0_05": false,
+      "decision": "do not reject the McNemar null hypothesis"
+    },
+    {
+      "comparison": "EXP-002 vs EXP-003",
+      "model_a": "EXP-002",
+      "model_b": "EXP-003",
+      "seed": 456,
+      "a_both_correct": 413,
+      "b_a_correct_b_incorrect": 13,
+      "c_a_incorrect_b_correct": 36,
+      "d_both_incorrect": 30,
+      "total": 492,
+      "correct_a": 426,
+      "correct_b": 449,
+      "accuracy_a": 0.8658536585365854,
+      "accuracy_b": 0.9126016260162602,
+      "accuracy_difference_b_minus_a": 0.0467479674796748,
+      "accuracy_difference_percentage_points": 4.67479674796748,
+      "discordant_pairs": 49,
+      "p_value_exact": {
+        "numerator": "197410856955",
+        "denominator": "140737488355328",
+        "float": 0.001402688503695515
+      },
+      "p_value_scipy": 0.001402688503695515,
+      "p_value_abs_difference": 0.0,
+      "scipy_note": "scipy.stats.binomtest two-sided, p=0.5, called on both discordant counts",
+      "holm_adjusted_p_value": {
+        "numerator": "592232570865",
+        "denominator": "70368744177664",
+        "float": 0.00841613102217309
+      },
+      "alpha": 0.05,
+      "significant_at_0_05": true,
+      "decision": "reject the McNemar null hypothesis"
+    }
+  ]
+}

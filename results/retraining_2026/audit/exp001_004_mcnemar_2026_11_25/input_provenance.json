@@ -1,0 +1,230 @@
+{
+  "analysis": "two-sided exact McNemar test on paired frozen-split validation predictions",
+  "recorded_on": "2026-11-25",
+  "frozen_val_txt": "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/val.txt",
+  "frozen_val_txt_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "n_images": 492,
+  "class_order": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "correct_definition": "predicted_index == true_index",
+  "prediction_columns": [
+    "index",
+    "path",
+    "true_index",
+    "predicted_index",
+    "true_class",
+    "predicted_class",
+    "prob_cardboard",
+    "prob_glass",
+    "prob_metal",
+    "prob_paper",
+    "prob_plastic",
+    "prob_trash"
+  ],
+  "historical_501_image_predictions_included": false,
+  "interrupted_run_artifacts_included": false,
+  "held_out_600_opened": false,
+  "new_inference": false,
+  "training": false,
+  "seeds_pooled": false,
+  "probabilities_averaged": false,
+  "ensemble_constructed": false,
+  "best_seed_selected": false,
+  "statistical_implementation": {
+    "primary": "exact sum of Binomial(n, 0.5) probabilities whose mass is <= the observed mass",
+    "zero_discordant_pairs": "p-value = 1",
+    "independent_check": "scipy.stats.binomtest two-sided, scipy 1.13.1",
+    "multiple_testing": "Holm-Bonferroni across the six approved tests, one family",
+    "alpha": 0.05,
+    "p_value_agreement_tolerance": 1e-09
+  },
+  "software": {
+    "python": "3.9.21 (main, Dec  3 2024, 17:50:13) \n[Clang 16.0.0 (clang-1600.0.26.4)]",
+    "platform": "macOS-15.7.9-x86_64-i386-64bit",
+    "scipy": "1.13.1"
+  },
+  "runs": [
+    {
+      "experiment": "EXP-002",
+      "seed": 42,
+      "prediction_path": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "471997836bab6547643f7735e2acabf51bc592869cfd20a84abf85cd2ad0a45c",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 425,
+      "accuracy": 0.8638211382113821,
+      "checkpoint_path": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/best.keras",
+      "checkpoint_sha256": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    },
+    {
+      "experiment": "EXP-002",
+      "seed": 123,
+      "prediction_path": "experiments/EXP-002/runs/seed_123_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "6ae7710664c217ba36dc69860b9e79cdde52c07a311ae161e5f75e8793788873",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 427,
+      "accuracy": 0.8678861788617886,
+      "checkpoint_path": "experiments/EXP-002/runs/seed_123_freeze_2026_11_21/best.keras",
+      "checkpoint_sha256": "d843524d2e98ce8cfea4cf42819ba43cf527b4520e478e673500cbe627cf979c",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    },
+    {
+      "experiment": "EXP-002",
+      "seed": 456,
+      "prediction_path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "e1195113ed3ceacb81df3d8f6df5608e4dd83d4f84cbf444c12b7bf299979ce3",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 426,
+      "accuracy": 0.8658536585365854,
+      "checkpoint_path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/best.keras",
+      "checkpoint_sha256": "346253a3cd540e79096f4277b64616e8de34c3ddb404a1bced1c6c14adde7360",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    },
+    {
+      "experiment": "EXP-003",
+      "seed": 42,
+      "prediction_path": "experiments/EXP-003/runs/seed_42_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "453849efd36ebf76fc89ad2b9f8ce5d5c5ca8982c4e518f006871433c24adc87",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 443,
+      "accuracy": 0.9004065040650406,
+      "checkpoint_path": "experiments/EXP-003/runs/seed_42_freeze_2026_11_21/published.keras",
+      "checkpoint_sha256": "94336e6f1d5f4b7347a8dffcfa05d68579b8f531e5f3474df7d917444d9df3e7",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    },
+    {
+      "experiment": "EXP-003",
+      "seed": 123,
+      "prediction_path": "experiments/EXP-003/runs/seed_123_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "5e736bb76a7fbedefe099952c92b677756403f3f8726c84c58b875ad97964de3",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 445,
+      "accuracy": 0.9044715447154471,
+      "checkpoint_path": "experiments/EXP-003/runs/seed_123_freeze_2026_11_21/published.keras",
+      "checkpoint_sha256": "f88bf1070441a0b1242e0699f658d3a40a9e26ab89d59b0872a49822d5be0367",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    },
+    {
+      "experiment": "EXP-003",
+      "seed": 456,
+      "prediction_path": "experiments/EXP-003/runs/seed_456_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "734ce77eefb88fdbedf1ea1be448cf3e0fa6d7d1fde4e3e194dbddbbef9b53bf",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 449,
+      "accuracy": 0.9126016260162602,
+      "checkpoint_path": "experiments/EXP-003/runs/seed_456_freeze_2026_11_21/published.keras",
+      "checkpoint_sha256": "a47f8e63d9d89737df72097c8d8aa0b403a1ac2bd104a0689f82365409bef67e",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    },
+    {
+      "experiment": "EXP-004",
+      "seed": 42,
+      "prediction_path": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "05955e0da7cbfee732e893c72dd0e519750618e84c41ea031c218d7a397a34bd",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 446,
+      "accuracy": 0.9065040650406504,
+      "checkpoint_path": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/published.keras",
+      "checkpoint_sha256": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    },
+    {
+      "experiment": "EXP-004",
+      "seed": 123,
+      "prediction_path": "experiments/EXP-004/runs/seed_123_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "f609239a12aba082df5913f1a8bd35e73ce886ec1f1959e003b976e9238a3f01",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 447,
+      "accuracy": 0.9085365853658537,
+      "checkpoint_path": "experiments/EXP-004/runs/seed_123_freeze_2026_11_21/published.keras",
+      "checkpoint_sha256": "79a63b8fa317530998d0e7e01e4806fcf0d48fcc73f6c010ecdda468417d98d2",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    },
+    {
+      "experiment": "EXP-004",
+      "seed": 456,
+      "prediction_path": "experiments/EXP-004/runs/seed_456_freeze_2026_11_21/val_predictions.csv",
+      "prediction_sha256": "1bb7b7bf436696741c1540631aa7ae566797bcf3cdd2777d3f29e945d6a8fd6d",
+      "prediction_rows": 492,
+      "unique_paths": 492,
+      "matches_frozen_val_txt_order": true,
+      "correct": 446,
+      "accuracy": 0.9065040650406504,
+      "checkpoint_path": "experiments/EXP-004/runs/seed_456_freeze_2026_11_21/published.keras",
+      "checkpoint_sha256": "8a9e7390eaabb5d36fce321bc534d4242069df03d4da839895915b4dd67a388b",
+      "checkpoint_sha256_matches_evaluation": true,
+      "checkpoint_sha256_matches_registry": true,
+      "checkpoint_sha256_matches_metrics_json": true
+    }
+  ],
+  "comparisons": [
+    {
+      "model_a": "EXP-003",
+      "model_b": "EXP-004",
+      "seed": 42
+    },
+    {
+      "model_a": "EXP-003",
+      "model_b": "EXP-004",
+      "seed": 123
+    },
+    {
+      "model_a": "EXP-003",
+      "model_b": "EXP-004",
+      "seed": 456
+    },
+    {
+      "model_a": "EXP-002",
+      "model_b": "EXP-003",
+      "seed": 42
+    },
+    {
+      "model_a": "EXP-002",
+      "model_b": "EXP-003",
+      "seed": 123
+    },
+    {
+      "model_a": "EXP-002",
+      "model_b": "EXP-003",
+      "seed": 456
+    }
+  ]
+}

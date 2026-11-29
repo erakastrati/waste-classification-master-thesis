@@ -1,0 +1,14 @@
+experiment,seed,duration_seconds,source
+EXP-001,42,799.19160008,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-001,123,844.892294201,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-001,456,755.6494259559997,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-002,42,1402.600190315,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-002,123,1659.9905590839999,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-002,456,1192.4281789340002,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-003,42,2403.729932573,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-003,123,1975.6319886970005,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-003,456,1973.996334208001,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-004,42,2041.2298713290002,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-004,123,2862.821648358,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-004,456,1925.523184304,exp001_004_frozen_split_results_2026_11_25/metrics.json
+EXP-011,42,6223.911,experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/status.json

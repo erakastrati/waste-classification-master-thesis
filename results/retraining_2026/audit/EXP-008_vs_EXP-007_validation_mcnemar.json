@@ -1,0 +1,21 @@
+{
+  "scope": "VALIDATION",
+  "independent_test_set": false,
+  "held_out_600_opened": false,
+  "note": "Paired comparison of saved predictions on the fixed 501-image TrashNet validation manifest. This is not evidence of real-world generalization.",
+  "manifest": "results/retraining_2026/manifests/trashnet_seed42_dedup/val.txt",
+  "manifest_sha256": "b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5",
+  "left_model": "EXP-007-corrected seed 42",
+  "right_model": "EXP-008-corrected seed 42",
+  "exp007_correct": 452,
+  "exp008_correct": 448,
+  "exp007_accuracy": 0.9021956087824351,
+  "exp008_accuracy": 0.8942115768463074,
+  "both_correct": 446,
+  "both_wrong": 47,
+  "exp007_only_correct": 6,
+  "exp008_only_correct": 2,
+  "mcnemar_exact_p": 0.2890625,
+  "test": "two-sided exact McNemar on discordant validation pairs",
+  "n": 501
+}

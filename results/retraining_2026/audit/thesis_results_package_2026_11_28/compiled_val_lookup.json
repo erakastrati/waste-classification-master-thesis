@@ -1,0 +1,103 @@
+{
+  "val_lookup": {
+    "EXP-001-seed42": {
+      "accuracy": 0.5508130081300813,
+      "macro_f1": 0.4693296861002522,
+      "correct": 271
+    },
+    "EXP-001-seed123": {
+      "accuracy": 0.5447154471544715,
+      "macro_f1": 0.4648432037104042,
+      "correct": 268
+    },
+    "EXP-001-seed456": {
+      "accuracy": 0.5447154471544715,
+      "macro_f1": 0.46460424926477023,
+      "correct": 268
+    },
+    "EXP-002-seed42": {
+      "accuracy": 0.8638211382113821,
+      "macro_f1": 0.8527822040955249,
+      "correct": 425
+    },
+    "EXP-002-seed123": {
+      "accuracy": 0.8678861788617886,
+      "macro_f1": 0.8593143671478777,
+      "correct": 427
+    },
+    "EXP-002-seed456": {
+      "accuracy": 0.8658536585365854,
+      "macro_f1": 0.8584768623797308,
+      "correct": 426
+    },
+    "EXP-003-seed42": {
+      "accuracy": 0.9004065040650406,
+      "macro_f1": 0.8965186009777583,
+      "correct": 443
+    },
+    "EXP-003-seed123": {
+      "accuracy": 0.9044715447154471,
+      "macro_f1": 0.8994423057084374,
+      "correct": 445
+    },
+    "EXP-003-seed456": {
+      "accuracy": 0.9126016260162602,
+      "macro_f1": 0.9079168084245005,
+      "correct": 449
+    },
+    "EXP-004-seed42": {
+      "accuracy": 0.9065040650406504,
+      "macro_f1": 0.9000140371765922,
+      "correct": 446
+    },
+    "EXP-004-seed123": {
+      "accuracy": 0.9085365853658537,
+      "macro_f1": 0.8982501036165879,
+      "correct": 447
+    },
+    "EXP-004-seed456": {
+      "accuracy": 0.9065040650406504,
+      "macro_f1": 0.9040228947267014,
+      "correct": 446
+    },
+    "EXP-005": {
+      "accuracy": 0.9024390243902439,
+      "macro_f1": 0.8963844906395663
+    },
+    "EXP-006-rembg": {
+      "accuracy": 0.7378048780487805,
+      "macro_f1": 0.7043628131249317
+    },
+    "EXP-007": {
+      "accuracy": 0.9044715447154471,
+      "macro_f1": 0.9010831675798042
+    },
+    "EXP-008": {
+      "accuracy": 0.8922764227642277,
+      "macro_f1": 0.887020353384124
+    },
+    "EXP-009": {
+      "accuracy": 0.8841463414634146,
+      "macro_f1": 0.86869747761799
+    },
+    "EXP-010-ensemble_original": {
+      "accuracy": 0.8983739837398373,
+      "macro_f1": 0.8917701952401734
+    },
+    "EXP-010-ensemble_tta": {
+      "accuracy": 0.8902439024390244,
+      "macro_f1": 0.884150763936781
+    },
+    "EXP-011": {
+      "accuracy": 0.8943089430894309,
+      "macro_f1": 0.8895657138223894
+    }
+  },
+  "exp005_unweighted_val": {
+    "accuracy": 0.8983739837398373,
+    "macro_f1": 0.8952093242479283
+  },
+  "exp011_tta_has_492_evaluation": false,
+  "mcnemar_492_file": "results/retraining_2026/audit/exp001_004_mcnemar_2026_11_25/mcnemar_results.json",
+  "n_mcnemar_492_rows": 6
+}

@@ -1,0 +1,289 @@
+{
+  "comparison": "EXP-007 vs EXP-008",
+  "created_at": "2026-11-27T02:03:51.289285+00:00",
+  "status": "PASS",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "prediction_sha256": {
+    "EXP-007": "2aa79206d11fcdf6e6e36bf7176dae6322124dd05aaca667328038de071c8349",
+    "EXP-008": "1c1652de3ba7cb1146c204331d6951fd815f80a11821d827b1089ea5b5649bd9"
+  },
+  "primary_492": {
+    "n": 492,
+    "EXP-007": {
+      "accuracy": 0.9044715447154471,
+      "macro_f1": 0.9010831675798042,
+      "macro_precision": 0.9066940367191255,
+      "macro_recall": 0.8975923382173382,
+      "correct_predictions": 445,
+      "confusion_matrix": [
+        [
+          75,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          95,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          70,
+          1,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          2,
+          102,
+          1,
+          2
+        ],
+        [
+          0,
+          8,
+          5,
+          2,
+          81,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          22
+        ]
+      ]
+    },
+    "EXP-008": {
+      "accuracy": 0.8922764227642277,
+      "macro_f1": 0.887020353384124,
+      "macro_precision": 0.8890469492602384,
+      "macro_recall": 0.8875030525030524,
+      "correct_predictions": 439,
+      "confusion_matrix": [
+        [
+          74,
+          0,
+          0,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          96,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          70,
+          1,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          99,
+          4,
+          3
+        ],
+        [
+          0,
+          11,
+          5,
+          2,
+          78,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          22
+        ]
+      ]
+    },
+    "accuracy_difference_pp": -1.2195121951219412,
+    "macro_f1_difference_pp": -1.4062814195680229,
+    "mcnemar": {
+      "both_correct": 438,
+      "EXP-007_only_correct": 7,
+      "EXP-008_only_correct": 1,
+      "both_wrong": 46,
+      "discordant_pairs": 8,
+      "exact_two_sided_pvalue": 0.0703125,
+      "alpha": 0.05,
+      "significant_unadjusted": false
+    }
+  },
+  "sensitivity_487": {
+    "n": 487,
+    "EXP-007": {
+      "accuracy": 0.9055441478439425,
+      "macro_f1": 0.9019394925439764,
+      "macro_precision": 0.9076125653503992,
+      "macro_recall": 0.8982784799750907,
+      "correct_predictions": 441,
+      "confusion_matrix": [
+        [
+          74,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          95,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          70,
+          1,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          2,
+          101,
+          1,
+          2
+        ],
+        [
+          0,
+          8,
+          5,
+          1,
+          79,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          22
+        ]
+      ]
+    },
+    "EXP-008": {
+      "accuracy": 0.893223819301848,
+      "macro_f1": 0.8877040888372729,
+      "macro_precision": 0.8898912496163964,
+      "macro_recall": 0.8879545934098813,
+      "correct_predictions": 435,
+      "confusion_matrix": [
+        [
+          73,
+          0,
+          0,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          96,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          70,
+          1,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          98,
+          4,
+          3
+        ],
+        [
+          0,
+          11,
+          5,
+          1,
+          76,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          22
+        ]
+      ]
+    },
+    "accuracy_difference_pp": -1.2320328542094527,
+    "macro_f1_difference_pp": -1.4235403706703509,
+    "mcnemar": {
+      "both_correct": 434,
+      "EXP-007_only_correct": 7,
+      "EXP-008_only_correct": 1,
+      "both_wrong": 45,
+      "discordant_pairs": 8,
+      "exact_two_sided_pvalue": 0.0703125,
+      "alpha": 0.05,
+      "significant_unadjusted": false
+    }
+  },
+  "sensitivity_exclusions": [
+    "data/trashNet-dataset/cardboard/cardboard110.jpg",
+    "data/trashNet-dataset/paper/paper294.jpg",
+    "data/trashNet-dataset/plastic/plastic150.jpg",
+    "data/trashNet-dataset/plastic/plastic2.jpg",
+    "data/trashNet-dataset/plastic/plastic59.jpg"
+  ],
+  "limitations": [
+    "Single seed.",
+    "Same validation set used for checkpoint selection.",
+    "Exploratory statistical comparison.",
+    "P-values are unadjusted for multiple comparisons.",
+    "Sensitivity analysis does not replace primary validation.",
+    "Multiple training-data factors changed simultaneously.",
+    "Residual perceptual duplication risk."
+  ],
+  "model_selection_performed": false,
+  "training_performed": false,
+  "inference_performed": false,
+  "held_out_600_accessed": false,
+  "downstream_activated": false
+}

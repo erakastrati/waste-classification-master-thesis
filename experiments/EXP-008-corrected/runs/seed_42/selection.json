@@ -1,0 +1,9 @@
+{
+  "file": "best.keras",
+  "sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90",
+  "epoch": 1,
+  "global_epoch": 1,
+  "val_accuracy": 0.8942115902900696,
+  "optimizer_steps_cumulative": 203,
+  "rule": "highest val_accuracy; an equal val_accuracy does not replace best.keras"
+}

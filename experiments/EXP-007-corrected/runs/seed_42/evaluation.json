@@ -1,0 +1,138 @@
+{
+  "metric_set": "VALIDATION",
+  "independent_test_set": false,
+  "note": "VALIDATION accuracy on the corrected 501-image TrashNet split. The same images selected the EXP-004 checkpoint and the EXP-005-weighted parent. This is not independent test accuracy. The 600-image real-world set stays held out and is not scored here.",
+  "accuracy": 0.9021956087824351,
+  "macro_f1": 0.8904731342944538,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.9367088607594937,
+      "recall": 0.925,
+      "f1": 0.9308176100628931,
+      "support": 80
+    },
+    "glass": {
+      "precision": 0.8796296296296297,
+      "recall": 0.95,
+      "f1": 0.9134615384615384,
+      "support": 100
+    },
+    "metal": {
+      "precision": 0.8604651162790697,
+      "recall": 0.9135802469135802,
+      "f1": 0.8862275449101796,
+      "support": 81
+    },
+    "paper": {
+      "precision": 0.9145299145299145,
+      "recall": 0.9145299145299145,
+      "f1": 0.9145299145299145,
+      "support": 117
+    },
+    "plastic": {
+      "precision": 0.9418604651162791,
+      "recall": 0.84375,
+      "f1": 0.8901098901098901,
+      "support": 96
+    },
+    "trash": {
+      "precision": 0.84,
+      "recall": 0.7777777777777778,
+      "f1": 0.8076923076923077,
+      "support": 27
+    }
+  },
+  "confusion_matrix": [
+    [
+      74,
+      0,
+      0,
+      5,
+      0,
+      1
+    ],
+    [
+      0,
+      95,
+      4,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      3,
+      74,
+      1,
+      2,
+      0
+    ],
+    [
+      4,
+      1,
+      2,
+      107,
+      0,
+      3
+    ],
+    [
+      0,
+      8,
+      5,
+      2,
+      81,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      2,
+      2,
+      21
+    ]
+  ],
+  "class_names": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "n_validation": 501,
+  "comparison": "corrected_trashnet_seed42_dedup",
+  "study": "EXP-007-corrected",
+  "experiment": "EXP-007-corrected",
+  "training_seed": 42,
+  "val_loss": 0.3289870023727417,
+  "val_accuracy": 0.9021956087824351,
+  "held_out_600_used": false,
+  "historical_78_used": false,
+  "taco_replay": false,
+  "evaluated_file": "best.keras",
+  "selection_rule": "highest val_accuracy within 15 epochs; an equal val_accuracy does not replace best.keras",
+  "selection": {
+    "file": "best.keras",
+    "sha256": "cfde3798536c35626951da71d3fd5fb22b0de94a5e0fa74f2521f3239e39f087",
+    "epoch": 3,
+    "global_epoch": 3,
+    "val_accuracy": 0.9021956324577332,
+    "optimizer_steps_cumulative": 528,
+    "trashnet_presentations_cumulative": 6048,
+    "realwaste_presentations_cumulative": 10761,
+    "taco_presentations_cumulative": 0,
+    "rule": "highest val_accuracy; an equal val_accuracy does not replace best.keras",
+    "update_count_note": "Each epoch presents the 2016 approved TrashNet training images and the 3587 corrected RealWaste images once. TACO crops are not replayed. The parent checkpoint already contains the EXP-005-weighted TACO fine-tune. A maximum of 15 epochs is 2640 Adam updates. Patience of 5 epochs is 880 updates."
+  },
+  "prediction_file": "val_predictions.csv",
+  "prediction_order": "val.txt",
+  "class_weight": {
+    "cardboard": 1.1911139455782314,
+    "glass": 1.1388211382113822,
+    "metal": 0.8360190987764846,
+    "paper": 0.9617233093031239,
+    "plastic": 0.7150331801939765,
+    "trash": 1.543526170798898
+  }
+}

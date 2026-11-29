@@ -1,0 +1,16 @@
+{
+  "scope": "VALIDATION",
+  "independent_test_set": false,
+  "held_out_600_opened": false,
+  "left_arm": "EXP-008 original view",
+  "right_arm": "EXP-010 equal-weight original-view ensemble",
+  "both_correct": 446,
+  "both_wrong": 49,
+  "reference_only_correct": 2,
+  "ensemble_only_correct": 4,
+  "mcnemar_exact_p": 0.6875,
+  "test": "two-sided exact McNemar on discordant validation pairs",
+  "n": 501,
+  "tta_applied": false,
+  "note": "Paired validation comparison on the fixed 501-image manifest. The members are nested fine-tunes selected on this manifest. This is not evidence of real-world generalization."
+}

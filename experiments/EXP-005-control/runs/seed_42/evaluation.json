@@ -1,0 +1,132 @@
+{
+  "metric_set": "VALIDATION",
+  "independent_test_set": false,
+  "note": "VALIDATION accuracy on the corrected 501-image TrashNet split. The same images selected the EXP-004 parent checkpoint. This is not independent test accuracy. The 600-image real-world set stays held out and is not scored here.",
+  "accuracy": 0.908183632734531,
+  "macro_f1": 0.901613929512984,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.9493670886075949,
+      "recall": 0.9375,
+      "f1": 0.9433962264150944,
+      "support": 80
+    },
+    "glass": {
+      "precision": 0.9108910891089109,
+      "recall": 0.92,
+      "f1": 0.9154228855721394,
+      "support": 100
+    },
+    "metal": {
+      "precision": 0.8620689655172413,
+      "recall": 0.9259259259259259,
+      "f1": 0.8928571428571429,
+      "support": 81
+    },
+    "paper": {
+      "precision": 0.9224137931034483,
+      "recall": 0.9145299145299145,
+      "f1": 0.9184549356223176,
+      "support": 117
+    },
+    "plastic": {
+      "precision": 0.9120879120879121,
+      "recall": 0.8645833333333334,
+      "f1": 0.8877005347593583,
+      "support": 96
+    },
+    "trash": {
+      "precision": 0.8518518518518519,
+      "recall": 0.8518518518518519,
+      "f1": 0.8518518518518519,
+      "support": 27
+    }
+  },
+  "confusion_matrix": [
+    [
+      75,
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      92,
+      4,
+      0,
+      4,
+      0
+    ],
+    [
+      1,
+      2,
+      75,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      1,
+      2,
+      107,
+      0,
+      4
+    ],
+    [
+      0,
+      6,
+      5,
+      2,
+      83,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      2,
+      23
+    ]
+  ],
+  "class_names": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "n_validation": 501,
+  "comparison": "corrected_trashnet_seed42_dedup",
+  "study": "EXP-005",
+  "experiment": "EXP-005-control",
+  "arm": "trashnet_only",
+  "training_seed": 42,
+  "val_loss": 0.325912207365036,
+  "val_accuracy": 0.908183632734531,
+  "held_out_600_used": false,
+  "historical_78_used": false,
+  "historical_seed_study_included": false,
+  "evaluated_file": "best.keras",
+  "selection_rule": "highest val_accuracy within 15 epochs; an equal val_accuracy does not replace best.keras",
+  "selection": {
+    "file": "best.keras",
+    "sha256": "681574837221efa16e28c8aa847801f3e4b41d1ee88898a427551f17b2fc6879",
+    "arm": "trashnet_only",
+    "epoch": 4,
+    "global_epoch": 4,
+    "val_accuracy": 0.9081836342811584,
+    "optimizer_steps_cumulative": 252,
+    "trashnet_presentations_cumulative": 8064,
+    "taco_presentations_cumulative": 0,
+    "rule": "highest val_accuracy; an equal val_accuracy does not replace best.keras",
+    "update_count_note": "The two arms share a maximum of 15 epochs and a patience of 5 epochs. Optimizer updates are unequal: the TACO arm has 5617 images and 176 steps per epoch, and the TrashNet-only arm has 2016 images and 63 steps per epoch. At a given epoch, each TrashNet training image has been presented once in both arms."
+  },
+  "prediction_file": "val_predictions.csv",
+  "prediction_order": "val.txt",
+  "class_weight": null
+}

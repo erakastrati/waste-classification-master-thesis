@@ -1,0 +1,8 @@
+{
+  "rows": 501,
+  "max_abs_probability_difference": 4.997863789490964e-09,
+  "probability_tolerance": 1e-05,
+  "class_mismatches": 0,
+  "correct": 448,
+  "baseline_replaced": false
+}

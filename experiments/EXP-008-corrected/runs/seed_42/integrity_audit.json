@@ -1,0 +1,25 @@
+{
+  "held_out_600_used": false,
+  "historical_78_used": false,
+  "taco_replay": false,
+  "realwaste_replay": false,
+  "manifest_hashes": {
+    "keep_jsonl_sha256": "1f78dc72e509a566c9046a0141d83df07fae8c63a2bc25f8f3f63f0a71af08e5",
+    "exclude_jsonl_sha256": "4500a9257a358164d597392ff836b5fbf1f7d5788e27f697daf9c66eab649471",
+    "policy_json_sha256": "b357ddceed9d653bf6eaaffd9f70485c35e937dbb6d08345ec6a80a4dc9350d8",
+    "train_jsonl_sha256": "b6a065bb6c3c5dbe23cf676e15d3f1397aa083ef9db0e5592d55f1053feb6c9e"
+  },
+  "parent_sha256": "cfde3798536c35626951da71d3fd5fb22b0de94a5e0fa74f2521f3239e39f087",
+  "checkpoint_sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90",
+  "class_weight": {
+    "cardboard": 1.4106753812636166,
+    "glass": 0.9757383966244726,
+    "metal": 0.8802338227297444,
+    "paper": 0.8933498896247241,
+    "plastic": 0.5238673139158576,
+    "trash": 9.81060606060606
+  },
+  "prediction_rows": 501,
+  "prediction_probability_columns": 6,
+  "screen_limit": "The perceptual screen uses the identity transform only. It does not apply the eight dihedral transforms, and it does not prove the absence of rotated, cropped, or semantic duplicates. Hash candidates with 32x32 ZNCC below 0.75 are rejected by the numeric rule and are not individually whitelisted. A new review-band pair blocks training until it has its own stored decision."
+}

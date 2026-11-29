@@ -1,0 +1,130 @@
+{
+  "experiment": "EXP-005-control",
+  "arm": "trashnet_only",
+  "training_seed": 42,
+  "metric_set": "VALIDATION",
+  "epochs_completed": 9,
+  "exposure": {
+    "images_per_epoch": 2016,
+    "trashnet_presentations_per_epoch": 2016,
+    "taco_presentations_per_epoch": 0,
+    "optimizer_steps_per_epoch": 63,
+    "max_epochs": 15,
+    "max_optimizer_updates": 945,
+    "patience_epochs": 5,
+    "patience_optimizer_updates": 315,
+    "epoch_matched_update_counts": "unequal",
+    "note": "The two arms share a maximum of 15 epochs and a patience of 5 epochs. Optimizer updates are unequal: the TACO arm has 5617 images and 176 steps per epoch, and the TrashNet-only arm has 2016 images and 63 steps per epoch. At a given epoch, each TrashNet training image has been presented once in both arms."
+  },
+  "update_count_note": "The two arms share a maximum of 15 epochs and a patience of 5 epochs. Optimizer updates are unequal: the TACO arm has 5617 images and 176 steps per epoch, and the TrashNet-only arm has 2016 images and 63 steps per epoch. At a given epoch, each TrashNet training image has been presented once in both arms.",
+  "epochs": [
+    {
+      "epoch_in_phase": 1,
+      "global_epoch": 1,
+      "loss": 0.09116610139608383,
+      "accuracy": 0.9786706566810608,
+      "val_loss": 0.3253448009490967,
+      "val_accuracy": 0.9041916131973267,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 63,
+      "trashnet_presentations_cumulative": 2016,
+      "taco_presentations_cumulative": 0
+    },
+    {
+      "epoch_in_phase": 2,
+      "global_epoch": 2,
+      "loss": 0.08818637579679489,
+      "accuracy": 0.980654776096344,
+      "val_loss": 0.32518306374549866,
+      "val_accuracy": 0.9041916131973267,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 126,
+      "trashnet_presentations_cumulative": 4032,
+      "taco_presentations_cumulative": 0
+    },
+    {
+      "epoch_in_phase": 3,
+      "global_epoch": 3,
+      "loss": 0.09317362308502197,
+      "accuracy": 0.9801587462425232,
+      "val_loss": 0.325317919254303,
+      "val_accuracy": 0.9061876535415649,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 189,
+      "trashnet_presentations_cumulative": 6048,
+      "taco_presentations_cumulative": 0
+    },
+    {
+      "epoch_in_phase": 4,
+      "global_epoch": 4,
+      "loss": 0.07339439541101456,
+      "accuracy": 0.9875991940498352,
+      "val_loss": 0.325912207365036,
+      "val_accuracy": 0.9081836342811584,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 252,
+      "trashnet_presentations_cumulative": 8064,
+      "taco_presentations_cumulative": 0
+    },
+    {
+      "epoch_in_phase": 5,
+      "global_epoch": 5,
+      "loss": 0.07387308776378632,
+      "accuracy": 0.9885912537574768,
+      "val_loss": 0.3269283175468445,
+      "val_accuracy": 0.9061876535415649,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 315,
+      "trashnet_presentations_cumulative": 10080,
+      "taco_presentations_cumulative": 0
+    },
+    {
+      "epoch_in_phase": 6,
+      "global_epoch": 6,
+      "loss": 0.06882581859827042,
+      "accuracy": 0.9915674328804016,
+      "val_loss": 0.32710129022598267,
+      "val_accuracy": 0.9021956324577332,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 378,
+      "trashnet_presentations_cumulative": 12096,
+      "taco_presentations_cumulative": 0
+    },
+    {
+      "epoch_in_phase": 7,
+      "global_epoch": 7,
+      "loss": 0.06377698481082916,
+      "accuracy": 0.9945436716079712,
+      "val_loss": 0.32827839255332947,
+      "val_accuracy": 0.9001995921134949,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 441,
+      "trashnet_presentations_cumulative": 14112,
+      "taco_presentations_cumulative": 0
+    },
+    {
+      "epoch_in_phase": 8,
+      "global_epoch": 8,
+      "loss": 0.12041742354631424,
+      "accuracy": 0.9632936716079712,
+      "val_loss": 0.3281669318675995,
+      "val_accuracy": 0.9001995921134949,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 504,
+      "trashnet_presentations_cumulative": 16128,
+      "taco_presentations_cumulative": 0
+    },
+    {
+      "epoch_in_phase": 9,
+      "global_epoch": 9,
+      "loss": 0.13839969038963318,
+      "accuracy": 0.9538690447807312,
+      "val_loss": 0.32808536291122437,
+      "val_accuracy": 0.9001995921134949,
+      "optimizer_steps_this_epoch": 63,
+      "optimizer_steps_cumulative": 567,
+      "trashnet_presentations_cumulative": 18144,
+      "taco_presentations_cumulative": 0
+    }
+  ]
+}

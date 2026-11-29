@@ -1,0 +1,107 @@
+{
+  "study": "EXP-009",
+  "activity": "inference_only_tta",
+  "training_executed": false,
+  "checkpoint_written": false,
+  "inference_authorized": true,
+  "parent": {
+    "experiment": "EXP-008-corrected",
+    "file": "experiments/EXP-008-corrected/runs/seed_42/best.keras",
+    "sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90",
+    "weights_updated": false,
+    "training_mode": false
+  },
+  "views": [
+    {
+      "order": 1,
+      "name": "original",
+      "crop_ratio": null
+    },
+    {
+      "order": 2,
+      "name": "horizontal_flip",
+      "crop_ratio": null
+    },
+    {
+      "order": 3,
+      "name": "center_crop_0.85",
+      "crop_ratio": 0.85
+    },
+    {
+      "order": 4,
+      "name": "center_crop_0.70",
+      "crop_ratio": 0.7
+    },
+    {
+      "order": 5,
+      "name": "horizontal_flip_of_center_crop_0.85",
+      "crop_ratio": 0.85
+    }
+  ],
+  "aggregation": "equal_arithmetic_mean_of_softmax",
+  "resize": {
+    "size": [
+      224,
+      224
+    ],
+    "method": "bilinear",
+    "order": "crop_before_resize"
+  },
+  "excluded_transforms": [
+    "rotation",
+    "vertical_flip",
+    "contrast",
+    "zoom",
+    "brightness",
+    "translation"
+  ],
+  "inference_class_weight": null,
+  "parent_training_class_weights": {
+    "cardboard": 1.4106753812636166,
+    "glass": 0.9757383966244726,
+    "metal": 0.8802338227297444,
+    "paper": 0.8933498896247241,
+    "plastic": 0.5238673139158576,
+    "trash": 9.81060606060606
+  },
+  "weighting_note": "These weights trained the frozen EXP-008 parent. EXP-009 does not apply them at inference, does not recompute them, and does not add an unweighted arm. The EXP-005 weighted-versus-unweighted comparison remains the controlled ablation. It does not establish the causal effect of the EXP-008 weights.",
+  "probability_tolerance": 1e-05,
+  "baseline_agreement": "fail_closed_do_not_replace_exp008_predictions",
+  "validation_manifest": "results/retraining_2026/manifests/trashnet_seed42_dedup/val.txt",
+  "validation_manifest_sha256": "b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5",
+  "baseline_predictions": "experiments/EXP-008-corrected/runs/seed_42/val_predictions.csv",
+  "metric_set": "VALIDATION",
+  "independent_test_set": false,
+  "held_out_600_used": false,
+  "historical_78_used": false,
+  "near_duplicate_screen_limit": "The Household perceptual screen used the identity transform only. It does not apply the eight dihedral transforms, and it does not prove the absence of rotated, cropped, or semantic duplicates. Exact path, file, and pixel checks are separate from that residual uncertainty.",
+  "validation_note": "VALIDATION comparison of the frozen EXP-008 checkpoint on the corrected 501-image TrashNet manifest. Arm A is the original view. Arm B is the pre-specified five-view average. This is not real-world generalization. The 600-image set was not opened. Historical 78-image results are excluded.",
+  "required_artifacts": [
+    "config.json",
+    "environment.json",
+    "original_view_agreement.json",
+    "tta_predictions.csv",
+    "evaluation.json",
+    "paired_comparison.json",
+    "integrity_audit.json",
+    "warnings.txt",
+    "status.json"
+  ],
+  "lineage_sha256": {
+    "household_keep": "1f78dc72e509a566c9046a0141d83df07fae8c63a2bc25f8f3f63f0a71af08e5",
+    "household_exclude": "4500a9257a358164d597392ff836b5fbf1f7d5788e27f697daf9c66eab649471",
+    "household_policy": "b357ddceed9d653bf6eaaffd9f70485c35e937dbb6d08345ec6a80a4dc9350d8",
+    "design_a_train": "b6a065bb6c3c5dbe23cf676e15d3f1397aa083ef9db0e5592d55f1053feb6c9e",
+    "household_decisions": "3001b996bde3ca246573c41be281d0f672bae018116bab71ccf4942c78050b64",
+    "household_measurements": "7218023608399e47d5774b80779bcf398da5ff6a7330dc85537c7eebe8407810",
+    "taco_path_list": "9980e3527719e760381b00cef53320295ab5f0978101bc37810975ae0bfd783d",
+    "realwaste_path_list": "97b90fb0bc782c0f74ab473ee187f3f72419de6490c2840e939c83b37b1be26b"
+  },
+  "git": {
+    "commit": "55e47441ed290e996d0c444463b91435748396c8",
+    "dirty": true,
+    "matches_committed_revision": false,
+    "status": "?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/config.json\n?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/environment.json\n?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/history.json\n?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/status.json\n?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/warnings.txt\n?? experiments/EXP-005-control/runs/seed_42/config.json\n?? experiments/EXP-005-control/runs/seed_42/environment.json\n?? experiments/EXP-005-control/runs/seed_42/evaluation.json\n?? experiments/EXP-005-control/runs/seed_42/history.json\n?? experiments/EXP-005-control/runs/seed_42/selection.json\n?? experiments/EXP-005-control/runs/seed_42/status.json\n?? experiments/EXP-005-control/runs/seed_42/val_predictions.csv\n?? experiments/EXP-005-control/runs/seed_42/warnings.txt\n?? experiments/EXP-005-corrected/runs/seed_42/config.json\n?? experiments/EXP-005-corrected/runs/seed_42/environment.json\n?? experiments/EXP-005-corrected/runs/seed_42/evaluation.json\n?? experiments/EXP-005-corrected/runs/seed_42/history.json\n?? experiments/EXP-005-corrected/runs/seed_42/selection.json\n?? experiments/EXP-005-corrected/runs/seed_42/status.json\n?? experiments/EXP-005-corrected/runs/seed_42/val_predictions.csv\n?? experiments/EXP-005-corrected/runs/seed_42/warnings.txt\n?? experiments/EXP-005-weighted/runs/seed_42/config.json\n?? experiments/EXP-005-weighted/runs/seed_42/environment.json\n?? experiments/EXP-005-weighted/runs/seed_42/evaluation.json\n?? experiments/EXP-005-weighted/runs/seed_42/history.json\n?? experiments/EXP-005-weighted/runs/seed_42/selection.json\n?? experiments/EXP-005-weighted/runs/seed_42/status.json\n?? experiments/EXP-005-weighted/runs/seed_42/val_predictions.csv\n?? experiments/EXP-005-weighted/runs/seed_42/warnings.txt\n?? experiments/EXP-005/runs/seed_42/config.json\n?? experiments/EXP-005/runs/seed_42/environment.json\n?? experiments/EXP-005/runs/seed_42/evaluation.json\n?? experiments/EXP-005/runs/seed_42/history.json\n?? experiments/EXP-005/runs/seed_42/selection.json\n?? experiments/EXP-005/runs/seed_42/status.json\n?? experiments/EXP-005/runs/seed_42/val_predictions.csv\n?? experiments/EXP-005/runs/seed_42/warnings.txt\n?? experiments/EXP-006/validation_exp004_seed42/config.json\n?? experiments/EXP-006/validation_exp004_seed42/environment.json\n?? experiments/EXP-006/validation_exp004_seed42/integrity_audit.json\n?? experiments/EXP-006/validation_exp004_seed42/original_evaluation.json\n?? experiments/EXP-006/validation_exp004_seed42/original_predictions.csv\n?? experiments/EXP-006/validation_exp004_seed42/paired_comparison.json\n?? experiments/EXP-006/validation_exp004_seed42/rembg_evaluation.json\n?? experiments/EXP-006/validation_exp004_seed42/rembg_predictions.csv\n?? experiments/EXP-006/validation_exp004_seed42/report.md\n?? experiments/EXP-006/validation_exp004_seed42/status.json\n?? experiments/EXP-006/validation_exp004_seed42/warnings.txt\n?? experiments/EXP-006/validation_exp005_weighted_seed42/config.json\n?? experiments/EXP-006/validation_exp005_weighted_seed42/environment.json\n?? experiments/EXP-006/validation_exp005_weighted_seed42/integrity_audit.json\n?? experiments/EXP-006/validation_exp005_weighted_seed42/original_evaluation.json\n?? experiments/EXP-006/validation_exp005_weighted_seed42/original_predictions.csv\n?? experiments/EXP-006/validation_exp005_weighted_seed42/paired_comparison.json\n?? experiments/EXP-006/validation_exp005_weighted_seed42/rembg_evaluation.json\n?? experiments/EXP-006/validation_exp005_weighted_seed42/rembg_predictions.csv\n?? experiments/EXP-006/validation_exp005_weighted_seed42/report.md\n?? experiments/EXP-006/validation_exp005_weighted_seed42/status.json\n?? experiments/EXP-006/validation_exp005_weighted_seed42/warnings.txt\n?? experiments/EXP-007-corrected/runs/seed_42/config.json\n?? experiments/EXP-007-corrected/runs/seed_42/environment.json\n?? experiments/EXP-007-corrected/runs/seed_42/evaluation.json\n?? experiments/EXP-007-corrected/runs/seed_42/history.json\n?? experiments/EXP-007-corrected/runs/seed_42/selection.json\n?? experiments/EXP-007-corrected/runs/seed_42/status.json\n?? experiments/EXP-007-corrected/runs/seed_42/val_predictions.csv\n?? experiments/EXP-007-corrected/runs/seed_42/warnings.txt\n?? experiments/EXP-008-corrected/runs/seed_42/config.json\n?? experiments/EXP-008-corrected/runs/seed_42/environment.json\n?? experiments/EXP-008-corrected/runs/seed_42/evaluation.json\n?? experiments/EXP-008-corrected/runs/seed_42/history.json\n?? experiments/EXP-008-corrected/runs/seed_42/integrity_audit.json\n?? experiments/EXP-008-corrected/runs/seed_42/selection.json\n?? experiments/EXP-008-corrected/runs/seed_42/status.json\n?? experiments/EXP-008-corrected/runs/seed_42/val_predictions.csv\n?? experiments/EXP-008-corrected/runs/seed_42/warnings.txt\n?? results/retraining_2026/audit/EXP-005_corrected_preflight.json\n?? results/retraining_2026/audit/EXP-005_preflight.json\n?? results/retraining_2026/audit/EXP-005_weighted_preflight.json\n?? results/retraining_2026/audit/EXP-007_corrected_preflight.json\n?? results/retraining_2026/audit/EXP-007_realwaste_validation_near_duplicates/report.json\n?? results/retraining_2026/audit/EXP-007_realwaste_validation_near_duplicates/review/measurements.json\n?? results/retraining_2026/audit/EXP-007_realwaste_validation_near_duplicates/review/pair_decisions.json\n?? results/retraining_2026/audit/EXP-007_realwaste_validation_near_duplicates/review_pairs.py\n?? results/retraining_2026/audit/EXP-008_completion_audit.json\n?? results/retraining_2026/audit/EXP-008_execution_preflight.json\n?? results/retraining_2026/audit/EXP-008_household_validation_near_duplicates/review/measurements.json\n?? results/retraining_2026/audit/EXP-008_household_validation_near_duplicates/review/pair_decisions.json\n?? results/retraining_2026/audit/EXP-008_preparation_preflight.json\n?? results/retraining_2026/audit/EXP-008_training_code_preflight.json\n?? results/retraining_2026/audit/EXP-008_vs_EXP-007_validation_mcnemar.json\n?? results/retraining_2026/audit/EXP-009_execution_preflight.json\n?? results/retraining_2026/audit/EXP-009_implementation_preflight.json\n?? results/retraining_2026/audit/EXP-009_pre_inference_failure/status.json\n?? results/retraining_2026/audit/EXP-009_pre_inference_failure/warnings.txt\n?? results/retraining_2026/audit/comment10_class_mapping_audit.md\n?? results/retraining_2026/audit/comment10_implementation/garbage_sha256_duplicates.json\n?? results/retraining_2026/audit/comment10_implementation/garbage_validation_same_source.json\n?? results/retraining_2026/audit/comment10_implementation/implementation_report.md\n?? results/retraining_2026/audit/comment10_implementation/summary.json\n?? results/retraining_2026/audit/comment10_implementation/validation_near_copies/pair_metrics.json\n?? results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md\n?? results/retraining_2026/audit/comment10_visual_verification/sample_manifest.json\n?? results/retraining_2026/audit/experiment_registry/registry.json\n?? results/retraining_2026/audit/experiment_registry/table19_readiness.md\n?? results/retraining_2026/manifests/exp008_household_v1/policy.json\n?? src/data/prepare_comment10.py\n?? src/exp005/__init__.py\n?? src/exp005/data.py\n?? src/exp005/evidence.py\n?? src/exp005/model.py\n?? src/exp005/preflight.py\n?? src/exp005/protocol.py\n?? src/exp005/train.py\n?? src/exp005/weighted_preflight.py\n?? src/exp006/__init__.py\n?? src/exp006/evaluate.py\n?? src/exp006/evaluate_weighted.py\n?? src/exp007/__init__.py\n?? src/exp007/data.py\n?? src/exp007/evidence.py\n?? src/exp007/model.py\n?? src/exp007/near_duplicates.py\n?? src/exp007/preflight.py\n?? src/exp007/protocol.py\n?? src/exp007/test_near_duplicate_guard.py\n?? src/exp007/train.py\n?? src/exp008/__init__.py\n?? src/exp008/completion_audit.py\n?? src/exp008/data.py\n?? src/exp008/evidence.py\n?? src/exp008/execution_preflight.py\n?? src/exp008/household.py\n?? src/exp008/identity.py\n?? src/exp008/model.py\n?? src/exp008/near_duplicates.py\n?? src/exp008/preflight.py\n?? src/exp008/protocol.py\n?? src/exp008/registry.py\n?? src/exp008/test_preparation.py\n?? src/exp008/test_training_pipeline.py\n?? src/exp008/train.py\n?? src/exp008/verify_training_code.py\n?? src/exp009/__init__.py\n?? src/exp009/agreement.py\n?? src/exp009/evidence.py\n?? src/exp009/infer.py\n?? src/exp009/integrity.py\n?? src/exp009/protocol.py\n?? src/exp009/readiness.py\n?? src/exp009/test_exp009.py\n?? src/exp009/verify_implementation.py\n?? src/exp009/views.py\n"
+  },
+  "inference_executed": true
+}

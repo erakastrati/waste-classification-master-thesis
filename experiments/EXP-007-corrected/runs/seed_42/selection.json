@@ -1,0 +1,13 @@
+{
+  "file": "best.keras",
+  "sha256": "cfde3798536c35626951da71d3fd5fb22b0de94a5e0fa74f2521f3239e39f087",
+  "epoch": 3,
+  "global_epoch": 3,
+  "val_accuracy": 0.9021956324577332,
+  "optimizer_steps_cumulative": 528,
+  "trashnet_presentations_cumulative": 6048,
+  "realwaste_presentations_cumulative": 10761,
+  "taco_presentations_cumulative": 0,
+  "rule": "highest val_accuracy; an equal val_accuracy does not replace best.keras",
+  "update_count_note": "Each epoch presents the 2016 approved TrashNet training images and the 3587 corrected RealWaste images once. TACO crops are not replayed. The parent checkpoint already contains the EXP-005-weighted TACO fine-tune. A maximum of 15 epochs is 2640 Adam updates. Patience of 5 epochs is 880 updates."
+}

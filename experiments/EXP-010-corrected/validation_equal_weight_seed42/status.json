@@ -1,0 +1,6 @@
+{
+  "state": "completed",
+  "prior_state": "failed",
+  "prior_exception": "RuntimeError: EXP-010 evidence is missing ['warnings.txt']",
+  "reconciliation": "The equal-weight average and prediction table were written once. The process then raised because it checked for warnings.txt before that file was closed. Independent recomputation matched the saved table. The average was not run again."
+}

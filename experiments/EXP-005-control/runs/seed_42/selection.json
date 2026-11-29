@@ -1,0 +1,13 @@
+{
+  "file": "best.keras",
+  "sha256": "681574837221efa16e28c8aa847801f3e4b41d1ee88898a427551f17b2fc6879",
+  "arm": "trashnet_only",
+  "epoch": 4,
+  "global_epoch": 4,
+  "val_accuracy": 0.9081836342811584,
+  "optimizer_steps_cumulative": 252,
+  "trashnet_presentations_cumulative": 8064,
+  "taco_presentations_cumulative": 0,
+  "rule": "highest val_accuracy; an equal val_accuracy does not replace best.keras",
+  "update_count_note": "The two arms share a maximum of 15 epochs and a patience of 5 epochs. Optimizer updates are unequal: the TACO arm has 5617 images and 176 steps per epoch, and the TrashNet-only arm has 2016 images and 63 steps per epoch. At a given epoch, each TrashNet training image has been presented once in both arms."
+}

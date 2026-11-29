@@ -1,0 +1,60 @@
+{
+  "verdict": "PASS",
+  "failures": [],
+  "n": 501,
+  "reproduction_class_mismatches": 0,
+  "reproduction_max_abs_probability": 0.0,
+  "original_correct": 455,
+  "rembg_correct": 370,
+  "original_accuracy": 0.908183632734531,
+  "rembg_accuracy": 0.7385229540918163,
+  "original_macro_f1": 0.9021894270061918,
+  "rembg_macro_f1": 0.7117173154240809,
+  "original_diagonal": [
+    74,
+    94,
+    73,
+    108,
+    82,
+    24
+  ],
+  "rembg_diagonal": [
+    41,
+    92,
+    65,
+    87,
+    71,
+    14
+  ],
+  "corrected_by_rembg": 8,
+  "made_incorrect_by_rembg": 93,
+  "unchanged_predictions": 393,
+  "harmed_by_class": {
+    "cardboard": 34,
+    "glass": 4,
+    "metal": 10,
+    "paper": 22,
+    "plastic": 13,
+    "trash": 10
+  },
+  "corrected_by_class": {
+    "cardboard": 1,
+    "glass": 2,
+    "metal": 2,
+    "paper": 1,
+    "plastic": 2
+  },
+  "checksums": {
+    "model": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2",
+    "manifest": "b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5",
+    "u2net": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491"
+  },
+  "warning_line_count": 549,
+  "warning_kinds": {
+    "DeprecationWarning": 501,
+    "UserWarning": 16,
+    "Expected": 16,
+    "Received": 16
+  },
+  "held_out_600_paths": 0
+}

@@ -1,0 +1,81 @@
+{
+  "members": [
+    {
+      "role": "taco",
+      "experiment": "EXP-005-weighted",
+      "seed": 42,
+      "checkpoint": "experiments/EXP-005-weighted/runs/seed_42/best.keras",
+      "checkpoint_sha256": "2d1868f6db2ceca8cb53c35b94f58b1635499e733acb01e4059f274596ee621e",
+      "predictions": "experiments/EXP-005-weighted/runs/seed_42/val_predictions.csv",
+      "predictions_sha256": "d489dcfff8d7189aa8ae33f45bce3141da62fff0b575ed4bbfc38290f80a82ec",
+      "class_weight_enabled": true,
+      "class_weights": {
+        "cardboard": 1.5492642354446577,
+        "glass": 1.4336885731201894,
+        "metal": 1.0321824381926683,
+        "paper": 1.4013310185185186,
+        "plastic": 0.7130447585394581,
+        "trash": 0.6360651431573418
+      },
+      "inference_class_weight": null,
+      "reference": false,
+      "rows": 501
+    },
+    {
+      "role": "realwaste",
+      "experiment": "EXP-007-corrected",
+      "seed": 42,
+      "checkpoint": "experiments/EXP-007-corrected/runs/seed_42/best.keras",
+      "checkpoint_sha256": "cfde3798536c35626951da71d3fd5fb22b0de94a5e0fa74f2521f3239e39f087",
+      "predictions": "experiments/EXP-007-corrected/runs/seed_42/val_predictions.csv",
+      "predictions_sha256": "071a82ca350dcaaaad4b409786d54d4549a59dc3e34b7de4528ac163141a557e",
+      "class_weight_enabled": true,
+      "class_weights": {
+        "cardboard": 1.1911139455782314,
+        "glass": 1.1388211382113822,
+        "metal": 0.8360190987764846,
+        "paper": 0.9617233093031239,
+        "plastic": 0.7150331801939765,
+        "trash": 1.543526170798898
+      },
+      "inference_class_weight": null,
+      "reference": false,
+      "rows": 501
+    },
+    {
+      "role": "household",
+      "experiment": "EXP-008-corrected",
+      "seed": 42,
+      "checkpoint": "experiments/EXP-008-corrected/runs/seed_42/best.keras",
+      "checkpoint_sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90",
+      "predictions": "experiments/EXP-008-corrected/runs/seed_42/val_predictions.csv",
+      "predictions_sha256": "b153fff5e1a322677e720b331877c53703b07459095720d49eac87f17f2618c4",
+      "class_weight_enabled": true,
+      "class_weights": {
+        "cardboard": 1.4106753812636166,
+        "glass": 0.9757383966244726,
+        "metal": 0.8802338227297444,
+        "paper": 0.8933498896247241,
+        "plastic": 0.5238673139158576,
+        "trash": 9.81060606060606
+      },
+      "inference_class_weight": null,
+      "reference": true,
+      "rows": 501
+    }
+  ],
+  "aggregation": "equal_arithmetic_mean_of_three_original_view_softmax_vectors",
+  "weight_rational": "1/3",
+  "weights_optimized": false,
+  "tta_applied": false,
+  "validation_manifest_sha256": "b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5",
+  "class_order": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "nested_fine_tunes": true
+}

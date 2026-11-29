@@ -1,0 +1,15 @@
+{
+  "scope": "VALIDATION",
+  "independent_test_set": false,
+  "held_out_600_opened": false,
+  "left_arm": "EXP-008 original view",
+  "right_arm": "EXP-009 five-view TTA",
+  "both_correct": 437,
+  "both_wrong": 47,
+  "baseline_only_correct": 11,
+  "tta_only_correct": 6,
+  "mcnemar_exact_p": 0.332305908203125,
+  "test": "two-sided exact McNemar on discordant validation pairs",
+  "n": 501,
+  "note": "Paired validation comparison on the fixed 501-image manifest. This is not evidence of real-world generalization."
+}

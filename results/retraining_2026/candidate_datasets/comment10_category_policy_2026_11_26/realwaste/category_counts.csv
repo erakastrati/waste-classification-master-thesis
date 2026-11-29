@@ -1,0 +1,8 @@
+original_category,images,decision,proposed_class,reason
+Cardboard,461,include,cardboard,
+Glass,420,include,glass,
+Metal,790,include,metal,
+Miscellaneous Trash,495,include,trash,
+Paper,500,include,paper,
+Plastic,921,include,plastic,
+Textile Trash,318,exclude,,apparel

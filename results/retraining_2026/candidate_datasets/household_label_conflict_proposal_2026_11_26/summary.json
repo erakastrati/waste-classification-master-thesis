@@ -1,0 +1,16 @@
+{
+  "status": "proposed_not_applied",
+  "groups": 8,
+  "files": 17,
+  "excluded_by_class": {
+    "cardboard": 0,
+    "glass": 2,
+    "metal": 1,
+    "paper": 6,
+    "plastic": 8,
+    "trash": 0
+  },
+  "current_candidate": 6000,
+  "count_if_later_approved": 5983,
+  "criterion": "A training image needs one of the six classes. These frames show two material classes with no defensible dominant object, so every copy is proposed for exclusion."
+}

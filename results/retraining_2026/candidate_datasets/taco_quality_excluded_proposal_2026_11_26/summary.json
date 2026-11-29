@@ -1,0 +1,25 @@
+{
+  "status": "proposed_not_frozen",
+  "source_count": 3670,
+  "background_excluded": 8,
+  "wrong_object_excluded": 10,
+  "unclear_retained": 10,
+  "remaining": 3652,
+  "remaining_by_class": {
+    "cardboard": 272,
+    "glass": 166,
+    "metal": 462,
+    "paper": 206,
+    "plastic": 2020,
+    "trash": 526
+  },
+  "excluded_by_class": {
+    "cardboard": 0,
+    "glass": 2,
+    "metal": 0,
+    "paper": 5,
+    "plastic": 11,
+    "trash": 0
+  },
+  "exhaustive_manual_inspection_of_all_datasets": false
+}

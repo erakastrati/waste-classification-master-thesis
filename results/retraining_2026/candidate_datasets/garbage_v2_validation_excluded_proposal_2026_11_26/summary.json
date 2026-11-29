@@ -1,0 +1,21 @@
+{
+  "status": "proposed_not_frozen",
+  "source_candidate": "results/retraining_2026/candidate_datasets/comment10_category_policy_2026_11_26/garbage_v2/included_manifest.csv",
+  "source_count": 7463,
+  "excluded_unique_images": 434,
+  "excluded_byte_identical": 432,
+  "excluded_near_copies": 2,
+  "remaining": 7029,
+  "remaining_by_class": {
+    "cardboard": 1332,
+    "glass": 1664,
+    "metal": 855,
+    "paper": 1228,
+    "plastic": 1506,
+    "trash": 444
+  },
+  "confirmed_validation_duplicate_remaining": 0,
+  "source_images_deleted": false,
+  "training_copies_excluded": false,
+  "training_copy_groups": 1776
+}

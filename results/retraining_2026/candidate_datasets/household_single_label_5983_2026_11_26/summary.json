@@ -1,0 +1,29 @@
+{
+  "status": "proposed_not_frozen",
+  "source_candidate": "results/retraining_2026/candidate_datasets/comment10_category_policy_2026_11_26/household/included_manifest.csv",
+  "source_count": 6000,
+  "excluded_files": 17,
+  "excluded_groups": 8,
+  "remaining": 5983,
+  "remaining_by_class": {
+    "cardboard": 500,
+    "glass": 748,
+    "metal": 999,
+    "paper": 994,
+    "plastic": 2742,
+    "trash": 0
+  },
+  "excluded_by_class": {
+    "cardboard": 0,
+    "glass": 2,
+    "metal": 1,
+    "paper": 6,
+    "plastic": 8,
+    "trash": 0
+  },
+  "hash_mismatches": 0,
+  "broken_symlinks": 0,
+  "symlink_count": 5983,
+  "source_images_deleted": false,
+  "original_6000_candidate_modified": false
+}

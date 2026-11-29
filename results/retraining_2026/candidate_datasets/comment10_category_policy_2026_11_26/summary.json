@@ -1,0 +1,233 @@
+{
+  "started_utc": "2026-11-26T11:53:12.960932+00:00",
+  "finished_utc": "2026-11-26T11:53:43.480638+00:00",
+  "status": "semantic_candidates_not_training_manifests",
+  "individual_crops_removed": 0,
+  "class_weights_calculated": false,
+  "duplicate_filter_applied": false,
+  "training_manifest_frozen": false,
+  "held_out_600_opened": false,
+  "historical_prepared_counts_before": {
+    "taco_prepared": {
+      "cardboard": 266,
+      "glass": 163,
+      "metal": 461,
+      "paper": 207,
+      "plastic": 1989,
+      "trash": 515
+    },
+    "realwaste_prepared": {
+      "cardboard": 461,
+      "glass": 420,
+      "metal": 790,
+      "paper": 500,
+      "plastic": 921,
+      "trash": 813
+    },
+    "household_local_train": {
+      "cardboard": 500,
+      "glass": 750,
+      "metal": 1000,
+      "paper": 750,
+      "plastic": 3000,
+      "trash": 1500
+    },
+    "garbage_v2_prepared": {
+      "cardboard": 1411,
+      "glass": 1736,
+      "metal": 930,
+      "paper": 1336,
+      "plastic": 1597,
+      "trash": 5249
+    }
+  },
+  "taco": {
+    "orientation_candidate_crops": 3686,
+    "included": 3670,
+    "excluded": 16,
+    "included_by_class": {
+      "cardboard": 272,
+      "glass": 168,
+      "metal": 462,
+      "paper": 211,
+      "plastic": 2031,
+      "trash": 526
+    },
+    "historical_mapping_by_class": {
+      "cardboard": 272,
+      "glass": 168,
+      "metal": 462,
+      "paper": 211,
+      "plastic": 2031,
+      "trash": 542
+    },
+    "excluded_by_category": {
+      "Food waste": 7,
+      "Shoe": 7,
+      "Battery": 2
+    }
+  },
+  "realwaste": {
+    "source_images": 3905,
+    "included": 3587,
+    "excluded": 318,
+    "included_by_class": {
+      "cardboard": 461,
+      "glass": 420,
+      "metal": 790,
+      "paper": 500,
+      "plastic": 921,
+      "trash": 495
+    },
+    "historical_mapping_by_class": {
+      "cardboard": 461,
+      "glass": 420,
+      "metal": 790,
+      "paper": 500,
+      "plastic": 921,
+      "trash": 813
+    },
+    "organic_categories": []
+  },
+  "household": {
+    "source_images": 7500,
+    "included": 6000,
+    "excluded": 1500,
+    "included_by_class": {
+      "cardboard": 500,
+      "glass": 750,
+      "metal": 1000,
+      "paper": 1000,
+      "plastic": 2750,
+      "trash": 0
+    },
+    "historical_mapping_by_class": {
+      "cardboard": 500,
+      "glass": 750,
+      "metal": 1000,
+      "paper": 750,
+      "plastic": 3000,
+      "trash": 1500
+    },
+    "paper_cups_included_as": "paper"
+  },
+  "garbage_v2": {
+    "source_images": 12259,
+    "source_root": "data/garbage-v2/original",
+    "included": 7463,
+    "excluded": 4796,
+    "included_by_class": {
+      "cardboard": 1411,
+      "glass": 1736,
+      "metal": 930,
+      "paper": 1336,
+      "plastic": 1597,
+      "trash": 453
+    },
+    "historical_mapping_by_class": {
+      "cardboard": 1411,
+      "glass": 1736,
+      "metal": 930,
+      "paper": 1336,
+      "plastic": 1597,
+      "trash": 5249
+    }
+  },
+  "exp008_direct_semantic_composition": {
+    "datasets": [
+      "frozen TrashNet train",
+      "mapped TACO",
+      "mapped Household"
+    ],
+    "realwaste_loaded_directly": false,
+    "trashnet_train": {
+      "cardboard": 323,
+      "glass": 400,
+      "metal": 327,
+      "paper": 471,
+      "plastic": 385,
+      "trash": 110
+    },
+    "taco": {
+      "cardboard": 272,
+      "glass": 168,
+      "metal": 462,
+      "paper": 211,
+      "plastic": 2031,
+      "trash": 526
+    },
+    "household": {
+      "cardboard": 500,
+      "glass": 750,
+      "metal": 1000,
+      "paper": 1000,
+      "plastic": 2750,
+      "trash": 0
+    },
+    "total_by_class": {
+      "cardboard": 1095,
+      "glass": 1318,
+      "metal": 1789,
+      "paper": 1682,
+      "plastic": 5166,
+      "trash": 636
+    },
+    "total": 11686,
+    "class_share": {
+      "cardboard": 0.09370186548006161,
+      "glass": 0.1127845284956358,
+      "metal": 0.15308916652404586,
+      "paper": 0.14393291117576587,
+      "plastic": 0.4420674311141537,
+      "trash": 0.054424097210337155
+    },
+    "these_are_not_class_weights": true,
+    "these_are_not_leakage_filtered_training_counts": true
+  },
+  "protected_hashes_before": {
+    "src/data/prepare_taco.py": "f533a6f6261092390fbbc88e0171e14e46afd0e7d97e19ae92bbe0adc880acb7",
+    "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/train.txt": "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549",
+    "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/val.txt": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+    "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crop_manifest.csv": "b91516236aa44cf710ac0512c239fc4f31ce93e6697cbc5da4e447663e7cc004"
+  },
+  "historical_prepared_counts_after": {
+    "taco_prepared": {
+      "cardboard": 266,
+      "glass": 163,
+      "metal": 461,
+      "paper": 207,
+      "plastic": 1989,
+      "trash": 515
+    },
+    "realwaste_prepared": {
+      "cardboard": 461,
+      "glass": 420,
+      "metal": 790,
+      "paper": 500,
+      "plastic": 921,
+      "trash": 813
+    },
+    "household_local_train": {
+      "cardboard": 500,
+      "glass": 750,
+      "metal": 1000,
+      "paper": 750,
+      "plastic": 3000,
+      "trash": 1500
+    },
+    "garbage_v2_prepared": {
+      "cardboard": 1411,
+      "glass": 1736,
+      "metal": 930,
+      "paper": 1336,
+      "plastic": 1597,
+      "trash": 5249
+    }
+  },
+  "protected_hashes_after": {
+    "src/data/prepare_taco.py": "f533a6f6261092390fbbc88e0171e14e46afd0e7d97e19ae92bbe0adc880acb7",
+    "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/train.txt": "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549",
+    "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/val.txt": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+    "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crop_manifest.csv": "b91516236aa44cf710ac0512c239fc4f31ce93e6697cbc5da4e447663e7cc004"
+  }
+}

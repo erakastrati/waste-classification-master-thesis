@@ -1,0 +1,18 @@
+{
+  "status": "proposed_not_frozen",
+  "source_count": 7463,
+  "validation_leakage_excluded": 434,
+  "training_redundancy_excluded": 1776,
+  "overlap_between_exclusion_lists": 0,
+  "remaining": 5253,
+  "remaining_by_class": {
+    "cardboard": 1024,
+    "glass": 1375,
+    "metal": 535,
+    "paper": 771,
+    "plastic": 1146,
+    "trash": 402
+  },
+  "source_images_deleted": false,
+  "distinction": "Validation copies are leakage into the frozen validation set. Training copies are repeated exposure of photographs already in the frozen training set. The second exclusion is a methodological choice, not a leakage correction."
+}

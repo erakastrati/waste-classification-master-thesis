@@ -1,0 +1,11 @@
+original_category,images,decision,proposed_class,reason
+battery,756,exclude,,battery
+biological,699,exclude,,organic_waste
+cardboard,1411,include,cardboard,
+clothes,1892,exclude,,apparel
+glass,1736,include,glass,
+metal,930,include,metal,
+paper,1336,include,paper,
+plastic,1597,include,plastic,
+shoes,1449,exclude,,apparel
+trash,453,include,trash,

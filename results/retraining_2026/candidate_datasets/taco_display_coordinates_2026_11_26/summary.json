@@ -1,0 +1,47 @@
+{
+  "started_utc": "2026-11-26T11:25:24.047587+00:00",
+  "finished_utc": "2026-11-26T11:31:37.835958+00:00",
+  "source_images": 1500,
+  "annotations": 4784,
+  "below_minimum": 1098,
+  "unmapped": {},
+  "candidate_crops": 3686,
+  "pixel_relation": {
+    "unchanged": 3225,
+    "modified": 376,
+    "newly_eligible": 85
+  },
+  "class_counts": {
+    "glass": 168,
+    "cardboard": 272,
+    "plastic": 2031,
+    "metal": 462,
+    "paper": 211,
+    "trash": 542
+  },
+  "class_relation": {
+    "cardboard|modified": 18,
+    "cardboard|newly_eligible": 6,
+    "cardboard|unchanged": 248,
+    "glass|modified": 32,
+    "glass|newly_eligible": 5,
+    "glass|unchanged": 131,
+    "metal|modified": 36,
+    "metal|newly_eligible": 1,
+    "metal|unchanged": 425,
+    "paper|modified": 27,
+    "paper|newly_eligible": 4,
+    "paper|unchanged": 180,
+    "plastic|modified": 209,
+    "plastic|newly_eligible": 42,
+    "plastic|unchanged": 1780,
+    "trash|modified": 54,
+    "trash|newly_eligible": 27,
+    "trash|unchanged": 461
+  },
+  "historical_prepared_jpg": 3601,
+  "jpeg_quality": 90,
+  "minimum_size": 48,
+  "bbox_rounding": "int truncation toward zero, matching prepare_taco.py",
+  "output": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26"
+}

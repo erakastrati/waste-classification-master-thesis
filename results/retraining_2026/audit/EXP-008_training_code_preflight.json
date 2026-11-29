@@ -1,0 +1,35 @@
+{
+  "decision": "NO-GO",
+  "training_execution_authorized": false,
+  "fit_called": false,
+  "held_out_600_opened": false,
+  "authorization_refused": true,
+  "parent_relative": "experiments/EXP-007-corrected/runs/seed_42/best.keras",
+  "parent_sha256": "cfde3798536c35626951da71d3fd5fb22b0de94a5e0fa74f2521f3239e39f087",
+  "n_train": 6475,
+  "n_household_keep": 4459,
+  "n_validation_hashed": 501,
+  "trash_weight_repr": "9.81060606060606",
+  "guard_status": "PASS",
+  "guard_failures": [],
+  "guard_cleared": 4,
+  "guard_screen": {
+    "n_candidates": 423,
+    "n_unresolved": 4,
+    "n_resolved_hash_collisions": 419,
+    "minimum_dhash": 3,
+    "minimum_phash": 8,
+    "summary": {
+      "confirmed": 0,
+      "review": 4
+    },
+    "path_overlaps": [],
+    "file_sha256_overlaps": [],
+    "pixel_sha256_overlaps": []
+  },
+  "exp008_registered_as_trained": false,
+  "comment_10_open": true,
+  "comment_24_open": true,
+  "exp012_corrected_validation_open": true,
+  "preparation_for_one_run": "GO to authorize one seed-42 run"
+}

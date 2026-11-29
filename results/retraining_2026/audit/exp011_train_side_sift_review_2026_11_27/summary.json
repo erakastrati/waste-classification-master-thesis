@@ -1,0 +1,26 @@
+{
+  "unique_garbage_files": 25,
+  "unique_pairs": 25,
+  "glass_resize_pattern": 23,
+  "metal_pairs": 1,
+  "paper_pairs": 1,
+  "verdicts_pending": 0,
+  "verdicts_confirmed_same_photograph": 25,
+  "reviewer": "thesis author",
+  "review_date": "2026-11-27",
+  "held_out_600_accessed": false,
+  "exclusions_applied_to_proposed_membership_only": true,
+  "source_files_deleted": false,
+  "manifest_frozen": false,
+  "training_authorized": false,
+  "contact_sheets": [
+    "results/retraining_2026/audit/exp011_train_side_sift_review_2026_11_27/contact_sheets/sheet_01.jpg",
+    "results/retraining_2026/audit/exp011_train_side_sift_review_2026_11_27/contact_sheets/sheet_02.jpg",
+    "results/retraining_2026/audit/exp011_train_side_sift_review_2026_11_27/contact_sheets/sheet_03.jpg",
+    "results/retraining_2026/audit/exp011_train_side_sift_review_2026_11_27/contact_sheets/sheet_04.jpg",
+    "results/retraining_2026/audit/exp011_train_side_sift_review_2026_11_27/contact_sheets/sheet_05.jpg"
+  ],
+  "review_csv": "results/retraining_2026/audit/exp011_train_side_sift_review_2026_11_27/review.csv",
+  "pending_review_csv_preserved": "results/retraining_2026/audit/exp011_train_side_sift_review_2026_11_27/review_pending_before_author_verdicts.csv",
+  "register": "results/retraining_2026/audit/exp011_train_side_sift_review_2026_11_27/author_confirmed_same_photograph_register.json"
+}

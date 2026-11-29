@@ -1,0 +1,70 @@
+{
+  "confirmed_train_side_garbage_copies": [
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_116.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/metal/metal394.jpg",
+      "frozen_training_path": "data/trashNet-dataset/metal/metal76.jpg",
+      "garbage_sha256": "faa78494494831097ab686e7de6e1db569390fb1d5976a5f12cc3fa9bcd5cf56",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_154.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/metal/metal11.jpg",
+      "frozen_training_path": "data/trashNet-dataset/metal/metal221.jpg",
+      "garbage_sha256": "947288224d612f8c7dced73d0ac17ab9608caa6627ef8d5da5628fce3a7a3579",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_531.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/metal/metal141.jpg",
+      "frozen_training_path": "data/trashNet-dataset/metal/metal390.jpg",
+      "garbage_sha256": "86a37aa48d59b282eacbc926500172c55c7836b4ad45517423c23cc99f7058c4",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_1200.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/paper/paper349.jpg",
+      "frozen_training_path": "data/trashNet-dataset/paper/paper246.jpg",
+      "garbage_sha256": "adca32db9071efb83f74dc67072f3177ffcf098ddc8785c6ccb37ae226ceb287",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_444.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/paper/paper306.jpg",
+      "frozen_training_path": "data/trashNet-dataset/paper/paper240.jpg",
+      "garbage_sha256": "73363a36ae033a534e62c2150c2ae4285453d880a16f2fac628aa7059589d613",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_658.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/paper/paper53.jpg",
+      "frozen_training_path": "data/trashNet-dataset/paper/paper314.jpg",
+      "garbage_sha256": "660cb3a69fb9662a5d5d7b5270290e542a5dfc225e520d24cd9e85181e9be01f",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    }
+  ],
+  "n_confirmed_train_side": 6,
+  "conflicts_reconciled": [
+    {
+      "topic": "Garbage validation exclusions",
+      "incomplete_list": "432 exact + 2 named paper near-copies = 434",
+      "confirmed_register": "11 visually confirmed same-source pairs vs frozen val",
+      "resolution": "The 11-pair visual register plus the 432 exact SHA matches against the current 492-image validation list are authoritative. The 434-row CSV is incomplete."
+    },
+    {
+      "topic": "Strong SIFT",
+      "incomplete_list": "geometry=strong is not a confirmation",
+      "confirmed_register": "visual same-photograph decisions and SHA identity",
+      "resolution": "Strong SIFT candidates remain unresolved until a visual same-photograph decision exists."
+    }
+  ],
+  "preserved_authorization_sha256": "d5a8f272fb3ff25d14c315d020df8d8e0f7f5190797a79877219166caa7338d7",
+  "live_authorization_sha256": "c2ecee0983a207781c54faa72f69d56e7975a553e8e0cdee01ece674167dbbbf",
+  "revocation_sha256": "59407c9d2f6f3787bda3a4648b40cfc80001a90c273b37471ea2687aa1420abe"
+}

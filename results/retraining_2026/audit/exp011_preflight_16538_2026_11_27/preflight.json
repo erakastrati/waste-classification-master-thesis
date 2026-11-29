@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-11-27T20:10:23.285780+00:00",
+  "status": "PASS_PREFLIGHT_NOT_FROZEN",
+  "frozen": false,
+  "training_authorized": false,
+  "held_out_600_authorized": false,
+  "held_out_600_accessed": false,
+  "mapping_policy": "comment10_category_policy_2026_11_26",
+  "manifest": "results/retraining_2026/manifests/exp011_proposed_16538_2026_11_27/training_manifest.csv",
+  "manifest_sha256": "bfad441b4f74bb7d75984b3697035dfb5e9fd830645a01f4baa5ff0db1622437",
+  "contaminated_manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "parent_relative": "experiments/EXP-008-proposed-2026_11_26/weighted/seed_42/best.keras",
+  "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "train_n": 16538,
+  "val_n": 492,
+  "train_steps": 517,
+  "source_counts": {
+    "TrashNet": 2016,
+    "TACO": 3652,
+    "Household": 5657,
+    "Garbage v2": 5213
+  },
+  "class_counts": {
+    "cardboard": 2061,
+    "glass": 2615,
+    "metal": 2219,
+    "paper": 2416,
+    "plastic": 6189,
+    "trash": 1038
+  },
+  "class_weights": {
+    "cardboard": 1.3373766779880316,
+    "glass": 1.0540471637985978,
+    "metal": 1.242151119122728,
+    "paper": 1.1408664459161149,
+    "plastic": 0.4453600473959175,
+    "trash": 2.655427103403982
+  },
+  "missing_files": 0,
+  "exclusions_40": 40,
+  "verifier_status": "PASS",
+  "verifier_failures": [],
+  "unresolved_strong_garbage_train_candidates": 0,
+  "candidate_based_not_exhaustive_uniqueness": true,
+  "protocol_freeze_auth_blockers": [
+    "manifest is not frozen",
+    "training execution is not authorized",
+    "training is not authorized"
+  ],
+  "artifact_violations": [],
+  "failures": [],
+  "comment_checks": {
+    "comment_10": "trained material mapping; appendix already recorded",
+    "comment_13": "trainer writes run_config.json with optimizer, loss, LR, epochs, BN, EarlyStopping metric, val set",
+    "comment_14": "EXP-005 comparison already exists; trainer writes class_weight.json from training labels",
+    "comment_29": "trainer writes history.json for learning curves"
+  },
+  "reused_audits": [
+    "committee_readiness_audit_2026_11_27",
+    "exp011_corrected_integrity_2026_11_27",
+    "leakage_audit_comment10_candidates_2026_11_26",
+    "heldout_600_integrity_audit_2026_11_27 qualified close-out"
+  ],
+  "f10_freeze_authorized": false,
+  "training_initiated": false,
+  "table19_edited": false
+}

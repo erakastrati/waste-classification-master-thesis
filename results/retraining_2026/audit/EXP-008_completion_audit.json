@@ -1,0 +1,105 @@
+{
+  "decision": "GO",
+  "training_runs": 1,
+  "restarted": false,
+  "held_out_600_opened": false,
+  "status": "completed",
+  "selected_epoch": 1,
+  "checkpoint_sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90",
+  "parent_sha256": "cfde3798536c35626951da71d3fd5fb22b0de94a5e0fa74f2521f3239e39f087",
+  "prediction_rows": 501,
+  "correct": 448,
+  "accuracy": 0.8942115768463074,
+  "macro_f1": 0.886694295235793,
+  "val_loss": 0.335091769695282,
+  "epochs_completed": 6,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.925,
+      "recall": 0.925,
+      "f1": 0.925,
+      "support": 80
+    },
+    "glass": {
+      "precision": 0.8495575221238938,
+      "recall": 0.96,
+      "f1": 0.9014084507042254,
+      "support": 100
+    },
+    "metal": {
+      "precision": 0.8604651162790697,
+      "recall": 0.9135802469135802,
+      "f1": 0.8862275449101796,
+      "support": 81
+    },
+    "paper": {
+      "precision": 0.9196428571428571,
+      "recall": 0.8803418803418803,
+      "f1": 0.8995633187772926,
+      "support": 117
+    },
+    "plastic": {
+      "precision": 0.9404761904761905,
+      "recall": 0.8229166666666666,
+      "f1": 0.8777777777777778,
+      "support": 96
+    },
+    "trash": {
+      "precision": 0.8461538461538461,
+      "recall": 0.8148148148148148,
+      "f1": 0.8301886792452831,
+      "support": 27
+    }
+  },
+  "confusion_matrix": [
+    [
+      74,
+      0,
+      0,
+      5,
+      0,
+      1
+    ],
+    [
+      0,
+      96,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      3,
+      74,
+      1,
+      2,
+      0
+    ],
+    [
+      5,
+      3,
+      2,
+      103,
+      1,
+      3
+    ],
+    [
+      0,
+      10,
+      5,
+      2,
+      79,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      2,
+      22
+    ]
+  ],
+  "paired_comparison": "results/retraining_2026/audit/EXP-008_vs_EXP-007_validation_mcnemar.json"
+}

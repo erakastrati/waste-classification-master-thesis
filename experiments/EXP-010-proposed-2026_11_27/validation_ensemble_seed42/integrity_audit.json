@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "members": {
+    "EXP-005": {
+      "checkpoint_sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+      "predictions_sha256": "4fd070f7314a8e3410a42761f0bd08e4f717134d585c08ca1c7c9ffc62cf432a",
+      "correct": 444
+    },
+    "EXP-007": {
+      "checkpoint_sha256": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513",
+      "predictions_sha256": "2aa79206d11fcdf6e6e36bf7176dae6322124dd05aaca667328038de071c8349",
+      "correct": 445
+    },
+    "EXP-008": {
+      "checkpoint_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+      "predictions_sha256": "1c1652de3ba7cb1146c204331d6951fd815f80a11821d827b1089ea5b5649bd9",
+      "correct": 439
+    }
+  },
+  "baseline_agreements": {
+    "EXP-005": {
+      "baseline_max_abs_difference": 4.99983219197089e-09,
+      "original_view_max_abs_difference": 8.344650268554688e-07,
+      "class_mismatches": 0,
+      "validation_images": 492,
+      "status": "PASS"
+    },
+    "EXP-007": {
+      "baseline_max_abs_difference": 4.9945122003024894e-09,
+      "original_view_max_abs_difference": 7.152557373046875e-07,
+      "class_mismatches": 0,
+      "validation_images": 492,
+      "status": "PASS"
+    }
+  },
+  "exp009_cache_sha256": "43bad64e39c7820caee318184cbb151a4b2911536428416d720f12b7ca587ee8",
+  "exp009_cache_reused": true,
+  "new_tta_view_predictions": 4920,
+  "new_original_view_predictions": 984,
+  "artifact_hashes": {
+    "EXP-005_baseline_agreement.json": "0322043240327e01542e56e94ce123ddacfd837a4047cc554379c4f19a2c5e8f",
+    "EXP-005_view_probabilities.npy": "deab74a56fb88d13cd2baae984615710e0e932d3c25ada94b055ff3fc03e0e28",
+    "EXP-007_baseline_agreement.json": "1266f794c03c95482f31f243fa3931df851fce87bf0b8936a71c0584f267f8f9",
+    "EXP-007_view_probabilities.npy": "e7e8ac3d9db32170ba023efa361afc616bb1794ad4c281db7abb83933c34dfb1",
+    "config.json": "240cf3ecfeb616b3e865d786372b84101d17cc39e4c3c825c2f28487d48692b8",
+    "ensemble_member_views.npy": "6296af217604e950c21cfdc8578e3081b8df206edab112d924e9be6c0c7716b0",
+    "ensemble_original_predictions.csv": "f6c231fa7bbcd5e67c1e48cb990c9617556e3026cd6b36db745bdf788cd640e1",
+    "ensemble_tta_predictions.csv": "dafd45895cd834d3bc6f5c44f5241e69ddfe3ba3aca06c2a6a790fe45415fac4",
+    "evaluation.json": "730cac256bdfa39e3355c8d81aad42a006fb66492d5c2035fc00c3428f540b67",
+    "paired_comparison.json": "58d3de31deef4baac2e90918be3a6f443236f90910e5ed2ec6b3fafb794b6ae8"
+  },
+  "training_performed": false,
+  "checkpoint_written": false,
+  "held_out_600_accessed": false
+}

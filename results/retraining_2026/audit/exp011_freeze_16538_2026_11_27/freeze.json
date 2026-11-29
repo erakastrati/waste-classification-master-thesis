@@ -1,0 +1,76 @@
+{
+  "record_type": "exp011_f10_membership_freeze",
+  "frozen_at": "2026-11-27T20:26:22.838088+00:00",
+  "recorded_at": "2026-11-27T20:26:59.279816+00:00",
+  "frozen": true,
+  "training_authorized": false,
+  "execution_authorized": false,
+  "held_out_600_authorized": false,
+  "held_out_600_accessed": false,
+  "table19_edited": false,
+  "training_initiated": false,
+  "f1_f9_reused": true,
+  "manifest": "results/retraining_2026/manifests/exp011_proposed_16538_2026_11_27/training_manifest.csv",
+  "hashes": {
+    "training_manifest_sha256": "bfad441b4f74bb7d75984b3697035dfb5e9fd830645a01f4baa5ff0db1622437",
+    "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+    "frozen_summary_sha256": "c4de7a4c10dfe3d115c942e917075576d57ee10c8ad9a6ccd8bf8d56637bb314",
+    "class_weights_sha256": "49e8c3922afd7beebc92074aec6c93341edef6d58c72ceecf8e23ff3ae0485e8",
+    "unfrozen_summary_sha256": "5eb9851e6075052e3da3ac905f2bb3384ad338b306a0f9e4c0dbe802c0764720",
+    "excluded_40_sha256": "c83da23998a5af32f1d5d53b70aa6d80f8fe45fa73ebedbd86d742ddee214513",
+    "validation_split_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+    "contaminated_16578_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+    "protocol_py_sha256": "46f3aa7c66857989a54516d1fc34e1c7d4b9276aa0b5a6f0b0df9046249c1317",
+    "safeguards_py_sha256": "1ffeec12f9379d618a7117e9760f9bdc4cc5c45760c1c3935fd39e9fa68b165f",
+    "train_py_sha256": "1dd351812c41932eafe363e23e48591a019ec8e3c3645cf03d12312f6ebbe081",
+    "f9_preflight_json_sha256": "5e4eae7e36176b7e16fb1772c5f5f206a4aebba636c499ba2d264842d61b8a48"
+  },
+  "protocol_flags": {
+    "MANIFEST_FROZEN": true,
+    "EXECUTION_AUTHORIZED": false,
+    "TRAINING_AUTHORIZED": false,
+    "HELD_OUT_600_AUTHORIZED": false,
+    "CONTAMINATED_16578_REVOKED": true
+  },
+  "training_images": 16538,
+  "validation_images": 492,
+  "source_counts": {
+    "TrashNet": 2016,
+    "TACO": 3652,
+    "Household": 5657,
+    "Garbage v2": 5213
+  },
+  "class_counts": {
+    "cardboard": 2061,
+    "glass": 2615,
+    "metal": 2219,
+    "paper": 2416,
+    "plastic": 6189,
+    "trash": 1038
+  },
+  "class_weights": {
+    "cardboard": 1.3373766779880316,
+    "glass": 1.0540471637985978,
+    "metal": 1.242151119122728,
+    "paper": 1.1408664459161149,
+    "plastic": 0.4453600473959175,
+    "trash": 2.655427103403982
+  },
+  "immutable_files": [
+    "results/retraining_2026/manifests/exp011_proposed_16538_2026_11_27/training_manifest.csv",
+    "results/retraining_2026/manifests/exp011_proposed_16538_2026_11_27/class_weights.json",
+    "results/retraining_2026/manifests/exp011_proposed_16538_2026_11_27/summary.json",
+    "results/retraining_2026/manifests/exp011_proposed_16538_2026_11_27/excluded_from_contaminated_16578.csv",
+    "results/retraining_2026/manifests/exp011_proposed_16538_2026_11_27/frozen_summary.json"
+  ],
+  "preserved": [
+    "492-image frozen validation",
+    "comment10_category_policy_2026_11_26",
+    "40 exclusions",
+    "official EXP-005/007/008 acceptance records",
+    "contaminated 16,578 CSV and 655af589 checkpoint",
+    "qualified held-out 600 close-out",
+    "F9 preflight.json",
+    "unfrozen summary.json snapshot"
+  ]
+}

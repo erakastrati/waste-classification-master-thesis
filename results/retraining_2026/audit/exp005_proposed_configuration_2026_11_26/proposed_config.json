@@ -1,0 +1,72 @@
+{
+  "status": "proposed_not_activated",
+  "live_code_edited": false,
+  "training_authorized": false,
+  "class_weights_calculated": false,
+  "manifests_frozen": false,
+  "proposed_run": {
+    "experiment": "EXP-005",
+    "arm": "taco",
+    "comparison_arm": "taco_weighted",
+    "training_seed": 42,
+    "justification": "historical protocol continuity; not maximum validation accuracy",
+    "parent": {
+      "path": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/published.keras",
+      "sha256": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926",
+      "selected_phase": 1,
+      "global_epoch": 7,
+      "same_bytes_as": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/phase1_best.keras"
+    },
+    "trashnet_train_manifest": "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/train.txt",
+    "trashnet_train_sha256": "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549",
+    "trashnet_train_count": 2016,
+    "validation_manifest": "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/val.txt",
+    "validation_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+    "validation_count": 492,
+    "taco_manifest": "results/retraining_2026/candidate_datasets/taco_quality_excluded_proposal_2026_11_26/included_manifest.csv",
+    "taco_manifest_sha256": "4b98e1019a069f16a952c9bb1f5efe4a38e0479040e62173b560f551cb9b8553",
+    "taco_count": 3652,
+    "taco_counts": {
+      "cardboard": 272,
+      "glass": 166,
+      "metal": 462,
+      "paper": 206,
+      "plastic": 2020,
+      "trash": 526
+    }
+  },
+  "unchanged_hyperparameters": {
+    "optimizer": "Adam",
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "epsilon": 1e-07,
+    "amsgrad": false,
+    "learning_rate": 1e-5,
+    "loss": "sparse_categorical_crossentropy",
+    "batch_size": 32,
+    "max_epochs": 15,
+    "early_stopping": "val_accuracy, patience 5, restore_best_weights",
+    "checkpoint": "best.keras, val_accuracy, mode max, save_best_only, equal accuracy does not replace the file",
+    "trainable": "classification head only",
+    "batch_normalization": "all 49 base layers frozen after load",
+    "augmentation": "the four layers stored in the parent, training only",
+    "preprocessing": "decode, bilinear resize to 224, EfficientNet stem rescale and ImageNet normalization",
+    "class_weight_formula": "N / (6 * n_c), training labels only, not computed",
+    "weighted_comparison": "retained as a separate arm; numeric weights are not part of this proposal"
+  },
+  "mandatory_corrections": [
+    "PARENT_SHA256 in src/exp005/protocol.py still names the historical 501-image checkpoints. Seed 42 is 112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2. The loader refuses that file.",
+    "parent_checkpoint() still returns experiments/EXP-004/runs/seed_42/published.keras. require_clean_parent() returns the freeze file. evidence.configuration() records the historical path.",
+    "VAL_TXT_SHA256 is still the 501-image hash b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5. The provenance paths TRAIN_MANIFEST and VAL_MANIFEST still point at trashnet_seed42_dedup.",
+    "VALIDATION_NOTE still says the corrected 501-image split.",
+    "TACO_DIR is data/comment10_corrected/taco, TACO_EXPECTED_N is 2827, and TACO_PATH_LIST_SHA256 is 9980e3527719e760381b00cef53320295ab5f0978101bc37810975ae0bfd783d. load_taco() refuses any other directory.",
+    "EXPECTED_COMBINED_COUNTS and COMBINED_TRAIN_N describe 2016 plus 2827. UNEQUAL_UPDATE_NOTE says 4843 images and 152 steps.",
+    "src/exp005/preflight.py still checks the historical parent hash and a 2827-image TACO directory."
+  ],
+  "not_introduced": [
+    "No new learning rate, optimizer, batch size, epoch limit, patience, augmentation, or checkpoint rule.",
+    "The phase-2 checkpoint 62c85800dc6a7266c959aa5a2435a4f17d3c69d4fa04c6368b4db2237e808129 is not substituted.",
+    "Seeds 123 and 456 remain preserved baseline evidence. They are not the proposed EXP-005 run.",
+    "Class-weight numbers are not calculated."
+  ]
+}

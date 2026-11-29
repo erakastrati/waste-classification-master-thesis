@@ -1,0 +1,346 @@
+{
+  "contaminated_training_images": 16578,
+  "proposed_training_images": 16538,
+  "proposed_validation_images": 492,
+  "source_counts": {
+    "TrashNet": 2016,
+    "TACO": 3652,
+    "Household": 5657,
+    "Garbage v2": 5213
+  },
+  "class_counts": {
+    "cardboard": 2061,
+    "glass": 2615,
+    "metal": 2219,
+    "paper": 2416,
+    "plastic": 6189,
+    "trash": 1038
+  },
+  "class_weights": {
+    "cardboard": 1.3373766779880316,
+    "glass": 1.0540471637985978,
+    "metal": 1.242151119122728,
+    "paper": 1.1408664459161149,
+    "plastic": 0.4453600473959175,
+    "trash": 2.655427103403982
+  },
+  "val_leaks_in_contaminated_n": 9,
+  "sha_train_side_in_contaminated_n": 6,
+  "visual_train_side_in_contaminated_n": 25,
+  "excluded_from_contaminated_n": 40,
+  "excluded_from_contaminated_unique": 40,
+  "confirmed_train_side_sha_copies": [
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_116.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/metal/metal394.jpg",
+      "frozen_training_path": "data/trashNet-dataset/metal/metal76.jpg",
+      "garbage_sha256": "faa78494494831097ab686e7de6e1db569390fb1d5976a5f12cc3fa9bcd5cf56",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_154.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/metal/metal11.jpg",
+      "frozen_training_path": "data/trashNet-dataset/metal/metal221.jpg",
+      "garbage_sha256": "947288224d612f8c7dced73d0ac17ab9608caa6627ef8d5da5628fce3a7a3579",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_531.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/metal/metal141.jpg",
+      "frozen_training_path": "data/trashNet-dataset/metal/metal390.jpg",
+      "garbage_sha256": "86a37aa48d59b282eacbc926500172c55c7836b4ad45517423c23cc99f7058c4",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_1200.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/paper/paper349.jpg",
+      "frozen_training_path": "data/trashNet-dataset/paper/paper246.jpg",
+      "garbage_sha256": "adca32db9071efb83f74dc67072f3177ffcf098ddc8785c6ccb37ae226ceb287",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_444.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/paper/paper306.jpg",
+      "frozen_training_path": "data/trashNet-dataset/paper/paper240.jpg",
+      "garbage_sha256": "73363a36ae033a534e62c2150c2ae4285453d880a16f2fac628aa7059589d613",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_658.jpg",
+      "omitted_validation_path": "data/trashNet-dataset/paper/paper53.jpg",
+      "frozen_training_path": "data/trashNet-dataset/paper/paper314.jpg",
+      "garbage_sha256": "660cb3a69fb9662a5d5d7b5270290e542a5dfc225e520d24cd9e85181e9be01f",
+      "basis": "Garbage file SHA-256 equals an omitted 501-validation file that the freeze confirmed as the same photograph as a retained training image.",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH"
+    }
+  ],
+  "n_confirmed_train_side_sha": 6,
+  "confirmed_train_side_visual_copies": [
+    {
+      "pair_id": "T01",
+      "garbage_path": "data/garbage-v2/original/metal/metal_872.jpg",
+      "trashnet_path": "data/trashNet-dataset/metal/metal122.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/metal/metal_872.jpg",
+      "retain_in_training": "data/trashNet-dataset/metal/metal122.jpg"
+    },
+    {
+      "pair_id": "T02",
+      "garbage_path": "data/garbage-v2/original/paper/paper_1279.jpg",
+      "trashnet_path": "data/trashNet-dataset/paper/paper101.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/paper/paper_1279.jpg",
+      "retain_in_training": "data/trashNet-dataset/paper/paper101.jpg"
+    },
+    {
+      "pair_id": "T03",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1047.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass99.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1047.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass99.jpg"
+    },
+    {
+      "pair_id": "T04",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1048.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass52.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1048.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass52.jpg"
+    },
+    {
+      "pair_id": "T05",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1063.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass356.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1063.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass356.jpg"
+    },
+    {
+      "pair_id": "T06",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1068.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass218.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1068.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass218.jpg"
+    },
+    {
+      "pair_id": "T07",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1079.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass484.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1079.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass484.jpg"
+    },
+    {
+      "pair_id": "T08",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1184.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass89.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1184.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass89.jpg"
+    },
+    {
+      "pair_id": "T09",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1222.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass71.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1222.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass71.jpg"
+    },
+    {
+      "pair_id": "T10",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1333.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass75.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1333.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass75.jpg"
+    },
+    {
+      "pair_id": "T11",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1368.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass151.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1368.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass151.jpg"
+    },
+    {
+      "pair_id": "T12",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1370.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass63.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1370.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass63.jpg"
+    },
+    {
+      "pair_id": "T13",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1483.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass159.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1483.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass159.jpg"
+    },
+    {
+      "pair_id": "T14",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1517.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass386.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1517.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass386.jpg"
+    },
+    {
+      "pair_id": "T15",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1627.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass383.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1627.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass383.jpg"
+    },
+    {
+      "pair_id": "T16",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1659.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass377.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1659.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass377.jpg"
+    },
+    {
+      "pair_id": "T17",
+      "garbage_path": "data/garbage-v2/original/glass/glass_1661.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass65.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_1661.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass65.jpg"
+    },
+    {
+      "pair_id": "T18",
+      "garbage_path": "data/garbage-v2/original/glass/glass_186.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass129.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_186.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass129.jpg"
+    },
+    {
+      "pair_id": "T19",
+      "garbage_path": "data/garbage-v2/original/glass/glass_187.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass387.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_187.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass387.jpg"
+    },
+    {
+      "pair_id": "T20",
+      "garbage_path": "data/garbage-v2/original/glass/glass_225.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass489.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_225.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass489.jpg"
+    },
+    {
+      "pair_id": "T21",
+      "garbage_path": "data/garbage-v2/original/glass/glass_339.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass479.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_339.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass479.jpg"
+    },
+    {
+      "pair_id": "T22",
+      "garbage_path": "data/garbage-v2/original/glass/glass_50.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass493.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_50.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass493.jpg"
+    },
+    {
+      "pair_id": "T23",
+      "garbage_path": "data/garbage-v2/original/glass/glass_62.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass376.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_62.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass376.jpg"
+    },
+    {
+      "pair_id": "T24",
+      "garbage_path": "data/garbage-v2/original/glass/glass_74.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass488.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_74.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass488.jpg"
+    },
+    {
+      "pair_id": "T25",
+      "garbage_path": "data/garbage-v2/original/glass/glass_765.jpg",
+      "trashnet_path": "data/trashNet-dataset/glass/glass177.jpg",
+      "verdict": "CONFIRMED_SAME_PHOTOGRAPH",
+      "confirmation_basis": "author_visual_review",
+      "exclude_from_training": "data/garbage-v2/original/glass/glass_765.jpg",
+      "retain_in_training": "data/trashNet-dataset/glass/glass177.jpg"
+    }
+  ],
+  "n_confirmed_train_side_visual": 25,
+  "training_side_redundancy_not_train_validation_leakage": true,
+  "candidate_based_not_exhaustive_uniqueness": true,
+  "conflicts_reconciled": [
+    {
+      "topic": "Garbage validation exclusions",
+      "incomplete_list": "432 exact + 2 named paper near-copies = 434",
+      "confirmed_register": "11 visually confirmed same-source pairs vs frozen val",
+      "resolution": "The 11-pair visual register plus the 432 exact SHA matches against the current 492-image validation list are authoritative. The 434-row CSV is incomplete."
+    },
+    {
+      "topic": "Strong SIFT",
+      "incomplete_list": "geometry=strong is not a confirmation",
+      "confirmed_register": "visual same-photograph decisions and SHA identity",
+      "resolution": "Strong SIFT candidates remain unresolved until a visual same-photograph decision exists. The 25 training-side candidates reviewed on 2026-11-27 are confirmed by author visual review, not by SIFT inliers."
+    },
+    {
+      "topic": "Training-side redundancy versus training-validation leakage",
+      "incomplete_list": "Confirmed Garbage copies of frozen TrashNet training photographs are not validation leaks",
+      "confirmed_register": "25 author-visual same-photograph pairs versus frozen TrashNet train, plus 6 SHA-identical Garbage copies of omitted-val photographs that the freeze confirmed as the same photograph as retained train images",
+      "resolution": "Exclude the Garbage v2 copy. Retain the TrashNet training photograph. Do not delete source files. This prevents duplicate photographs inside training. It does not replace train/validation disjointness checks."
+    },
+    {
+      "topic": "Candidate-based visual review is not exhaustive uniqueness",
+      "incomplete_list": "SIFT candidate list from leakage_audit_comment10_candidates_2026_11_26",
+      "confirmed_register": "Author verdicts on the 25 reviewed training-side candidates",
+      "resolution": "Unreviewed photograph pairs can still exist. This review does not prove exhaustive photograph-level uniqueness of the remaining membership."
+    }
+  ],
+  "proposed_verifier_status": "PASS",
+  "proposed_failures": [],
+  "manifest_frozen": false,
+  "training_authorized": false,
+  "held_out_600_authorized": false,
+  "proposed_membership_sha256": "7d4c08f4deaa7590dc4d1a97c429f398859477ae8990ba5d17daa8dba6cee007",
+  "visual_register_sha256": "235ea4390bb9aace95d0376d21c6aed646936d31254a017b93137cae28a9acbe"
+}

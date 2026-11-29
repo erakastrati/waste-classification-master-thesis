@@ -1,0 +1,7 @@
+{
+  "selected_epoch": 2,
+  "epochs_completed": 7,
+  "selected_val_accuracy": 0.9044715166091919,
+  "selection_rule": "highest val_accuracy within 15 epochs; an equal val_accuracy does not replace best.keras",
+  "checkpoint_sha256": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513"
+}

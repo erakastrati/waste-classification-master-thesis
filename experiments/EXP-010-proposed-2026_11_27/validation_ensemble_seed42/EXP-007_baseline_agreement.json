@@ -1,0 +1,7 @@
+{
+  "baseline_max_abs_difference": 4.9945122003024894e-09,
+  "original_view_max_abs_difference": 7.152557373046875e-07,
+  "class_mismatches": 0,
+  "validation_images": 492,
+  "status": "PASS"
+}

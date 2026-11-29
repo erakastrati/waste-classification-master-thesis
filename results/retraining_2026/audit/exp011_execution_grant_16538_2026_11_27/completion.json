@@ -1,0 +1,134 @@
+{
+  "record_type": "exp011_training_completion",
+  "created_at": "2026-11-27T22:18:43.325572+00:00",
+  "decision": "GO",
+  "status": "COMPLETED_EXECUTION_CLOSED",
+  "run_dir": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42",
+  "started_at": "2026-11-27T20:34:12.129602+00:00",
+  "completed_at": "2026-11-27T22:17:56.040756+00:00",
+  "duration_seconds": 6223.911,
+  "epochs_completed": 6,
+  "selected_epoch": 1,
+  "checkpoint": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras",
+  "checkpoint_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+  "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "manifest_sha256": "bfad441b4f74bb7d75984b3697035dfb5e9fd830645a01f4baa5ff0db1622437",
+  "validation_accuracy": 0.8943089430894309,
+  "macro_precision": 0.8882607046719727,
+  "macro_recall": 0.8947840354090353,
+  "macro_f1": 0.8895657138223894,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.961038961038961,
+      "recall": 0.925,
+      "f1": 0.9426751592356688,
+      "support": 80
+    },
+    "glass": {
+      "precision": 0.8482142857142857,
+      "recall": 0.95,
+      "f1": 0.8962264150943396,
+      "support": 100
+    },
+    "metal": {
+      "precision": 0.8372093023255814,
+      "recall": 0.9230769230769231,
+      "f1": 0.8780487804878049,
+      "support": 78
+    },
+    "paper": {
+      "precision": 0.9339622641509434,
+      "recall": 0.8839285714285714,
+      "f1": 0.908256880733945,
+      "support": 112
+    },
+    "plastic": {
+      "precision": 0.927710843373494,
+      "recall": 0.8020833333333334,
+      "f1": 0.8603351955307262,
+      "support": 96
+    },
+    "trash": {
+      "precision": 0.8214285714285714,
+      "recall": 0.8846153846153846,
+      "f1": 0.8518518518518519,
+      "support": 26
+    }
+  },
+  "confusion_matrix": [
+    [
+      74,
+      0,
+      0,
+      5,
+      0,
+      1
+    ],
+    [
+      0,
+      95,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      3,
+      72,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      2,
+      2,
+      99,
+      3,
+      4
+    ],
+    [
+      0,
+      12,
+      5,
+      2,
+      77,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      1,
+      23
+    ]
+  ],
+  "val_predictions": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/val_predictions.csv",
+  "val_prediction_rows": 492,
+  "learning_curves": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/learning_curves.png",
+  "held_out_600_accessed": false,
+  "held_out_600_authorized": false,
+  "table19_edited": false,
+  "contaminated_run_resumed": false,
+  "downstream_started": false,
+  "authorization_granted_sha256": "30dc58b3f3b809a5cba9c2351d785ee608a74b55f2003220f68b91ea13e5374a",
+  "authorization_closed_path": "results/retraining_2026/audit/exp011_preflight_16538_2026_11_27/authorization.json",
+  "comment_13": "run_config.json + environment.json",
+  "comment_14": "class_weight.json; EXP-005 comparison already exists; no second unweighted arm",
+  "comment_29": "history.json + learning_curves.png",
+  "integrity": {
+    "parent": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+    "manifest": "bfad441b4f74bb7d75984b3697035dfb5e9fd830645a01f4baa5ff0db1622437",
+    "validation": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+    "frozen_summary": "c4de7a4c10dfe3d115c942e917075576d57ee10c8ad9a6ccd8bf8d56637bb314",
+    "contaminated_csv": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+    "contaminated_ckpt": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+    "artifact_violations": [],
+    "protocol_violations_after_close": [
+      "training execution is not authorized",
+      "training is not authorized"
+    ]
+  }
+}

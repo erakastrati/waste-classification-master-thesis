@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "baseline_sha256": "1c1652de3ba7cb1146c204331d6951fd815f80a11821d827b1089ea5b5649bd9",
+  "tta_predictions_sha256": "c3c03247d52e165bf431fbe8688002c68c7d4d7f94568fe55cfd5f4e545125ee",
+  "view_probabilities_sha256": "43bad64e39c7820caee318184cbb151a4b2911536428416d720f12b7ca587ee8",
+  "training_performed": false,
+  "checkpoint_written": false,
+  "held_out_600_accessed": false
+}

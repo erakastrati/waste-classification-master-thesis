@@ -1,0 +1,10 @@
+{
+  "python": "3.9.21",
+  "python_implementation": "CPython",
+  "interpreter": "/usr/local/opt/python@3.9/bin/python3.9",
+  "platform": "macOS-15.7.9-x86_64-i386-64bit",
+  "machine": "x86_64",
+  "tensorflow": "2.16.2",
+  "keras": "3.10.0",
+  "numpy": "1.26.4"
+}

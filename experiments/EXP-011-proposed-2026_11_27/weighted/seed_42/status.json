@@ -1,0 +1,10 @@
+{
+  "state": "completed",
+  "started_at": "2026-11-27T20:34:12.129602+00:00",
+  "completed_at": "2026-11-27T22:17:56.040756+00:00",
+  "duration_seconds": 6223.911,
+  "training_completed": true,
+  "evaluation_completed": true,
+  "held_out_600_accessed": false,
+  "downstream_activated": false
+}

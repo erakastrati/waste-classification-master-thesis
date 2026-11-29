@@ -1,0 +1,37 @@
+{
+  "decision": "NO-GO",
+  "implementation_status": "GO for one future authorized 501-image inference run",
+  "inference_executed": false,
+  "fit_called": false,
+  "held_out_600_opened": false,
+  "historical_78_used": false,
+  "source_execution_flag": false,
+  "output_directory": "experiments/EXP-009-corrected/validation_exp008_seed42",
+  "output_directory_exists": false,
+  "n_validation": 501,
+  "checkpoint_sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90",
+  "baseline_predictions_sha256": "b153fff5e1a322677e720b331877c53703b07459095720d49eac87f17f2618c4",
+  "class_weights": {
+    "cardboard": 1.4106753812636166,
+    "glass": 0.9757383966244726,
+    "metal": 0.8802338227297444,
+    "paper": 0.8933498896247241,
+    "plastic": 0.5238673139158576,
+    "trash": 9.81060606060606
+  },
+  "inference_class_weight": null,
+  "lineage_sha256": {
+    "household_keep": "1f78dc72e509a566c9046a0141d83df07fae8c63a2bc25f8f3f63f0a71af08e5",
+    "household_exclude": "4500a9257a358164d597392ff836b5fbf1f7d5788e27f697daf9c66eab649471",
+    "household_policy": "b357ddceed9d653bf6eaaffd9f70485c35e937dbb6d08345ec6a80a4dc9350d8",
+    "design_a_train": "b6a065bb6c3c5dbe23cf676e15d3f1397aa083ef9db0e5592d55f1053feb6c9e",
+    "household_decisions": "3001b996bde3ca246573c41be281d0f672bae018116bab71ccf4942c78050b64",
+    "household_measurements": "7218023608399e47d5774b80779bcf398da5ff6a7330dc85537c7eebe8407810",
+    "taco_path_list": "9980e3527719e760381b00cef53320295ab5f0978101bc37810975ae0bfd783d",
+    "realwaste_path_list": "97b90fb0bc782c0f74ab473ee187f3f72419de6490c2840e939c83b37b1be26b"
+  },
+  "exp009_registered_as_completed": false,
+  "comment_10_open": true,
+  "comment_24_open": true,
+  "screen_limit": "Identity-only perceptual screen. Exact path disjointness was rechecked. Rotated, cropped, and semantic duplicates remain unresolved."
+}

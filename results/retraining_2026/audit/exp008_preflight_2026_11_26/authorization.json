@@ -1,0 +1,33 @@
+{
+  "experiment": "EXP-008",
+  "authorized": true,
+  "authorized_at": "2026-11-26T22:18:44.946448+00:00",
+  "training_seed": 42,
+  "arm": "weighted",
+  "training_images": 11325,
+  "validation_images": 492,
+  "manifest_sha256": "4c45ad1a434eca0e4d7f68d8b2a0e22fd2ced29dd9d63c5e0787a68176c2826a",
+  "parent_sha256": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513",
+  "preflight_sha256": "f520aa617852afd4585320f89529b70bab8d4389d12ec16f0df1991a03767c2a",
+  "preflight_checks_passed": 17,
+  "code_hashes": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data.py": "5be8ea8784d115f3ddee7ff33a0549653fd32a1184e5eef040ccfe3340ec2eac",
+    "model.py": "2a67b21cd775db3400ba5391aa15b085bbdd15e0c1fc2f70892d9e65b6417609",
+    "protocol.py": "999ceebe030fa4a8239cbaffdd44a9df1bccbed6b044c299d4e18b31fcc4dd22",
+    "train.py": "4d90f0a62c403efd30e3d65ff03229f7818ad397274c8f24f206dd5ce052c23e"
+  },
+  "shared_code_hashes": {
+    "src/exp005_proposed_2026_11_26/protocol.py": "52272414d0448791aa786c63b9439b48f87346029f4b054dc65655fc93eb8595",
+    "src/exp005_proposed_2026_11_26/data.py": "5b5885bf486b7a4e267d4559cf26f7fa99b713ac0478e299420897b1e79329d2",
+    "src/retraining/data.py": "65bb89c84820b9e1fe8c24a56011a40c6d80c72939c584d349496fb9822ba2eb",
+    "src/corrected_baselines/evidence.py": "95110a3e1d0b835014e72468ffcc5efa9481573e2e99110a5850bf87d3f6200a",
+    "src/corrected_baselines/metrics.py": "8ea9a1f6fe669c362287941b6b54f3ba57e589b1396545305aa1cbd40739d1dc"
+  },
+  "authorization_changes": [
+    "Enabled EXP-008 execution.",
+    "Added runtime verification of shared code hashes."
+  ],
+  "downstream_activated": false,
+  "held_out_600_authorized": false
+}

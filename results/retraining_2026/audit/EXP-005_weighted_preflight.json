@@ -1,0 +1,187 @@
+{
+  "study": "EXP-005-weighted",
+  "preflight": "PASS",
+  "training_authorized": false,
+  "training_started": false,
+  "fit_called": false,
+  "output_directory": "experiments/EXP-005-weighted/runs/seed_42",
+  "output_directory_exists": false,
+  "parent": {
+    "experiment": "EXP-004",
+    "training_seed": 42,
+    "file": "experiments/EXP-004/runs/seed_42/published.keras",
+    "sha256": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2",
+    "loaded_with_compile": false
+  },
+  "class_weighting": {
+    "enabled": true,
+    "formula": "total_training_images / (6 * training_count[class])",
+    "total_training_images": 4843,
+    "n_classes": 6,
+    "class_order": [
+      "cardboard",
+      "glass",
+      "metal",
+      "paper",
+      "plastic",
+      "trash"
+    ],
+    "counts_by_index": [
+      521,
+      563,
+      782,
+      576,
+      1132,
+      1269
+    ],
+    "counts_by_class": {
+      "cardboard": 521,
+      "glass": 563,
+      "metal": 782,
+      "paper": 576,
+      "plastic": 1132,
+      "trash": 1269
+    },
+    "weights_by_class": {
+      "cardboard": 1.5492642354446577,
+      "glass": 1.4336885731201894,
+      "metal": 1.0321824381926683,
+      "paper": 1.4013310185185186,
+      "plastic": 0.7130447585394581,
+      "trash": 0.6360651431573418
+    },
+    "weights": [
+      {
+        "index": 0,
+        "class": "cardboard",
+        "count": 521,
+        "numerator": 4843,
+        "denominator": 3126,
+        "weight": 1.5492642354446577,
+        "weight_repr": "1.5492642354446577"
+      },
+      {
+        "index": 1,
+        "class": "glass",
+        "count": 563,
+        "numerator": 4843,
+        "denominator": 3378,
+        "weight": 1.4336885731201894,
+        "weight_repr": "1.4336885731201894"
+      },
+      {
+        "index": 2,
+        "class": "metal",
+        "count": 782,
+        "numerator": 4843,
+        "denominator": 4692,
+        "weight": 1.0321824381926683,
+        "weight_repr": "1.0321824381926683"
+      },
+      {
+        "index": 3,
+        "class": "paper",
+        "count": 576,
+        "numerator": 4843,
+        "denominator": 3456,
+        "weight": 1.4013310185185186,
+        "weight_repr": "1.4013310185185186"
+      },
+      {
+        "index": 4,
+        "class": "plastic",
+        "count": 1132,
+        "numerator": 4843,
+        "denominator": 6792,
+        "weight": 0.7130447585394581,
+        "weight_repr": "0.7130447585394581"
+      },
+      {
+        "index": 5,
+        "class": "trash",
+        "count": 1269,
+        "numerator": 4843,
+        "denominator": 7614,
+        "weight": 0.6360651431573418,
+        "weight_repr": "0.6360651431573418"
+      }
+    ],
+    "keras_reduction": "sum_over_batch_size",
+    "training_loss": "Each sample's sparse categorical cross-entropy is multiplied by its class weight. The batch loss divides that sum by the batch size.",
+    "validation_loss": "unweighted",
+    "validation_metrics": "unweighted"
+  },
+  "keras_class_weight": {
+    "0": 1.5492642354446577,
+    "1": 1.4336885731201894,
+    "2": 1.0321824381926683,
+    "3": 1.4013310185185186,
+    "4": 0.7130447585394581,
+    "5": 0.6360651431573418
+  },
+  "checks": [
+    {
+      "check": "1. configuration identity",
+      "status": "PASS",
+      "detail": "Differences are experiment, arm, class_weight, and class_weighting. Git is added when a run starts."
+    },
+    {
+      "check": "2. same EXP-004 parent",
+      "status": "PASS",
+      "detail": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2"
+    },
+    {
+      "check": "3. same images, labels, and order",
+      "status": "PASS",
+      "detail": "4843 training and 501 validation paths"
+    },
+    {
+      "check": "4. same seed, shuffle, augmentation, and optimizer",
+      "status": "PASS",
+      "detail": "first-epoch order length 4843, augmentation seeds [42, 42, 42, 42]"
+    },
+    {
+      "check": "5. class weights match 4843 training samples",
+      "status": "PASS",
+      "detail": "{\"cardboard\": 1.5492642354446577, \"glass\": 1.4336885731201894, \"metal\": 1.0321824381926683, \"paper\": 1.4013310185185186, \"plastic\": 0.7130447585394581, \"trash\": 0.6360651431573418}"
+    },
+    {
+      "check": "6. weighted training loss",
+      "status": "PASS",
+      "detail": "sample weights match the formula; Keras reduction sum_over_batch_size gives 0.11788417. Validation is constructed without class_weight. fit was not called."
+    },
+    {
+      "check": "7. completed files protected",
+      "status": "PASS",
+      "detail": "experiments/EXP-005-weighted/runs/seed_42"
+    },
+    {
+      "check": "8. held-out set unused",
+      "status": "PASS",
+      "detail": "held-out paths 0"
+    }
+  ],
+  "protected_hashes": {
+    "experiments/EXP-005-corrected/runs/seed_42/best.keras": {
+      "sha256": "12bc5447d05c2eeb08709e614106e459760608144eb0d02b79806824df33f62a",
+      "expected": "12bc5447d05c2eeb08709e614106e459760608144eb0d02b79806824df33f62a",
+      "matches": true
+    },
+    "experiments/EXP-005-control/runs/seed_42/best.keras": {
+      "sha256": "681574837221efa16e28c8aa847801f3e4b41d1ee88898a427551f17b2fc6879",
+      "expected": "681574837221efa16e28c8aa847801f3e4b41d1ee88898a427551f17b2fc6879",
+      "matches": true
+    },
+    "experiments/EXP-005/runs/seed_42/best.keras": {
+      "sha256": "e9004155df6a0517e4804cf69a39273cdfe7a3608cc3097b85ce8e39f2269d10",
+      "expected": "e9004155df6a0517e4804cf69a39273cdfe7a3608cc3097b85ce8e39f2269d10",
+      "matches": true
+    },
+    "experiments/EXP-004/runs/seed_42/published.keras": {
+      "sha256": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2",
+      "expected": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2",
+      "matches": true
+    },
+    "unweighted_config": "907130d93213c7b1dcd30eee398b36087e9c114e4d17767aa354864e289cbd9c"
+  }
+}

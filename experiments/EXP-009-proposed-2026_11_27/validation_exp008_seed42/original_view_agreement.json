@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rows": 492,
+  "correct": 439,
+  "class_mismatches": 0,
+  "max_abs_probability_difference": 4.999237024350123e-09,
+  "tolerance": 1e-05,
+  "baseline_replaced": false
+}

@@ -1,0 +1,147 @@
+{
+  "experiment": "EXP-011",
+  "parent": {
+    "parent_path": "experiments/EXP-008-proposed-2026_11_26/weighted/seed_42/best.keras",
+    "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+    "trainable_parameters": 164742,
+    "batch_norm_layers": 49,
+    "batch_norm_trainable": 0,
+    "augmentation": {
+      "random_flip": {
+        "name": "random_flip",
+        "trainable": true,
+        "dtype": {
+          "module": "keras",
+          "class_name": "DTypePolicy",
+          "config": {
+            "name": "float32"
+          },
+          "registered_name": null
+        },
+        "seed": 42,
+        "mode": "horizontal",
+        "data_format": "channels_last"
+      },
+      "random_rotation": {
+        "name": "random_rotation",
+        "trainable": true,
+        "dtype": {
+          "module": "keras",
+          "class_name": "DTypePolicy",
+          "config": {
+            "name": "float32"
+          },
+          "registered_name": null
+        },
+        "factor": [
+          -0.15,
+          0.15
+        ],
+        "data_format": "channels_last",
+        "fill_mode": "reflect",
+        "fill_value": 0.0,
+        "interpolation": "bilinear",
+        "seed": 42
+      },
+      "random_zoom": {
+        "name": "random_zoom",
+        "trainable": true,
+        "dtype": {
+          "module": "keras",
+          "class_name": "DTypePolicy",
+          "config": {
+            "name": "float32"
+          },
+          "registered_name": null
+        },
+        "height_factor": 0.15,
+        "width_factor": null,
+        "fill_mode": "reflect",
+        "interpolation": "bilinear",
+        "seed": 42,
+        "fill_value": 0.0,
+        "data_format": "channels_last"
+      },
+      "random_contrast": {
+        "name": "random_contrast",
+        "trainable": true,
+        "dtype": {
+          "module": "keras",
+          "class_name": "DTypePolicy",
+          "config": {
+            "name": "float32"
+          },
+          "registered_name": null
+        },
+        "factor": [
+          0,
+          0.2
+        ],
+        "value_range": [
+          0,
+          255
+        ],
+        "seed": 42
+      }
+    },
+    "compiled": true
+  },
+  "training_seed": 42,
+  "training_images": 16538,
+  "validation_images": 492,
+  "training_sources": {
+    "TrashNet": 2016,
+    "TACO": 3652,
+    "Household": 5657,
+    "Garbage v2": 5213
+  },
+  "source_percentages": {
+    "TrashNet": 12.190107630910632,
+    "TACO": 22.082476720280567,
+    "Household": 34.20607086709396,
+    "Garbage v2": 31.521344781714838
+  },
+  "class_counts": {
+    "cardboard": 2061,
+    "glass": 2615,
+    "metal": 2219,
+    "paper": 2416,
+    "plastic": 6189,
+    "trash": 1038
+  },
+  "manifest_sha256": "bfad441b4f74bb7d75984b3697035dfb5e9fd830645a01f4baa5ff0db1622437",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "batch_size": 32,
+  "steps_per_epoch": 517,
+  "validation_steps": 16,
+  "learning_rate": 1e-05,
+  "optimizer": "Adam",
+  "adam_kwargs": {
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "epsilon": 1e-07,
+    "amsgrad": false
+  },
+  "loss": "sparse_categorical_crossentropy",
+  "maximum_epochs": 15,
+  "early_stopping_patience": 5,
+  "selection_rule": "highest val_accuracy within 15 epochs; an equal val_accuracy does not replace best.keras",
+  "validation_weighted": false,
+  "taco_replay": true,
+  "realwaste_replay": false,
+  "garbage_v2_replay": true,
+  "oversampling": false,
+  "undersampling": false,
+  "background_removal": false,
+  "tta": false,
+  "post_training_tta_planned": true,
+  "batch_norm_frozen": true,
+  "mapping_policy": "comment10_category_policy_2026_11_26",
+  "class_weight_formula": "N / (6 * n_c)",
+  "held_out_600_accessed": false,
+  "tensorflow": "2.16.2",
+  "keras": "3.10.0",
+  "python": "3.9.21",
+  "platform": "macOS-15.7.9-x86_64-i386-64bit",
+  "first_epoch_order_sha256": "eb684dd78275104928ca9e975375730f05327dba83abf6f91651ac8851410917"
+}

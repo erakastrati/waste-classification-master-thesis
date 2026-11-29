@@ -1,0 +1,21 @@
+{
+  "experiment": "EXP-007",
+  "authorized": true,
+  "authorized_at": "2026-11-26T20:46:58.505394+00:00",
+  "training_seed": 42,
+  "arm": "weighted",
+  "training_images": 5603,
+  "validation_images": 492,
+  "manifest_sha256": "275a18612d3d49c5f46f3d57d7a419e7fafc13c55fb848bb746550a44c46cfa5",
+  "parent_sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+  "preflight_sha256": "94409f6bebf4efc97f9a495387b70adfe3a03ccbc20834df6a20aa3eb5a18571",
+  "code_hashes": {
+    "__init__.py": "09daa9560408c781ed5a06599bf17ac066777e607ecf7bf78b3066f1ae17f8be",
+    "data.py": "53541d149dd9126c212838b997675bb475bf6e17acf77732022dfe71e43fea51",
+    "model.py": "275213b2317bb0a2ea26f4c37883b7795032faf53466bfdb8efe345218268ffa",
+    "protocol.py": "9b2b0905130086ebdd13a8f6391edc4a7c44db6a858e0ace7cef1401afd2d273",
+    "train.py": "7a7b42f5914759896f53ec2f8fbff77b74fde3b8b0defc188e96f164b847f0f2"
+  },
+  "downstream_activated": false,
+  "held_out_600_authorized": false
+}

@@ -1,0 +1,542 @@
+{
+  "experiment": "EXP-006",
+  "metric_set": "VALIDATION",
+  "independent_test_set": false,
+  "configuration": {
+    "experiment": "EXP-006",
+    "mode": "inference_only",
+    "parent_checkpoint": "experiments/EXP-005-proposed-2026_11_26/weighted/seed_42/best.keras",
+    "parent_sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+    "reference_predictions": "experiments/EXP-005-proposed-2026_11_26/weighted/seed_42/val_predictions.csv",
+    "reference_predictions_sha256": "4fd070f7314a8e3410a42761f0bd08e4f717134d585c08ca1c7c9ffc62cf432a",
+    "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+    "validation_images": 492,
+    "expected_original_correct": 444,
+    "training_seed": 42,
+    "rembg_version": "2.0.59",
+    "onnxruntime_version": "1.19.2",
+    "pillow_version": "11.3.0",
+    "rembg_model": "u2net",
+    "u2net_sha256": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491",
+    "alpha_matting": false,
+    "post_process_mask": false,
+    "background_rgb": [
+      255,
+      255,
+      255
+    ],
+    "image_size": [
+      224,
+      224
+    ],
+    "probability_tolerance": 1e-05,
+    "execution_authorized": true,
+    "training_authorized": false,
+    "held_out_600_authorized": false,
+    "used_for_exp007_parent_selection": false,
+    "authorized_at": "2026-11-26T19:24:25.293598+01:00",
+    "reproduction_preflight": {
+      "status": "PASS",
+      "original_correct": 444,
+      "validation_images": 492,
+      "class_mismatches": 0,
+      "max_probability_difference": 4.99983219197089e-09
+    }
+  },
+  "original": {
+    "metric_set": "VALIDATION",
+    "independent_test_set": false,
+    "note": "VALIDATION accuracy on the frozen 492-image TrashNet split TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21. The historical 501-image manifest is rejected. This split selects the clean EXP-002, EXP-003, and EXP-004 checkpoints, and it is the only score available for the EXP-001 weights after epoch 10. It is not independent test accuracy. The historical 78-image set is excluded. The 600-image real-world set stays held out and is not scored here.",
+    "accuracy": 0.9024390243902439,
+    "macro_f1": 0.8963844906395663,
+    "per_class": {
+      "cardboard": {
+        "precision": 0.9487179487179487,
+        "recall": 0.925,
+        "f1": 0.9367088607594937,
+        "support": 80
+      },
+      "glass": {
+        "precision": 0.8703703703703703,
+        "recall": 0.94,
+        "f1": 0.9038461538461539,
+        "support": 100
+      },
+      "metal": {
+        "precision": 0.8846153846153846,
+        "recall": 0.8846153846153846,
+        "f1": 0.8846153846153846,
+        "support": 78
+      },
+      "paper": {
+        "precision": 0.918918918918919,
+        "recall": 0.9107142857142857,
+        "f1": 0.9147982062780269,
+        "support": 112
+      },
+      "plastic": {
+        "precision": 0.9213483146067416,
+        "recall": 0.8541666666666666,
+        "f1": 0.8864864864864865,
+        "support": 96
+      },
+      "trash": {
+        "precision": 0.8214285714285714,
+        "recall": 0.8846153846153846,
+        "f1": 0.8518518518518519,
+        "support": 26
+      }
+    },
+    "confusion_matrix": [
+      [
+        74,
+        0,
+        0,
+        5,
+        0,
+        1
+      ],
+      [
+        0,
+        94,
+        3,
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        5,
+        69,
+        1,
+        2,
+        0
+      ],
+      [
+        3,
+        1,
+        1,
+        102,
+        1,
+        4
+      ],
+      [
+        0,
+        8,
+        4,
+        2,
+        82,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        23
+      ]
+    ],
+    "class_names": [
+      "cardboard",
+      "glass",
+      "metal",
+      "paper",
+      "plastic",
+      "trash"
+    ],
+    "n_validation": 492,
+    "macro_precision": 0.8942332514429893,
+    "macro_recall": 0.8998519536019535,
+    "loss": 0.32879703323238174,
+    "loss_definition": "Cross-entropy reconstructed from saved probabilities"
+  },
+  "rembg": {
+    "metric_set": "VALIDATION",
+    "independent_test_set": false,
+    "note": "VALIDATION accuracy on the frozen 492-image TrashNet split TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21. The historical 501-image manifest is rejected. This split selects the clean EXP-002, EXP-003, and EXP-004 checkpoints, and it is the only score available for the EXP-001 weights after epoch 10. It is not independent test accuracy. The historical 78-image set is excluded. The 600-image real-world set stays held out and is not scored here.",
+    "accuracy": 0.7378048780487805,
+    "macro_f1": 0.7043628131249317,
+    "per_class": {
+      "cardboard": {
+        "precision": 0.8235294117647058,
+        "recall": 0.525,
+        "f1": 0.6412213740458015,
+        "support": 80
+      },
+      "glass": {
+        "precision": 0.744,
+        "recall": 0.93,
+        "f1": 0.8266666666666667,
+        "support": 100
+      },
+      "metal": {
+        "precision": 0.6666666666666666,
+        "recall": 0.7948717948717948,
+        "f1": 0.7251461988304093,
+        "support": 78
+      },
+      "paper": {
+        "precision": 0.7155172413793104,
+        "recall": 0.7410714285714286,
+        "f1": 0.7280701754385965,
+        "support": 112
+      },
+      "plastic": {
+        "precision": 0.8068181818181818,
+        "recall": 0.7395833333333334,
+        "f1": 0.7717391304347826,
+        "support": 96
+      },
+      "trash": {
+        "precision": 0.631578947368421,
+        "recall": 0.46153846153846156,
+        "f1": 0.5333333333333333,
+        "support": 26
+      }
+    },
+    "confusion_matrix": [
+      [
+        42,
+        6,
+        7,
+        21,
+        4,
+        0
+      ],
+      [
+        0,
+        93,
+        6,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        8,
+        62,
+        3,
+        4,
+        0
+      ],
+      [
+        6,
+        5,
+        6,
+        83,
+        7,
+        5
+      ],
+      [
+        0,
+        12,
+        7,
+        4,
+        71,
+        2
+      ],
+      [
+        2,
+        1,
+        5,
+        5,
+        1,
+        12
+      ]
+    ],
+    "class_names": [
+      "cardboard",
+      "glass",
+      "metal",
+      "paper",
+      "plastic",
+      "trash"
+    ],
+    "n_validation": 492,
+    "macro_precision": 0.7313517414995476,
+    "macro_recall": 0.6986775030525031,
+    "loss": 0.7612140693236488,
+    "loss_definition": "Cross-entropy reconstructed from saved probabilities"
+  },
+  "paired_comparison": {
+    "n": 492,
+    "original_correct": 444,
+    "rembg_correct": 363,
+    "both_correct": 353,
+    "both_wrong": 38,
+    "corrected_by_rembg": 10,
+    "made_incorrect_by_rembg": 91,
+    "unchanged_predictions": 383,
+    "accuracy_difference_pp": -16.463414634146346,
+    "mcnemar_exact_two_sided_p": 1.6977475366916752e-17,
+    "interpretation": "exploratory"
+  },
+  "sensitivity_487": {
+    "excluded_paths": [
+      "data/trashNet-dataset/cardboard/cardboard110.jpg",
+      "data/trashNet-dataset/paper/paper294.jpg",
+      "data/trashNet-dataset/plastic/plastic150.jpg",
+      "data/trashNet-dataset/plastic/plastic2.jpg",
+      "data/trashNet-dataset/plastic/plastic59.jpg"
+    ],
+    "original": {
+      "metric_set": "VALIDATION_SENSITIVITY",
+      "independent_test_set": false,
+      "n_validation": 487,
+      "accuracy": 0.9034907597535934,
+      "macro_f1": 0.8972135888802556,
+      "class_names": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash"
+      ],
+      "confusion_matrix": [
+        [
+          73,
+          0,
+          0,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          94,
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          5,
+          69,
+          1,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          101,
+          1,
+          4
+        ],
+        [
+          0,
+          8,
+          4,
+          1,
+          80,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          23
+        ]
+      ],
+      "per_class": {
+        "cardboard": {
+          "precision": 0.948051948051948,
+          "recall": 0.9240506329113924,
+          "f1": 0.9358974358974359,
+          "support": 79
+        },
+        "glass": {
+          "precision": 0.8703703703703703,
+          "recall": 0.94,
+          "f1": 0.9038461538461539,
+          "support": 100
+        },
+        "metal": {
+          "precision": 0.8846153846153846,
+          "recall": 0.8846153846153846,
+          "f1": 0.8846153846153846,
+          "support": 78
+        },
+        "paper": {
+          "precision": 0.926605504587156,
+          "recall": 0.9099099099099099,
+          "f1": 0.9181818181818182,
+          "support": 111
+        },
+        "plastic": {
+          "precision": 0.9195402298850575,
+          "recall": 0.8602150537634409,
+          "f1": 0.8888888888888888,
+          "support": 93
+        },
+        "trash": {
+          "precision": 0.8214285714285714,
+          "recall": 0.8846153846153846,
+          "f1": 0.8518518518518519,
+          "support": 26
+        }
+      },
+      "macro_precision": 0.895102001489748,
+      "macro_recall": 0.9005677276359186,
+      "loss": 0.32478117052770533,
+      "loss_definition": "Cross-entropy reconstructed from saved probabilities"
+    },
+    "rembg": {
+      "metric_set": "VALIDATION_SENSITIVITY",
+      "independent_test_set": false,
+      "n_validation": 487,
+      "accuracy": 0.7371663244353183,
+      "macro_f1": 0.7034406205197286,
+      "class_names": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash"
+      ],
+      "confusion_matrix": [
+        [
+          41,
+          6,
+          7,
+          21,
+          4,
+          0
+        ],
+        [
+          0,
+          93,
+          6,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          8,
+          62,
+          3,
+          4,
+          0
+        ],
+        [
+          6,
+          5,
+          6,
+          82,
+          7,
+          5
+        ],
+        [
+          0,
+          12,
+          7,
+          3,
+          69,
+          2
+        ],
+        [
+          2,
+          1,
+          5,
+          5,
+          1,
+          12
+        ]
+      ],
+      "per_class": {
+        "cardboard": {
+          "precision": 0.82,
+          "recall": 0.5189873417721519,
+          "f1": 0.6356589147286822,
+          "support": 79
+        },
+        "glass": {
+          "precision": 0.744,
+          "recall": 0.93,
+          "f1": 0.8266666666666667,
+          "support": 100
+        },
+        "metal": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7948717948717948,
+          "f1": 0.7251461988304093,
+          "support": 78
+        },
+        "paper": {
+          "precision": 0.7192982456140351,
+          "recall": 0.7387387387387387,
+          "f1": 0.7288888888888889,
+          "support": 111
+        },
+        "plastic": {
+          "precision": 0.8023255813953488,
+          "recall": 0.7419354838709677,
+          "f1": 0.770949720670391,
+          "support": 93
+        },
+        "trash": {
+          "precision": 0.631578947368421,
+          "recall": 0.46153846153846156,
+          "f1": 0.5333333333333333,
+          "support": 26
+        }
+      },
+      "macro_precision": 0.7306449068407453,
+      "macro_recall": 0.6976786367986859,
+      "loss": 0.7618281928625923,
+      "loss_definition": "Cross-entropy reconstructed from saved probabilities"
+    },
+    "paired_comparison": {
+      "n": 487,
+      "original_correct": 440,
+      "rembg_correct": 359,
+      "both_correct": 349,
+      "both_wrong": 37,
+      "corrected_by_rembg": 10,
+      "made_incorrect_by_rembg": 91,
+      "unchanged_predictions": 378,
+      "accuracy_difference_pp": -16.632443531827512,
+      "mcnemar_exact_two_sided_p": 1.6977475366916752e-17,
+      "interpretation": "exploratory"
+    }
+  },
+  "prediction_hashes": {
+    "original": "4fd070f7314a8e3410a42761f0bd08e4f717134d585c08ca1c7c9ffc62cf432a",
+    "rembg": "450dc913780909b68809a97da3c1a9491c3a1188cfc8285ced06800c2c2b4c6c",
+    "exp005_reference": "4fd070f7314a8e3410a42761f0bd08e4f717134d585c08ca1c7c9ffc62cf432a"
+  },
+  "checkpoint_sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "reproduction_class_mismatches": 0,
+  "reproduction_max_probability_difference": 0.0,
+  "recovered_from_saved_predictions": true,
+  "inference_repeated": false,
+  "training_performed": false,
+  "held_out_600_accessed": false,
+  "used_for_exp007_parent_selection": false,
+  "limitations": [
+    "Single training seed.",
+    "Validation also used for checkpoint selection.",
+    "McNemar is exploratory.",
+    "Residual perceptual duplication risk.",
+    "Sensitivity analysis does not replace primary validation.",
+    "Comment 24 remains open until final evaluation."
+  ],
+  "recovery": {
+    "recovered_at": "2026-11-26T20:59:18.255744+01:00",
+    "original_failure": {
+      "state": "failed",
+      "error": "Validation predictions must cover 492 images"
+    },
+    "reason": "Fixed-size metrics helper rejected sensitivity subset",
+    "method": "Recompute metrics from existing prediction CSVs"
+  }
+}

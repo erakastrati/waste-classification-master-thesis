@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "completed_at": "2026-11-27T02:36:29.223162+00:00",
+  "inference_completed": true,
+  "training_performed": false,
+  "held_out_600_accessed": false,
+  "downstream_activated": false
+}

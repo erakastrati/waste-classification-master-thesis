@@ -1,0 +1,44 @@
+{
+  "experiment": "EXP-009",
+  "checkpoint_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "baseline_predictions_sha256": "1c1652de3ba7cb1146c204331d6951fd815f80a11821d827b1089ea5b5649bd9",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "views": [
+    "original",
+    "horizontal_flip",
+    "center_crop_0.85",
+    "center_crop_0.70",
+    "horizontal_flip_of_center_crop_0.85"
+  ],
+  "crop_ratios": {
+    "center_crop_0.85": 0.85,
+    "center_crop_0.70": 0.7,
+    "horizontal_flip_of_center_crop_0.85": 0.85
+  },
+  "resize": {
+    "size": [
+      224,
+      224
+    ],
+    "method": "bilinear",
+    "order": "crop_before_resize"
+  },
+  "aggregation": "equal_arithmetic_mean_of_softmax",
+  "inference_class_weight": null,
+  "training_mode": false,
+  "tensorflow": "2.16.2",
+  "keras": "3.10.0",
+  "python": "3.9.21",
+  "platform": "macOS-15.7.9-x86_64-i386-64bit",
+  "code_hashes": {
+    "src/exp005_proposed_2026_11_26/protocol.py": "52272414d0448791aa786c63b9439b48f87346029f4b054dc65655fc93eb8595",
+    "src/exp009_proposed_2026_11_27/__init__.py": "1123fea52c3d8dfa2529e5588bdf113d333e6fa4702785df66016fe4e9bef8bb",
+    "src/exp009_proposed_2026_11_27/infer.py": "fea3ef79df3c1dfd3a3862c65d51ebacec08cf9457358701c6e0b909b0c3f02c",
+    "src/exp009_proposed_2026_11_27/protocol.py": "25ab174912c6c9476cd432fa36844c8775df620efde2888c500a3bdb7bea2d3f",
+    "src/exp009_proposed_2026_11_27/views.py": "03bb6e68c8ae1cd3619c6b8b1c8361c53940e31603fc9bdc78e4b9371adcc29f",
+    "src/retraining/data.py": "65bb89c84820b9e1fe8c24a56011a40c6d80c72939c584d349496fb9822ba2eb",
+    "src/retraining/frozen_split_2026_11_21.py": "36ebb665bcc87ba3c9234290171f09ec28db4d5071b5749ddb1591de031eaf74",
+    "src/retraining/protocol.py": "89f08b05441df01b1222128668406723e0f5e16972dd0e8bfbcb2776e77a1ab7"
+  },
+  "held_out_600_accessed": false
+}

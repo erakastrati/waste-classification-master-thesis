@@ -1,0 +1,16 @@
+{
+  "authorized_at": "2026-11-26T16:20:27.022200+01:00",
+  "experiment": "EXP-005",
+  "authorized_arms": [
+    "unweighted",
+    "weighted"
+  ],
+  "seed": 42,
+  "training_images": 5668,
+  "validation_images": 492,
+  "manifest_sha256": "c28dce98b40b405ea0c86420884bc06ceefb44926dbc184658f3821808fb2e6c",
+  "preflight_sha256": "03f9446a99547f372e18d70a048bb86ca2daac7f13462f0435364ec8fdeb65d4",
+  "preflight_checks_passed": 14,
+  "downstream_activated": false,
+  "held_out_600_authorized": false
+}

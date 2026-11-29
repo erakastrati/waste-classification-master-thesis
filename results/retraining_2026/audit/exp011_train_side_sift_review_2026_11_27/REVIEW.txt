@@ -1,0 +1,27 @@
+EXP-011 training-side SIFT visual review — author verdicts recorded 2026-11-27
+
+Reviewer: thesis author
+Date: 2026-11-27
+Method: independent visual review of all five contact sheets and all 25 pair images, including T01 and T02.
+Verdict T01–T25: CONFIRMED_SAME_PHOTOGRAPH
+
+Contact sheets preserved (unchanged):
+  contact_sheets/sheet_01.jpg  T01–T05
+  contact_sheets/sheet_02.jpg  T06–T10
+  contact_sheets/sheet_03.jpg  T11–T15
+  contact_sheets/sheet_04.jpg  T16–T20
+  contact_sheets/sheet_05.jpg  T21–T25
+
+Pending CSV preserved:
+  review_pending_before_author_verdicts.csv
+
+Recorded CSV:
+  review.csv
+
+Versioned register:
+  author_confirmed_same_photograph_register.json
+
+Exclusion rule: drop the Garbage v2 copy; retain the TrashNet training photograph; do not delete source files.
+Training-side redundancy is not training-validation leakage.
+This candidate-based review is not proof of exhaustive photograph-level uniqueness.
+Manifest is not frozen. Training is not authorized.

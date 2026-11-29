@@ -1,0 +1,116 @@
+{
+  "metric_set": "VALIDATION",
+  "independent_test_set": false,
+  "note": "VALIDATION accuracy on the frozen 492-image TrashNet split TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21. The historical 501-image manifest is rejected. This split selects the clean EXP-002, EXP-003, and EXP-004 checkpoints, and it is the only score available for the EXP-001 weights after epoch 10. It is not independent test accuracy. The historical 78-image set is excluded. The 600-image real-world set stays held out and is not scored here.",
+  "accuracy": 0.8983739837398373,
+  "macro_f1": 0.8952093242479283,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.9487179487179487,
+      "recall": 0.925,
+      "f1": 0.9367088607594937,
+      "support": 80
+    },
+    "glass": {
+      "precision": 0.8910891089108911,
+      "recall": 0.9,
+      "f1": 0.8955223880597015,
+      "support": 100
+    },
+    "metal": {
+      "precision": 0.8961038961038961,
+      "recall": 0.8846153846153846,
+      "f1": 0.8903225806451613,
+      "support": 78
+    },
+    "paper": {
+      "precision": 0.918918918918919,
+      "recall": 0.9107142857142857,
+      "f1": 0.9147982062780269,
+      "support": 112
+    },
+    "plastic": {
+      "precision": 0.8571428571428571,
+      "recall": 0.875,
+      "f1": 0.865979381443299,
+      "support": 96
+    },
+    "trash": {
+      "precision": 0.8518518518518519,
+      "recall": 0.8846153846153846,
+      "f1": 0.8679245283018868,
+      "support": 26
+    }
+  },
+  "confusion_matrix": [
+    [
+      74,
+      0,
+      0,
+      5,
+      0,
+      1
+    ],
+    [
+      0,
+      90,
+      3,
+      0,
+      7,
+      0
+    ],
+    [
+      1,
+      5,
+      69,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      102,
+      4,
+      3
+    ],
+    [
+      0,
+      6,
+      4,
+      2,
+      84,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      23
+    ]
+  ],
+  "class_names": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "n_validation": 492,
+  "macro_precision": 0.8939707636077273,
+  "macro_recall": 0.8966575091575093,
+  "trash": {
+    "precision": 0.8518518518518519,
+    "recall": 0.8846153846153846,
+    "f1": 0.8679245283018868,
+    "support": 26
+  },
+  "selected_checkpoint": "best.keras",
+  "selection_rule": "highest val_accuracy within 15 epochs; an equal val_accuracy does not replace best.keras",
+  "single_seed": true,
+  "checkpoint_selection_set": "the same 492 validation images"
+}

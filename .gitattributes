@@ -1,0 +1,4 @@
+# Keep the original bytes of every file.
+# Accepted artifacts include both LF and CRLF across JSON, JSONL, TXT, CSV, MD, and PY.
+# Text conversion and eol normalization are disabled.
+* -text

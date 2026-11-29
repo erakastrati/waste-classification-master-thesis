@@ -1,0 +1,41 @@
+{
+  "experiment": "EXP-006",
+  "mode": "inference_only",
+  "parent_checkpoint": "experiments/EXP-005-proposed-2026_11_26/weighted/seed_42/best.keras",
+  "parent_sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+  "reference_predictions": "experiments/EXP-005-proposed-2026_11_26/weighted/seed_42/val_predictions.csv",
+  "reference_predictions_sha256": "4fd070f7314a8e3410a42761f0bd08e4f717134d585c08ca1c7c9ffc62cf432a",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "validation_images": 492,
+  "expected_original_correct": 444,
+  "training_seed": 42,
+  "rembg_version": "2.0.59",
+  "onnxruntime_version": "1.19.2",
+  "pillow_version": "11.3.0",
+  "rembg_model": "u2net",
+  "u2net_sha256": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491",
+  "alpha_matting": false,
+  "post_process_mask": false,
+  "background_rgb": [
+    255,
+    255,
+    255
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "probability_tolerance": 1e-05,
+  "execution_authorized": true,
+  "training_authorized": false,
+  "held_out_600_authorized": false,
+  "used_for_exp007_parent_selection": false,
+  "authorized_at": "2026-11-26T19:24:25.293598+01:00",
+  "reproduction_preflight": {
+    "status": "PASS",
+    "original_correct": 444,
+    "validation_images": 492,
+    "class_mismatches": 0,
+    "max_probability_difference": 4.99983219197089e-09
+  }
+}

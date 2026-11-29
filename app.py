@@ -6,9 +6,14 @@ import numpy as np
 os.environ.setdefault("FLASK_SKIP_DOTENV", "1")
 
 from flask import Flask, request, jsonify, render_template
-from PIL import Image, ImageOps
-from tensorflow.keras.models import load_model
-from src.inference.tta_predict import predict_with_tta
+from PIL import Image
+from src.inference.wasteai_exp011 import (
+    CLASS_NAMES,
+    CheckpointError,
+    InvalidUploadError,
+    load_accepted_model,
+    predict_upload,
+)
 
 app = Flask(__name__)
 
@@ -16,9 +21,8 @@ app = Flask(__name__)
 # Configuration
 # ==========================================
 
-MODEL_PATH = "results/efficientnet_garbage/efficientnet_garbage_best.keras"
-IMAGE_SIZE  = (224, 224)
-CLASS_NAMES = ["cardboard", "glass", "metal", "paper", "plastic", "trash"]
+# Accepted EXP-011 checkpoint, repository-relative. Verified by SHA-256
+# before load. The historical garbage checkpoint is not a fallback.
 
 CLASS_INFO = {
     "cardboard": {
@@ -53,9 +57,13 @@ CLASS_INFO = {
     },
 }
 
-print("Loading model...")
-model = load_model(MODEL_PATH)
-print("Model loaded.")
+print("Loading accepted EXP-011 checkpoint...")
+try:
+    model = load_accepted_model()
+except CheckpointError as exc:
+    print(f"WasteAI cannot start: {exc}")
+    raise
+print("Accepted EXP-011 checkpoint loaded.")
 
 
 # ==========================================
@@ -78,9 +86,7 @@ def predict():
         return jsonify({"error": "Asnje file nuk eshte zgjedhur"}), 400
 
     try:
-        img = ImageOps.exif_transpose(Image.open(file.stream)).convert("RGB")
-
-        predictions = predict_with_tta(model, img, IMAGE_SIZE)
+        rgb, predictions = predict_upload(model, file.read())
         confidence_scores = {
             CLASS_NAMES[i]: round(float(predictions[i]) * 100, 2)
             for i in range(len(CLASS_NAMES))
@@ -90,9 +96,12 @@ def predict():
         confidence      = round(float(np.max(predictions)) * 100, 2)
         info            = CLASS_INFO[predicted_class]
 
-        # Encode thumbnail for display
+        # Thumbnail uses the same decoded RGB pixels as inference.
+        # EXIF orientation is not applied, matching the locked decoder.
         buf = io.BytesIO()
-        img.resize((300, 300)).save(buf, format="JPEG", quality=85)
+        Image.fromarray(np.asarray(rgb, dtype=np.uint8)).resize((300, 300)).save(
+            buf, format="JPEG", quality=85
+        )
         encoded_img = base64.b64encode(buf.getvalue()).decode("utf-8")
 
         return jsonify({
@@ -105,8 +114,14 @@ def predict():
             "image_b64":       encoded_img,
         })
 
-    except Exception as e:
-        return jsonify({"error": str(e)}), 500
+    except InvalidUploadError as exc:
+        return jsonify({"error": str(exc)}), 400
+    except CheckpointError as exc:
+        return jsonify({"error": str(exc)}), 500
+    except Exception:
+        return jsonify({
+            "error": "Parashikimi deshtoi. Kontrolloni imazhin dhe riprovoni."
+        }), 500
 
 
 if __name__ == "__main__":

@@ -3,8 +3,9 @@
 Web app and ML pipeline for classifying household waste into 6 categories:
 **cardboard, glass, metal, paper, plastic, trash**.
 
-Current best model: **EfficientNet + Garbage v2 fine-tune (EXP-011)** with Test-Time Augmentation (TTA).  
-Real-world accuracy on 600 held-out photos: **92.2%**.
+The WasteAI application uses the accepted EXP-011 checkpoint with the five-view TTA inference configuration.
+EXP-011 is sequential classifier adaptation with a frozen backbone.
+The application does not display a held-out accuracy. Historical figures such as 92.2% and 80.33% are not the performance of this checkpoint.
 
 ---
 
@@ -15,8 +16,11 @@ Real-world accuracy on 600 held-out photos: **92.2%**.
 | Python | **3.9** (recommended — TensorFlow 2.16 works best here) |
 | pip | latest |
 
-> **Note:** The trained model file is required and is **not** included in git (too large).  
-> You need `results/efficientnet_garbage/efficientnet_garbage_best.keras` (~19 MB) on your machine.
+> **Note:** The accepted weights are required and are **not** included in Git.  
+> Place this file at the repository-relative path  
+> `experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras`  
+> SHA-256: `cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2`  
+> If the file is missing or the checksum differs, the application stops. It does not load a historical checkpoint.
 
 ---
 
@@ -90,10 +94,10 @@ Press `Ctrl + C` in the terminal to stop the server.
 |------|------|
 | `app.py` | Flask backend — loads model, serves UI, `/predict` endpoint |
 | `templates/index.html` | Frontend UI |
-| `src/inference/tta_predict.py` | TTA inference (5 views averaged) |
-| `results/efficientnet_garbage/efficientnet_garbage_best.keras` | Trained model weights |
+| `src/inference/wasteai_exp011.py` | Accepted EXP-011 five-view TTA inference |
+| `experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras` | Accepted weights, excluded from Git |
 
-On startup the model loads once into memory (~10–20 s on first run). Each prediction takes a few seconds because TTA runs 5 forward passes.
+On startup the application verifies the checkpoint checksum and loads the model once (~10–20 s on first run). Each prediction runs the five locked views in one forward pass with training mode disabled. Decoding uses TensorFlow RGB conversion and does not apply EXIF orientation, matching the locked evaluation decoder.
 
 ---
 
@@ -113,8 +117,8 @@ waste-classification-master-thesis/
 ├── data/
 │   ├── real_test_dataset/          # Held-out real photos (600, never used for training)
 │   └── garbage-v2-prepared/        # Training data
-└── results/
-    └── efficientnet_garbage/       # Best model + training logs
+└── experiments/
+    └── EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras  # accepted weights, not in Git
 ```
 
 ---
@@ -137,15 +141,9 @@ data/real_test_dataset/
 
 ---
 
-## Evaluate on real test set
+## Held-out evaluation
 
-```bash
-source venv/bin/activate
-python -m src.evaluation.evaluate_tta
-```
-
-> Evaluation scripts expect class folders named `cardboard`, `glass`, etc.  
-> If your folders use the `✅cardboard` prefix, run evaluation with the helper script or rename folders.
+The accepted Real World Dataset evaluation is closed. WasteAI does not open, score, or select a model on that dataset. Do not use `python -m src.evaluation.evaluate_tta` to score it. That historical script is not the application inference path.
 
 ---
 
@@ -155,7 +153,7 @@ python -m src.evaluation.evaluate_tta
 |---------|-----|
 | `No module named 'flask'` | `pip install flask` |
 | `No module named 'tensorflow'` | `pip install -r requirements-app.txt` |
-| Model file not found | Ensure `results/efficientnet_garbage/efficientnet_garbage_best.keras` exists |
+| Checkpoint missing or checksum mismatch | Restore `experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras` with SHA-256 `cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2`. The app will not start on another file. |
 | App slow on first prediction | Normal — TensorFlow warms up on first inference |
 | Port 5000 already in use | Change port in `app.py`: `app.run(port=5001)` |
 

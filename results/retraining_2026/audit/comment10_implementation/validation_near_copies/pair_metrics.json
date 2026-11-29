@@ -1,0 +1,552 @@
+[
+  {
+    "class": "glass",
+    "trashnet_path": "data/trashNet-dataset/glass/glass130.jpg",
+    "garbage_path": "data/garbage-v2/original/glass/glass_1516.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "e4c44a3993914c6deb7864333de2fa1711d28ee5af2f95cd6fa2499c6f048792",
+    "garbage_sha256": "0d39ee1730216dd377e1dd3faf4ee8ff8d310c792dd65b249a82b0cac4684697",
+    "same_sha256": false,
+    "trashnet_bytes": 11255,
+    "garbage_bytes": 17809,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 49,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.7375,
+      "max_abs": 26,
+      "fraction_changed_pixels": 0.517588,
+      "zncc_rgb": 0.999735,
+      "zncc_gray64": 0.99998
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.7783,
+      "max_abs": 28,
+      "fraction_changed_pixels": 0.520027,
+      "zncc_rgb": 0.999699,
+      "zncc_gray64": 0.999981
+    },
+    "sift": {
+      "keypoints_garbage": 344,
+      "keypoints_trashnet": 195,
+      "good_matches": 133,
+      "inliers": 113,
+      "inlier_ratio": 0.8496,
+      "median_reprojection_error_px": 0.348
+    }
+  },
+  {
+    "class": "glass",
+    "trashnet_path": "data/trashNet-dataset/glass/glass146.jpg",
+    "garbage_path": "data/garbage-v2/original/glass/glass_1658.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "203050f1489b3941b808b018c627288e73a65871120a60dc172aa2846a83f4b5",
+    "garbage_sha256": "254410a7ca35b089698f6c8c096842599d8ea97deaede30ad8d24f4e75c0fd5a",
+    "same_sha256": false,
+    "trashnet_bytes": 10884,
+    "garbage_bytes": 17800,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 25,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.7555,
+      "max_abs": 36,
+      "fraction_changed_pixels": 0.54452,
+      "zncc_rgb": 0.999703,
+      "zncc_gray64": 0.999979
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.7783,
+      "max_abs": 30,
+      "fraction_changed_pixels": 0.541558,
+      "zncc_rgb": 0.999675,
+      "zncc_gray64": 0.99998
+    },
+    "sift": {
+      "keypoints_garbage": 205,
+      "keypoints_trashnet": 164,
+      "good_matches": 96,
+      "inliers": 75,
+      "inlier_ratio": 0.7812,
+      "median_reprojection_error_px": 0.425
+    }
+  },
+  {
+    "class": "glass",
+    "trashnet_path": "data/trashNet-dataset/glass/glass172.jpg",
+    "garbage_path": "data/garbage-v2/original/glass/glass_456.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "aaf789bac9bdad7cb409a3733ada74c80e76eefa58fd415aa70cbdd159e9bd72",
+    "garbage_sha256": "bb1087ab7b8474524d0bcc08a1c24901433b9c38f5e2d8fc23e04f315c7e1e5f",
+    "same_sha256": false,
+    "trashnet_bytes": 10672,
+    "garbage_bytes": 17308,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 39,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.7129,
+      "max_abs": 27,
+      "fraction_changed_pixels": 0.573802,
+      "zncc_rgb": 0.999167,
+      "zncc_gray64": 0.999905
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.754,
+      "max_abs": 33,
+      "fraction_changed_pixels": 0.578713,
+      "zncc_rgb": 0.999021,
+      "zncc_gray64": 0.999907
+    },
+    "sift": {
+      "keypoints_garbage": 191,
+      "keypoints_trashnet": 154,
+      "good_matches": 87,
+      "inliers": 68,
+      "inlier_ratio": 0.7816,
+      "median_reprojection_error_px": 0.329
+    }
+  },
+  {
+    "class": "glass",
+    "trashnet_path": "data/trashNet-dataset/glass/glass359.jpg",
+    "garbage_path": "data/garbage-v2/original/glass/glass_203.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "4f185d7eff8a582de2f6344293f9083420b34bd6e635486def96e86a216133c6",
+    "garbage_sha256": "8605b3565aadd0fc26861ee0a64fea845fcedf418c8b941330ee7f75ef75a77a",
+    "same_sha256": false,
+    "trashnet_bytes": 28830,
+    "garbage_bytes": 47632,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 25,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 1.6512,
+      "max_abs": 29,
+      "fraction_changed_pixels": 0.808751,
+      "zncc_rgb": 0.997412,
+      "zncc_gray64": 0.99988
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 1.8112,
+      "max_abs": 37,
+      "fraction_changed_pixels": 0.822825,
+      "zncc_rgb": 0.996825,
+      "zncc_gray64": 0.999894
+    },
+    "sift": {
+      "keypoints_garbage": 1831,
+      "keypoints_trashnet": 1256,
+      "good_matches": 702,
+      "inliers": 673,
+      "inlier_ratio": 0.9587,
+      "median_reprojection_error_px": 0.236
+    }
+  },
+  {
+    "class": "glass",
+    "trashnet_path": "data/trashNet-dataset/glass/glass490.jpg",
+    "garbage_path": "data/garbage-v2/original/glass/glass_1657.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "148241b10a89ba47d73e54e19de0bcd19e3504e70ee6504580fd431b164e14c9",
+    "garbage_sha256": "a152bf5e604df8a6998a0ed361b8b2c84300bc59ea7a212316cd1738dc1b5680",
+    "same_sha256": false,
+    "trashnet_bytes": 11415,
+    "garbage_bytes": 18893,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 13,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.8105,
+      "max_abs": 38,
+      "fraction_changed_pixels": 0.54277,
+      "zncc_rgb": 0.998853,
+      "zncc_gray64": 0.999936
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.8254,
+      "max_abs": 39,
+      "fraction_changed_pixels": 0.541052,
+      "zncc_rgb": 0.998842,
+      "zncc_gray64": 0.999937
+    },
+    "sift": {
+      "keypoints_garbage": 355,
+      "keypoints_trashnet": 244,
+      "good_matches": 139,
+      "inliers": 132,
+      "inlier_ratio": 0.9496,
+      "median_reprojection_error_px": 0.269
+    }
+  },
+  {
+    "class": "glass",
+    "trashnet_path": "data/trashNet-dataset/glass/glass50.jpg",
+    "garbage_path": "data/garbage-v2/original/glass/glass_1334.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "e0e13136225fff90313ee42abc08634db2b39b0517dc832f0c2e58843607f05d",
+    "garbage_sha256": "ae28306416fcb61cdd0ff897531b912c2f2503267a43bd2853560de637ff72f9",
+    "same_sha256": false,
+    "trashnet_bytes": 17812,
+    "garbage_bytes": 29243,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 23,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 1.0307,
+      "max_abs": 32,
+      "fraction_changed_pixels": 0.690491,
+      "zncc_rgb": 0.999032,
+      "zncc_gray64": 0.999917
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 1.0991,
+      "max_abs": 26,
+      "fraction_changed_pixels": 0.694773,
+      "zncc_rgb": 0.99888,
+      "zncc_gray64": 0.999919
+    },
+    "sift": {
+      "keypoints_garbage": 649,
+      "keypoints_trashnet": 489,
+      "good_matches": 292,
+      "inliers": 278,
+      "inlier_ratio": 0.9521,
+      "median_reprojection_error_px": 0.24
+    }
+  },
+  {
+    "class": "glass",
+    "trashnet_path": "data/trashNet-dataset/glass/glass500.jpg",
+    "garbage_path": "data/garbage-v2/original/glass/glass_1180.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "701b0c07b8d804190393f323cf76527ca05c719a84d8064dec4021115c798d44",
+    "garbage_sha256": "722acbb526810feda6ad6a768610f1ea145c023bf29747b8ac48bb615c017aab",
+    "same_sha256": false,
+    "trashnet_bytes": 11895,
+    "garbage_bytes": 19475,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 50,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.8165,
+      "max_abs": 26,
+      "fraction_changed_pixels": 0.609421,
+      "zncc_rgb": 0.999036,
+      "zncc_gray64": 0.999903
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 0.8718,
+      "max_abs": 28,
+      "fraction_changed_pixels": 0.612107,
+      "zncc_rgb": 0.998806,
+      "zncc_gray64": 0.99991
+    },
+    "sift": {
+      "keypoints_garbage": 451,
+      "keypoints_trashnet": 324,
+      "good_matches": 188,
+      "inliers": 173,
+      "inlier_ratio": 0.9202,
+      "median_reprojection_error_px": 0.258
+    }
+  },
+  {
+    "class": "glass",
+    "trashnet_path": "data/trashNet-dataset/glass/glass87.jpg",
+    "garbage_path": "data/garbage-v2/original/glass/glass_1372.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "d117e7901d180b39bb9e23bcbdc3202f77b87de6d5ef089f6e50da189a4875b6",
+    "garbage_sha256": "bb59e5b13a58cb9308d5002f226565bbf81857756b61fab2993c5de12504cbe6",
+    "same_sha256": false,
+    "trashnet_bytes": 15081,
+    "garbage_bytes": 25130,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 26,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 1.0735,
+      "max_abs": 39,
+      "fraction_changed_pixels": 0.552684,
+      "zncc_rgb": 0.999182,
+      "zncc_gray64": 0.999975
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 1.1236,
+      "max_abs": 40,
+      "fraction_changed_pixels": 0.55395,
+      "zncc_rgb": 0.999095,
+      "zncc_gray64": 0.999976
+    },
+    "sift": {
+      "keypoints_garbage": 872,
+      "keypoints_trashnet": 495,
+      "good_matches": 303,
+      "inliers": 276,
+      "inlier_ratio": 0.9109,
+      "median_reprojection_error_px": 0.295
+    }
+  },
+  {
+    "class": "paper",
+    "trashnet_path": "data/trashNet-dataset/paper/paper180.jpg",
+    "garbage_path": "data/garbage-v2/original/paper/paper_518.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "b4de69dc4cf31f6874d209614426fc8c1601cbf497f9809500cebc607271cfff",
+    "garbage_sha256": "08d8d85108c138824c66df05dce02dde50342d846881f4de81f4a64c8acd3391",
+    "same_sha256": false,
+    "trashnet_bytes": 14610,
+    "garbage_bytes": 14859,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      512,
+      384
+    ],
+    "dhash_distance": 1,
+    "dhash_distance_mirrored_garbage": 37,
+    "garbage_resized_to_trashnet": {
+      "method": "native_size",
+      "mean_abs": 10.3311,
+      "max_abs": 190,
+      "fraction_changed_pixels": 0.97583,
+      "zncc_rgb": 0.977661,
+      "zncc_gray64": 0.990764
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "native_size",
+      "mean_abs": 10.3311,
+      "max_abs": 190,
+      "fraction_changed_pixels": 0.97583,
+      "zncc_rgb": 0.977661,
+      "zncc_gray64": 0.990764
+    },
+    "sift": {
+      "keypoints_garbage": 254,
+      "keypoints_trashnet": 225,
+      "good_matches": 153,
+      "inliers": 141,
+      "inlier_ratio": 0.9216,
+      "median_reprojection_error_px": 0.2
+    },
+    "excluded_trashnet_sibling": "data/trashNet-dataset/paper/paper284.jpg",
+    "sibling_in_approved_split": false,
+    "garbage_resized_to_sibling": {
+      "method": "native_size",
+      "mean_abs": 0.0,
+      "max_abs": 0,
+      "fraction_changed_pixels": 0.0,
+      "zncc_rgb": 1.0,
+      "zncc_gray64": 1.0
+    },
+    "dhash_distance_to_sibling": 0
+  },
+  {
+    "class": "paper",
+    "trashnet_path": "data/trashNet-dataset/paper/paper185.jpg",
+    "garbage_path": "data/garbage-v2/original/paper/paper_706.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "ec171f0df010d4a74f2e0caa59f24cabc06f9aa307d8d9d2ca27d64ad48b1c7b",
+    "garbage_sha256": "dd00e15032cd6170cabab90835752a890c665c8be1b4595629adbba4c35ed38e",
+    "same_sha256": false,
+    "trashnet_bytes": 19411,
+    "garbage_bytes": 18315,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      512,
+      384
+    ],
+    "dhash_distance": 1,
+    "dhash_distance_mirrored_garbage": 33,
+    "garbage_resized_to_trashnet": {
+      "method": "native_size",
+      "mean_abs": 15.7518,
+      "max_abs": 152,
+      "fraction_changed_pixels": 0.996333,
+      "zncc_rgb": 0.974425,
+      "zncc_gray64": 0.994236
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "native_size",
+      "mean_abs": 15.7518,
+      "max_abs": 152,
+      "fraction_changed_pixels": 0.996333,
+      "zncc_rgb": 0.974425,
+      "zncc_gray64": 0.994236
+    },
+    "sift": {
+      "keypoints_garbage": 624,
+      "keypoints_trashnet": 674,
+      "good_matches": 399,
+      "inliers": 384,
+      "inlier_ratio": 0.9624,
+      "median_reprojection_error_px": 0.17
+    },
+    "excluded_trashnet_sibling": "data/trashNet-dataset/paper/paper390.jpg",
+    "sibling_in_approved_split": false,
+    "garbage_resized_to_sibling": {
+      "method": "native_size",
+      "mean_abs": 0.0,
+      "max_abs": 0,
+      "fraction_changed_pixels": 0.0,
+      "zncc_rgb": 1.0,
+      "zncc_gray64": 1.0
+    },
+    "dhash_distance_to_sibling": 0
+  },
+  {
+    "class": "paper",
+    "trashnet_path": "data/trashNet-dataset/paper/paper214.jpg",
+    "garbage_path": "data/garbage-v2/original/paper/paper_583.jpg",
+    "trashnet_in_approved_val": true,
+    "trashnet_in_approved_train": false,
+    "garbage_in_exact_val_list": false,
+    "garbage_in_exact_train_list": false,
+    "trashnet_sha256": "2f3f3552a8d8fa4e80648fa19af5c83e21f0c0c20b013545ebfd1f8cd833c8f6",
+    "garbage_sha256": "4d0e04c5a0f9eb4bbadf4ca5058d4f7e340262d980cd339f21ae594c3c16b506",
+    "same_sha256": false,
+    "trashnet_bytes": 48835,
+    "garbage_bytes": 85242,
+    "trashnet_size": [
+      512,
+      384
+    ],
+    "garbage_size": [
+      640,
+      640
+    ],
+    "dhash_distance": 0,
+    "dhash_distance_mirrored_garbage": 27,
+    "garbage_resized_to_trashnet": {
+      "method": "lanczos_resize",
+      "mean_abs": 3.7978,
+      "max_abs": 53,
+      "fraction_changed_pixels": 0.919042,
+      "zncc_rgb": 0.996145,
+      "zncc_gray64": 0.999964
+    },
+    "trashnet_resized_to_garbage": {
+      "method": "lanczos_resize",
+      "mean_abs": 4.5569,
+      "max_abs": 78,
+      "fraction_changed_pixels": 0.920376,
+      "zncc_rgb": 0.994071,
+      "zncc_gray64": 0.999967
+    },
+    "sift": {
+      "keypoints_garbage": 5257,
+      "keypoints_trashnet": 2712,
+      "good_matches": 1510,
+      "inliers": 1406,
+      "inlier_ratio": 0.9311,
+      "median_reprojection_error_px": 0.231
+    }
+  }
+]

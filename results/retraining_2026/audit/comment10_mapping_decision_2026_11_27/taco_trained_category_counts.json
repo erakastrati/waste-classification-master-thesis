@@ -1,0 +1,542 @@
+[
+  {
+    "original_category": "Aerosol",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 10,
+    "quality_excluded": 0,
+    "trained_n": 10,
+    "reason": ""
+  },
+  {
+    "original_category": "Aluminium blister pack",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 6,
+    "quality_excluded": 0,
+    "trained_n": 6,
+    "reason": ""
+  },
+  {
+    "original_category": "Aluminium foil",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 60,
+    "quality_excluded": 0,
+    "trained_n": 60,
+    "reason": ""
+  },
+  {
+    "original_category": "Battery",
+    "policy_decision": "exclude",
+    "proposed_class": "",
+    "policy_n": 2,
+    "quality_excluded": 0,
+    "trained_n": 0,
+    "reason": "battery"
+  },
+  {
+    "original_category": "Broken glass",
+    "policy_decision": "include",
+    "proposed_class": "glass",
+    "policy_n": 55,
+    "quality_excluded": 0,
+    "trained_n": 55,
+    "reason": ""
+  },
+  {
+    "original_category": "Carded blister pack",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 1,
+    "quality_excluded": 0,
+    "trained_n": 1,
+    "reason": ""
+  },
+  {
+    "original_category": "Cigarette",
+    "policy_decision": "include",
+    "proposed_class": "trash",
+    "policy_n": 153,
+    "quality_excluded": 0,
+    "trained_n": 153,
+    "reason": ""
+  },
+  {
+    "original_category": "Clear plastic bottle",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 274,
+    "quality_excluded": 0,
+    "trained_n": 274,
+    "reason": ""
+  },
+  {
+    "original_category": "Corrugated carton",
+    "policy_decision": "include",
+    "proposed_class": "cardboard",
+    "policy_n": 64,
+    "quality_excluded": 0,
+    "trained_n": 64,
+    "reason": ""
+  },
+  {
+    "original_category": "Crisp packet",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 39,
+    "quality_excluded": 0,
+    "trained_n": 39,
+    "reason": ""
+  },
+  {
+    "original_category": "Disposable food container",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 37,
+    "quality_excluded": 0,
+    "trained_n": 37,
+    "reason": ""
+  },
+  {
+    "original_category": "Disposable plastic cup",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 103,
+    "quality_excluded": 0,
+    "trained_n": 103,
+    "reason": ""
+  },
+  {
+    "original_category": "Drink can",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 215,
+    "quality_excluded": 0,
+    "trained_n": 215,
+    "reason": ""
+  },
+  {
+    "original_category": "Drink carton",
+    "policy_decision": "include",
+    "proposed_class": "cardboard",
+    "policy_n": 43,
+    "quality_excluded": 0,
+    "trained_n": 43,
+    "reason": ""
+  },
+  {
+    "original_category": "Egg carton",
+    "policy_decision": "include",
+    "proposed_class": "cardboard",
+    "policy_n": 10,
+    "quality_excluded": 0,
+    "trained_n": 10,
+    "reason": ""
+  },
+  {
+    "original_category": "Foam cup",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 13,
+    "quality_excluded": 0,
+    "trained_n": 13,
+    "reason": ""
+  },
+  {
+    "original_category": "Foam food container",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 15,
+    "quality_excluded": 1,
+    "trained_n": 14,
+    "reason": ""
+  },
+  {
+    "original_category": "Food Can",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 34,
+    "quality_excluded": 0,
+    "trained_n": 34,
+    "reason": ""
+  },
+  {
+    "original_category": "Food waste",
+    "policy_decision": "exclude",
+    "proposed_class": "",
+    "policy_n": 7,
+    "quality_excluded": 0,
+    "trained_n": 0,
+    "reason": "organic_waste"
+  },
+  {
+    "original_category": "Garbage bag",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 31,
+    "quality_excluded": 1,
+    "trained_n": 30,
+    "reason": ""
+  },
+  {
+    "original_category": "Glass bottle",
+    "policy_decision": "include",
+    "proposed_class": "glass",
+    "policy_n": 101,
+    "quality_excluded": 0,
+    "trained_n": 101,
+    "reason": ""
+  },
+  {
+    "original_category": "Glass cup",
+    "policy_decision": "include",
+    "proposed_class": "glass",
+    "policy_n": 6,
+    "quality_excluded": 2,
+    "trained_n": 4,
+    "reason": ""
+  },
+  {
+    "original_category": "Glass jar",
+    "policy_decision": "include",
+    "proposed_class": "glass",
+    "policy_n": 6,
+    "quality_excluded": 0,
+    "trained_n": 6,
+    "reason": ""
+  },
+  {
+    "original_category": "Magazine paper",
+    "policy_decision": "include",
+    "proposed_class": "paper",
+    "policy_n": 12,
+    "quality_excluded": 0,
+    "trained_n": 12,
+    "reason": ""
+  },
+  {
+    "original_category": "Meal carton",
+    "policy_decision": "include",
+    "proposed_class": "cardboard",
+    "policy_n": 30,
+    "quality_excluded": 0,
+    "trained_n": 30,
+    "reason": ""
+  },
+  {
+    "original_category": "Metal bottle cap",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 57,
+    "quality_excluded": 0,
+    "trained_n": 57,
+    "reason": ""
+  },
+  {
+    "original_category": "Metal lid",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 10,
+    "quality_excluded": 0,
+    "trained_n": 10,
+    "reason": ""
+  },
+  {
+    "original_category": "Normal paper",
+    "policy_decision": "include",
+    "proposed_class": "paper",
+    "policy_n": 78,
+    "quality_excluded": 0,
+    "trained_n": 78,
+    "reason": ""
+  },
+  {
+    "original_category": "Other carton",
+    "policy_decision": "include",
+    "proposed_class": "cardboard",
+    "policy_n": 91,
+    "quality_excluded": 0,
+    "trained_n": 91,
+    "reason": ""
+  },
+  {
+    "original_category": "Other plastic",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 211,
+    "quality_excluded": 2,
+    "trained_n": 209,
+    "reason": ""
+  },
+  {
+    "original_category": "Other plastic bottle",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 49,
+    "quality_excluded": 0,
+    "trained_n": 49,
+    "reason": ""
+  },
+  {
+    "original_category": "Other plastic container",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 5,
+    "quality_excluded": 0,
+    "trained_n": 5,
+    "reason": ""
+  },
+  {
+    "original_category": "Other plastic cup",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 2,
+    "quality_excluded": 0,
+    "trained_n": 2,
+    "reason": ""
+  },
+  {
+    "original_category": "Other plastic wrapper",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 246,
+    "quality_excluded": 1,
+    "trained_n": 245,
+    "reason": ""
+  },
+  {
+    "original_category": "Paper bag",
+    "policy_decision": "include",
+    "proposed_class": "cardboard",
+    "policy_n": 27,
+    "quality_excluded": 0,
+    "trained_n": 27,
+    "reason": ""
+  },
+  {
+    "original_category": "Paper cup",
+    "policy_decision": "include",
+    "proposed_class": "paper",
+    "policy_n": 66,
+    "quality_excluded": 1,
+    "trained_n": 65,
+    "reason": ""
+  },
+  {
+    "original_category": "Paper straw",
+    "policy_decision": "include",
+    "proposed_class": "paper",
+    "policy_n": 4,
+    "quality_excluded": 0,
+    "trained_n": 4,
+    "reason": ""
+  },
+  {
+    "original_category": "Pizza box",
+    "policy_decision": "include",
+    "proposed_class": "cardboard",
+    "policy_n": 3,
+    "quality_excluded": 0,
+    "trained_n": 3,
+    "reason": ""
+  },
+  {
+    "original_category": "Plastic bottle cap",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 145,
+    "quality_excluded": 0,
+    "trained_n": 145,
+    "reason": ""
+  },
+  {
+    "original_category": "Plastic film",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 442,
+    "quality_excluded": 4,
+    "trained_n": 438,
+    "reason": ""
+  },
+  {
+    "original_category": "Plastic glooves",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 4,
+    "quality_excluded": 0,
+    "trained_n": 4,
+    "reason": ""
+  },
+  {
+    "original_category": "Plastic lid",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 71,
+    "quality_excluded": 0,
+    "trained_n": 71,
+    "reason": ""
+  },
+  {
+    "original_category": "Plastic straw",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 121,
+    "quality_excluded": 0,
+    "trained_n": 121,
+    "reason": ""
+  },
+  {
+    "original_category": "Plastic utensils",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 33,
+    "quality_excluded": 0,
+    "trained_n": 33,
+    "reason": ""
+  },
+  {
+    "original_category": "Plastified paper bag",
+    "policy_decision": "not_present_in_crop_manifest",
+    "proposed_class": "cardboard",
+    "policy_n": 0,
+    "quality_excluded": 0,
+    "trained_n": 0,
+    "reason": "zero annotations in the local TACO annotations used for the display-coordinate crop set"
+  },
+  {
+    "original_category": "Polypropylene bag",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 3,
+    "quality_excluded": 0,
+    "trained_n": 3,
+    "reason": ""
+  },
+  {
+    "original_category": "Pop tab",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 53,
+    "quality_excluded": 0,
+    "trained_n": 53,
+    "reason": ""
+  },
+  {
+    "original_category": "Rope & strings",
+    "policy_decision": "include",
+    "proposed_class": "trash",
+    "policy_n": 27,
+    "quality_excluded": 0,
+    "trained_n": 27,
+    "reason": ""
+  },
+  {
+    "original_category": "Scrap metal",
+    "policy_decision": "include",
+    "proposed_class": "metal",
+    "policy_n": 17,
+    "quality_excluded": 0,
+    "trained_n": 17,
+    "reason": ""
+  },
+  {
+    "original_category": "Shoe",
+    "policy_decision": "exclude",
+    "proposed_class": "",
+    "policy_n": 7,
+    "quality_excluded": 0,
+    "trained_n": 0,
+    "reason": "apparel"
+  },
+  {
+    "original_category": "Single-use carrier bag",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 60,
+    "quality_excluded": 0,
+    "trained_n": 60,
+    "reason": ""
+  },
+  {
+    "original_category": "Six pack rings",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 5,
+    "quality_excluded": 0,
+    "trained_n": 5,
+    "reason": ""
+  },
+  {
+    "original_category": "Spread tub",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 9,
+    "quality_excluded": 0,
+    "trained_n": 9,
+    "reason": ""
+  },
+  {
+    "original_category": "Squeezable tube",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 7,
+    "quality_excluded": 0,
+    "trained_n": 7,
+    "reason": ""
+  },
+  {
+    "original_category": "Styrofoam piece",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 101,
+    "quality_excluded": 2,
+    "trained_n": 99,
+    "reason": ""
+  },
+  {
+    "original_category": "Tissues",
+    "policy_decision": "include",
+    "proposed_class": "paper",
+    "policy_n": 39,
+    "quality_excluded": 4,
+    "trained_n": 35,
+    "reason": ""
+  },
+  {
+    "original_category": "Toilet tube",
+    "policy_decision": "include",
+    "proposed_class": "cardboard",
+    "policy_n": 4,
+    "quality_excluded": 0,
+    "trained_n": 4,
+    "reason": ""
+  },
+  {
+    "original_category": "Tupperware",
+    "policy_decision": "include",
+    "proposed_class": "plastic",
+    "policy_n": 4,
+    "quality_excluded": 0,
+    "trained_n": 4,
+    "reason": ""
+  },
+  {
+    "original_category": "Unlabeled litter",
+    "policy_decision": "include",
+    "proposed_class": "trash",
+    "policy_n": 346,
+    "quality_excluded": 0,
+    "trained_n": 346,
+    "reason": ""
+  },
+  {
+    "original_category": "Wrapping paper",
+    "policy_decision": "include",
+    "proposed_class": "paper",
+    "policy_n": 12,
+    "quality_excluded": 0,
+    "trained_n": 12,
+    "reason": ""
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "unique_ids": 1164,
+  "keep": 927,
+  "exclude": 131,
+  "unresolved": 106,
+  "keep_trash": 872,
+  "keep_metal": 55,
+  "sum_check": true,
+  "preserved_file_hashes": {
+    "pilot_verdicts_2026_11_26.csv": {
+      "sha256": "0bee7fa9b96c7debcd0b6db73256a8ed050230bf08e93906388d747156a4445a",
+      "matches_recorded": true
+    },
+    "continuation_verdicts_2026_11_26.csv": {
+      "sha256": "45c180832c127b5f80700d27f1adb3e93ffe2a8dabd568aa7b29e7f285fc0862",
+      "matches_recorded": true
+    },
+    "priority_review_consolidated_2026_11_26.csv": {
+      "sha256": "f1cfae1a4d5de833b849f90b2fb08697b9637da4c5d8d1eb0c76236c8f2258f4",
+      "matches_recorded": true
+    },
+    "priority_review_effective_2026_11_26.csv": {
+      "sha256": "3b07eb6744353bb35eb8dbdf89d01dd022c374d6fb6f2285c484c47a7850fd8c",
+      "matches_recorded": true
+    }
+  },
+  "unresolved_training_treatment": "exclude_from_training_candidates",
+  "unresolved_status_preserved": true,
+  "visual_inspection_repeated": false
+}

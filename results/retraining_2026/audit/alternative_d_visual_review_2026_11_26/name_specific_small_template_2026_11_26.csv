@@ -1,0 +1,70 @@
+review_id,original_category,source_path,sheet_file,sheet_row,sheet_col
+taco-i0006-a000017,Aerosol,data/taco-dataset/data/batch_1/000055.jpg,name_specific_small_sheets/small_01.png,1,1
+taco-i0016-a000050,Aerosol,data/taco-dataset/data/batch_1/000060.jpg,name_specific_small_sheets/small_01.png,1,2
+taco-i0023-a000064,Aerosol,data/taco-dataset/data/batch_1/000054.jpg,name_specific_small_sheets/small_01.png,1,3
+taco-i0024-a000068,Aerosol,data/taco-dataset/data/batch_1/000061.jpg,name_specific_small_sheets/small_01.png,1,4
+taco-i0035-a000093,Aerosol,data/taco-dataset/data/batch_1/000059.jpg,name_specific_small_sheets/small_01.png,1,5
+taco-i0082-a000208,Aerosol,data/taco-dataset/data/batch_1/000104.JPG,name_specific_small_sheets/small_01.png,2,1
+taco-i0800-a002524,Aerosol,data/taco-dataset/data/batch_3/IMG_5050.JPG,name_specific_small_sheets/small_01.png,2,2
+taco-i1079-a003237,Aerosol,data/taco-dataset/data/batch_6/000102.JPG,name_specific_small_sheets/small_01.png,2,3
+taco-i1101-a003283,Aerosol,data/taco-dataset/data/batch_6/000078.JPG,name_specific_small_sheets/small_01.png,2,4
+taco-i1140-a003482,Aerosol,data/taco-dataset/data/batch_6/000037.JPG,name_specific_small_sheets/small_01.png,2,5
+taco-i0047-a000129,Egg carton,data/taco-dataset/data/batch_1/000065.JPG,name_specific_small_sheets/small_01.png,3,1
+taco-i0047-a000130,Egg carton,data/taco-dataset/data/batch_1/000065.JPG,name_specific_small_sheets/small_01.png,3,2
+taco-i0048-a000131,Egg carton,data/taco-dataset/data/batch_1/000066.JPG,name_specific_small_sheets/small_01.png,3,3
+taco-i0049-a000132,Egg carton,data/taco-dataset/data/batch_1/000067.JPG,name_specific_small_sheets/small_01.png,3,4
+taco-i0100-a000280,Egg carton,data/taco-dataset/data/batch_1/000129.JPG,name_specific_small_sheets/small_01.png,3,5
+taco-i0127-a000430,Egg carton,data/taco-dataset/data/batch_10/000026.jpg,name_specific_small_sheets/small_01.png,4,1
+taco-i0127-a000431,Egg carton,data/taco-dataset/data/batch_10/000026.jpg,name_specific_small_sheets/small_01.png,4,2
+taco-i1216-a003781,Egg carton,data/taco-dataset/data/batch_7/000052.JPG,name_specific_small_sheets/small_01.png,4,3
+taco-i1332-a004238,Egg carton,data/taco-dataset/data/batch_8/000032.jpg,name_specific_small_sheets/small_01.png,4,4
+taco-i1347-a004296,Egg carton,data/taco-dataset/data/batch_8/000047.jpg,name_specific_small_sheets/small_01.png,4,5
+taco-i0067-a000159,Glass jar,data/taco-dataset/data/batch_1/000088.JPG,name_specific_small_sheets/small_02.png,1,1
+taco-i0797-a002520,Glass jar,data/taco-dataset/data/batch_3/IMG_5046.JPG,name_specific_small_sheets/small_02.png,1,2
+taco-i0838-a002602,Glass jar,data/taco-dataset/data/batch_3/IMG_4913.JPG,name_specific_small_sheets/small_02.png,1,3
+taco-i0838-a002603,Glass jar,data/taco-dataset/data/batch_3/IMG_4913.JPG,name_specific_small_sheets/small_02.png,1,4
+taco-i0839-a002604,Glass jar,data/taco-dataset/data/batch_3/IMG_4914.JPG,name_specific_small_sheets/small_02.png,1,5
+taco-i0839-a002605,Glass jar,data/taco-dataset/data/batch_3/IMG_4914.JPG,name_specific_small_sheets/small_02.png,2,1
+taco-i0047-a000128,Metal lid,data/taco-dataset/data/batch_1/000065.JPG,name_specific_small_sheets/small_02.png,2,2
+taco-i0067-a000160,Metal lid,data/taco-dataset/data/batch_1/000088.JPG,name_specific_small_sheets/small_02.png,2,3
+taco-i0186-a000615,Metal lid,data/taco-dataset/data/batch_10/000085.jpg,name_specific_small_sheets/small_02.png,2,4
+taco-i0186-a000616,Metal lid,data/taco-dataset/data/batch_10/000085.jpg,name_specific_small_sheets/small_02.png,2,5
+taco-i0186-a000621,Metal lid,data/taco-dataset/data/batch_10/000085.jpg,name_specific_small_sheets/small_02.png,3,1
+taco-i0797-a002521,Metal lid,data/taco-dataset/data/batch_3/IMG_5046.JPG,name_specific_small_sheets/small_02.png,3,2
+taco-i0838-a002600,Metal lid,data/taco-dataset/data/batch_3/IMG_4913.JPG,name_specific_small_sheets/small_02.png,3,3
+taco-i0838-a002601,Metal lid,data/taco-dataset/data/batch_3/IMG_4913.JPG,name_specific_small_sheets/small_02.png,3,4
+taco-i0839-a002606,Metal lid,data/taco-dataset/data/batch_3/IMG_4914.JPG,name_specific_small_sheets/small_02.png,3,5
+taco-i0839-a002607,Metal lid,data/taco-dataset/data/batch_3/IMG_4914.JPG,name_specific_small_sheets/small_02.png,4,1
+taco-i0080-a000198,Paper straw,data/taco-dataset/data/batch_1/000101.JPG,name_specific_small_sheets/small_02.png,4,2
+taco-i0460-a001637,Paper straw,data/taco-dataset/data/batch_13/000059.jpg,name_specific_small_sheets/small_02.png,4,3
+taco-i0693-a002220,Paper straw,data/taco-dataset/data/batch_2/000009.JPG,name_specific_small_sheets/small_02.png,4,4
+taco-i0845-a002619,Paper straw,data/taco-dataset/data/batch_3/IMG_4922.JPG,name_specific_small_sheets/small_02.png,4,5
+taco-i0212-a000717,Pizza box,data/taco-dataset/data/batch_11/000011.jpg,name_specific_small_sheets/small_03.png,1,1
+taco-i1117-a003414,Pizza box,data/taco-dataset/data/batch_6/000061.JPG,name_specific_small_sheets/small_03.png,1,2
+taco-i1215-a003778,Pizza box,data/taco-dataset/data/batch_7/000051.JPG,name_specific_small_sheets/small_03.png,1,3
+taco-i0228-a000754,Plastic glooves,data/taco-dataset/data/batch_11/000027.jpg,name_specific_small_sheets/small_03.png,1,4
+taco-i1035-a003084,Plastic glooves,data/taco-dataset/data/batch_5/000018.JPG,name_specific_small_sheets/small_03.png,1,5
+taco-i1053-a003128,Plastic glooves,data/taco-dataset/data/batch_5/000037.JPG,name_specific_small_sheets/small_03.png,2,1
+taco-i1382-a004440,Plastic glooves,data/taco-dataset/data/batch_8/000082.jpg,name_specific_small_sheets/small_03.png,2,2
+taco-i0077-a000194,Six pack rings,data/taco-dataset/data/batch_1/000099.JPG,name_specific_small_sheets/small_03.png,2,3
+taco-i0732-a002304,Six pack rings,data/taco-dataset/data/batch_2/000054.JPG,name_specific_small_sheets/small_03.png,2,4
+taco-i0732-a002305,Six pack rings,data/taco-dataset/data/batch_2/000054.JPG,name_specific_small_sheets/small_03.png,2,5
+taco-i1027-a003052,Six pack rings,data/taco-dataset/data/batch_5/000010.JPG,name_specific_small_sheets/small_03.png,3,1
+taco-i1370-a004402,Six pack rings,data/taco-dataset/data/batch_8/000070.jpg,name_specific_small_sheets/small_03.png,3,2
+taco-i0070-a000167,Spread tub,data/taco-dataset/data/batch_1/000092.JPG,name_specific_small_sheets/small_03.png,3,3
+taco-i0071-a000169,Spread tub,data/taco-dataset/data/batch_1/000093.JPG,name_specific_small_sheets/small_03.png,3,4
+taco-i0098-a000261,Spread tub,data/taco-dataset/data/batch_1/000127.JPG,name_specific_small_sheets/small_03.png,3,5
+taco-i0223-a000747,Spread tub,data/taco-dataset/data/batch_11/000022.jpg,name_specific_small_sheets/small_03.png,4,1
+taco-i0825-a002572,Spread tub,data/taco-dataset/data/batch_3/IMG_4879.JPG,name_specific_small_sheets/small_03.png,4,2
+taco-i1071-a003176,Spread tub,data/taco-dataset/data/batch_5/000057.JPG,name_specific_small_sheets/small_03.png,4,3
+taco-i1213-a003752,Spread tub,data/taco-dataset/data/batch_7/000049.JPG,name_specific_small_sheets/small_03.png,4,4
+taco-i1220-a003788,Spread tub,data/taco-dataset/data/batch_7/000056.JPG,name_specific_small_sheets/small_03.png,4,5
+taco-i1400-a004473,Spread tub,data/taco-dataset/data/batch_9/000000.jpg,name_specific_small_sheets/small_04.png,1,1
+taco-i0084-a000214,Toilet tube,data/taco-dataset/data/batch_1/000106.JPG,name_specific_small_sheets/small_04.png,1,2
+taco-i0084-a000215,Toilet tube,data/taco-dataset/data/batch_1/000106.JPG,name_specific_small_sheets/small_04.png,1,3
+taco-i0084-a000216,Toilet tube,data/taco-dataset/data/batch_1/000106.JPG,name_specific_small_sheets/small_04.png,1,4
+taco-i0099-a000269,Toilet tube,data/taco-dataset/data/batch_1/000128.JPG,name_specific_small_sheets/small_04.png,1,5
+taco-i0465-a001642,Tupperware,data/taco-dataset/data/batch_13/000064.jpg,name_specific_small_sheets/small_04.png,2,1
+taco-i0872-a002713,Tupperware,data/taco-dataset/data/batch_3/IMG_5066.JPG,name_specific_small_sheets/small_04.png,2,2
+taco-i1109-a003390,Tupperware,data/taco-dataset/data/batch_6/000070.JPG,name_specific_small_sheets/small_04.png,2,3
+taco-i1114-a003407,Tupperware,data/taco-dataset/data/batch_6/000064.JPG,name_specific_small_sheets/small_04.png,2,4

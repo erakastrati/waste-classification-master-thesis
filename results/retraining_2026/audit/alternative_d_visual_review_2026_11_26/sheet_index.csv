@@ -1,0 +1,114 @@
+sheet_file,category_or_range,first_crop,last_crop,n_crops
+taco_contact_sheets/taco_001_Battery.png,Battery to Cigarette,1,20,20
+taco_contact_sheets/taco_002_Cigarette.png,Cigarette,21,40,20
+taco_contact_sheets/taco_003_Cigarette.png,Cigarette,41,60,20
+taco_contact_sheets/taco_004_Cigarette.png,Cigarette,61,80,20
+taco_contact_sheets/taco_005_Cigarette.png,Cigarette,81,100,20
+taco_contact_sheets/taco_006_Cigarette.png,Cigarette,101,120,20
+taco_contact_sheets/taco_007_Cigarette.png,Cigarette,121,140,20
+taco_contact_sheets/taco_008_Cigarette.png,Cigarette to Crisp packet,141,160,20
+taco_contact_sheets/taco_009_Crisp_packet.png,Crisp packet,161,180,20
+taco_contact_sheets/taco_010_Crisp_packet.png,Crisp packet to Garbage bag,181,200,20
+taco_contact_sheets/taco_011_Garbage_bag.png,Garbage bag,201,220,20
+taco_contact_sheets/taco_012_Garbage_bag.png,Garbage bag to Other plastic wrapper,221,240,20
+taco_contact_sheets/taco_013_Other_plastic_wrapper.png,Other plastic wrapper,241,260,20
+taco_contact_sheets/taco_014_Other_plastic_wrapper.png,Other plastic wrapper,261,280,20
+taco_contact_sheets/taco_015_Other_plastic_wrapper.png,Other plastic wrapper,281,300,20
+taco_contact_sheets/taco_016_Other_plastic_wrapper.png,Other plastic wrapper,301,320,20
+taco_contact_sheets/taco_017_Other_plastic_wrapper.png,Other plastic wrapper,321,340,20
+taco_contact_sheets/taco_018_Other_plastic_wrapper.png,Other plastic wrapper,341,360,20
+taco_contact_sheets/taco_019_Other_plastic_wrapper.png,Other plastic wrapper,361,380,20
+taco_contact_sheets/taco_020_Other_plastic_wrapper.png,Other plastic wrapper,381,400,20
+taco_contact_sheets/taco_021_Other_plastic_wrapper.png,Other plastic wrapper,401,420,20
+taco_contact_sheets/taco_022_Other_plastic_wrapper.png,Other plastic wrapper,421,440,20
+taco_contact_sheets/taco_023_Other_plastic_wrapper.png,Other plastic wrapper,441,460,20
+taco_contact_sheets/taco_024_Other_plastic_wrapper.png,Other plastic wrapper to Paper bag,461,480,20
+taco_contact_sheets/taco_025_Paper_bag.png,Paper bag to Plastic film,481,500,20
+taco_contact_sheets/taco_026_Plastic_film.png,Plastic film,501,520,20
+taco_contact_sheets/taco_027_Plastic_film.png,Plastic film,521,540,20
+taco_contact_sheets/taco_028_Plastic_film.png,Plastic film,541,560,20
+taco_contact_sheets/taco_029_Plastic_film.png,Plastic film,561,580,20
+taco_contact_sheets/taco_030_Plastic_film.png,Plastic film,581,600,20
+taco_contact_sheets/taco_031_Plastic_film.png,Plastic film,601,620,20
+taco_contact_sheets/taco_032_Plastic_film.png,Plastic film,621,640,20
+taco_contact_sheets/taco_033_Plastic_film.png,Plastic film,641,660,20
+taco_contact_sheets/taco_034_Plastic_film.png,Plastic film,661,680,20
+taco_contact_sheets/taco_035_Plastic_film.png,Plastic film,681,700,20
+taco_contact_sheets/taco_036_Plastic_film.png,Plastic film,701,720,20
+taco_contact_sheets/taco_037_Plastic_film.png,Plastic film,721,740,20
+taco_contact_sheets/taco_038_Plastic_film.png,Plastic film,741,760,20
+taco_contact_sheets/taco_039_Plastic_film.png,Plastic film,761,780,20
+taco_contact_sheets/taco_040_Plastic_film.png,Plastic film,781,800,20
+taco_contact_sheets/taco_041_Plastic_film.png,Plastic film,801,820,20
+taco_contact_sheets/taco_042_Plastic_film.png,Plastic film,821,840,20
+taco_contact_sheets/taco_043_Plastic_film.png,Plastic film,841,860,20
+taco_contact_sheets/taco_044_Plastic_film.png,Plastic film,861,880,20
+taco_contact_sheets/taco_045_Plastic_film.png,Plastic film,881,900,20
+taco_contact_sheets/taco_046_Plastic_film.png,Plastic film,901,920,20
+taco_contact_sheets/taco_047_Plastic_film.png,Plastic film to Single-use carrier bag,921,940,20
+taco_contact_sheets/taco_048_Single-use_carrier_bag.png,Single-use carrier bag,941,960,20
+taco_contact_sheets/taco_049_Single-use_carrier_bag.png,Single-use carrier bag,961,980,20
+taco_contact_sheets/taco_050_Single-use_carrier_bag.png,Single-use carrier bag to Disposable plastic cup,981,1000,20
+taco_contact_sheets/taco_051_Disposable_plastic_cup.png,Disposable plastic cup,1001,1020,20
+taco_contact_sheets/taco_052_Disposable_plastic_cup.png,Disposable plastic cup,1021,1040,20
+taco_contact_sheets/taco_053_Disposable_plastic_cup.png,Disposable plastic cup,1041,1060,20
+taco_contact_sheets/taco_054_Disposable_plastic_cup.png,Disposable plastic cup,1061,1080,20
+taco_contact_sheets/taco_055_Disposable_plastic_cup.png,Disposable plastic cup to Foam cup,1081,1100,20
+taco_contact_sheets/taco_056_Foam_food_container.png,Foam food container to Glass cup,1101,1120,20
+taco_contact_sheets/taco_057_Glass_cup.png,Glass cup to Paper cup,1121,1140,20
+taco_contact_sheets/taco_058_Paper_cup.png,Paper cup,1141,1160,20
+taco_contact_sheets/taco_059_Paper_cup.png,Paper cup,1161,1180,20
+taco_contact_sheets/taco_060_Paper_cup.png,Paper cup to Styrofoam piece,1181,1200,20
+taco_contact_sheets/taco_061_Styrofoam_piece.png,Styrofoam piece,1201,1220,20
+taco_contact_sheets/taco_062_Styrofoam_piece.png,Styrofoam piece,1221,1240,20
+taco_contact_sheets/taco_063_Styrofoam_piece.png,Styrofoam piece,1241,1260,20
+taco_contact_sheets/taco_064_Styrofoam_piece.png,Styrofoam piece,1261,1280,20
+taco_contact_sheets/taco_065_Styrofoam_piece.png,Styrofoam piece to Tissues,1281,1300,20
+taco_contact_sheets/taco_066_Tissues.png,Tissues,1301,1320,20
+taco_contact_sheets/taco_067_Tissues.png,Tissues to Aluminium foil,1321,1340,20
+taco_contact_sheets/taco_068_Aluminium_foil.png,Aluminium foil,1341,1360,20
+taco_contact_sheets/taco_069_Aluminium_foil.png,Aluminium foil,1361,1380,20
+taco_contact_sheets/taco_070_Aluminium_foil.png,Aluminium foil to Disposable food container,1381,1400,20
+taco_contact_sheets/taco_071_Disposable_food_container.png,Disposable food container,1401,1420,20
+taco_contact_sheets/taco_072_Disposable_food_container.png,Disposable food container to Other plastic,1421,1440,20
+taco_contact_sheets/taco_073_Other_plastic.png,Other plastic,1441,1460,20
+taco_contact_sheets/taco_074_Other_plastic.png,Other plastic,1461,1480,20
+taco_contact_sheets/taco_075_Other_plastic.png,Other plastic,1481,1500,20
+taco_contact_sheets/taco_076_Other_plastic.png,Other plastic,1501,1520,20
+taco_contact_sheets/taco_077_Other_plastic.png,Other plastic,1521,1540,20
+taco_contact_sheets/taco_078_Other_plastic.png,Other plastic,1541,1560,20
+taco_contact_sheets/taco_079_Other_plastic.png,Other plastic,1561,1580,20
+taco_contact_sheets/taco_080_Other_plastic.png,Other plastic,1581,1600,20
+taco_contact_sheets/taco_081_Other_plastic.png,Other plastic,1601,1620,20
+taco_contact_sheets/taco_082_Other_plastic.png,Other plastic to Unlabeled litter,1621,1640,20
+taco_contact_sheets/taco_083_Unlabeled_litter.png,Unlabeled litter,1641,1660,20
+taco_contact_sheets/taco_084_Unlabeled_litter.png,Unlabeled litter,1661,1680,20
+taco_contact_sheets/taco_085_Unlabeled_litter.png,Unlabeled litter,1681,1700,20
+taco_contact_sheets/taco_086_Unlabeled_litter.png,Unlabeled litter,1701,1720,20
+taco_contact_sheets/taco_087_Unlabeled_litter.png,Unlabeled litter,1721,1740,20
+taco_contact_sheets/taco_088_Unlabeled_litter.png,Unlabeled litter,1741,1760,20
+taco_contact_sheets/taco_089_Unlabeled_litter.png,Unlabeled litter,1761,1780,20
+taco_contact_sheets/taco_090_Unlabeled_litter.png,Unlabeled litter,1781,1800,20
+taco_contact_sheets/taco_091_Unlabeled_litter.png,Unlabeled litter,1801,1820,20
+taco_contact_sheets/taco_092_Unlabeled_litter.png,Unlabeled litter,1821,1840,20
+taco_contact_sheets/taco_093_Unlabeled_litter.png,Unlabeled litter,1841,1860,20
+taco_contact_sheets/taco_094_Unlabeled_litter.png,Unlabeled litter,1861,1880,20
+taco_contact_sheets/taco_095_Unlabeled_litter.png,Unlabeled litter,1881,1900,20
+taco_contact_sheets/taco_096_Unlabeled_litter.png,Unlabeled litter,1901,1920,20
+taco_contact_sheets/taco_097_Unlabeled_litter.png,Unlabeled litter,1921,1940,20
+taco_contact_sheets/taco_098_Unlabeled_litter.png,Unlabeled litter to Aluminium blister pack,1941,1960,20
+taco_contact_sheets/taco_099_Aluminium_blister_pack.png,Aluminium blister pack to Drink carton,1961,1980,20
+taco_contact_sheets/taco_100_Drink_carton.png,Drink carton,1981,2000,20
+taco_contact_sheets/taco_101_Drink_carton.png,Drink carton to Rope & strings,2001,2020,20
+taco_contact_sheets/taco_102_Rope_and_strings.png,Rope & strings,2021,2035,15
+trashnet_train_contact_sheets/trashnet_train_001_cardboard.png,cardboard,1,20,20
+trashnet_train_contact_sheets/trashnet_train_002_glass.png,glass,21,40,20
+trashnet_train_contact_sheets/trashnet_train_003_metal.png,metal,41,60,20
+trashnet_train_contact_sheets/trashnet_train_004_paper.png,paper,61,80,20
+trashnet_train_contact_sheets/trashnet_train_005_plastic.png,plastic,81,100,20
+trashnet_train_contact_sheets/trashnet_train_006_trash.png,trash,101,120,20
+trashnet_train_contact_sheets/trashnet_train_007_trash.png,trash,121,140,20
+trashnet_train_contact_sheets/trashnet_train_008_trash.png,trash,141,160,20
+trashnet_train_contact_sheets/trashnet_train_009_trash.png,trash,161,180,20
+trashnet_train_contact_sheets/trashnet_train_010_trash.png,trash,181,200,20
+trashnet_train_contact_sheets/trashnet_train_011_trash.png,trash,201,210,10

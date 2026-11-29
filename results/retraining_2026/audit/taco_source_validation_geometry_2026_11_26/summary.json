@@ -1,0 +1,39 @@
+{
+  "started_note": "completed",
+  "finished_utc": "2026-11-26T13:05:53.685938+00:00",
+  "validation_images": 492,
+  "taco_sources": 1483,
+  "source_views": "identity and horizontal flip, after EXIF display orientation",
+  "sift_features": 400,
+  "max_dimension": 512,
+  "lowe_ratio": 0.75,
+  "flann": {
+    "algorithm": "kd-tree",
+    "trees": 5,
+    "checks": 128
+  },
+  "minimum_votes_for_ransac": 6,
+  "strong_inliers": 15,
+  "weak_inliers": 8,
+  "ransac": "similarity, 3 px, scale 0.15 to 6",
+  "low_keypoint_validation_images": [
+    "data/trashNet-dataset/cardboard/cardboard110.jpg",
+    "data/trashNet-dataset/glass/glass212.jpg",
+    "data/trashNet-dataset/metal/metal12.jpg",
+    "data/trashNet-dataset/paper/paper294.jpg",
+    "data/trashNet-dataset/paper/paper95.jpg",
+    "data/trashNet-dataset/plastic/plastic12.jpg",
+    "data/trashNet-dataset/plastic/plastic150.jpg",
+    "data/trashNet-dataset/plastic/plastic2.jpg",
+    "data/trashNet-dataset/plastic/plastic59.jpg"
+  ],
+  "candidates": 2,
+  "strong": 0,
+  "weak": 0,
+  "limitations": [
+    "FLANN checks=128 is an approximate nearest-neighbour search, not exact all-pairs distance.",
+    "Only the horizontal flip is indexed explicitly. Other rotations rely on SIFT orientation assignment.",
+    "A shared region smaller than the 400-feature cap can still be missed.",
+    "All-pairs brute-force matching of 492 by 1,483 images was not run because it is not practical at this size."
+  ]
+}

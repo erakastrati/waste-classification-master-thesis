@@ -1,0 +1,4859 @@
+{
+  "sampling": "evenly spaced indices across file_name, annotation id",
+  "cap": 60,
+  "categories": {
+    "Aluminium blister pack": {
+      "n": 6,
+      "shown": 6,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_aluminium_blister_pack.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 668,
+          "file_name": "batch_10/000094.jpg"
+        },
+        {
+          "index": 1,
+          "ann_id": 1056,
+          "file_name": "batch_12/000028.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 206,
+          "file_name": "batch_1/000104.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 1108,
+          "file_name": "batch_12/000036.jpg"
+        },
+        {
+          "index": 4,
+          "ann_id": 2596,
+          "file_name": "batch_3/IMG_4907.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 2716,
+          "file_name": "batch_3/IMG_5067.JPG"
+        }
+      ]
+    },
+    "Aluminium foil": {
+      "n": 59,
+      "shown": 59,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_aluminium_foil_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_aluminium_foil_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 3039,
+          "file_name": "batch_5/000005.JPG"
+        },
+        {
+          "index": 1,
+          "ann_id": 3040,
+          "file_name": "batch_5/000005.JPG"
+        },
+        {
+          "index": 2,
+          "ann_id": 251,
+          "file_name": "batch_1/000124.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 252,
+          "file_name": "batch_1/000124.JPG"
+        },
+        {
+          "index": 4,
+          "ann_id": 2948,
+          "file_name": "batch_5/000085.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 185,
+          "file_name": "batch_1/000062.JPG"
+        },
+        {
+          "index": 6,
+          "ann_id": 186,
+          "file_name": "batch_1/000062.JPG"
+        },
+        {
+          "index": 7,
+          "ann_id": 2574,
+          "file_name": "batch_3/IMG_4883.JPG"
+        },
+        {
+          "index": 8,
+          "ann_id": 4457,
+          "file_name": "batch_8/000091.jpg"
+        },
+        {
+          "index": 9,
+          "ann_id": 4496,
+          "file_name": "batch_9/000008.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 4739,
+          "file_name": "batch_9/000087.jpg"
+        },
+        {
+          "index": 11,
+          "ann_id": 274,
+          "file_name": "batch_1/000128.JPG"
+        },
+        {
+          "index": 12,
+          "ann_id": 275,
+          "file_name": "batch_1/000128.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 403,
+          "file_name": "batch_10/000018.jpg"
+        },
+        {
+          "index": 14,
+          "ann_id": 567,
+          "file_name": "batch_10/000061.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 673,
+          "file_name": "batch_10/000095.jpg"
+        },
+        {
+          "index": 16,
+          "ann_id": 809,
+          "file_name": "batch_11/000059.jpg"
+        },
+        {
+          "index": 17,
+          "ann_id": 1556,
+          "file_name": "batch_13/000033.jpg"
+        },
+        {
+          "index": 18,
+          "ann_id": 1759,
+          "file_name": "batch_14/000037.jpg"
+        },
+        {
+          "index": 19,
+          "ann_id": 2312,
+          "file_name": "batch_2/000054.JPG"
+        },
+        {
+          "index": 20,
+          "ann_id": 2330,
+          "file_name": "batch_2/000068.JPG"
+        },
+        {
+          "index": 21,
+          "ann_id": 2555,
+          "file_name": "batch_3/IMG_4862.JPG"
+        },
+        {
+          "index": 22,
+          "ann_id": 2623,
+          "file_name": "batch_3/IMG_4926.JPG"
+        },
+        {
+          "index": 23,
+          "ann_id": 2831,
+          "file_name": "batch_4/000050.JPG"
+        },
+        {
+          "index": 24,
+          "ann_id": 2832,
+          "file_name": "batch_4/000051.JPG"
+        },
+        {
+          "index": 25,
+          "ann_id": 3554,
+          "file_name": "batch_6/000017.JPG"
+        },
+        {
+          "index": 26,
+          "ann_id": 3555,
+          "file_name": "batch_6/000017.JPG"
+        },
+        {
+          "index": 27,
+          "ann_id": 3539,
+          "file_name": "batch_6/000022.JPG"
+        },
+        {
+          "index": 28,
+          "ann_id": 3540,
+          "file_name": "batch_6/000022.JPG"
+        },
+        {
+          "index": 29,
+          "ann_id": 3541,
+          "file_name": "batch_6/000022.JPG"
+        },
+        {
+          "index": 30,
+          "ann_id": 3542,
+          "file_name": "batch_6/000022.JPG"
+        },
+        {
+          "index": 31,
+          "ann_id": 3543,
+          "file_name": "batch_6/000022.JPG"
+        },
+        {
+          "index": 32,
+          "ann_id": 3544,
+          "file_name": "batch_6/000022.JPG"
+        },
+        {
+          "index": 33,
+          "ann_id": 3532,
+          "file_name": "batch_6/000024.JPG"
+        },
+        {
+          "index": 34,
+          "ann_id": 3499,
+          "file_name": "batch_6/000035.JPG"
+        },
+        {
+          "index": 35,
+          "ann_id": 3500,
+          "file_name": "batch_6/000035.JPG"
+        },
+        {
+          "index": 36,
+          "ann_id": 3501,
+          "file_name": "batch_6/000035.JPG"
+        },
+        {
+          "index": 37,
+          "ann_id": 3502,
+          "file_name": "batch_6/000035.JPG"
+        },
+        {
+          "index": 38,
+          "ann_id": 3503,
+          "file_name": "batch_6/000035.JPG"
+        },
+        {
+          "index": 39,
+          "ann_id": 3504,
+          "file_name": "batch_6/000035.JPG"
+        },
+        {
+          "index": 40,
+          "ann_id": 3477,
+          "file_name": "batch_6/000039.JPG"
+        },
+        {
+          "index": 41,
+          "ann_id": 3478,
+          "file_name": "batch_6/000039.JPG"
+        },
+        {
+          "index": 42,
+          "ann_id": 3473,
+          "file_name": "batch_6/000041.JPG"
+        },
+        {
+          "index": 43,
+          "ann_id": 3474,
+          "file_name": "batch_6/000041.JPG"
+        },
+        {
+          "index": 44,
+          "ann_id": 3457,
+          "file_name": "batch_6/000053.JPG"
+        },
+        {
+          "index": 45,
+          "ann_id": 3428,
+          "file_name": "batch_6/000056.JPG"
+        },
+        {
+          "index": 46,
+          "ann_id": 3429,
+          "file_name": "batch_6/000056.JPG"
+        },
+        {
+          "index": 47,
+          "ann_id": 3422,
+          "file_name": "batch_6/000058.JPG"
+        },
+        {
+          "index": 48,
+          "ann_id": 3423,
+          "file_name": "batch_6/000058.JPG"
+        },
+        {
+          "index": 49,
+          "ann_id": 3274,
+          "file_name": "batch_6/000086.JPG"
+        },
+        {
+          "index": 50,
+          "ann_id": 3270,
+          "file_name": "batch_6/000088.JPG"
+        },
+        {
+          "index": 51,
+          "ann_id": 3267,
+          "file_name": "batch_6/000091.JPG"
+        },
+        {
+          "index": 52,
+          "ann_id": 3251,
+          "file_name": "batch_6/000098.JPG"
+        },
+        {
+          "index": 53,
+          "ann_id": 3231,
+          "file_name": "batch_6/000104.JPG"
+        },
+        {
+          "index": 54,
+          "ann_id": 3656,
+          "file_name": "batch_7/000013.JPG"
+        },
+        {
+          "index": 55,
+          "ann_id": 3658,
+          "file_name": "batch_7/000014.JPG"
+        },
+        {
+          "index": 56,
+          "ann_id": 3862,
+          "file_name": "batch_7/000080.JPG"
+        },
+        {
+          "index": 57,
+          "ann_id": 4403,
+          "file_name": "batch_8/000071.jpg"
+        },
+        {
+          "index": 58,
+          "ann_id": 4694,
+          "file_name": "batch_9/000080.jpg"
+        }
+      ]
+    },
+    "Carded blister pack": {
+      "n": 1,
+      "shown": 1,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_carded_blister_pack.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 1303,
+          "file_name": "batch_12/000066.jpg"
+        }
+      ]
+    },
+    "Crisp packet": {
+      "n": 39,
+      "shown": 39,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_crisp_packet_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_crisp_packet_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 956,
+          "file_name": "batch_12/000017.jpg"
+        },
+        {
+          "index": 1,
+          "ann_id": 100,
+          "file_name": "batch_1/000015.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 137,
+          "file_name": "batch_1/000072.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 146,
+          "file_name": "batch_1/000082.JPG"
+        },
+        {
+          "index": 4,
+          "ann_id": 243,
+          "file_name": "batch_1/000118.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 377,
+          "file_name": "batch_10/000011.jpg"
+        },
+        {
+          "index": 6,
+          "ann_id": 935,
+          "file_name": "batch_12/000007.jpg"
+        },
+        {
+          "index": 7,
+          "ann_id": 1198,
+          "file_name": "batch_12/000055.jpg"
+        },
+        {
+          "index": 8,
+          "ann_id": 1201,
+          "file_name": "batch_12/000057.jpg"
+        },
+        {
+          "index": 9,
+          "ann_id": 1244,
+          "file_name": "batch_12/000061.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 1245,
+          "file_name": "batch_12/000061.jpg"
+        },
+        {
+          "index": 11,
+          "ann_id": 2117,
+          "file_name": "batch_15/000055.jpg"
+        },
+        {
+          "index": 12,
+          "ann_id": 2205,
+          "file_name": "batch_2/000005.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 2212,
+          "file_name": "batch_2/000006.JPG"
+        },
+        {
+          "index": 14,
+          "ann_id": 2228,
+          "file_name": "batch_2/000016.JPG"
+        },
+        {
+          "index": 15,
+          "ann_id": 2240,
+          "file_name": "batch_2/000023.JPG"
+        },
+        {
+          "index": 16,
+          "ann_id": 2241,
+          "file_name": "batch_2/000023.JPG"
+        },
+        {
+          "index": 17,
+          "ann_id": 2254,
+          "file_name": "batch_2/000026.JPG"
+        },
+        {
+          "index": 18,
+          "ann_id": 2314,
+          "file_name": "batch_2/000056.JPG"
+        },
+        {
+          "index": 19,
+          "ann_id": 2332,
+          "file_name": "batch_2/000070.JPG"
+        },
+        {
+          "index": 20,
+          "ann_id": 2351,
+          "file_name": "batch_2/000081.JPG"
+        },
+        {
+          "index": 21,
+          "ann_id": 2383,
+          "file_name": "batch_2/000094.JPG"
+        },
+        {
+          "index": 22,
+          "ann_id": 2384,
+          "file_name": "batch_2/000095.JPG"
+        },
+        {
+          "index": 23,
+          "ann_id": 2551,
+          "file_name": "batch_3/IMG_4860.JPG"
+        },
+        {
+          "index": 24,
+          "ann_id": 2511,
+          "file_name": "batch_3/IMG_5040.JPG"
+        },
+        {
+          "index": 25,
+          "ann_id": 2512,
+          "file_name": "batch_3/IMG_5041.JPG"
+        },
+        {
+          "index": 26,
+          "ann_id": 3091,
+          "file_name": "batch_5/000020.JPG"
+        },
+        {
+          "index": 27,
+          "ann_id": 3140,
+          "file_name": "batch_5/000043.JPG"
+        },
+        {
+          "index": 28,
+          "ann_id": 3178,
+          "file_name": "batch_5/000058.JPG"
+        },
+        {
+          "index": 29,
+          "ann_id": 3179,
+          "file_name": "batch_5/000059.JPG"
+        },
+        {
+          "index": 30,
+          "ann_id": 3561,
+          "file_name": "batch_6/000013.JPG"
+        },
+        {
+          "index": 31,
+          "ann_id": 3562,
+          "file_name": "batch_6/000013.JPG"
+        },
+        {
+          "index": 32,
+          "ann_id": 3523,
+          "file_name": "batch_6/000029.JPG"
+        },
+        {
+          "index": 33,
+          "ann_id": 3485,
+          "file_name": "batch_6/000037.JPG"
+        },
+        {
+          "index": 34,
+          "ann_id": 3487,
+          "file_name": "batch_6/000037.JPG"
+        },
+        {
+          "index": 35,
+          "ann_id": 3256,
+          "file_name": "batch_6/000097.JPG"
+        },
+        {
+          "index": 36,
+          "ann_id": 3703,
+          "file_name": "batch_7/000035.JPG"
+        },
+        {
+          "index": 37,
+          "ann_id": 3841,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 38,
+          "ann_id": 4397,
+          "file_name": "batch_8/000067.jpg"
+        }
+      ]
+    },
+    "Disposable food container": {
+      "n": 37,
+      "shown": 37,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_disposable_food_container_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_disposable_food_container_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 1635,
+          "file_name": "batch_13/000059.jpg"
+        },
+        {
+          "index": 1,
+          "ann_id": 966,
+          "file_name": "batch_12/000019.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 3815,
+          "file_name": "batch_7/000066.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 355,
+          "file_name": "batch_10/000005.jpg"
+        },
+        {
+          "index": 4,
+          "ann_id": 2030,
+          "file_name": "batch_15/000029.jpg"
+        },
+        {
+          "index": 5,
+          "ann_id": 2203,
+          "file_name": "batch_2/000003.JPG"
+        },
+        {
+          "index": 6,
+          "ann_id": 3141,
+          "file_name": "batch_5/000045.JPG"
+        },
+        {
+          "index": 7,
+          "ann_id": 4502,
+          "file_name": "batch_9/000008.jpg"
+        },
+        {
+          "index": 8,
+          "ann_id": 84,
+          "file_name": "batch_1/000028.jpg"
+        },
+        {
+          "index": 9,
+          "ann_id": 45,
+          "file_name": "batch_1/000053.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 230,
+          "file_name": "batch_1/000111.JPG"
+        },
+        {
+          "index": 11,
+          "ann_id": 235,
+          "file_name": "batch_1/000115.JPG"
+        },
+        {
+          "index": 12,
+          "ann_id": 260,
+          "file_name": "batch_1/000127.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 954,
+          "file_name": "batch_12/000016.jpg"
+        },
+        {
+          "index": 14,
+          "ann_id": 1698,
+          "file_name": "batch_13/000098.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 1929,
+          "file_name": "batch_15/000013.jpg"
+        },
+        {
+          "index": 16,
+          "ann_id": 2222,
+          "file_name": "batch_2/000010.JPG"
+        },
+        {
+          "index": 17,
+          "ann_id": 2566,
+          "file_name": "batch_3/IMG_4876.JPG"
+        },
+        {
+          "index": 18,
+          "ann_id": 2592,
+          "file_name": "batch_3/IMG_4902.JPG"
+        },
+        {
+          "index": 19,
+          "ann_id": 2597,
+          "file_name": "batch_3/IMG_4911.JPG"
+        },
+        {
+          "index": 20,
+          "ann_id": 2610,
+          "file_name": "batch_3/IMG_4916.JPG"
+        },
+        {
+          "index": 21,
+          "ann_id": 2621,
+          "file_name": "batch_3/IMG_4924.JPG"
+        },
+        {
+          "index": 22,
+          "ann_id": 2543,
+          "file_name": "batch_3/IMG_5060.JPG"
+        },
+        {
+          "index": 23,
+          "ann_id": 2710,
+          "file_name": "batch_3/IMG_5064.JPG"
+        },
+        {
+          "index": 24,
+          "ann_id": 2870,
+          "file_name": "batch_4/000086.JPG"
+        },
+        {
+          "index": 25,
+          "ann_id": 2897,
+          "file_name": "batch_4/000098.JPG"
+        },
+        {
+          "index": 26,
+          "ann_id": 2950,
+          "file_name": "batch_5/000087.JPG"
+        },
+        {
+          "index": 27,
+          "ann_id": 2967,
+          "file_name": "batch_5/000098.JPG"
+        },
+        {
+          "index": 28,
+          "ann_id": 3019,
+          "file_name": "batch_5/000114.JPG"
+        },
+        {
+          "index": 29,
+          "ann_id": 3020,
+          "file_name": "batch_5/000114.JPG"
+        },
+        {
+          "index": 30,
+          "ann_id": 3463,
+          "file_name": "batch_6/000048.JPG"
+        },
+        {
+          "index": 31,
+          "ann_id": 3415,
+          "file_name": "batch_6/000061.JPG"
+        },
+        {
+          "index": 32,
+          "ann_id": 3269,
+          "file_name": "batch_6/000089.JPG"
+        },
+        {
+          "index": 33,
+          "ann_id": 3668,
+          "file_name": "batch_7/000019.JPG"
+        },
+        {
+          "index": 34,
+          "ann_id": 4115,
+          "file_name": "batch_8/000019.jpg"
+        },
+        {
+          "index": 35,
+          "ann_id": 4453,
+          "file_name": "batch_8/000089.jpg"
+        },
+        {
+          "index": 36,
+          "ann_id": 4472,
+          "file_name": "batch_8/000099.jpg"
+        }
+      ]
+    },
+    "Disposable plastic cup": {
+      "n": 102,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_disposable_plastic_cup_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_disposable_plastic_cup_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 149,
+          "file_name": "batch_1/000084.JPG"
+        },
+        {
+          "index": 2,
+          "ann_id": 636,
+          "file_name": "batch_10/000089.jpg"
+        },
+        {
+          "index": 3,
+          "ann_id": 637,
+          "file_name": "batch_10/000089.jpg"
+        },
+        {
+          "index": 5,
+          "ann_id": 674,
+          "file_name": "batch_10/000096.jpg"
+        },
+        {
+          "index": 7,
+          "ann_id": 1137,
+          "file_name": "batch_12/000046.jpg"
+        },
+        {
+          "index": 9,
+          "ann_id": 1153,
+          "file_name": "batch_12/000047.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 1159,
+          "file_name": "batch_12/000049.jpg"
+        },
+        {
+          "index": 12,
+          "ann_id": 1196,
+          "file_name": "batch_12/000054.jpg"
+        },
+        {
+          "index": 14,
+          "ann_id": 1313,
+          "file_name": "batch_12/000072.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 1315,
+          "file_name": "batch_12/000074.jpg"
+        },
+        {
+          "index": 17,
+          "ann_id": 1323,
+          "file_name": "batch_12/000074.jpg"
+        },
+        {
+          "index": 19,
+          "ann_id": 1385,
+          "file_name": "batch_12/000089.jpg"
+        },
+        {
+          "index": 21,
+          "ann_id": 1398,
+          "file_name": "batch_12/000091.jpg"
+        },
+        {
+          "index": 22,
+          "ann_id": 1405,
+          "file_name": "batch_12/000092.jpg"
+        },
+        {
+          "index": 24,
+          "ann_id": 1444,
+          "file_name": "batch_13/000008.jpg"
+        },
+        {
+          "index": 26,
+          "ann_id": 1467,
+          "file_name": "batch_13/000014.jpg"
+        },
+        {
+          "index": 27,
+          "ann_id": 1476,
+          "file_name": "batch_13/000015.jpg"
+        },
+        {
+          "index": 29,
+          "ann_id": 1499,
+          "file_name": "batch_13/000022.jpg"
+        },
+        {
+          "index": 31,
+          "ann_id": 1632,
+          "file_name": "batch_13/000059.jpg"
+        },
+        {
+          "index": 33,
+          "ann_id": 1749,
+          "file_name": "batch_14/000031.jpg"
+        },
+        {
+          "index": 34,
+          "ann_id": 1752,
+          "file_name": "batch_14/000033.jpg"
+        },
+        {
+          "index": 36,
+          "ann_id": 1897,
+          "file_name": "batch_15/000006.jpg"
+        },
+        {
+          "index": 38,
+          "ann_id": 1959,
+          "file_name": "batch_15/000019.jpg"
+        },
+        {
+          "index": 39,
+          "ann_id": 2085,
+          "file_name": "batch_15/000040.jpg"
+        },
+        {
+          "index": 41,
+          "ann_id": 2097,
+          "file_name": "batch_15/000048.jpg"
+        },
+        {
+          "index": 43,
+          "ann_id": 2233,
+          "file_name": "batch_2/000021.JPG"
+        },
+        {
+          "index": 45,
+          "ann_id": 2280,
+          "file_name": "batch_2/000040.JPG"
+        },
+        {
+          "index": 46,
+          "ann_id": 2373,
+          "file_name": "batch_2/000049.JPG"
+        },
+        {
+          "index": 48,
+          "ann_id": 2317,
+          "file_name": "batch_2/000059.JPG"
+        },
+        {
+          "index": 50,
+          "ann_id": 2620,
+          "file_name": "batch_3/IMG_4922.JPG"
+        },
+        {
+          "index": 51,
+          "ann_id": 2666,
+          "file_name": "batch_3/IMG_4967.JPG"
+        },
+        {
+          "index": 53,
+          "ann_id": 2531,
+          "file_name": "batch_3/IMG_5054.JPG"
+        },
+        {
+          "index": 55,
+          "ann_id": 2772,
+          "file_name": "batch_4/000002.JPG"
+        },
+        {
+          "index": 56,
+          "ann_id": 2773,
+          "file_name": "batch_4/000002.JPG"
+        },
+        {
+          "index": 58,
+          "ann_id": 2818,
+          "file_name": "batch_4/000039.JPG"
+        },
+        {
+          "index": 60,
+          "ann_id": 2866,
+          "file_name": "batch_4/000082.JPG"
+        },
+        {
+          "index": 62,
+          "ann_id": 3066,
+          "file_name": "batch_5/000015.JPG"
+        },
+        {
+          "index": 63,
+          "ann_id": 3067,
+          "file_name": "batch_5/000015.JPG"
+        },
+        {
+          "index": 65,
+          "ann_id": 3102,
+          "file_name": "batch_5/000026.JPG"
+        },
+        {
+          "index": 67,
+          "ann_id": 3152,
+          "file_name": "batch_5/000049.JPG"
+        },
+        {
+          "index": 68,
+          "ann_id": 3153,
+          "file_name": "batch_5/000049.JPG"
+        },
+        {
+          "index": 70,
+          "ann_id": 3181,
+          "file_name": "batch_5/000060.JPG"
+        },
+        {
+          "index": 72,
+          "ann_id": 2964,
+          "file_name": "batch_5/000095.JPG"
+        },
+        {
+          "index": 74,
+          "ann_id": 3004,
+          "file_name": "batch_5/000108.JPG"
+        },
+        {
+          "index": 75,
+          "ann_id": 3008,
+          "file_name": "batch_5/000120.JPG"
+        },
+        {
+          "index": 77,
+          "ann_id": 3527,
+          "file_name": "batch_6/000027.JPG"
+        },
+        {
+          "index": 79,
+          "ann_id": 3229,
+          "file_name": "batch_6/000052.JPG"
+        },
+        {
+          "index": 80,
+          "ann_id": 3455,
+          "file_name": "batch_6/000054.JPG"
+        },
+        {
+          "index": 82,
+          "ann_id": 3701,
+          "file_name": "batch_7/000033.JPG"
+        },
+        {
+          "index": 84,
+          "ann_id": 3789,
+          "file_name": "batch_7/000057.JPG"
+        },
+        {
+          "index": 86,
+          "ann_id": 3898,
+          "file_name": "batch_7/000087.JPG"
+        },
+        {
+          "index": 87,
+          "ann_id": 3899,
+          "file_name": "batch_7/000087.JPG"
+        },
+        {
+          "index": 89,
+          "ann_id": 3916,
+          "file_name": "batch_7/000093.JPG"
+        },
+        {
+          "index": 91,
+          "ann_id": 4045,
+          "file_name": "batch_8/000002.jpg"
+        },
+        {
+          "index": 92,
+          "ann_id": 4173,
+          "file_name": "batch_8/000022.jpg"
+        },
+        {
+          "index": 94,
+          "ann_id": 4198,
+          "file_name": "batch_8/000026.jpg"
+        },
+        {
+          "index": 96,
+          "ann_id": 4407,
+          "file_name": "batch_8/000072.jpg"
+        },
+        {
+          "index": 98,
+          "ann_id": 4625,
+          "file_name": "batch_9/000055.jpg"
+        },
+        {
+          "index": 99,
+          "ann_id": 4652,
+          "file_name": "batch_9/000064.jpg"
+        },
+        {
+          "index": 101,
+          "ann_id": 4657,
+          "file_name": "batch_9/000066.jpg"
+        }
+      ]
+    },
+    "Drink carton": {
+      "n": 42,
+      "shown": 42,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_drink_carton_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_drink_carton_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 3845,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 1,
+          "ann_id": 3847,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 2,
+          "ann_id": 3849,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 3729,
+          "file_name": "batch_7/000044.JPG"
+        },
+        {
+          "index": 4,
+          "ann_id": 2671,
+          "file_name": "batch_3/IMG_4969.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 3779,
+          "file_name": "batch_7/000051.JPG"
+        },
+        {
+          "index": 6,
+          "ann_id": 3857,
+          "file_name": "batch_7/000079.JPG"
+        },
+        {
+          "index": 7,
+          "ann_id": 1463,
+          "file_name": "batch_13/000013.jpg"
+        },
+        {
+          "index": 8,
+          "ann_id": 1532,
+          "file_name": "batch_13/000025.jpg"
+        },
+        {
+          "index": 9,
+          "ann_id": 4180,
+          "file_name": "batch_8/000023.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 4766,
+          "file_name": "batch_9/000095.jpg"
+        },
+        {
+          "index": 11,
+          "ann_id": 4767,
+          "file_name": "batch_9/000095.jpg"
+        },
+        {
+          "index": 12,
+          "ann_id": 3707,
+          "file_name": "batch_7/000036.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 433,
+          "file_name": "batch_10/000027.jpg"
+        },
+        {
+          "index": 14,
+          "ann_id": 1486,
+          "file_name": "batch_13/000019.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 264,
+          "file_name": "batch_1/000128.JPG"
+        },
+        {
+          "index": 16,
+          "ann_id": 3550,
+          "file_name": "batch_6/000017.JPG"
+        },
+        {
+          "index": 17,
+          "ann_id": 3533,
+          "file_name": "batch_6/000024.JPG"
+        },
+        {
+          "index": 18,
+          "ann_id": 3424,
+          "file_name": "batch_6/000056.JPG"
+        },
+        {
+          "index": 19,
+          "ann_id": 35,
+          "file_name": "batch_1/000048.jpg"
+        },
+        {
+          "index": 20,
+          "ann_id": 36,
+          "file_name": "batch_1/000048.jpg"
+        },
+        {
+          "index": 21,
+          "ann_id": 278,
+          "file_name": "batch_1/000129.JPG"
+        },
+        {
+          "index": 22,
+          "ann_id": 509,
+          "file_name": "batch_10/000038.jpg"
+        },
+        {
+          "index": 23,
+          "ann_id": 825,
+          "file_name": "batch_11/000067.jpg"
+        },
+        {
+          "index": 24,
+          "ann_id": 901,
+          "file_name": "batch_11/000096.jpg"
+        },
+        {
+          "index": 25,
+          "ann_id": 905,
+          "file_name": "batch_11/000097.jpg"
+        },
+        {
+          "index": 26,
+          "ann_id": 1299,
+          "file_name": "batch_12/000063.jpg"
+        },
+        {
+          "index": 27,
+          "ann_id": 1479,
+          "file_name": "batch_13/000016.jpg"
+        },
+        {
+          "index": 28,
+          "ann_id": 1584,
+          "file_name": "batch_13/000048.jpg"
+        },
+        {
+          "index": 29,
+          "ann_id": 2988,
+          "file_name": "batch_5/000102.JPG"
+        },
+        {
+          "index": 30,
+          "ann_id": 3536,
+          "file_name": "batch_6/000023.JPG"
+        },
+        {
+          "index": 31,
+          "ann_id": 3236,
+          "file_name": "batch_6/000103.JPG"
+        },
+        {
+          "index": 32,
+          "ann_id": 3716,
+          "file_name": "batch_7/000038.JPG"
+        },
+        {
+          "index": 33,
+          "ann_id": 3723,
+          "file_name": "batch_7/000042.JPG"
+        },
+        {
+          "index": 34,
+          "ann_id": 3735,
+          "file_name": "batch_7/000045.JPG"
+        },
+        {
+          "index": 35,
+          "ann_id": 3828,
+          "file_name": "batch_7/000073.JPG"
+        },
+        {
+          "index": 36,
+          "ann_id": 3832,
+          "file_name": "batch_7/000076.JPG"
+        },
+        {
+          "index": 37,
+          "ann_id": 3911,
+          "file_name": "batch_7/000092.JPG"
+        },
+        {
+          "index": 38,
+          "ann_id": 3920,
+          "file_name": "batch_7/000096.JPG"
+        },
+        {
+          "index": 39,
+          "ann_id": 4506,
+          "file_name": "batch_9/000009.jpg"
+        },
+        {
+          "index": 40,
+          "ann_id": 4604,
+          "file_name": "batch_9/000053.jpg"
+        },
+        {
+          "index": 41,
+          "ann_id": 4779,
+          "file_name": "batch_9/000098.jpg"
+        }
+      ]
+    },
+    "Foam cup": {
+      "n": 13,
+      "shown": 13,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_foam_cup.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 1627,
+          "file_name": "batch_13/000059.jpg"
+        },
+        {
+          "index": 1,
+          "ann_id": 1628,
+          "file_name": "batch_13/000059.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 196,
+          "file_name": "batch_1/000064.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 197,
+          "file_name": "batch_1/000100.JPG"
+        },
+        {
+          "index": 4,
+          "ann_id": 960,
+          "file_name": "batch_12/000019.jpg"
+        },
+        {
+          "index": 5,
+          "ann_id": 1877,
+          "file_name": "batch_14/000098.jpg"
+        },
+        {
+          "index": 6,
+          "ann_id": 1880,
+          "file_name": "batch_15/000000.jpg"
+        },
+        {
+          "index": 7,
+          "ann_id": 1881,
+          "file_name": "batch_15/000000.jpg"
+        },
+        {
+          "index": 8,
+          "ann_id": 2055,
+          "file_name": "batch_15/000032.jpg"
+        },
+        {
+          "index": 9,
+          "ann_id": 2166,
+          "file_name": "batch_15/000073.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 3028,
+          "file_name": "batch_5/000118.JPG"
+        },
+        {
+          "index": 11,
+          "ann_id": 3733,
+          "file_name": "batch_7/000044.JPG"
+        },
+        {
+          "index": 12,
+          "ann_id": 3814,
+          "file_name": "batch_7/000066.JPG"
+        }
+      ]
+    },
+    "Foam food container": {
+      "n": 15,
+      "shown": 15,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_foam_food_container.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 3471,
+          "file_name": "batch_6/000042.JPG"
+        },
+        {
+          "index": 1,
+          "ann_id": 3456,
+          "file_name": "batch_6/000054.JPG"
+        },
+        {
+          "index": 2,
+          "ann_id": 1379,
+          "file_name": "batch_12/000088.jpg"
+        },
+        {
+          "index": 3,
+          "ann_id": 3718,
+          "file_name": "batch_7/000039.JPG"
+        },
+        {
+          "index": 4,
+          "ann_id": 2136,
+          "file_name": "batch_15/000064.jpg"
+        },
+        {
+          "index": 5,
+          "ann_id": 1418,
+          "file_name": "batch_12/000095.jpg"
+        },
+        {
+          "index": 6,
+          "ann_id": 1419,
+          "file_name": "batch_12/000095.jpg"
+        },
+        {
+          "index": 7,
+          "ann_id": 2364,
+          "file_name": "batch_2/000030.JPG"
+        },
+        {
+          "index": 8,
+          "ann_id": 2262,
+          "file_name": "batch_2/000031.JPG"
+        },
+        {
+          "index": 9,
+          "ann_id": 2263,
+          "file_name": "batch_2/000032.JPG"
+        },
+        {
+          "index": 10,
+          "ann_id": 2616,
+          "file_name": "batch_3/IMG_4921.JPG"
+        },
+        {
+          "index": 11,
+          "ann_id": 2617,
+          "file_name": "batch_3/IMG_4921.JPG"
+        },
+        {
+          "index": 12,
+          "ann_id": 3169,
+          "file_name": "batch_5/000054.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 3549,
+          "file_name": "batch_6/000018.JPG"
+        },
+        {
+          "index": 14,
+          "ann_id": 3412,
+          "file_name": "batch_6/000063.JPG"
+        }
+      ]
+    },
+    "Garbage bag": {
+      "n": 30,
+      "shown": 30,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_garbage_bag.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 2207,
+          "file_name": "batch_2/000005.JPG"
+        },
+        {
+          "index": 1,
+          "ann_id": 2242,
+          "file_name": "batch_2/000023.JPG"
+        },
+        {
+          "index": 2,
+          "ann_id": 3704,
+          "file_name": "batch_7/000035.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 3835,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 4,
+          "ann_id": 3836,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 3837,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 6,
+          "ann_id": 3838,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 7,
+          "ann_id": 2167,
+          "file_name": "batch_15/000073.jpg"
+        },
+        {
+          "index": 8,
+          "ann_id": 2168,
+          "file_name": "batch_15/000073.jpg"
+        },
+        {
+          "index": 9,
+          "ann_id": 4335,
+          "file_name": "batch_8/000054.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 4336,
+          "file_name": "batch_8/000054.jpg"
+        },
+        {
+          "index": 11,
+          "ann_id": 4337,
+          "file_name": "batch_8/000054.jpg"
+        },
+        {
+          "index": 12,
+          "ann_id": 4338,
+          "file_name": "batch_8/000054.jpg"
+        },
+        {
+          "index": 13,
+          "ann_id": 4339,
+          "file_name": "batch_8/000054.jpg"
+        },
+        {
+          "index": 14,
+          "ann_id": 4343,
+          "file_name": "batch_8/000055.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 610,
+          "file_name": "batch_10/000084.jpg"
+        },
+        {
+          "index": 16,
+          "ann_id": 613,
+          "file_name": "batch_10/000084.jpg"
+        },
+        {
+          "index": 17,
+          "ann_id": 4495,
+          "file_name": "batch_9/000008.jpg"
+        },
+        {
+          "index": 18,
+          "ann_id": 257,
+          "file_name": "batch_1/000127.JPG"
+        },
+        {
+          "index": 19,
+          "ann_id": 3868,
+          "file_name": "batch_7/000081.JPG"
+        },
+        {
+          "index": 20,
+          "ann_id": 787,
+          "file_name": "batch_11/000044.jpg"
+        },
+        {
+          "index": 21,
+          "ann_id": 871,
+          "file_name": "batch_11/000080.jpg"
+        },
+        {
+          "index": 22,
+          "ann_id": 175,
+          "file_name": "batch_1/000096.JPG"
+        },
+        {
+          "index": 23,
+          "ann_id": 221,
+          "file_name": "batch_1/000107.JPG"
+        },
+        {
+          "index": 24,
+          "ann_id": 222,
+          "file_name": "batch_1/000107.JPG"
+        },
+        {
+          "index": 25,
+          "ann_id": 223,
+          "file_name": "batch_1/000107.JPG"
+        },
+        {
+          "index": 26,
+          "ann_id": 710,
+          "file_name": "batch_11/000009.jpg"
+        },
+        {
+          "index": 27,
+          "ann_id": 2706,
+          "file_name": "batch_3/IMG_5061.JPG"
+        },
+        {
+          "index": 28,
+          "ann_id": 2971,
+          "file_name": "batch_5/000063.JPG"
+        },
+        {
+          "index": 29,
+          "ann_id": 4313,
+          "file_name": "batch_8/000053.jpg"
+        }
+      ]
+    },
+    "Other plastic": {
+      "n": 198,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_other_plastic_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_other_plastic_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 1472,
+          "file_name": "batch_13/000014.jpg"
+        },
+        {
+          "index": 3,
+          "ann_id": 2319,
+          "file_name": "batch_2/000059.JPG"
+        },
+        {
+          "index": 7,
+          "ann_id": 3706,
+          "file_name": "batch_7/000035.JPG"
+        },
+        {
+          "index": 10,
+          "ann_id": 3765,
+          "file_name": "batch_7/000049.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 850,
+          "file_name": "batch_11/000074.jpg"
+        },
+        {
+          "index": 17,
+          "ann_id": 865,
+          "file_name": "batch_11/000079.jpg"
+        },
+        {
+          "index": 20,
+          "ann_id": 868,
+          "file_name": "batch_11/000079.jpg"
+        },
+        {
+          "index": 23,
+          "ann_id": 3951,
+          "file_name": "batch_7/000120.JPG"
+        },
+        {
+          "index": 27,
+          "ann_id": 361,
+          "file_name": "batch_10/000005.jpg"
+        },
+        {
+          "index": 30,
+          "ann_id": 1098,
+          "file_name": "batch_12/000034.jpg"
+        },
+        {
+          "index": 33,
+          "ann_id": 1842,
+          "file_name": "batch_14/000093.jpg"
+        },
+        {
+          "index": 37,
+          "ann_id": 2638,
+          "file_name": "batch_3/IMG_4941.JPG"
+        },
+        {
+          "index": 40,
+          "ann_id": 3646,
+          "file_name": "batch_7/000004.JPG"
+        },
+        {
+          "index": 43,
+          "ann_id": 4709,
+          "file_name": "batch_9/000081.jpg"
+        },
+        {
+          "index": 47,
+          "ann_id": 562,
+          "file_name": "batch_10/000057.jpg"
+        },
+        {
+          "index": 50,
+          "ann_id": 583,
+          "file_name": "batch_10/000072.jpg"
+        },
+        {
+          "index": 53,
+          "ann_id": 604,
+          "file_name": "batch_10/000082.jpg"
+        },
+        {
+          "index": 57,
+          "ann_id": 1005,
+          "file_name": "batch_12/000025.jpg"
+        },
+        {
+          "index": 60,
+          "ann_id": 1018,
+          "file_name": "batch_12/000025.jpg"
+        },
+        {
+          "index": 63,
+          "ann_id": 1026,
+          "file_name": "batch_12/000025.jpg"
+        },
+        {
+          "index": 67,
+          "ann_id": 1181,
+          "file_name": "batch_12/000051.jpg"
+        },
+        {
+          "index": 70,
+          "ann_id": 1409,
+          "file_name": "batch_12/000093.jpg"
+        },
+        {
+          "index": 73,
+          "ann_id": 1592,
+          "file_name": "batch_13/000052.jpg"
+        },
+        {
+          "index": 77,
+          "ann_id": 1680,
+          "file_name": "batch_13/000087.jpg"
+        },
+        {
+          "index": 80,
+          "ann_id": 1697,
+          "file_name": "batch_13/000097.jpg"
+        },
+        {
+          "index": 83,
+          "ann_id": 1785,
+          "file_name": "batch_14/000054.jpg"
+        },
+        {
+          "index": 87,
+          "ann_id": 1819,
+          "file_name": "batch_14/000079.jpg"
+        },
+        {
+          "index": 90,
+          "ann_id": 1903,
+          "file_name": "batch_15/000007.jpg"
+        },
+        {
+          "index": 93,
+          "ann_id": 1914,
+          "file_name": "batch_15/000010.jpg"
+        },
+        {
+          "index": 97,
+          "ann_id": 1991,
+          "file_name": "batch_15/000024.jpg"
+        },
+        {
+          "index": 100,
+          "ann_id": 2092,
+          "file_name": "batch_15/000046.jpg"
+        },
+        {
+          "index": 104,
+          "ann_id": 2143,
+          "file_name": "batch_15/000064.jpg"
+        },
+        {
+          "index": 107,
+          "ann_id": 2155,
+          "file_name": "batch_15/000066.jpg"
+        },
+        {
+          "index": 110,
+          "ann_id": 2781,
+          "file_name": "batch_4/000006.JPG"
+        },
+        {
+          "index": 114,
+          "ann_id": 2788,
+          "file_name": "batch_4/000011.JPG"
+        },
+        {
+          "index": 117,
+          "ann_id": 2793,
+          "file_name": "batch_4/000014.JPG"
+        },
+        {
+          "index": 120,
+          "ann_id": 2798,
+          "file_name": "batch_4/000019.JPG"
+        },
+        {
+          "index": 124,
+          "ann_id": 2806,
+          "file_name": "batch_4/000028.JPG"
+        },
+        {
+          "index": 127,
+          "ann_id": 2811,
+          "file_name": "batch_4/000029.JPG"
+        },
+        {
+          "index": 130,
+          "ann_id": 2836,
+          "file_name": "batch_4/000054.JPG"
+        },
+        {
+          "index": 134,
+          "ann_id": 2841,
+          "file_name": "batch_4/000057.JPG"
+        },
+        {
+          "index": 137,
+          "ann_id": 2850,
+          "file_name": "batch_4/000065.JPG"
+        },
+        {
+          "index": 140,
+          "ann_id": 2767,
+          "file_name": "batch_4/000066.JPG"
+        },
+        {
+          "index": 144,
+          "ann_id": 2884,
+          "file_name": "batch_4/000094.JPG"
+        },
+        {
+          "index": 147,
+          "ann_id": 3143,
+          "file_name": "batch_5/000045.JPG"
+        },
+        {
+          "index": 150,
+          "ann_id": 2927,
+          "file_name": "batch_5/000071.JPG"
+        },
+        {
+          "index": 154,
+          "ann_id": 2996,
+          "file_name": "batch_5/000106.JPG"
+        },
+        {
+          "index": 157,
+          "ann_id": 3277,
+          "file_name": "batch_6/000083.JPG"
+        },
+        {
+          "index": 160,
+          "ann_id": 3648,
+          "file_name": "batch_7/000006.JPG"
+        },
+        {
+          "index": 164,
+          "ann_id": 3677,
+          "file_name": "batch_7/000022.JPG"
+        },
+        {
+          "index": 167,
+          "ann_id": 3680,
+          "file_name": "batch_7/000022.JPG"
+        },
+        {
+          "index": 170,
+          "ann_id": 3923,
+          "file_name": "batch_7/000098.JPG"
+        },
+        {
+          "index": 174,
+          "ann_id": 3929,
+          "file_name": "batch_7/000106.JPG"
+        },
+        {
+          "index": 177,
+          "ann_id": 3960,
+          "file_name": "batch_7/000122.JPG"
+        },
+        {
+          "index": 180,
+          "ann_id": 3979,
+          "file_name": "batch_7/000131.JPG"
+        },
+        {
+          "index": 184,
+          "ann_id": 3996,
+          "file_name": "batch_7/000138.JPG"
+        },
+        {
+          "index": 187,
+          "ann_id": 4201,
+          "file_name": "batch_8/000027.jpg"
+        },
+        {
+          "index": 190,
+          "ann_id": 4458,
+          "file_name": "batch_8/000091.jpg"
+        },
+        {
+          "index": 194,
+          "ann_id": 4576,
+          "file_name": "batch_9/000039.jpg"
+        },
+        {
+          "index": 197,
+          "ann_id": 4738,
+          "file_name": "batch_9/000087.jpg"
+        }
+      ]
+    },
+    "Other plastic wrapper": {
+      "n": 239,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_other_plastic_wrapper_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_other_plastic_wrapper_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 1304,
+          "file_name": "batch_12/000066.jpg"
+        },
+        {
+          "index": 4,
+          "ann_id": 1406,
+          "file_name": "batch_12/000092.jpg"
+        },
+        {
+          "index": 8,
+          "ann_id": 936,
+          "file_name": "batch_12/000007.jpg"
+        },
+        {
+          "index": 12,
+          "ann_id": 1225,
+          "file_name": "batch_12/000061.jpg"
+        },
+        {
+          "index": 16,
+          "ann_id": 1230,
+          "file_name": "batch_12/000061.jpg"
+        },
+        {
+          "index": 20,
+          "ann_id": 1247,
+          "file_name": "batch_12/000061.jpg"
+        },
+        {
+          "index": 24,
+          "ann_id": 1253,
+          "file_name": "batch_12/000061.jpg"
+        },
+        {
+          "index": 28,
+          "ann_id": 1259,
+          "file_name": "batch_12/000061.jpg"
+        },
+        {
+          "index": 32,
+          "ann_id": 3486,
+          "file_name": "batch_6/000037.JPG"
+        },
+        {
+          "index": 36,
+          "ann_id": 3747,
+          "file_name": "batch_7/000049.JPG"
+        },
+        {
+          "index": 40,
+          "ann_id": 4287,
+          "file_name": "batch_8/000044.jpg"
+        },
+        {
+          "index": 44,
+          "ann_id": 1274,
+          "file_name": "batch_12/000062.jpg"
+        },
+        {
+          "index": 48,
+          "ann_id": 1971,
+          "file_name": "batch_15/000021.jpg"
+        },
+        {
+          "index": 52,
+          "ann_id": 3974,
+          "file_name": "batch_7/000129.JPG"
+        },
+        {
+          "index": 56,
+          "ann_id": 168,
+          "file_name": "batch_1/000092.JPG"
+        },
+        {
+          "index": 61,
+          "ann_id": 445,
+          "file_name": "batch_10/000032.jpg"
+        },
+        {
+          "index": 65,
+          "ann_id": 625,
+          "file_name": "batch_10/000086.jpg"
+        },
+        {
+          "index": 69,
+          "ann_id": 786,
+          "file_name": "batch_11/000043.jpg"
+        },
+        {
+          "index": 73,
+          "ann_id": 839,
+          "file_name": "batch_11/000072.jpg"
+        },
+        {
+          "index": 77,
+          "ann_id": 888,
+          "file_name": "batch_11/000092.jpg"
+        },
+        {
+          "index": 81,
+          "ann_id": 944,
+          "file_name": "batch_12/000010.jpg"
+        },
+        {
+          "index": 85,
+          "ann_id": 1074,
+          "file_name": "batch_12/000030.jpg"
+        },
+        {
+          "index": 89,
+          "ann_id": 1079,
+          "file_name": "batch_12/000031.jpg"
+        },
+        {
+          "index": 93,
+          "ann_id": 1097,
+          "file_name": "batch_12/000034.jpg"
+        },
+        {
+          "index": 97,
+          "ann_id": 1200,
+          "file_name": "batch_12/000056.jpg"
+        },
+        {
+          "index": 101,
+          "ann_id": 1222,
+          "file_name": "batch_12/000059.jpg"
+        },
+        {
+          "index": 105,
+          "ann_id": 1334,
+          "file_name": "batch_12/000082.jpg"
+        },
+        {
+          "index": 109,
+          "ann_id": 1389,
+          "file_name": "batch_12/000090.jpg"
+        },
+        {
+          "index": 113,
+          "ann_id": 1448,
+          "file_name": "batch_13/000009.jpg"
+        },
+        {
+          "index": 117,
+          "ann_id": 1504,
+          "file_name": "batch_13/000023.jpg"
+        },
+        {
+          "index": 121,
+          "ann_id": 1575,
+          "file_name": "batch_13/000044.jpg"
+        },
+        {
+          "index": 125,
+          "ann_id": 1663,
+          "file_name": "batch_13/000083.jpg"
+        },
+        {
+          "index": 129,
+          "ann_id": 1797,
+          "file_name": "batch_14/000065.jpg"
+        },
+        {
+          "index": 133,
+          "ann_id": 1830,
+          "file_name": "batch_14/000084.jpg"
+        },
+        {
+          "index": 137,
+          "ann_id": 1839,
+          "file_name": "batch_14/000090.jpg"
+        },
+        {
+          "index": 141,
+          "ann_id": 2029,
+          "file_name": "batch_15/000029.jpg"
+        },
+        {
+          "index": 145,
+          "ann_id": 2093,
+          "file_name": "batch_15/000047.jpg"
+        },
+        {
+          "index": 149,
+          "ann_id": 2122,
+          "file_name": "batch_15/000056.jpg"
+        },
+        {
+          "index": 153,
+          "ann_id": 2202,
+          "file_name": "batch_2/000001.JPG"
+        },
+        {
+          "index": 157,
+          "ann_id": 2232,
+          "file_name": "batch_2/000020.JPG"
+        },
+        {
+          "index": 161,
+          "ann_id": 2327,
+          "file_name": "batch_2/000067.JPG"
+        },
+        {
+          "index": 165,
+          "ann_id": 2583,
+          "file_name": "batch_3/IMG_4895.JPG"
+        },
+        {
+          "index": 169,
+          "ann_id": 2517,
+          "file_name": "batch_3/IMG_5045.JPG"
+        },
+        {
+          "index": 173,
+          "ann_id": 2880,
+          "file_name": "batch_4/000089.JPG"
+        },
+        {
+          "index": 177,
+          "ann_id": 3045,
+          "file_name": "batch_5/000006.JPG"
+        },
+        {
+          "index": 182,
+          "ann_id": 3116,
+          "file_name": "batch_5/000033.JPG"
+        },
+        {
+          "index": 186,
+          "ann_id": 3572,
+          "file_name": "batch_6/000005.JPG"
+        },
+        {
+          "index": 190,
+          "ann_id": 3433,
+          "file_name": "batch_6/000055.JPG"
+        },
+        {
+          "index": 194,
+          "ann_id": 3365,
+          "file_name": "batch_6/000072.JPG"
+        },
+        {
+          "index": 198,
+          "ann_id": 3370,
+          "file_name": "batch_6/000072.JPG"
+        },
+        {
+          "index": 202,
+          "ann_id": 3636,
+          "file_name": "batch_7/000000.JPG"
+        },
+        {
+          "index": 206,
+          "ann_id": 3796,
+          "file_name": "batch_7/000062.JPG"
+        },
+        {
+          "index": 210,
+          "ann_id": 3819,
+          "file_name": "batch_7/000068.JPG"
+        },
+        {
+          "index": 214,
+          "ann_id": 4046,
+          "file_name": "batch_8/000003.jpg"
+        },
+        {
+          "index": 218,
+          "ann_id": 4398,
+          "file_name": "batch_8/000068.jpg"
+        },
+        {
+          "index": 222,
+          "ann_id": 4517,
+          "file_name": "batch_9/000014.jpg"
+        },
+        {
+          "index": 226,
+          "ann_id": 4538,
+          "file_name": "batch_9/000025.jpg"
+        },
+        {
+          "index": 230,
+          "ann_id": 4640,
+          "file_name": "batch_9/000061.jpg"
+        },
+        {
+          "index": 234,
+          "ann_id": 4711,
+          "file_name": "batch_9/000082.jpg"
+        },
+        {
+          "index": 238,
+          "ann_id": 4781,
+          "file_name": "batch_9/000099.jpg"
+        }
+      ]
+    },
+    "Paper bag": {
+      "n": 26,
+      "shown": 26,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_paper_bag.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 1624,
+          "file_name": "batch_13/000056.jpg"
+        },
+        {
+          "index": 1,
+          "ann_id": 2174,
+          "file_name": "batch_15/000076.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 3161,
+          "file_name": "batch_5/000049.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 1734,
+          "file_name": "batch_14/000022.jpg"
+        },
+        {
+          "index": 4,
+          "ann_id": 2634,
+          "file_name": "batch_3/IMG_4939.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 2651,
+          "file_name": "batch_3/IMG_4941.JPG"
+        },
+        {
+          "index": 6,
+          "ann_id": 3097,
+          "file_name": "batch_5/000022.JPG"
+        },
+        {
+          "index": 7,
+          "ann_id": 3098,
+          "file_name": "batch_5/000022.JPG"
+        },
+        {
+          "index": 8,
+          "ann_id": 3395,
+          "file_name": "batch_6/000068.JPG"
+        },
+        {
+          "index": 9,
+          "ann_id": 3396,
+          "file_name": "batch_6/000068.JPG"
+        },
+        {
+          "index": 10,
+          "ann_id": 1337,
+          "file_name": "batch_12/000084.jpg"
+        },
+        {
+          "index": 11,
+          "ann_id": 1917,
+          "file_name": "batch_15/000010.jpg"
+        },
+        {
+          "index": 12,
+          "ann_id": 2957,
+          "file_name": "batch_5/000092.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 3538,
+          "file_name": "batch_6/000022.JPG"
+        },
+        {
+          "index": 14,
+          "ann_id": 3475,
+          "file_name": "batch_6/000041.JPG"
+        },
+        {
+          "index": 15,
+          "ann_id": 142,
+          "file_name": "batch_1/000078.JPG"
+        },
+        {
+          "index": 16,
+          "ann_id": 143,
+          "file_name": "batch_1/000079.JPG"
+        },
+        {
+          "index": 17,
+          "ann_id": 157,
+          "file_name": "batch_1/000087.JPG"
+        },
+        {
+          "index": 18,
+          "ann_id": 1751,
+          "file_name": "batch_14/000032.jpg"
+        },
+        {
+          "index": 19,
+          "ann_id": 2184,
+          "file_name": "batch_15/000078.jpg"
+        },
+        {
+          "index": 20,
+          "ann_id": 2185,
+          "file_name": "batch_15/000078.jpg"
+        },
+        {
+          "index": 21,
+          "ann_id": 2186,
+          "file_name": "batch_15/000078.jpg"
+        },
+        {
+          "index": 22,
+          "ann_id": 2344,
+          "file_name": "batch_2/000077.JPG"
+        },
+        {
+          "index": 23,
+          "ann_id": 3100,
+          "file_name": "batch_5/000024.JPG"
+        },
+        {
+          "index": 24,
+          "ann_id": 3865,
+          "file_name": "batch_7/000081.JPG"
+        },
+        {
+          "index": 25,
+          "ann_id": 4456,
+          "file_name": "batch_8/000090.jpg"
+        }
+      ]
+    },
+    "Paper cup": {
+      "n": 64,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_paper_cup_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_paper_cup_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 955,
+          "file_name": "batch_12/000017.jpg"
+        },
+        {
+          "index": 1,
+          "ann_id": 1633,
+          "file_name": "batch_13/000059.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 2532,
+          "file_name": "batch_3/IMG_5054.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 3154,
+          "file_name": "batch_5/000049.JPG"
+        },
+        {
+          "index": 4,
+          "ann_id": 3699,
+          "file_name": "batch_7/000033.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 3700,
+          "file_name": "batch_7/000033.JPG"
+        },
+        {
+          "index": 6,
+          "ann_id": 4408,
+          "file_name": "batch_8/000073.jpg"
+        },
+        {
+          "index": 7,
+          "ann_id": 2250,
+          "file_name": "batch_2/000026.JPG"
+        },
+        {
+          "index": 9,
+          "ann_id": 2056,
+          "file_name": "batch_15/000032.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 52,
+          "file_name": "batch_1/000003.jpg"
+        },
+        {
+          "index": 11,
+          "ann_id": 140,
+          "file_name": "batch_1/000074.JPG"
+        },
+        {
+          "index": 12,
+          "ann_id": 147,
+          "file_name": "batch_1/000083.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 239,
+          "file_name": "batch_1/000117.JPG"
+        },
+        {
+          "index": 14,
+          "ann_id": 776,
+          "file_name": "batch_11/000038.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 785,
+          "file_name": "batch_11/000042.jpg"
+        },
+        {
+          "index": 16,
+          "ann_id": 791,
+          "file_name": "batch_11/000046.jpg"
+        },
+        {
+          "index": 17,
+          "ann_id": 800,
+          "file_name": "batch_11/000052.jpg"
+        },
+        {
+          "index": 18,
+          "ann_id": 881,
+          "file_name": "batch_11/000088.jpg"
+        },
+        {
+          "index": 19,
+          "ann_id": 927,
+          "file_name": "batch_12/000001.jpg"
+        },
+        {
+          "index": 20,
+          "ann_id": 968,
+          "file_name": "batch_12/000020.jpg"
+        },
+        {
+          "index": 21,
+          "ann_id": 1033,
+          "file_name": "batch_12/000026.jpg"
+        },
+        {
+          "index": 22,
+          "ann_id": 1034,
+          "file_name": "batch_12/000026.jpg"
+        },
+        {
+          "index": 23,
+          "ann_id": 1105,
+          "file_name": "batch_12/000035.jpg"
+        },
+        {
+          "index": 25,
+          "ann_id": 1737,
+          "file_name": "batch_14/000022.jpg"
+        },
+        {
+          "index": 26,
+          "ann_id": 1889,
+          "file_name": "batch_15/000002.jpg"
+        },
+        {
+          "index": 27,
+          "ann_id": 2063,
+          "file_name": "batch_15/000036.jpg"
+        },
+        {
+          "index": 28,
+          "ann_id": 2080,
+          "file_name": "batch_15/000037.jpg"
+        },
+        {
+          "index": 29,
+          "ann_id": 2179,
+          "file_name": "batch_15/000077.jpg"
+        },
+        {
+          "index": 30,
+          "ann_id": 2193,
+          "file_name": "batch_15/000083.jpg"
+        },
+        {
+          "index": 31,
+          "ann_id": 2216,
+          "file_name": "batch_2/000009.JPG"
+        },
+        {
+          "index": 32,
+          "ann_id": 2217,
+          "file_name": "batch_2/000009.JPG"
+        },
+        {
+          "index": 33,
+          "ann_id": 2289,
+          "file_name": "batch_2/000047.JPG"
+        },
+        {
+          "index": 34,
+          "ann_id": 2545,
+          "file_name": "batch_3/IMG_4854.JPG"
+        },
+        {
+          "index": 35,
+          "ann_id": 2687,
+          "file_name": "batch_3/IMG_4857.JPG"
+        },
+        {
+          "index": 36,
+          "ann_id": 2632,
+          "file_name": "batch_3/IMG_4939.JPG"
+        },
+        {
+          "index": 37,
+          "ann_id": 2677,
+          "file_name": "batch_3/IMG_4969.JPG"
+        },
+        {
+          "index": 38,
+          "ann_id": 3041,
+          "file_name": "batch_5/000005.JPG"
+        },
+        {
+          "index": 40,
+          "ann_id": 3113,
+          "file_name": "batch_5/000030.JPG"
+        },
+        {
+          "index": 41,
+          "ann_id": 3118,
+          "file_name": "batch_5/000035.JPG"
+        },
+        {
+          "index": 42,
+          "ann_id": 3120,
+          "file_name": "batch_5/000036.JPG"
+        },
+        {
+          "index": 43,
+          "ann_id": 3136,
+          "file_name": "batch_5/000041.JPG"
+        },
+        {
+          "index": 44,
+          "ann_id": 3137,
+          "file_name": "batch_5/000041.JPG"
+        },
+        {
+          "index": 45,
+          "ann_id": 3170,
+          "file_name": "batch_5/000055.JPG"
+        },
+        {
+          "index": 46,
+          "ann_id": 3174,
+          "file_name": "batch_5/000056.JPG"
+        },
+        {
+          "index": 47,
+          "ann_id": 3566,
+          "file_name": "batch_6/000008.JPG"
+        },
+        {
+          "index": 48,
+          "ann_id": 3556,
+          "file_name": "batch_6/000015.JPG"
+        },
+        {
+          "index": 49,
+          "ann_id": 3292,
+          "file_name": "batch_6/000076.JPG"
+        },
+        {
+          "index": 50,
+          "ann_id": 3693,
+          "file_name": "batch_7/000029.JPG"
+        },
+        {
+          "index": 51,
+          "ann_id": 3697,
+          "file_name": "batch_7/000031.JPG"
+        },
+        {
+          "index": 52,
+          "ann_id": 3724,
+          "file_name": "batch_7/000043.JPG"
+        },
+        {
+          "index": 53,
+          "ann_id": 3740,
+          "file_name": "batch_7/000048.JPG"
+        },
+        {
+          "index": 54,
+          "ann_id": 3767,
+          "file_name": "batch_7/000049.JPG"
+        },
+        {
+          "index": 56,
+          "ann_id": 3783,
+          "file_name": "batch_7/000053.JPG"
+        },
+        {
+          "index": 57,
+          "ann_id": 3858,
+          "file_name": "batch_7/000079.JPG"
+        },
+        {
+          "index": 58,
+          "ann_id": 3888,
+          "file_name": "batch_7/000085.JPG"
+        },
+        {
+          "index": 59,
+          "ann_id": 3893,
+          "file_name": "batch_7/000086.JPG"
+        },
+        {
+          "index": 60,
+          "ann_id": 3917,
+          "file_name": "batch_7/000094.JPG"
+        },
+        {
+          "index": 61,
+          "ann_id": 4042,
+          "file_name": "batch_8/000000.jpg"
+        },
+        {
+          "index": 62,
+          "ann_id": 4051,
+          "file_name": "batch_8/000006.jpg"
+        },
+        {
+          "index": 63,
+          "ann_id": 4285,
+          "file_name": "batch_8/000044.jpg"
+        }
+      ]
+    },
+    "Plastic film": {
+      "n": 438,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_plastic_film_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_plastic_film_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 329,
+          "file_name": "batch_10/000003.jpg"
+        },
+        {
+          "index": 7,
+          "ann_id": 1364,
+          "file_name": "batch_12/000087.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 1403,
+          "file_name": "batch_12/000091.jpg"
+        },
+        {
+          "index": 22,
+          "ann_id": 387,
+          "file_name": "batch_10/000011.jpg"
+        },
+        {
+          "index": 30,
+          "ann_id": 1237,
+          "file_name": "batch_12/000061.jpg"
+        },
+        {
+          "index": 37,
+          "ann_id": 2550,
+          "file_name": "batch_3/IMG_4860.JPG"
+        },
+        {
+          "index": 44,
+          "ann_id": 3732,
+          "file_name": "batch_7/000044.JPG"
+        },
+        {
+          "index": 52,
+          "ann_id": 3860,
+          "file_name": "batch_7/000079.JPG"
+        },
+        {
+          "index": 59,
+          "ann_id": 836,
+          "file_name": "batch_11/000071.jpg"
+        },
+        {
+          "index": 67,
+          "ann_id": 849,
+          "file_name": "batch_11/000074.jpg"
+        },
+        {
+          "index": 74,
+          "ann_id": 1267,
+          "file_name": "batch_12/000062.jpg"
+        },
+        {
+          "index": 81,
+          "ann_id": 1288,
+          "file_name": "batch_12/000062.jpg"
+        },
+        {
+          "index": 89,
+          "ann_id": 3131,
+          "file_name": "batch_5/000038.JPG"
+        },
+        {
+          "index": 96,
+          "ann_id": 183,
+          "file_name": "batch_1/000062.JPG"
+        },
+        {
+          "index": 104,
+          "ann_id": 617,
+          "file_name": "batch_10/000085.jpg"
+        },
+        {
+          "index": 111,
+          "ann_id": 1372,
+          "file_name": "batch_12/000088.jpg"
+        },
+        {
+          "index": 119,
+          "ann_id": 1533,
+          "file_name": "batch_13/000025.jpg"
+        },
+        {
+          "index": 126,
+          "ann_id": 1801,
+          "file_name": "batch_14/000067.jpg"
+        },
+        {
+          "index": 133,
+          "ann_id": 2170,
+          "file_name": "batch_15/000074.jpg"
+        },
+        {
+          "index": 141,
+          "ann_id": 3371,
+          "file_name": "batch_6/000072.JPG"
+        },
+        {
+          "index": 148,
+          "ann_id": 4478,
+          "file_name": "batch_9/000002.jpg"
+        },
+        {
+          "index": 156,
+          "ann_id": 820,
+          "file_name": "batch_11/000063.jpg"
+        },
+        {
+          "index": 163,
+          "ann_id": 1360,
+          "file_name": "batch_12/000086.jpg"
+        },
+        {
+          "index": 170,
+          "ann_id": 564,
+          "file_name": "batch_10/000059.jpg"
+        },
+        {
+          "index": 178,
+          "ann_id": 2003,
+          "file_name": "batch_15/000026.jpg"
+        },
+        {
+          "index": 185,
+          "ann_id": 3000,
+          "file_name": "batch_5/000106.JPG"
+        },
+        {
+          "index": 193,
+          "ann_id": 2307,
+          "file_name": "batch_2/000054.JPG"
+        },
+        {
+          "index": 200,
+          "ann_id": 2567,
+          "file_name": "batch_3/IMG_4876.JPG"
+        },
+        {
+          "index": 207,
+          "ann_id": 1300,
+          "file_name": "batch_12/000063.jpg"
+        },
+        {
+          "index": 215,
+          "ann_id": 401,
+          "file_name": "batch_10/000016.jpg"
+        },
+        {
+          "index": 222,
+          "ann_id": 518,
+          "file_name": "batch_10/000041.jpg"
+        },
+        {
+          "index": 230,
+          "ann_id": 552,
+          "file_name": "batch_10/000050.jpg"
+        },
+        {
+          "index": 237,
+          "ann_id": 566,
+          "file_name": "batch_10/000060.jpg"
+        },
+        {
+          "index": 244,
+          "ann_id": 576,
+          "file_name": "batch_10/000067.jpg"
+        },
+        {
+          "index": 252,
+          "ann_id": 734,
+          "file_name": "batch_11/000018.jpg"
+        },
+        {
+          "index": 259,
+          "ann_id": 822,
+          "file_name": "batch_11/000064.jpg"
+        },
+        {
+          "index": 267,
+          "ann_id": 933,
+          "file_name": "batch_12/000005.jpg"
+        },
+        {
+          "index": 274,
+          "ann_id": 1311,
+          "file_name": "batch_12/000070.jpg"
+        },
+        {
+          "index": 281,
+          "ann_id": 1350,
+          "file_name": "batch_12/000085.jpg"
+        },
+        {
+          "index": 289,
+          "ann_id": 1493,
+          "file_name": "batch_13/000020.jpg"
+        },
+        {
+          "index": 296,
+          "ann_id": 1643,
+          "file_name": "batch_13/000065.jpg"
+        },
+        {
+          "index": 304,
+          "ann_id": 1717,
+          "file_name": "batch_14/000012.jpg"
+        },
+        {
+          "index": 311,
+          "ann_id": 1788,
+          "file_name": "batch_14/000057.jpg"
+        },
+        {
+          "index": 318,
+          "ann_id": 2132,
+          "file_name": "batch_15/000062.jpg"
+        },
+        {
+          "index": 326,
+          "ann_id": 2386,
+          "file_name": "batch_2/000096.JPG"
+        },
+        {
+          "index": 333,
+          "ann_id": 2569,
+          "file_name": "batch_3/IMG_4877.JPG"
+        },
+        {
+          "index": 341,
+          "ann_id": 2686,
+          "file_name": "batch_3/IMG_4950.JPG"
+        },
+        {
+          "index": 348,
+          "ann_id": 2799,
+          "file_name": "batch_4/000020.JPG"
+        },
+        {
+          "index": 356,
+          "ann_id": 2834,
+          "file_name": "batch_4/000053.JPG"
+        },
+        {
+          "index": 363,
+          "ann_id": 3093,
+          "file_name": "batch_5/000021.JPG"
+        },
+        {
+          "index": 370,
+          "ann_id": 2990,
+          "file_name": "batch_5/000103.JPG"
+        },
+        {
+          "index": 378,
+          "ann_id": 3481,
+          "file_name": "batch_6/000038.JPG"
+        },
+        {
+          "index": 385,
+          "ann_id": 3787,
+          "file_name": "batch_7/000055.JPG"
+        },
+        {
+          "index": 393,
+          "ann_id": 3973,
+          "file_name": "batch_7/000128.JPG"
+        },
+        {
+          "index": 400,
+          "ann_id": 4475,
+          "file_name": "batch_9/000000.jpg"
+        },
+        {
+          "index": 407,
+          "ann_id": 4524,
+          "file_name": "batch_9/000017.jpg"
+        },
+        {
+          "index": 415,
+          "ann_id": 4566,
+          "file_name": "batch_9/000032.jpg"
+        },
+        {
+          "index": 422,
+          "ann_id": 4584,
+          "file_name": "batch_9/000043.jpg"
+        },
+        {
+          "index": 430,
+          "ann_id": 4633,
+          "file_name": "batch_9/000058.jpg"
+        },
+        {
+          "index": 437,
+          "ann_id": 4764,
+          "file_name": "batch_9/000094.jpg"
+        }
+      ]
+    },
+    "Polypropylene bag": {
+      "n": 3,
+      "shown": 3,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_polypropylene_bag.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 432,
+          "file_name": "batch_10/000026.jpg"
+        },
+        {
+          "index": 1,
+          "ann_id": 812,
+          "file_name": "batch_11/000060.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 4359,
+          "file_name": "batch_8/000062.jpg"
+        }
+      ]
+    },
+    "Single-use carrier bag": {
+      "n": 55,
+      "shown": 55,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_single-use_carrier_bag_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_single-use_carrier_bag_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 337,
+          "file_name": "batch_10/000003.jpg"
+        },
+        {
+          "index": 1,
+          "ann_id": 1366,
+          "file_name": "batch_12/000087.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 3902,
+          "file_name": "batch_7/000087.JPG"
+        },
+        {
+          "index": 3,
+          "ann_id": 3839,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 4,
+          "ann_id": 3842,
+          "file_name": "batch_7/000078.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 3745,
+          "file_name": "batch_7/000049.JPG"
+        },
+        {
+          "index": 6,
+          "ann_id": 3775,
+          "file_name": "batch_7/000051.JPG"
+        },
+        {
+          "index": 7,
+          "ann_id": 3776,
+          "file_name": "batch_7/000051.JPG"
+        },
+        {
+          "index": 8,
+          "ann_id": 761,
+          "file_name": "batch_11/000028.jpg"
+        },
+        {
+          "index": 9,
+          "ann_id": 762,
+          "file_name": "batch_11/000028.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 1122,
+          "file_name": "batch_12/000039.jpg"
+        },
+        {
+          "index": 11,
+          "ann_id": 1210,
+          "file_name": "batch_12/000058.jpg"
+        },
+        {
+          "index": 12,
+          "ann_id": 3094,
+          "file_name": "batch_5/000022.JPG"
+        },
+        {
+          "index": 13,
+          "ann_id": 4174,
+          "file_name": "batch_8/000023.jpg"
+        },
+        {
+          "index": 14,
+          "ann_id": 92,
+          "file_name": "batch_1/000050.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 172,
+          "file_name": "batch_1/000095.JPG"
+        },
+        {
+          "index": 16,
+          "ann_id": 343,
+          "file_name": "batch_10/000004.jpg"
+        },
+        {
+          "index": 17,
+          "ann_id": 363,
+          "file_name": "batch_10/000006.jpg"
+        },
+        {
+          "index": 18,
+          "ann_id": 364,
+          "file_name": "batch_10/000006.jpg"
+        },
+        {
+          "index": 19,
+          "ann_id": 372,
+          "file_name": "batch_10/000009.jpg"
+        },
+        {
+          "index": 20,
+          "ann_id": 817,
+          "file_name": "batch_11/000063.jpg"
+        },
+        {
+          "index": 21,
+          "ann_id": 823,
+          "file_name": "batch_11/000065.jpg"
+        },
+        {
+          "index": 22,
+          "ann_id": 1130,
+          "file_name": "batch_12/000043.jpg"
+        },
+        {
+          "index": 23,
+          "ann_id": 1310,
+          "file_name": "batch_12/000069.jpg"
+        },
+        {
+          "index": 24,
+          "ann_id": 1312,
+          "file_name": "batch_12/000071.jpg"
+        },
+        {
+          "index": 25,
+          "ann_id": 1338,
+          "file_name": "batch_12/000084.jpg"
+        },
+        {
+          "index": 26,
+          "ann_id": 1340,
+          "file_name": "batch_12/000084.jpg"
+        },
+        {
+          "index": 27,
+          "ann_id": 1361,
+          "file_name": "batch_12/000086.jpg"
+        },
+        {
+          "index": 28,
+          "ann_id": 1420,
+          "file_name": "batch_12/000096.jpg"
+        },
+        {
+          "index": 29,
+          "ann_id": 1429,
+          "file_name": "batch_13/000003.jpg"
+        },
+        {
+          "index": 30,
+          "ann_id": 1659,
+          "file_name": "batch_13/000080.jpg"
+        },
+        {
+          "index": 31,
+          "ann_id": 1895,
+          "file_name": "batch_15/000005.jpg"
+        },
+        {
+          "index": 32,
+          "ann_id": 2389,
+          "file_name": "batch_2/000099.JPG"
+        },
+        {
+          "index": 33,
+          "ann_id": 2588,
+          "file_name": "batch_3/IMG_4898.JPG"
+        },
+        {
+          "index": 34,
+          "ann_id": 2599,
+          "file_name": "batch_3/IMG_4913.JPG"
+        },
+        {
+          "index": 35,
+          "ann_id": 2659,
+          "file_name": "batch_3/IMG_4965.JPG"
+        },
+        {
+          "index": 36,
+          "ann_id": 2842,
+          "file_name": "batch_4/000058.JPG"
+        },
+        {
+          "index": 37,
+          "ann_id": 3177,
+          "file_name": "batch_5/000057.JPG"
+        },
+        {
+          "index": 38,
+          "ann_id": 3461,
+          "file_name": "batch_6/000049.JPG"
+        },
+        {
+          "index": 39,
+          "ann_id": 3447,
+          "file_name": "batch_6/000057.JPG"
+        },
+        {
+          "index": 40,
+          "ann_id": 3406,
+          "file_name": "batch_6/000065.JPG"
+        },
+        {
+          "index": 41,
+          "ann_id": 3239,
+          "file_name": "batch_6/000102.JPG"
+        },
+        {
+          "index": 42,
+          "ann_id": 3710,
+          "file_name": "batch_7/000036.JPG"
+        },
+        {
+          "index": 43,
+          "ann_id": 3711,
+          "file_name": "batch_7/000036.JPG"
+        },
+        {
+          "index": 44,
+          "ann_id": 3785,
+          "file_name": "batch_7/000054.JPG"
+        },
+        {
+          "index": 45,
+          "ann_id": 3810,
+          "file_name": "batch_7/000065.JPG"
+        },
+        {
+          "index": 46,
+          "ann_id": 3824,
+          "file_name": "batch_7/000071.JPG"
+        },
+        {
+          "index": 47,
+          "ann_id": 3982,
+          "file_name": "batch_7/000133.JPG"
+        },
+        {
+          "index": 48,
+          "ann_id": 4340,
+          "file_name": "batch_8/000054.jpg"
+        },
+        {
+          "index": 49,
+          "ann_id": 4341,
+          "file_name": "batch_8/000055.jpg"
+        },
+        {
+          "index": 50,
+          "ann_id": 4342,
+          "file_name": "batch_8/000055.jpg"
+        },
+        {
+          "index": 51,
+          "ann_id": 4523,
+          "file_name": "batch_9/000016.jpg"
+        },
+        {
+          "index": 52,
+          "ann_id": 4527,
+          "file_name": "batch_9/000020.jpg"
+        },
+        {
+          "index": 53,
+          "ann_id": 4671,
+          "file_name": "batch_9/000071.jpg"
+        },
+        {
+          "index": 54,
+          "ann_id": 4689,
+          "file_name": "batch_9/000078.jpg"
+        }
+      ]
+    },
+    "Styrofoam piece": {
+      "n": 100,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/taco_styrofoam_piece_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/taco_styrofoam_piece_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "ann_id": 2118,
+          "file_name": "batch_15/000055.jpg"
+        },
+        {
+          "index": 2,
+          "ann_id": 27,
+          "file_name": "batch_1/000014.jpg"
+        },
+        {
+          "index": 3,
+          "ann_id": 250,
+          "file_name": "batch_1/000124.JPG"
+        },
+        {
+          "index": 5,
+          "ann_id": 682,
+          "file_name": "batch_10/000098.jpg"
+        },
+        {
+          "index": 7,
+          "ann_id": 689,
+          "file_name": "batch_11/000001.jpg"
+        },
+        {
+          "index": 8,
+          "ann_id": 690,
+          "file_name": "batch_11/000001.jpg"
+        },
+        {
+          "index": 10,
+          "ann_id": 696,
+          "file_name": "batch_11/000003.jpg"
+        },
+        {
+          "index": 12,
+          "ann_id": 698,
+          "file_name": "batch_11/000004.jpg"
+        },
+        {
+          "index": 13,
+          "ann_id": 701,
+          "file_name": "batch_11/000005.jpg"
+        },
+        {
+          "index": 15,
+          "ann_id": 707,
+          "file_name": "batch_11/000008.jpg"
+        },
+        {
+          "index": 17,
+          "ann_id": 726,
+          "file_name": "batch_11/000015.jpg"
+        },
+        {
+          "index": 18,
+          "ann_id": 727,
+          "file_name": "batch_11/000015.jpg"
+        },
+        {
+          "index": 20,
+          "ann_id": 733,
+          "file_name": "batch_11/000017.jpg"
+        },
+        {
+          "index": 22,
+          "ann_id": 744,
+          "file_name": "batch_11/000019.jpg"
+        },
+        {
+          "index": 23,
+          "ann_id": 755,
+          "file_name": "batch_11/000028.jpg"
+        },
+        {
+          "index": 25,
+          "ann_id": 805,
+          "file_name": "batch_11/000055.jpg"
+        },
+        {
+          "index": 27,
+          "ann_id": 827,
+          "file_name": "batch_11/000068.jpg"
+        },
+        {
+          "index": 29,
+          "ann_id": 834,
+          "file_name": "batch_11/000071.jpg"
+        },
+        {
+          "index": 30,
+          "ann_id": 842,
+          "file_name": "batch_11/000074.jpg"
+        },
+        {
+          "index": 32,
+          "ann_id": 851,
+          "file_name": "batch_11/000075.jpg"
+        },
+        {
+          "index": 34,
+          "ann_id": 856,
+          "file_name": "batch_11/000076.jpg"
+        },
+        {
+          "index": 35,
+          "ann_id": 858,
+          "file_name": "batch_11/000077.jpg"
+        },
+        {
+          "index": 37,
+          "ann_id": 869,
+          "file_name": "batch_11/000079.jpg"
+        },
+        {
+          "index": 39,
+          "ann_id": 1282,
+          "file_name": "batch_12/000062.jpg"
+        },
+        {
+          "index": 40,
+          "ann_id": 1283,
+          "file_name": "batch_12/000062.jpg"
+        },
+        {
+          "index": 42,
+          "ann_id": 1292,
+          "file_name": "batch_12/000062.jpg"
+        },
+        {
+          "index": 44,
+          "ann_id": 1550,
+          "file_name": "batch_13/000029.jpg"
+        },
+        {
+          "index": 45,
+          "ann_id": 1585,
+          "file_name": "batch_13/000049.jpg"
+        },
+        {
+          "index": 47,
+          "ann_id": 1593,
+          "file_name": "batch_13/000053.jpg"
+        },
+        {
+          "index": 49,
+          "ann_id": 1641,
+          "file_name": "batch_13/000063.jpg"
+        },
+        {
+          "index": 50,
+          "ann_id": 1782,
+          "file_name": "batch_14/000052.jpg"
+        },
+        {
+          "index": 52,
+          "ann_id": 1789,
+          "file_name": "batch_14/000058.jpg"
+        },
+        {
+          "index": 54,
+          "ann_id": 1836,
+          "file_name": "batch_14/000088.jpg"
+        },
+        {
+          "index": 55,
+          "ann_id": 1968,
+          "file_name": "batch_15/000021.jpg"
+        },
+        {
+          "index": 57,
+          "ann_id": 1973,
+          "file_name": "batch_15/000022.jpg"
+        },
+        {
+          "index": 59,
+          "ann_id": 2091,
+          "file_name": "batch_15/000045.jpg"
+        },
+        {
+          "index": 60,
+          "ann_id": 2814,
+          "file_name": "batch_4/000034.JPG"
+        },
+        {
+          "index": 62,
+          "ann_id": 2856,
+          "file_name": "batch_4/000072.JPG"
+        },
+        {
+          "index": 64,
+          "ann_id": 2867,
+          "file_name": "batch_4/000083.JPG"
+        },
+        {
+          "index": 65,
+          "ann_id": 2871,
+          "file_name": "batch_4/000087.JPG"
+        },
+        {
+          "index": 67,
+          "ann_id": 2878,
+          "file_name": "batch_4/000088.JPG"
+        },
+        {
+          "index": 69,
+          "ann_id": 3065,
+          "file_name": "batch_5/000014.JPG"
+        },
+        {
+          "index": 70,
+          "ann_id": 3130,
+          "file_name": "batch_5/000038.JPG"
+        },
+        {
+          "index": 72,
+          "ann_id": 2952,
+          "file_name": "batch_5/000089.JPG"
+        },
+        {
+          "index": 74,
+          "ann_id": 2955,
+          "file_name": "batch_5/000091.JPG"
+        },
+        {
+          "index": 76,
+          "ann_id": 2961,
+          "file_name": "batch_5/000093.JPG"
+        },
+        {
+          "index": 77,
+          "ann_id": 2963,
+          "file_name": "batch_5/000094.JPG"
+        },
+        {
+          "index": 79,
+          "ann_id": 3015,
+          "file_name": "batch_5/000111.JPG"
+        },
+        {
+          "index": 81,
+          "ann_id": 3666,
+          "file_name": "batch_7/000018.JPG"
+        },
+        {
+          "index": 82,
+          "ann_id": 3669,
+          "file_name": "batch_7/000020.JPG"
+        },
+        {
+          "index": 84,
+          "ann_id": 3934,
+          "file_name": "batch_7/000109.JPG"
+        },
+        {
+          "index": 86,
+          "ann_id": 3947,
+          "file_name": "batch_7/000117.JPG"
+        },
+        {
+          "index": 87,
+          "ann_id": 3953,
+          "file_name": "batch_7/000120.JPG"
+        },
+        {
+          "index": 89,
+          "ann_id": 3965,
+          "file_name": "batch_7/000125.JPG"
+        },
+        {
+          "index": 91,
+          "ann_id": 3967,
+          "file_name": "batch_7/000125.JPG"
+        },
+        {
+          "index": 92,
+          "ann_id": 3970,
+          "file_name": "batch_7/000127.JPG"
+        },
+        {
+          "index": 94,
+          "ann_id": 4002,
+          "file_name": "batch_7/000142.JPG"
+        },
+        {
+          "index": 96,
+          "ann_id": 4312,
+          "file_name": "batch_8/000052.jpg"
+        },
+        {
+          "index": 97,
+          "ann_id": 4533,
+          "file_name": "batch_9/000023.jpg"
+        },
+        {
+          "index": 99,
+          "ann_id": 4722,
+          "file_name": "batch_9/000084.jpg"
+        }
+      ]
+    },
+    "plastic_shopping_bags": {
+      "n": 250,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/hh_plastic_shopping_bags_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/hh_plastic_shopping_bags_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_1.png"
+        },
+        {
+          "index": 4,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_102.png"
+        },
+        {
+          "index": 8,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_106.png"
+        },
+        {
+          "index": 13,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_110.png"
+        },
+        {
+          "index": 17,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_114.png"
+        },
+        {
+          "index": 21,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_118.png"
+        },
+        {
+          "index": 25,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_121.png"
+        },
+        {
+          "index": 30,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_126.png"
+        },
+        {
+          "index": 34,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_13.png"
+        },
+        {
+          "index": 38,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_133.png"
+        },
+        {
+          "index": 42,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_137.png"
+        },
+        {
+          "index": 46,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_140.png"
+        },
+        {
+          "index": 51,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_145.png"
+        },
+        {
+          "index": 55,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_149.png"
+        },
+        {
+          "index": 59,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_152.png"
+        },
+        {
+          "index": 63,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_156.png"
+        },
+        {
+          "index": 68,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_160.png"
+        },
+        {
+          "index": 72,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_164.png"
+        },
+        {
+          "index": 76,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_168.png"
+        },
+        {
+          "index": 80,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_171.png"
+        },
+        {
+          "index": 84,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_175.png"
+        },
+        {
+          "index": 89,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_18.png"
+        },
+        {
+          "index": 93,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_183.png"
+        },
+        {
+          "index": 97,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_187.png"
+        },
+        {
+          "index": 101,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_190.png"
+        },
+        {
+          "index": 106,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_195.png"
+        },
+        {
+          "index": 110,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_199.png"
+        },
+        {
+          "index": 114,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_201.png"
+        },
+        {
+          "index": 118,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_205.png"
+        },
+        {
+          "index": 122,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_209.png"
+        },
+        {
+          "index": 127,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_213.png"
+        },
+        {
+          "index": 131,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_217.png"
+        },
+        {
+          "index": 135,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_220.png"
+        },
+        {
+          "index": 139,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_224.png"
+        },
+        {
+          "index": 143,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_228.png"
+        },
+        {
+          "index": 148,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_232.png"
+        },
+        {
+          "index": 152,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_236.png"
+        },
+        {
+          "index": 156,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_24.png"
+        },
+        {
+          "index": 160,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_243.png"
+        },
+        {
+          "index": 165,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_248.png"
+        },
+        {
+          "index": 169,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_26.png"
+        },
+        {
+          "index": 173,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_3.png"
+        },
+        {
+          "index": 177,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_33.png"
+        },
+        {
+          "index": 181,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_37.png"
+        },
+        {
+          "index": 186,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_41.png"
+        },
+        {
+          "index": 190,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_45.png"
+        },
+        {
+          "index": 194,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_49.png"
+        },
+        {
+          "index": 198,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_52.png"
+        },
+        {
+          "index": 203,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_57.png"
+        },
+        {
+          "index": 207,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_60.png"
+        },
+        {
+          "index": 211,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_64.png"
+        },
+        {
+          "index": 215,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_68.png"
+        },
+        {
+          "index": 219,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_71.png"
+        },
+        {
+          "index": 224,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_76.png"
+        },
+        {
+          "index": 228,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_8.png"
+        },
+        {
+          "index": 232,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_83.png"
+        },
+        {
+          "index": 236,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_87.png"
+        },
+        {
+          "index": 241,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_91.png"
+        },
+        {
+          "index": 245,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_95.png"
+        },
+        {
+          "index": 249,
+          "file": "data/household-waste/images/plastic_shopping_bags/real_world/Image_99.png"
+        }
+      ]
+    },
+    "plastic_trash_bags": {
+      "n": 250,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/hh_plastic_trash_bags_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/hh_plastic_trash_bags_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_1.png"
+        },
+        {
+          "index": 4,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_102.png"
+        },
+        {
+          "index": 8,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_106.png"
+        },
+        {
+          "index": 13,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_110.png"
+        },
+        {
+          "index": 17,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_114.png"
+        },
+        {
+          "index": 21,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_118.png"
+        },
+        {
+          "index": 25,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_121.png"
+        },
+        {
+          "index": 30,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_126.png"
+        },
+        {
+          "index": 34,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_13.png"
+        },
+        {
+          "index": 38,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_133.png"
+        },
+        {
+          "index": 42,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_137.png"
+        },
+        {
+          "index": 46,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_140.png"
+        },
+        {
+          "index": 51,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_145.png"
+        },
+        {
+          "index": 55,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_149.png"
+        },
+        {
+          "index": 59,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_152.png"
+        },
+        {
+          "index": 63,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_156.png"
+        },
+        {
+          "index": 68,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_160.png"
+        },
+        {
+          "index": 72,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_164.png"
+        },
+        {
+          "index": 76,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_168.png"
+        },
+        {
+          "index": 80,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_171.png"
+        },
+        {
+          "index": 84,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_175.png"
+        },
+        {
+          "index": 89,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_18.png"
+        },
+        {
+          "index": 93,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_183.png"
+        },
+        {
+          "index": 97,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_187.png"
+        },
+        {
+          "index": 101,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_190.png"
+        },
+        {
+          "index": 106,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_195.png"
+        },
+        {
+          "index": 110,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_199.png"
+        },
+        {
+          "index": 114,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_201.png"
+        },
+        {
+          "index": 118,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_205.png"
+        },
+        {
+          "index": 122,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_209.png"
+        },
+        {
+          "index": 127,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_213.png"
+        },
+        {
+          "index": 131,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_217.png"
+        },
+        {
+          "index": 135,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_220.png"
+        },
+        {
+          "index": 139,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_224.png"
+        },
+        {
+          "index": 143,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_228.png"
+        },
+        {
+          "index": 148,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_232.png"
+        },
+        {
+          "index": 152,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_236.png"
+        },
+        {
+          "index": 156,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_24.png"
+        },
+        {
+          "index": 160,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_243.png"
+        },
+        {
+          "index": 165,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_248.png"
+        },
+        {
+          "index": 169,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_26.png"
+        },
+        {
+          "index": 173,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_3.png"
+        },
+        {
+          "index": 177,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_33.png"
+        },
+        {
+          "index": 181,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_37.png"
+        },
+        {
+          "index": 186,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_41.png"
+        },
+        {
+          "index": 190,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_45.png"
+        },
+        {
+          "index": 194,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_49.png"
+        },
+        {
+          "index": 198,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_52.png"
+        },
+        {
+          "index": 203,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_57.png"
+        },
+        {
+          "index": 207,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_60.png"
+        },
+        {
+          "index": 211,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_64.png"
+        },
+        {
+          "index": 215,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_68.png"
+        },
+        {
+          "index": 219,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_71.png"
+        },
+        {
+          "index": 224,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_76.png"
+        },
+        {
+          "index": 228,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_8.png"
+        },
+        {
+          "index": 232,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_83.png"
+        },
+        {
+          "index": 236,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_87.png"
+        },
+        {
+          "index": 241,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_91.png"
+        },
+        {
+          "index": 245,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_95.png"
+        },
+        {
+          "index": 249,
+          "file": "data/household-waste/images/plastic_trash_bags/real_world/Image_99.png"
+        }
+      ]
+    },
+    "paper_cups": {
+      "n": 250,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/hh_paper_cups_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/hh_paper_cups_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_1.png"
+        },
+        {
+          "index": 4,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_102.png"
+        },
+        {
+          "index": 8,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_106.png"
+        },
+        {
+          "index": 13,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_110.png"
+        },
+        {
+          "index": 17,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_114.png"
+        },
+        {
+          "index": 21,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_118.png"
+        },
+        {
+          "index": 25,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_121.png"
+        },
+        {
+          "index": 30,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_126.png"
+        },
+        {
+          "index": 34,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_13.png"
+        },
+        {
+          "index": 38,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_133.png"
+        },
+        {
+          "index": 42,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_137.png"
+        },
+        {
+          "index": 46,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_140.png"
+        },
+        {
+          "index": 51,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_145.png"
+        },
+        {
+          "index": 55,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_149.png"
+        },
+        {
+          "index": 59,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_152.png"
+        },
+        {
+          "index": 63,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_156.png"
+        },
+        {
+          "index": 68,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_160.png"
+        },
+        {
+          "index": 72,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_164.png"
+        },
+        {
+          "index": 76,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_168.png"
+        },
+        {
+          "index": 80,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_171.png"
+        },
+        {
+          "index": 84,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_175.png"
+        },
+        {
+          "index": 89,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_18.png"
+        },
+        {
+          "index": 93,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_183.png"
+        },
+        {
+          "index": 97,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_187.png"
+        },
+        {
+          "index": 101,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_190.png"
+        },
+        {
+          "index": 106,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_195.png"
+        },
+        {
+          "index": 110,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_199.png"
+        },
+        {
+          "index": 114,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_201.png"
+        },
+        {
+          "index": 118,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_205.png"
+        },
+        {
+          "index": 122,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_209.png"
+        },
+        {
+          "index": 127,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_213.png"
+        },
+        {
+          "index": 131,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_217.png"
+        },
+        {
+          "index": 135,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_220.png"
+        },
+        {
+          "index": 139,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_224.png"
+        },
+        {
+          "index": 143,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_228.png"
+        },
+        {
+          "index": 148,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_232.png"
+        },
+        {
+          "index": 152,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_236.png"
+        },
+        {
+          "index": 156,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_24.png"
+        },
+        {
+          "index": 160,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_243.png"
+        },
+        {
+          "index": 165,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_248.png"
+        },
+        {
+          "index": 169,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_26.png"
+        },
+        {
+          "index": 173,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_3.png"
+        },
+        {
+          "index": 177,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_33.png"
+        },
+        {
+          "index": 181,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_37.png"
+        },
+        {
+          "index": 186,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_41.png"
+        },
+        {
+          "index": 190,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_45.png"
+        },
+        {
+          "index": 194,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_49.png"
+        },
+        {
+          "index": 198,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_52.png"
+        },
+        {
+          "index": 203,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_57.png"
+        },
+        {
+          "index": 207,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_60.png"
+        },
+        {
+          "index": 211,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_64.png"
+        },
+        {
+          "index": 215,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_68.png"
+        },
+        {
+          "index": 219,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_71.png"
+        },
+        {
+          "index": 224,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_76.png"
+        },
+        {
+          "index": 228,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_8.png"
+        },
+        {
+          "index": 232,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_83.png"
+        },
+        {
+          "index": 236,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_87.png"
+        },
+        {
+          "index": 241,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_91.png"
+        },
+        {
+          "index": 245,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_95.png"
+        },
+        {
+          "index": 249,
+          "file": "data/household-waste/images/paper_cups/real_world/Image_99.png"
+        }
+      ]
+    },
+    "styrofoam_cups": {
+      "n": 250,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/hh_styrofoam_cups_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/hh_styrofoam_cups_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_1.png"
+        },
+        {
+          "index": 4,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_102.png"
+        },
+        {
+          "index": 8,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_106.png"
+        },
+        {
+          "index": 13,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_110.png"
+        },
+        {
+          "index": 17,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_114.png"
+        },
+        {
+          "index": 21,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_118.png"
+        },
+        {
+          "index": 25,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_121.png"
+        },
+        {
+          "index": 30,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_126.png"
+        },
+        {
+          "index": 34,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_13.png"
+        },
+        {
+          "index": 38,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_133.png"
+        },
+        {
+          "index": 42,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_137.png"
+        },
+        {
+          "index": 46,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_140.png"
+        },
+        {
+          "index": 51,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_145.png"
+        },
+        {
+          "index": 55,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_149.png"
+        },
+        {
+          "index": 59,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_152.png"
+        },
+        {
+          "index": 63,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_156.png"
+        },
+        {
+          "index": 68,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_160.png"
+        },
+        {
+          "index": 72,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_164.png"
+        },
+        {
+          "index": 76,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_168.png"
+        },
+        {
+          "index": 80,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_171.png"
+        },
+        {
+          "index": 84,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_175.png"
+        },
+        {
+          "index": 89,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_18.png"
+        },
+        {
+          "index": 93,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_183.png"
+        },
+        {
+          "index": 97,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_187.png"
+        },
+        {
+          "index": 101,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_190.png"
+        },
+        {
+          "index": 106,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_195.png"
+        },
+        {
+          "index": 110,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_199.png"
+        },
+        {
+          "index": 114,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_201.png"
+        },
+        {
+          "index": 118,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_205.png"
+        },
+        {
+          "index": 122,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_209.png"
+        },
+        {
+          "index": 127,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_213.png"
+        },
+        {
+          "index": 131,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_217.png"
+        },
+        {
+          "index": 135,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_220.png"
+        },
+        {
+          "index": 139,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_224.png"
+        },
+        {
+          "index": 143,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_228.png"
+        },
+        {
+          "index": 148,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_232.png"
+        },
+        {
+          "index": 152,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_236.png"
+        },
+        {
+          "index": 156,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_24.png"
+        },
+        {
+          "index": 160,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_243.png"
+        },
+        {
+          "index": 165,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_248.png"
+        },
+        {
+          "index": 169,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_26.png"
+        },
+        {
+          "index": 173,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_3.png"
+        },
+        {
+          "index": 177,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_33.png"
+        },
+        {
+          "index": 181,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_37.png"
+        },
+        {
+          "index": 186,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_41.png"
+        },
+        {
+          "index": 190,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_45.png"
+        },
+        {
+          "index": 194,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_49.png"
+        },
+        {
+          "index": 198,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_52.png"
+        },
+        {
+          "index": 203,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_57.png"
+        },
+        {
+          "index": 207,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_60.png"
+        },
+        {
+          "index": 211,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_64.png"
+        },
+        {
+          "index": 215,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_68.png"
+        },
+        {
+          "index": 219,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_71.png"
+        },
+        {
+          "index": 224,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_76.png"
+        },
+        {
+          "index": 228,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_8.png"
+        },
+        {
+          "index": 232,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_83.png"
+        },
+        {
+          "index": 236,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_87.png"
+        },
+        {
+          "index": 241,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_91.png"
+        },
+        {
+          "index": 245,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_95.png"
+        },
+        {
+          "index": 249,
+          "file": "data/household-waste/images/styrofoam_cups/real_world/Image_99.png"
+        }
+      ]
+    },
+    "styrofoam_food_containers": {
+      "n": 250,
+      "shown": 60,
+      "files": [
+        "results/retraining_2026/audit/comment10_visual_verification/hh_styrofoam_food_containers_p1.png",
+        "results/retraining_2026/audit/comment10_visual_verification/hh_styrofoam_food_containers_p2.png"
+      ],
+      "sample": [
+        {
+          "index": 0,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_1.png"
+        },
+        {
+          "index": 4,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_102.png"
+        },
+        {
+          "index": 8,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_106.png"
+        },
+        {
+          "index": 13,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_110.png"
+        },
+        {
+          "index": 17,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_114.png"
+        },
+        {
+          "index": 21,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_118.png"
+        },
+        {
+          "index": 25,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_121.png"
+        },
+        {
+          "index": 30,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_126.png"
+        },
+        {
+          "index": 34,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_13.png"
+        },
+        {
+          "index": 38,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_133.png"
+        },
+        {
+          "index": 42,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_137.png"
+        },
+        {
+          "index": 46,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_140.png"
+        },
+        {
+          "index": 51,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_145.png"
+        },
+        {
+          "index": 55,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_149.png"
+        },
+        {
+          "index": 59,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_152.png"
+        },
+        {
+          "index": 63,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_156.png"
+        },
+        {
+          "index": 68,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_160.png"
+        },
+        {
+          "index": 72,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_164.png"
+        },
+        {
+          "index": 76,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_168.png"
+        },
+        {
+          "index": 80,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_171.png"
+        },
+        {
+          "index": 84,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_175.png"
+        },
+        {
+          "index": 89,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_18.png"
+        },
+        {
+          "index": 93,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_183.png"
+        },
+        {
+          "index": 97,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_187.png"
+        },
+        {
+          "index": 101,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_190.png"
+        },
+        {
+          "index": 106,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_195.png"
+        },
+        {
+          "index": 110,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_199.png"
+        },
+        {
+          "index": 114,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_201.png"
+        },
+        {
+          "index": 118,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_205.png"
+        },
+        {
+          "index": 122,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_209.png"
+        },
+        {
+          "index": 127,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_213.png"
+        },
+        {
+          "index": 131,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_217.png"
+        },
+        {
+          "index": 135,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_220.png"
+        },
+        {
+          "index": 139,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_224.png"
+        },
+        {
+          "index": 143,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_228.png"
+        },
+        {
+          "index": 148,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_232.png"
+        },
+        {
+          "index": 152,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_236.png"
+        },
+        {
+          "index": 156,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_24.png"
+        },
+        {
+          "index": 160,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_243.png"
+        },
+        {
+          "index": 165,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_248.png"
+        },
+        {
+          "index": 169,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_26.png"
+        },
+        {
+          "index": 173,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_3.png"
+        },
+        {
+          "index": 177,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_33.png"
+        },
+        {
+          "index": 181,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_37.png"
+        },
+        {
+          "index": 186,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_41.png"
+        },
+        {
+          "index": 190,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_45.png"
+        },
+        {
+          "index": 194,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_49.png"
+        },
+        {
+          "index": 198,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_52.png"
+        },
+        {
+          "index": 203,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_57.png"
+        },
+        {
+          "index": 207,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_60.png"
+        },
+        {
+          "index": 211,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_64.png"
+        },
+        {
+          "index": 215,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_68.png"
+        },
+        {
+          "index": 219,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_71.png"
+        },
+        {
+          "index": 224,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_76.png"
+        },
+        {
+          "index": 228,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_8.png"
+        },
+        {
+          "index": 232,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_83.png"
+        },
+        {
+          "index": 236,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_87.png"
+        },
+        {
+          "index": 241,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_91.png"
+        },
+        {
+          "index": 245,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_95.png"
+        },
+        {
+          "index": 249,
+          "file": "data/household-waste/images/styrofoam_food_containers/real_world/Image_99.png"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+review_id,original_category,sheet_file,proposed_target,decision,visual_justification,confidence,intended_object_present,ambiguous_multiple_or_background,reason,source_checked,inspected,review_batch
+taco-i0127-a000432,Polypropylene bag,taco_contact_sheets/taco_047_Plastic_film.png,trash,KEEP,Blue woven polypropylene bag.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0261-a000812,Polypropylene bag,taco_contact_sheets/taco_047_Plastic_film.png,trash,KEEP,White polypropylene bag.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i1362-a004359,Polypropylene bag,taco_contact_sheets/taco_047_Plastic_film.png,trash,KEEP,Orange polypropylene bag.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0078-a000196,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,trash,KEEP,White foam cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0079-a000197,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,trash,KEEP,White foam cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0320-a000960,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,,EXCLUDE,Grass. No foam cup.,high,no,yes,background_only,no,yes,ambiguous_batch1
+taco-i0460-a001627,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,,EXCLUDE,"A labeled bottle, not a foam cup.",high,no,yes,incorrect_annotation,no,yes,ambiguous_batch1
+taco-i0460-a001628,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,,EXCLUDE,Dark debris. No foam cup.,high,no,yes,incorrect_annotation,no,yes,ambiguous_batch1
+taco-i0599-a001877,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,,EXCLUDE,Wood. No foam cup.,high,no,yes,background_only,no,yes,ambiguous_batch1
+taco-i0601-a001880,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,,EXCLUDE,Weathered wood. No foam cup.,high,no,yes,background_only,no,yes,ambiguous_batch1
+taco-i0601-a001881,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,,EXCLUDE,Stone. No foam cup.,high,no,yes,background_only,no,yes,ambiguous_batch1
+taco-i0633-a002055,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,trash,KEEP,White foam cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0674-a002166,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,trash,KEEP,White foam cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i1017-a003028,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,trash,KEEP,White foam cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i1209-a003733,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,,NEEDS REVIEW,Tiny white fragment. A foam cup is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch1
+taco-i1228-a003814,Foam cup,taco_contact_sheets/taco_055_Disposable_plastic_cup.png,trash,KEEP,White foam cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0389-a001379,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,White foam food container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0396-a001418,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,White foam container in grass.,medium,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0396-a001419,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,,EXCLUDE,Grass. No foam container.,high,no,yes,background_only,no,yes,ambiguous_batch1
+taco-i0665-a002136,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,Broken white foam container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0711-a002262,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,White foam container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0712-a002263,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,Open foam container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0763-a002364,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,White foam container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0844-a002616,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,Beige foam container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0844-a002617,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,Beige foam container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i1068-a003169,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,Partial foam container.,medium,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i1115-a003412,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,,NEEDS REVIEW,Small foam edge. The container is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch1
+taco-i1124-a003456,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,Yellow foam container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i1135-a003471,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,Yellow foam container.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i1158-a003549,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,,NEEDS REVIEW,Small orange fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch1
+taco-i1206-a003718,Foam food container,taco_contact_sheets/taco_056_Foam_food_container.png,trash,KEEP,White compartment foam tray.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0009-a000022,Glass cup,taco_contact_sheets/taco_056_Foam_food_container.png,glass,KEEP,Green patterned glass cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0043-a000109,Glass cup,taco_contact_sheets/taco_056_Foam_food_container.png,glass,KEEP,Clear glass cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0080-a000199,Glass cup,taco_contact_sheets/taco_056_Foam_food_container.png,glass,KEEP,Clear glass with a straw. The glass is the annotated object.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0112-a000380,Glass cup,taco_contact_sheets/taco_056_Foam_food_container.png,,EXCLUDE,"Printed plastic cup, not glass.",high,no,yes,incorrect_annotation,no,yes,ambiguous_batch1
+taco-i0112-a000381,Glass cup,taco_contact_sheets/taco_056_Foam_food_container.png,,EXCLUDE,"Printed plastic cup, not glass.",high,no,yes,incorrect_annotation,no,yes,ambiguous_batch1
+taco-i0112-a000383,Glass cup,taco_contact_sheets/taco_057_Glass_cup.png,glass,KEEP,Clear glass jar. The material matches TrashNet glass.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0901-a002804,Other plastic cup,taco_contact_sheets/taco_057_Glass_cup.png,trash,KEEP,Clear disposable plastic cup.,high,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i1380-a004438,Other plastic cup,taco_contact_sheets/taco_057_Glass_cup.png,trash,KEEP,Broken clear plastic cup.,medium,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0069-a000164,Squeezable tube,taco_contact_sheets/taco_060_Paper_cup.png,,NEEDS REVIEW,Laminate tomato-paste tube. Plastic and metal both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch1
+taco-i0082-a000211,Squeezable tube,taco_contact_sheets/taco_060_Paper_cup.png,plastic,KEEP,White plastic squeeze tube.,medium,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0082-a000212,Squeezable tube,taco_contact_sheets/taco_060_Paper_cup.png,plastic,KEEP,Black plastic squeeze tube.,medium,yes,no,clear_object,no,yes,ambiguous_batch1
+taco-i0102-a000315,Squeezable tube,taco_contact_sheets/taco_060_Paper_cup.png,,NEEDS REVIEW,Intact printed squeeze pouch. It resembles plastic464.jpg as well as trash.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch1
+taco-i0962-a002889,Squeezable tube,taco_contact_sheets/taco_060_Paper_cup.png,,NEEDS REVIEW,Intact printed pouch. It resembles plastic464.jpg as well as trash.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch1
+taco-i1004-a002994,Squeezable tube,taco_contact_sheets/taco_060_Paper_cup.png,,NEEDS REVIEW,Printed flexible pouch rather than a tube. Plastic and trash both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch1
+taco-i1301-a004043,Squeezable tube,taco_contact_sheets/taco_060_Paper_cup.png,,NEEDS REVIEW,Small tube fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch1

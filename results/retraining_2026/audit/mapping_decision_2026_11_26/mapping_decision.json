@@ -1,0 +1,156 @@
+{
+  "status": "accepted_category_policy_not_implemented",
+  "semantic_candidate_counts_before_duplicate_filter_and_invalid_crops": {
+    "TACO": 3585,
+    "RealWaste": 3587,
+    "Household": 6000,
+    "Garbage v2": 7463
+  },
+  "these_are_not_training_counts": true,
+  "distributions": {
+    "TACO": {
+      "original_total": 3601,
+      "proposed_total": 3585,
+      "before": {
+        "cardboard": 266,
+        "glass": 163,
+        "metal": 461,
+        "paper": 207,
+        "plastic": 1989,
+        "trash": 515
+      },
+      "after": {
+        "cardboard": 266,
+        "glass": 163,
+        "metal": 461,
+        "paper": 207,
+        "plastic": 1989,
+        "trash": 499
+      }
+    },
+    "RealWaste": {
+      "original_total": 3905,
+      "proposed_total": 3587,
+      "before": {
+        "cardboard": 461,
+        "glass": 420,
+        "metal": 790,
+        "paper": 500,
+        "plastic": 921,
+        "trash": 813
+      },
+      "after": {
+        "cardboard": 461,
+        "glass": 420,
+        "metal": 790,
+        "paper": 500,
+        "plastic": 921,
+        "trash": 495
+      }
+    },
+    "Household": {
+      "original_total": 7500,
+      "proposed_total": 6000,
+      "before": {
+        "cardboard": 500,
+        "glass": 750,
+        "metal": 1000,
+        "paper": 750,
+        "plastic": 3000,
+        "trash": 1500
+      },
+      "after": {
+        "cardboard": 500,
+        "glass": 750,
+        "metal": 1000,
+        "paper": 1000,
+        "plastic": 2750,
+        "trash": 0
+      }
+    },
+    "Garbage v2": {
+      "original_total": 12259,
+      "proposed_total": 7463,
+      "before": {
+        "cardboard": 1411,
+        "glass": 1736,
+        "metal": 930,
+        "paper": 1336,
+        "plastic": 1597,
+        "trash": 5249
+      },
+      "after": {
+        "cardboard": 1411,
+        "glass": 1736,
+        "metal": 930,
+        "paper": 1336,
+        "plastic": 1597,
+        "trash": 453
+      }
+    }
+  },
+  "biological_exclusion": {
+    "garbage_images": 699,
+    "garbage_trash_before_any_exclusion": 5249,
+    "garbage_trash_after_biological_only": 4550,
+    "garbage_trash_after_full_approved_policy": 453,
+    "other_datasets": "TACO Food waste is 7 crops. Household organic categories are 1,000 real_world images. RealWaste organics are already absent from the local folder."
+  },
+  "exp008": {
+    "direct_datasets": [
+      "TrashNet training manifest",
+      "TACO",
+      "Household"
+    ],
+    "not_directly_included": [
+      "RealWaste",
+      "Garbage v2"
+    ],
+    "inherited_exposure": "The parent checkpoint is the corrected EXP-007 model. EXP-007 trains on RealWaste after EXP-005, so RealWaste exposure is inherited through weights. It is not a third folder loaded by EXP-008.",
+    "historical_direct": {
+      "trashnet_train": 2022,
+      "taco": 3601,
+      "household": 7500,
+      "total": 13123,
+      "by_class": {
+        "cardboard": 1100,
+        "glass": 1312,
+        "metal": 1783,
+        "paper": 1428,
+        "plastic": 5382,
+        "trash": 2118
+      },
+      "source": "Historical reconstruction in comment10_class_mapping_audit.md. TrashNet membership is the old shuffled split, not the frozen 2016-image manifest."
+    },
+    "proposed_direct_semantic": {
+      "trashnet_train": 2016,
+      "taco": 3585,
+      "household": 6000,
+      "total": 11601,
+      "by_class": {
+        "cardboard": 1089,
+        "glass": 1313,
+        "metal": 1788,
+        "paper": 1678,
+        "plastic": 5124,
+        "trash": 609
+      },
+      "invalid_crops_not_subtracted": true,
+      "duplicate_filter_not_applied": true
+    }
+  },
+  "confirmed_invalid_crops": 139,
+  "recorded_excludes_not_proposed": 97,
+  "invalid_crop_class_impact_if_later_applied": {
+    "plastic": 116,
+    "metal": 1,
+    "paper": 15,
+    "glass": 2,
+    "cardboard": 5
+  },
+  "taco_after_semantic_and_confirmed_invalid_if_later_applied": 3446,
+  "visual_review_coverage": "TACO crops with an existing EXCLUDE verdict only. RealWaste, Household, and Garbage v2 have no image-level invalid-crop list. Unresolved and difficult TACO crops are not proposed for exclusion.",
+  "alternative_d_adopted": false,
+  "trashnet_labels_modified": false,
+  "implementation": false
+}

@@ -1,0 +1,30 @@
+{
+  "priority_crops": 1164,
+  "reviewed": 550,
+  "unreviewed": 614,
+  "pilot_preserved": 200,
+  "continuation": 350,
+  "decisions": {
+    "KEEP": 423,
+    "NEEDS REVIEW": 65,
+    "EXCLUDE": 62
+  },
+  "keep_by_target_reviewed_only": {
+    "trash": 367,
+    "metal": 56
+  },
+  "complete_categories": [
+    "Disposable plastic cup",
+    "Styrofoam piece",
+    "Paper cup",
+    "Aluminium foil",
+    "Single-use carrier bag",
+    "Crisp packet",
+    "Tissues",
+    "Garbage bag"
+  ],
+  "incomplete_categories": {
+    "Plastic film": 411,
+    "Other plastic wrapper": 203
+  }
+}

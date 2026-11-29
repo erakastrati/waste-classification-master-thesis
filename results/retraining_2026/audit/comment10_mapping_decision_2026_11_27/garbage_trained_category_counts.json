@@ -1,0 +1,82 @@
+{
+  "policy": [
+    {
+      "original_category": "battery",
+      "images": 756,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "battery"
+    },
+    {
+      "original_category": "biological",
+      "images": 699,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "organic_waste"
+    },
+    {
+      "original_category": "cardboard",
+      "images": 1411,
+      "decision": "include",
+      "proposed_class": "cardboard",
+      "reason": ""
+    },
+    {
+      "original_category": "clothes",
+      "images": 1892,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "apparel"
+    },
+    {
+      "original_category": "glass",
+      "images": 1736,
+      "decision": "include",
+      "proposed_class": "glass",
+      "reason": ""
+    },
+    {
+      "original_category": "metal",
+      "images": 930,
+      "decision": "include",
+      "proposed_class": "metal",
+      "reason": ""
+    },
+    {
+      "original_category": "paper",
+      "images": 1336,
+      "decision": "include",
+      "proposed_class": "paper",
+      "reason": ""
+    },
+    {
+      "original_category": "plastic",
+      "images": 1597,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "shoes",
+      "images": 1449,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "apparel"
+    },
+    {
+      "original_category": "trash",
+      "images": 453,
+      "decision": "include",
+      "proposed_class": "trash",
+      "reason": ""
+    }
+  ],
+  "trained_5213": {
+    "cardboard": 1024,
+    "glass": 1344,
+    "metal": 531,
+    "paper": 766,
+    "plastic": 1146,
+    "trash": 402
+  }
+}

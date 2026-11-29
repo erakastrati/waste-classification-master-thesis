@@ -1,0 +1,233 @@
+review_id,original_category,category_n,sample_index,sample_rule,source_path,image_id,annotation_id
+taco-i0006-a000017,Aerosol,10,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000055.jpg,6,17
+taco-i0016-a000050,Aerosol,10,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000060.jpg,16,50
+taco-i0023-a000064,Aerosol,10,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000054.jpg,23,64
+taco-i0024-a000068,Aerosol,10,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000061.jpg,24,68
+taco-i0035-a000093,Aerosol,10,4,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000059.jpg,35,93
+taco-i0082-a000208,Aerosol,10,5,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000104.JPG,82,208
+taco-i0800-a002524,Aerosol,10,6,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_5050.JPG,800,2524
+taco-i1079-a003237,Aerosol,10,7,full_review_because_n_at_most_10,data/taco-dataset/data/batch_6/000102.JPG,1079,3237
+taco-i1101-a003283,Aerosol,10,8,full_review_because_n_at_most_10,data/taco-dataset/data/batch_6/000078.JPG,1101,3283
+taco-i1140-a003482,Aerosol,10,9,full_review_because_n_at_most_10,data/taco-dataset/data/batch_6/000037.JPG,1140,3482
+taco-i0064-a000154,Broken glass,51,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000085.JPG,64,154
+taco-i0598-a001854,Broken glass,51,7,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000097.jpg,598,1854
+taco-i0598-a001866,Broken glass,51,14,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000097.jpg,598,1866
+taco-i0598-a001873,Broken glass,51,21,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000097.jpg,598,1873
+taco-i0667-a002150,Broken glass,51,29,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000066.jpg,667,2150
+taco-i1321-a004124,Broken glass,51,36,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000021.jpg,1321,4124
+taco-i1321-a004139,Broken glass,51,43,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000021.jpg,1321,4139
+taco-i1365-a004385,Broken glass,51,50,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000065.jpg,1365,4385
+taco-i0002-a000004,Clear plastic bottle,272,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000010.jpg,2,4
+taco-i0104-a000330,Clear plastic bottle,272,17,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_10/000003.jpg,104,330
+taco-i0295-a000891,Clear plastic bottle,272,34,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000094.jpg,295,891
+taco-i0389-a001367,Clear plastic bottle,272,51,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000088.jpg,389,1367
+taco-i0520-a001727,Clear plastic bottle,272,68,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000019.jpg,520,1727
+taco-i0672-a002160,Clear plastic bottle,272,85,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000071.jpg,672,2160
+taco-i0830-a002581,Clear plastic bottle,272,102,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_4893.JPG,830,2581
+taco-i1019-a003032,Clear plastic bottle,272,119,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000001.JPG,1019,3032
+taco-i1088-a003262,Clear plastic bottle,272,136,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000093.JPG,1088,3262
+taco-i1112-a003401,Clear plastic bottle,272,152,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000066.JPG,1112,3401
+taco-i1140-a003483,Clear plastic bottle,272,169,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000037.JPG,1140,3483
+taco-i1161-a003559,Clear plastic bottle,272,186,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000014.JPG,1161,3559
+taco-i1240-a003856,Clear plastic bottle,272,203,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000079.JPG,1240,3856
+taco-i1271-a003938,Clear plastic bottle,272,220,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000112.JPG,1271,3938
+taco-i1328-a004205,Clear plastic bottle,272,237,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000028.jpg,1328,4205
+taco-i1404-a004485,Clear plastic bottle,272,254,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000004.jpg,1404,4485
+taco-i1494-a004763,Clear plastic bottle,272,271,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000094.jpg,1494,4763
+taco-i0081-a000200,Corrugated carton,64,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000102.JPG,81,200
+taco-i0201-a000687,Corrugated carton,64,9,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000000.jpg,201,687
+taco-i0207-a000703,Corrugated carton,64,18,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000006.jpg,207,703
+taco-i0211-a000715,Corrugated carton,64,27,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000010.jpg,211,715
+taco-i0217-a000731,Corrugated carton,64,36,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000016.jpg,217,731
+taco-i0947-a002865,Corrugated carton,64,45,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_4/000081.JPG,947,2865
+taco-i1119-a003419,Corrugated carton,64,54,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000059.JPG,1119,3419
+taco-i1488-a004741,Corrugated carton,64,63,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000088.jpg,1488,4741
+taco-i0003-a000009,Drink can,215,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000019.jpg,3,9
+taco-i0034-a000091,Drink can,215,15,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000050.jpg,34,91
+taco-i0099-a000266,Drink can,215,31,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000128.JPG,99,266
+taco-i0377-a001326,Drink can,215,46,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000076.jpg,377,1326
+taco-i0455-a001603,Drink can,215,61,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000054.jpg,455,1603
+taco-i0537-a001755,Drink can,215,76,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000036.jpg,537,1755
+taco-i0677-a002173,Drink can,215,92,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000076.jpg,677,2173
+taco-i0721-a002281,Drink can,215,107,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_2/000041.JPG,721,2281
+taco-i0786-a002502,Drink can,215,122,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_4998.JPG,786,2502
+taco-i1024-a003047,Drink can,215,138,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000007.JPG,1024,3047
+taco-i1056-a003133,Drink can,215,153,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000040.JPG,1056,3133
+taco-i1123-a003445,Drink can,215,168,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000057.JPG,1123,3445
+taco-i1314-a004079,Drink can,215,183,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000014.jpg,1314,4079
+taco-i1334-a004245,Drink can,215,199,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000034.jpg,1334,4245
+taco-i1490-a004753,Drink can,215,214,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000090.jpg,1490,4753
+taco-i0047-a000129,Egg carton,10,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000065.JPG,47,129
+taco-i0047-a000130,Egg carton,10,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000065.JPG,47,130
+taco-i0048-a000131,Egg carton,10,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000066.JPG,48,131
+taco-i0049-a000132,Egg carton,10,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000067.JPG,49,132
+taco-i0100-a000280,Egg carton,10,4,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000129.JPG,100,280
+taco-i0127-a000430,Egg carton,10,5,full_review_because_n_at_most_10,data/taco-dataset/data/batch_10/000026.jpg,127,430
+taco-i0127-a000431,Egg carton,10,6,full_review_because_n_at_most_10,data/taco-dataset/data/batch_10/000026.jpg,127,431
+taco-i1216-a003781,Egg carton,10,7,full_review_because_n_at_most_10,data/taco-dataset/data/batch_7/000052.JPG,1216,3781
+taco-i1332-a004238,Egg carton,10,8,full_review_because_n_at_most_10,data/taco-dataset/data/batch_8/000032.jpg,1332,4238
+taco-i1347-a004296,Egg carton,10,9,full_review_because_n_at_most_10,data/taco-dataset/data/batch_8/000047.jpg,1347,4296
+taco-i0005-a000011,Food Can,34,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000047.jpg,5,11
+taco-i0021-a000060,Food Can,34,5,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000043.jpg,21,60
+taco-i0044-a000111,Food Can,34,9,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000037.jpg,44,111
+taco-i0045-a000118,Food Can,34,14,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000045.jpg,45,118
+taco-i0046-a000123,Food Can,34,19,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000038.jpg,46,123
+taco-i0099-a000267,Food Can,34,24,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000128.JPG,99,267
+taco-i0797-a002518,Food Can,34,28,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5046.JPG,797,2518
+taco-i1359-a004353,Food Can,34,33,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000059.jpg,1359,4353
+taco-i0000-a000001,Glass bottle,100,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000006.jpg,0,1
+taco-i0112-a000385,Glass bottle,100,11,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_10/000011.jpg,112,385
+taco-i0369-a001309,Glass bottle,100,22,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000068.jpg,369,1309
+taco-i0651-a002103,Glass bottle,100,33,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000050.jpg,651,2103
+taco-i0758-a002353,Glass bottle,100,44,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_2/000082.JPG,758,2353
+taco-i1044-a003105,Glass bottle,100,55,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000027.JPG,1044,3105
+taco-i1277-a003949,Glass bottle,100,66,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000119.JPG,1277,3949
+taco-i1335-a004257,Glass bottle,100,77,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000035.jpg,1335,4257
+taco-i1389-a004452,Glass bottle,100,88,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000089.jpg,1389,4452
+taco-i1499-a004783,Glass bottle,100,99,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000099.jpg,1499,4783
+taco-i0067-a000159,Glass jar,6,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000088.JPG,67,159
+taco-i0797-a002520,Glass jar,6,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_5046.JPG,797,2520
+taco-i0838-a002602,Glass jar,6,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4913.JPG,838,2602
+taco-i0838-a002603,Glass jar,6,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4913.JPG,838,2603
+taco-i0839-a002604,Glass jar,6,4,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4914.JPG,839,2604
+taco-i0839-a002605,Glass jar,6,5,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4914.JPG,839,2605
+taco-i0139-a000508,Magazine paper,12,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_10/000038.jpg,139,508
+taco-i0874-a002719,Magazine paper,12,2,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5068.JPG,874,2719
+taco-i0874-a002720,Magazine paper,12,3,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5068.JPG,874,2720
+taco-i0874-a002722,Magazine paper,12,5,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5068.JPG,874,2722
+taco-i0874-a002723,Magazine paper,12,6,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5068.JPG,874,2723
+taco-i0874-a002725,Magazine paper,12,8,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5068.JPG,874,2725
+taco-i0881-a002777,Magazine paper,12,9,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_4/000004.JPG,881,2777
+taco-i1184-a003657,Magazine paper,12,11,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000013.JPG,1184,3657
+taco-i0001-a000002,Meal carton,30,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000008.jpg,1,2
+taco-i0240-a000778,Meal carton,30,4,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000039.jpg,240,778
+taco-i0388-a001365,Meal carton,30,8,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000087.jpg,388,1365
+taco-i0689-a002210,Meal carton,30,12,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_2/000005.JPG,689,2210
+taco-i0787-a002504,Meal carton,30,17,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5002.JPG,787,2504
+taco-i1015-a003025,Meal carton,30,21,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000116.JPG,1015,3025
+taco-i1050-a003117,Meal carton,30,25,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000034.JPG,1050,3117
+taco-i1462-a004646,Meal carton,30,29,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000062.jpg,1462,4646
+taco-i0012-a000041,Metal bottle cap,57,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000048.jpg,12,41
+taco-i0467-a001644,Metal bottle cap,57,8,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000066.jpg,467,1644
+taco-i0485-a001671,Metal bottle cap,57,16,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000084.jpg,485,1671
+taco-i0541-a001762,Metal bottle cap,57,24,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000040.jpg,541,1762
+taco-i0668-a002156,Metal bottle cap,57,32,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000067.jpg,668,2156
+taco-i0839-a002608,Metal bottle cap,57,40,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_4914.JPG,839,2608
+taco-i1329-a004222,Metal bottle cap,57,48,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000029.jpg,1329,4222
+taco-i1497-a004778,Metal bottle cap,57,56,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000097.jpg,1497,4778
+taco-i0047-a000128,Metal lid,10,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000065.JPG,47,128
+taco-i0067-a000160,Metal lid,10,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000088.JPG,67,160
+taco-i0186-a000615,Metal lid,10,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_10/000085.jpg,186,615
+taco-i0186-a000616,Metal lid,10,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_10/000085.jpg,186,616
+taco-i0186-a000621,Metal lid,10,4,full_review_because_n_at_most_10,data/taco-dataset/data/batch_10/000085.jpg,186,621
+taco-i0797-a002521,Metal lid,10,5,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_5046.JPG,797,2521
+taco-i0838-a002600,Metal lid,10,6,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4913.JPG,838,2600
+taco-i0838-a002601,Metal lid,10,7,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4913.JPG,838,2601
+taco-i0839-a002606,Metal lid,10,8,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4914.JPG,839,2606
+taco-i0839-a002607,Metal lid,10,9,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4914.JPG,839,2607
+taco-i0016-a000051,Normal paper,78,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000060.jpg,16,51
+taco-i0136-a000480,Normal paper,78,10,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_10/000035.jpg,136,480
+taco-i0363-a001263,Normal paper,78,19,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000062.jpg,363,1263
+taco-i0677-a002177,Normal paper,78,29,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000076.jpg,677,2177
+taco-i0850-a002627,Normal paper,78,38,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_4934.JPG,850,2627
+taco-i0913-a002821,Normal paper,78,48,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_4/000042.JPG,913,2821
+taco-i1192-a003672,Normal paper,78,58,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000021.JPG,1192,3672
+taco-i1323-a004181,Normal paper,78,67,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000023.jpg,1323,4181
+taco-i1488-a004747,Normal paper,78,77,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000088.jpg,1488,4747
+taco-i0080-a000198,Paper straw,4,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000101.JPG,80,198
+taco-i0460-a001637,Paper straw,4,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_13/000059.jpg,460,1637
+taco-i0693-a002220,Paper straw,4,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_2/000009.JPG,693,2220
+taco-i0845-a002619,Paper straw,4,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4922.JPG,845,2619
+taco-i0212-a000717,Pizza box,3,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_11/000011.jpg,212,717
+taco-i1117-a003414,Pizza box,3,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_6/000061.JPG,1117,3414
+taco-i1215-a003778,Pizza box,3,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_7/000051.JPG,1215,3778
+taco-i0005-a000014,Plastic bottle cap,141,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000047.jpg,5,14
+taco-i0084-a000219,Plastic bottle cap,141,13,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000106.JPG,84,219
+taco-i0276-a000853,Plastic bottle cap,141,25,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000075.jpg,276,853
+taco-i0343-a001126,Plastic bottle cap,141,38,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000042.jpg,343,1126
+taco-i0437-a001563,Plastic bottle cap,141,51,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000036.jpg,437,1563
+taco-i0531-a001748,Plastic bottle cap,141,64,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000030.jpg,531,1748
+taco-i0650-a002100,Plastic bottle cap,141,76,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000049.jpg,650,2100
+taco-i0875-a002762,Plastic bottle cap,141,89,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_4/000032.JPG,875,2762
+taco-i0979-a002951,Plastic bottle cap,141,102,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000088.JPG,979,2951
+taco-i1239-a003854,Plastic bottle cap,141,115,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000078.JPG,1239,3854
+taco-i1313-a004076,Plastic bottle cap,141,127,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_8/000013.jpg,1313,4076
+taco-i1498-a004780,Plastic bottle cap,141,140,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000098.jpg,1498,4780
+taco-i0228-a000754,Plastic glooves,4,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_11/000027.jpg,228,754
+taco-i1035-a003084,Plastic glooves,4,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_5/000018.JPG,1035,3084
+taco-i1053-a003128,Plastic glooves,4,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_5/000037.JPG,1053,3128
+taco-i1382-a004440,Plastic glooves,4,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_8/000082.jpg,1382,4440
+taco-i0047-a000127,Plastic lid,71,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000065.JPG,47,127
+taco-i0385-a001336,Plastic lid,71,9,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000084.jpg,385,1336
+taco-i0433-a001555,Plastic lid,71,18,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000032.jpg,433,1555
+taco-i0607-a001898,Plastic lid,71,26,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000006.jpg,607,1898
+taco-i0694-a002221,Plastic lid,71,35,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_2/000010.JPG,694,2221
+taco-i0869-a002707,Plastic lid,71,44,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5063.JPG,869,2707
+taco-i1062-a003148,Plastic lid,71,52,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000047.JPG,1062,3148
+taco-i1210-a003736,Plastic lid,71,61,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000045.JPG,1210,3736
+taco-i1488-a004745,Plastic lid,71,70,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000088.jpg,1488,4745
+taco-i0050-a000133,Plastic straw,119,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000068.JPG,50,133
+taco-i0347-a001139,Plastic straw,119,12,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000046.jpg,347,1139
+taco-i0398-a001422,Plastic straw,119,24,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000097.jpg,398,1422
+taco-i0420-a001489,Plastic straw,119,35,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000019.jpg,420,1489
+taco-i0426-a001513,Plastic straw,119,47,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000025.jpg,426,1513
+taco-i0542-a001763,Plastic straw,119,59,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000041.jpg,542,1763
+taco-i0670-a002158,Plastic straw,119,71,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000069.jpg,670,2158
+taco-i0853-a002652,Plastic straw,119,83,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_4941.JPG,853,2652
+taco-i1026-a003050,Plastic straw,119,94,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_5/000009.JPG,1026,3050
+taco-i1203-a003709,Plastic straw,119,106,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000036.JPG,1203,3709
+taco-i1496-a004775,Plastic straw,119,118,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000096.jpg,1496,4775
+taco-i0065-a000156,Plastic utensils,33,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000086.JPG,65,156
+taco-i0416-a001475,Plastic utensils,33,5,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000015.jpg,416,1475
+taco-i0516-a001721,Plastic utensils,33,9,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000015.jpg,516,1721
+taco-i0639-a002081,Plastic utensils,33,14,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000038.jpg,639,2081
+taco-i0787-a002503,Plastic utensils,33,18,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_5002.JPG,787,2503
+taco-i0854-a002656,Plastic utensils,33,23,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_4961.JPG,854,2656
+taco-i1170-a003573,Plastic utensils,33,27,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000003.JPG,1170,3573
+taco-i1232-a003821,Plastic utensils,33,32,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_7/000070.JPG,1232,3821
+taco-i0005-a000015,Pop tab,53,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000047.jpg,5,15
+taco-i0022-a000063,Pop tab,53,7,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000049.jpg,22,63
+taco-i0076-a000193,Pop tab,53,15,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_1/000098.JPG,76,193
+taco-i0455-a001612,Pop tab,53,22,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000054.jpg,455,1612
+taco-i0614-a001925,Pop tab,53,30,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000013.jpg,614,1925
+taco-i0818-a002560,Pop tab,53,37,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_3/IMG_4868.JPG,818,2560
+taco-i1123-a003449,Pop tab,53,45,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000057.JPG,1123,3449
+taco-i1454-a004616,Pop tab,53,52,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000054.jpg,1454,4616
+taco-i0130-a000439,Scrap metal,17,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_10/000029.jpg,130,439
+taco-i0219-a000735,Scrap metal,17,2,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000018.jpg,219,735
+taco-i0219-a000738,Scrap metal,17,5,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000018.jpg,219,738
+taco-i0219-a000740,Scrap metal,17,7,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000018.jpg,219,740
+taco-i0463-a001640,Scrap metal,17,9,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_13/000062.jpg,463,1640
+taco-i0653-a002113,Scrap metal,17,11,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000052.jpg,653,2113
+taco-i1106-a003298,Scrap metal,17,14,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_6/000073.JPG,1106,3298
+taco-i1419-a004526,Scrap metal,17,16,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000019.jpg,1419,4526
+taco-i0077-a000194,Six pack rings,5,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000099.JPG,77,194
+taco-i0732-a002304,Six pack rings,5,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_2/000054.JPG,732,2304
+taco-i0732-a002305,Six pack rings,5,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_2/000054.JPG,732,2305
+taco-i1027-a003052,Six pack rings,5,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_5/000010.JPG,1027,3052
+taco-i1370-a004402,Six pack rings,5,4,full_review_because_n_at_most_10,data/taco-dataset/data/batch_8/000070.jpg,1370,4402
+taco-i0070-a000167,Spread tub,9,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000092.JPG,70,167
+taco-i0071-a000169,Spread tub,9,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000093.JPG,71,169
+taco-i0098-a000261,Spread tub,9,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000127.JPG,98,261
+taco-i0223-a000747,Spread tub,9,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_11/000022.jpg,223,747
+taco-i0825-a002572,Spread tub,9,4,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_4879.JPG,825,2572
+taco-i1071-a003176,Spread tub,9,5,full_review_because_n_at_most_10,data/taco-dataset/data/batch_5/000057.JPG,1071,3176
+taco-i1213-a003752,Spread tub,9,6,full_review_because_n_at_most_10,data/taco-dataset/data/batch_7/000049.JPG,1213,3752
+taco-i1220-a003788,Spread tub,9,7,full_review_because_n_at_most_10,data/taco-dataset/data/batch_7/000056.JPG,1220,3788
+taco-i1400-a004473,Spread tub,9,8,full_review_because_n_at_most_10,data/taco-dataset/data/batch_9/000000.jpg,1400,4473
+taco-i0084-a000214,Toilet tube,4,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000106.JPG,84,214
+taco-i0084-a000215,Toilet tube,4,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000106.JPG,84,215
+taco-i0084-a000216,Toilet tube,4,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000106.JPG,84,216
+taco-i0099-a000269,Toilet tube,4,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_1/000128.JPG,99,269
+taco-i0465-a001642,Tupperware,4,0,full_review_because_n_at_most_10,data/taco-dataset/data/batch_13/000064.jpg,465,1642
+taco-i0872-a002713,Tupperware,4,1,full_review_because_n_at_most_10,data/taco-dataset/data/batch_3/IMG_5066.JPG,872,2713
+taco-i1109-a003390,Tupperware,4,2,full_review_because_n_at_most_10,data/taco-dataset/data/batch_6/000070.JPG,1109,3390
+taco-i1114-a003407,Tupperware,4,3,full_review_because_n_at_most_10,data/taco-dataset/data/batch_6/000064.JPG,1114,3407
+taco-i0295-a000892,Wrapping paper,11,0,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_11/000094.jpg,295,892
+taco-i0312-a000946,Wrapping paper,11,1,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_12/000011.jpg,312,946
+taco-i0523-a001738,Wrapping paper,11,3,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_14/000022.jpg,523,1738
+taco-i0609-a001905,Wrapping paper,11,4,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000008.jpg,609,1905
+taco-i0624-a001982,Wrapping paper,11,6,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000023.jpg,624,1982
+taco-i0629-a002012,Wrapping paper,11,7,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_15/000028.jpg,629,2012
+taco-i0875-a002764,Wrapping paper,11,9,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_4/000032.JPG,875,2764
+taco-i1452-a004602,Wrapping paper,11,10,even_spacing_min_8_or_ceil_sqrt,data/taco-dataset/data/batch_9/000052.jpg,1452,4602

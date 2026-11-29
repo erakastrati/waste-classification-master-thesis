@@ -1,0 +1,98 @@
+review_id,original_category,original_target,classification,stored_reason,visual_justification,evidence_file
+taco-i0500-a001699,Plastic film,plastic,withheld_not_confirmed,,Grass fills the crop. Only a thin translucent edge is visible.,priority_review_effective_2026_11_26.csv
+taco-i0529-a001746,Plastic film,plastic,withheld_not_confirmed,,Almost empty frame with a narrow sliver.,priority_review_effective_2026_11_26.csv
+taco-i0535-a001753,Plastic film,plastic,withheld_not_confirmed,,Grass and a narrow unidentifiable strip.,priority_review_effective_2026_11_26.csv
+taco-i0558-a001788,Plastic film,plastic,withheld_not_confirmed,,Mostly blank frame and a dark sliver.,priority_review_effective_2026_11_26.csv
+taco-i0586-a001831,Other plastic wrapper,plastic,withheld_not_confirmed,,"Blurred gray texture, no object.",priority_review_effective_2026_11_26.csv
+taco-i0594-a001843,Other plastic wrapper,plastic,withheld_not_confirmed,,Dark blurred patch.,priority_review_effective_2026_11_26.csv
+taco-i0613-a001923,Other plastic wrapper,plastic,withheld_not_confirmed,,"Pale fibers, like hair or dry grass.",priority_review_effective_2026_11_26.csv
+taco-i0630-a002029,Other plastic wrapper,plastic,withheld_not_confirmed,,A green sliver among leaves.,priority_review_effective_2026_11_26.csv
+taco-i0630-a002032,Other plastic wrapper,plastic,withheld_not_confirmed,,Tiny green fragment in a blank frame.,priority_review_effective_2026_11_26.csv
+taco-i0630-a002034,Other plastic wrapper,plastic,withheld_not_confirmed,,Tiny green fragment.,priority_review_effective_2026_11_26.csv
+taco-i0318-a000956,Crisp packet,plastic,withheld_not_confirmed,,Dark soil and a tiny edge.,priority_review_effective_2026_11_26.csv
+taco-i0589-a001836,Styrofoam piece,plastic,withheld_not_confirmed,,Blank frame and a tiny sliver.,priority_review_effective_2026_11_26.csv
+taco-i1354-a004340,Single-use carrier bag,plastic,withheld_not_confirmed,,Tiny blurred patch. No bag is identifiable.,priority_review_effective_2026_11_26.csv
+taco-i1215-a003780,Paper cup,paper,withheld_not_confirmed,,Dark unidentifiable shape.,priority_review_effective_2026_11_26.csv
+taco-i0712-a002264,Tissues,paper,withheld_not_confirmed,incorrect_annotation,"Source crop is a stack of flat white sheets in a tray, not loose tissue.",priority_review_effective_2026_11_26.csv
+taco-i0864-a002684,Tissues,paper,withheld_not_confirmed,incorrect_annotation,"Source crop is a flat white sheet, not a crumpled tissue.",priority_review_effective_2026_11_26.csv
+taco-i1353-a004313,Garbage bag,plastic,withheld_not_confirmed,,"A dark horizontal band, not an identifiable bag.",priority_review_effective_2026_11_26.csv
+taco-i0538-a001759,Aluminium foil,metal,withheld_not_confirmed,background_only,Source crop is dry grass and a hairline pale edge. No foil object is identifiable.,priority_review_effective_2026_11_26.csv
+taco-i0603-a001889,Paper cup,paper,withheld_not_confirmed,incorrect_annotation,Source crop is a blurred brown mass. No cup is visible.,priority_review_effective_2026_11_26.csv
+taco-i0607-a001897,Disposable plastic cup,plastic,withheld_not_confirmed,background_only,Mulch and a thin clear strip. No cup.,priority_review_effective_2026_11_26.csv
+taco-i0362-a001256,Other plastic wrapper,plastic,withheld_not_confirmed,background_only,Dark blurred patch. No wrapper.,priority_review_effective_2026_11_26.csv
+taco-i0362-a001259,Other plastic wrapper,plastic,withheld_not_confirmed,background_only,Dark blurred patch. No wrapper.,priority_review_effective_2026_11_26.csv
+taco-i0416-a001477,Other plastic wrapper,plastic,withheld_not_confirmed,incorrect_annotation,Blurred brown patch. No wrapper.,priority_review_effective_2026_11_26.csv
+taco-i1323-a004178,Other plastic wrapper,plastic,withheld_not_confirmed,incorrect_annotation,Dark blurred band. No wrapper is identifiable.,priority_review_effective_2026_11_26.csv
+taco-i0136-a000486,Plastic film,plastic,withheld_not_confirmed,incorrect_annotation,Dark strip. No film is identifiable.,priority_review_effective_2026_11_26.csv
+taco-i0460-a001628,Foam cup,plastic,withheld_not_confirmed,incorrect_annotation,Dark debris. No foam cup.,ambiguous_review_batch1_2026_11_26.csv
+taco-i0172-a000581,Other plastic,plastic,withheld_not_confirmed,incorrect_annotation,A white cord. It is not an identifiable plastic object.,ambiguous_review_batch2_2026_11_26.csv
+taco-i0175-a000586,Other plastic,plastic,withheld_not_confirmed,incorrect_annotation,A white cord. No plastic object is identifiable.,ambiguous_review_batch2_2026_11_26.csv
+taco-i0326-a001018,Other plastic,plastic,withheld_not_confirmed,background_only,Debris without an identifiable plastic object.,ambiguous_review_batch3_2026_11_26.csv
+taco-i0326-a001019,Other plastic,plastic,withheld_not_confirmed,background_only,Debris without an identifiable plastic object.,ambiguous_review_batch3_2026_11_26.csv
+taco-i0605-a001894,Other plastic,plastic,withheld_not_confirmed,background_only,Dark crop. No plastic object.,ambiguous_review_batch3_2026_11_26.csv
+taco-i0611-a001914,Other plastic,plastic,withheld_not_confirmed,background_only,Grey texture. No plastic object.,ambiguous_review_batch3_2026_11_26.csv
+taco-i0611-a001915,Other plastic,plastic,withheld_not_confirmed,background_only,Grey texture. No plastic object.,ambiguous_review_batch3_2026_11_26.csv
+taco-i0611-a001916,Other plastic,plastic,withheld_not_confirmed,background_only,Blue texture. No plastic object.,ambiguous_review_batch3_2026_11_26.csv
+taco-i1285-a003972,Other plastic,plastic,withheld_generic_justification,incorrect_annotation,The visible object is a different kind of object from the annotation.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0197-a000679,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0278-a000859,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0296-a000897,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0296-a000898,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0296-a000899,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0296-a000900,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0298-a000906,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0324-a000974,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0326-a001003,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0327-a001041,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0327-a001042,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0329-a001060,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0329-a001062,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0329-a001063,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0331-a001073,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0332-a001086,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0195-a000668,Aluminium blister pack,metal,withheld_generic_justification,incorrect_annotation,The visible object is a different kind of object from the annotation.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0329-a001056,Aluminium blister pack,metal,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0298-a000905,Drink carton,cardboard,withheld_generic_justification,background_only,Background only. The annotated object is absent.,ambiguous_review_batch4_2026_11_26.csv
+taco-i0338-a001112,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0394-a001411,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0394-a001412,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0404-a001432,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0445-a001576,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0564-a001795,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0577-a001812,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0582-a001826,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0594-a001844,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0601-a001887,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0604-a001891,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0606-a001896,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0608-a001904,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0610-a001909,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0611-a001919,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0614-a001930,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0616-a001941,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0616-a001942,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0621-a001967,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0672-a002162,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0785-a002501,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i0835-a002595,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch5_2026_11_26.csv
+taco-i1213-a003760,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch6_2026_11_26.csv
+taco-i1213-a003764,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch6_2026_11_26.csv
+taco-i1225-a003806,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch6_2026_11_26.csv
+taco-i1410-a004508,Unlabeled litter,trash,withheld_generic_justification,background_only,Background only. No litter object is identifiable.,ambiguous_review_batch6_2026_11_26.csv
+taco-i0472-a001649,Other carton,cardboard,withheld_generic_justification,incorrect_annotation,The visible object is not a carton.,broad_review_verdicts_2026_11_26.csv
+taco-i0518-a001725,Other carton,cardboard,withheld_generic_justification,incorrect_annotation,The visible object is not a carton.,broad_review_verdicts_2026_11_26.csv
+taco-i0522-a001732,Other carton,cardboard,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0560-a001790,Other carton,cardboard,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0563-a001794,Other carton,cardboard,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0572-a001806,Other carton,cardboard,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0610-a001906,Other carton,cardboard,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i1029-a003056,Other carton,cardboard,withheld_generic_justification,incorrect_annotation,The visible object is not a carton.,broad_review_verdicts_2026_11_26.csv
+taco-i0334-a001094,Other plastic bottle,plastic,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0362-a001254,Other plastic bottle,plastic,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0543-a001764,Other plastic bottle,plastic,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0578-a001813,Other plastic bottle,plastic,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0595-a001845,Other plastic bottle,plastic,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0604-a001892,Other plastic bottle,plastic,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0363-a001286,Other plastic container,plastic,withheld_generic_justification,background_only,Background only. The annotated object is absent.,broad_review_verdicts_2026_11_26.csv
+taco-i0186-a000616,Metal lid,metal,withheld_generic_justification,incorrect_annotation,The visible object is not the annotated category.,name_specific_small_verdicts_2026_11_26.csv
+taco-i1035-a003084,Plastic glooves,plastic,withheld_generic_justification,background_only,Background only. The annotated object is absent.,name_specific_small_verdicts_2026_11_26.csv

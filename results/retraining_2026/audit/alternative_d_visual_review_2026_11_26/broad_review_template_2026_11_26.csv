@@ -1,0 +1,140 @@
+review_id,image_id,annotation_id,source_path,original_category,historical_mapping,implemented_mapping,sheet_file,sheet_row,sheet_col
+taco-i0001-a000003,1,3,data/taco-dataset/data/batch_1/000008.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,1,1
+taco-i0011-a000030,11,30,data/taco-dataset/data/batch_1/000014.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,1,2
+taco-i0053-a000136,53,136,data/taco-dataset/data/batch_1/000071.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,1,3
+taco-i0070-a000166,70,166,data/taco-dataset/data/batch_1/000092.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,1,4
+taco-i0098-a000258,98,258,data/taco-dataset/data/batch_1/000127.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,1,5
+taco-i0098-a000259,98,259,data/taco-dataset/data/batch_1/000127.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,2,1
+taco-i0099-a000263,99,263,data/taco-dataset/data/batch_1/000128.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,2,2
+taco-i0099-a000265,99,265,data/taco-dataset/data/batch_1/000128.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,2,3
+taco-i0100-a000279,100,279,data/taco-dataset/data/batch_1/000129.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,2,4
+taco-i0100-a000281,100,281,data/taco-dataset/data/batch_1/000129.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,2,5
+taco-i0100-a000282,100,282,data/taco-dataset/data/batch_1/000129.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,3,1
+taco-i0137-a000487,137,487,data/taco-dataset/data/batch_10/000036.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,3,2
+taco-i0138-a000502,138,502,data/taco-dataset/data/batch_10/000037.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,3,3
+taco-i0138-a000503,138,503,data/taco-dataset/data/batch_10/000037.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,3,4
+taco-i0147-a000531,147,531,data/taco-dataset/data/batch_10/000046.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,3,5
+taco-i0189-a000635,189,635,data/taco-dataset/data/batch_10/000088.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,4,1
+taco-i0232-a000769,232,769,data/taco-dataset/data/batch_11/000031.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,4,2
+taco-i0254-a000801,254,801,data/taco-dataset/data/batch_11/000053.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,4,3
+taco-i0290-a000884,290,884,data/taco-dataset/data/batch_11/000089.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,4,4
+taco-i0305-a000931,305,931,data/taco-dataset/data/batch_12/000004.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_01_Other_carton.png,4,5
+taco-i0344-a001132,344,1132,data/taco-dataset/data/batch_12/000043.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,1,1
+taco-i0406-a001438,406,1438,data/taco-dataset/data/batch_13/000005.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,1,2
+taco-i0406-a001439,406,1439,data/taco-dataset/data/batch_13/000005.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,1,3
+taco-i0410-a001451,410,1451,data/taco-dataset/data/batch_13/000009.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,1,4
+taco-i0416-a001478,416,1478,data/taco-dataset/data/batch_13/000015.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,1,5
+taco-i0453-a001591,453,1591,data/taco-dataset/data/batch_13/000052.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,2,1
+taco-i0454-a001594,454,1594,data/taco-dataset/data/batch_13/000053.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,2,2
+taco-i0457-a001623,457,1623,data/taco-dataset/data/batch_13/000056.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,2,3
+taco-i0472-a001649,472,1649,data/taco-dataset/data/batch_13/000071.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,2,4
+taco-i0479-a001656,479,1656,data/taco-dataset/data/batch_13/000078.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,2,5
+taco-i0518-a001725,518,1725,data/taco-dataset/data/batch_14/000017.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,3,1
+taco-i0521-a001729,521,1729,data/taco-dataset/data/batch_14/000020.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,3,2
+taco-i0522-a001732,522,1732,data/taco-dataset/data/batch_14/000021.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,3,3
+taco-i0560-a001790,560,1790,data/taco-dataset/data/batch_14/000059.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,3,4
+taco-i0563-a001794,563,1794,data/taco-dataset/data/batch_14/000062.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,3,5
+taco-i0572-a001806,572,1806,data/taco-dataset/data/batch_14/000071.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,4,1
+taco-i0610-a001906,610,1906,data/taco-dataset/data/batch_15/000009.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,4,2
+taco-i0659-a002126,659,2126,data/taco-dataset/data/batch_15/000058.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,4,3
+taco-i0689-a002209,689,2209,data/taco-dataset/data/batch_2/000005.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,4,4
+taco-i0692-a002214,692,2214,data/taco-dataset/data/batch_2/000008.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_02_Other_carton.png,4,5
+taco-i0692-a002215,692,2215,data/taco-dataset/data/batch_2/000008.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,1,1
+taco-i0697-a002227,697,2227,data/taco-dataset/data/batch_2/000015.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,1,2
+taco-i0715-a002272,715,2272,data/taco-dataset/data/batch_2/000035.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,1,3
+taco-i0746-a002331,746,2331,data/taco-dataset/data/batch_2/000069.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,1,4
+taco-i0755-a002346,755,2346,data/taco-dataset/data/batch_2/000079.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,1,5
+taco-i0759-a002359,759,2359,data/taco-dataset/data/batch_2/000083.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,2,1
+taco-i0795-a002515,795,2515,data/taco-dataset/data/batch_3/IMG_5044.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,2,2
+taco-i0796-a002516,796,2516,data/taco-dataset/data/batch_3/IMG_5045.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,2,3
+taco-i0812-a002546,812,2546,data/taco-dataset/data/batch_3/IMG_4855.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,2,4
+taco-i0817-a002557,817,2557,data/taco-dataset/data/batch_3/IMG_4865.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,2,5
+taco-i0821-a002565,821,2565,data/taco-dataset/data/batch_3/IMG_4875.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,3,1
+taco-i0823-a002568,823,2568,data/taco-dataset/data/batch_3/IMG_4877.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,3,2
+taco-i0824-a002570,824,2570,data/taco-dataset/data/batch_3/IMG_4878.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,3,3
+taco-i0834-a002591,834,2591,data/taco-dataset/data/batch_3/IMG_4901.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,3,4
+taco-i0869-a002708,869,2708,data/taco-dataset/data/batch_3/IMG_5063.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,3,5
+taco-i0870-a002709,870,2709,data/taco-dataset/data/batch_3/IMG_5064.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,4,1
+taco-i0873-a002715,873,2715,data/taco-dataset/data/batch_3/IMG_5067.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,4,2
+taco-i0928-a002843,928,2843,data/taco-dataset/data/batch_4/000058.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,4,3
+taco-i0988-a002966,988,2966,data/taco-dataset/data/batch_5/000097.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,4,4
+taco-i1029-a003056,1029,3056,data/taco-dataset/data/batch_5/000012.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_03_Other_carton.png,4,5
+taco-i1032-a003078,1032,3078,data/taco-dataset/data/batch_5/000015.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,1,1
+taco-i1070-a003175,1070,3175,data/taco-dataset/data/batch_5/000056.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,1,2
+taco-i1085-a003259,1085,3259,data/taco-dataset/data/batch_6/000096.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,1,3
+taco-i1121-a003425,1121,3425,data/taco-dataset/data/batch_6/000056.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,1,4
+taco-i1194-a003686,1194,3686,data/taco-dataset/data/batch_7/000023.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,1,5
+taco-i1194-a003687,1194,3687,data/taco-dataset/data/batch_7/000023.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,2,1
+taco-i1213-a003755,1213,3755,data/taco-dataset/data/batch_7/000049.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,2,2
+taco-i1239-a003843,1239,3843,data/taco-dataset/data/batch_7/000078.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,2,3
+taco-i1239-a003844,1239,3844,data/taco-dataset/data/batch_7/000078.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,2,4
+taco-i1239-a003846,1239,3846,data/taco-dataset/data/batch_7/000078.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,2,5
+taco-i1239-a003848,1239,3848,data/taco-dataset/data/batch_7/000078.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,3,1
+taco-i1246-a003891,1246,3891,data/taco-dataset/data/batch_7/000085.JPG,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,3,2
+taco-i1325-a004193,1325,4193,data/taco-dataset/data/batch_8/000025.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,3,3
+taco-i1329-a004225,1329,4225,data/taco-dataset/data/batch_8/000029.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,3,4
+taco-i1344-a004286,1344,4286,data/taco-dataset/data/batch_8/000044.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,3,5
+taco-i1351-a004304,1351,4304,data/taco-dataset/data/batch_8/000051.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,4,1
+taco-i1357-a004349,1357,4349,data/taco-dataset/data/batch_8/000057.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,4,2
+taco-i1375-a004427,1375,4427,data/taco-dataset/data/batch_8/000075.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,4,3
+taco-i1378-a004434,1378,4434,data/taco-dataset/data/batch_8/000078.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,4,4
+taco-i1393-a004461,1393,4461,data/taco-dataset/data/batch_8/000093.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_04_Other_carton.png,4,5
+taco-i1396-a004466,1396,4466,data/taco-dataset/data/batch_8/000096.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_05_Other_carton.png,1,1
+taco-i1463-a004649,1463,4649,data/taco-dataset/data/batch_9/000063.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_05_Other_carton.png,1,2
+taco-i1484-a004716,1484,4716,data/taco-dataset/data/batch_9/000084.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_05_Other_carton.png,1,3
+taco-i1485-a004725,1485,4725,data/taco-dataset/data/batch_9/000085.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_05_Other_carton.png,1,4
+taco-i1486-a004729,1486,4729,data/taco-dataset/data/batch_9/000086.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_05_Other_carton.png,1,5
+taco-i1486-a004730,1486,4730,data/taco-dataset/data/batch_9/000086.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_05_Other_carton.png,2,1
+taco-i1499-a004782,1499,4782,data/taco-dataset/data/batch_9/000099.jpg,Other carton,cardboard,cardboard,broad_contact_sheets/broad_05_Other_carton.png,2,2
+taco-i0005-a000013,5,13,data/taco-dataset/data/batch_1/000047.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,2,3
+taco-i0012-a000032,12,32,data/taco-dataset/data/batch_1/000048.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,2,4
+taco-i0014-a000046,14,46,data/taco-dataset/data/batch_1/000056.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,2,5
+taco-i0015-a000047,15,47,data/taco-dataset/data/batch_1/000058.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,3,1
+taco-i0015-a000048,15,48,data/taco-dataset/data/batch_1/000058.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,3,2
+taco-i0023-a000065,23,65,data/taco-dataset/data/batch_1/000054.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,3,3
+taco-i0023-a000066,23,66,data/taco-dataset/data/batch_1/000054.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,3,4
+taco-i0043-a000107,43,107,data/taco-dataset/data/batch_1/000035.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,3,5
+taco-i0043-a000108,43,108,data/taco-dataset/data/batch_1/000035.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,4,1
+taco-i0084-a000217,84,217,data/taco-dataset/data/batch_1/000106.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,4,2
+taco-i0084-a000218,84,218,data/taco-dataset/data/batch_1/000106.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,4,3
+taco-i0099-a000271,99,271,data/taco-dataset/data/batch_1/000128.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,4,4
+taco-i0102-a000310,102,310,data/taco-dataset/data/batch_10/000001.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_05_Other_carton.png,4,5
+taco-i0220-a000741,220,741,data/taco-dataset/data/batch_11/000019.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,1,1
+taco-i0222-a000746,222,746,data/taco-dataset/data/batch_11/000021.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,1,2
+taco-i0235-a000772,235,772,data/taco-dataset/data/batch_11/000034.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,1,3
+taco-i0237-a000774,237,774,data/taco-dataset/data/batch_11/000036.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,1,4
+taco-i0334-a001094,334,1094,data/taco-dataset/data/batch_12/000033.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,1,5
+taco-i0362-a001254,362,1254,data/taco-dataset/data/batch_12/000061.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,2,1
+taco-i0414-a001461,414,1461,data/taco-dataset/data/batch_13/000013.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,2,2
+taco-i0427-a001545,427,1545,data/taco-dataset/data/batch_13/000026.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,2,3
+taco-i0435-a001557,435,1557,data/taco-dataset/data/batch_13/000034.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,2,4
+taco-i0435-a001558,435,1558,data/taco-dataset/data/batch_13/000034.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,2,5
+taco-i0507-a001708,507,1708,data/taco-dataset/data/batch_14/000006.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,3,1
+taco-i0508-a001710,508,1710,data/taco-dataset/data/batch_14/000007.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,3,2
+taco-i0522-a001731,522,1731,data/taco-dataset/data/batch_14/000021.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,3,3
+taco-i0543-a001764,543,1764,data/taco-dataset/data/batch_14/000042.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,3,4
+taco-i0578-a001813,578,1813,data/taco-dataset/data/batch_14/000077.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,3,5
+taco-i0595-a001845,595,1845,data/taco-dataset/data/batch_14/000094.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,4,1
+taco-i0604-a001892,604,1892,data/taco-dataset/data/batch_15/000003.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,4,2
+taco-i0679-a002183,679,2183,data/taco-dataset/data/batch_15/000078.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,4,3
+taco-i0686-a002198,686,2198,data/taco-dataset/data/batch_2/000000.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,4,4
+taco-i0755-a002347,755,2347,data/taco-dataset/data/batch_2/000079.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_06_Other_plastic_bottle.png,4,5
+taco-i0803-a002528,803,2528,data/taco-dataset/data/batch_3/IMG_5053.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,1,1
+taco-i0840-a002609,840,2609,data/taco-dataset/data/batch_3/IMG_4915.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,1,2
+taco-i0962-a002888,962,2888,data/taco-dataset/data/batch_4/000097.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,1,3
+taco-i0995-a002975,995,2975,data/taco-dataset/data/batch_5/000066.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,1,4
+taco-i1105-a003294,1105,3294,data/taco-dataset/data/batch_6/000074.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,1,5
+taco-i1107-a003306,1107,3306,data/taco-dataset/data/batch_6/000072.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,2,1
+taco-i1234-a003826,1234,3826,data/taco-dataset/data/batch_7/000072.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,2,2
+taco-i1269-a003935,1269,3935,data/taco-dataset/data/batch_7/000110.JPG,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,2,3
+taco-i1331-a004228,1331,4228,data/taco-dataset/data/batch_8/000031.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,2,4
+taco-i1344-a004290,1344,4290,data/taco-dataset/data/batch_8/000044.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,2,5
+taco-i1347-a004295,1347,4295,data/taco-dataset/data/batch_8/000047.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,3,1
+taco-i1351-a004306,1351,4306,data/taco-dataset/data/batch_8/000051.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,3,2
+taco-i1383-a004442,1383,4442,data/taco-dataset/data/batch_8/000083.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,3,3
+taco-i1408-a004493,1408,4493,data/taco-dataset/data/batch_9/000008.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,3,4
+taco-i1493-a004761,1493,4761,data/taco-dataset/data/batch_9/000093.jpg,Other plastic bottle,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,3,5
+taco-i0106-a000354,106,354,data/taco-dataset/data/batch_10/000005.jpg,Other plastic container,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,4,1
+taco-i0108-a000367,108,367,data/taco-dataset/data/batch_10/000007.jpg,Other plastic container,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,4,2
+taco-i0363-a001286,363,1286,data/taco-dataset/data/batch_12/000062.jpg,Other plastic container,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,4,3
+taco-i0872-a002712,872,2712,data/taco-dataset/data/batch_3/IMG_5066.JPG,Other plastic container,plastic,plastic,broad_contact_sheets/broad_07_Other_plastic_bottle.png,4,4

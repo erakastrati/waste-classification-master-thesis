@@ -1,0 +1,66 @@
+review_id,original_category,source_file,visual_justification,source_checked,crop_w,crop_h,source_path
+taco-i0479-a001657,Plastic film,pilot_verdicts_2026_11_26.csv,Clear sleeve over a printed disc or booklet. The sleeve and the enclosed object compete.,,2057,1832,data/taco-dataset/data/batch_13/000078.jpg
+taco-i0623-a001976,Other plastic wrapper,pilot_verdicts_2026_11_26.csv,A pale flat printed piece. It may be paper rather than a plastic wrapper.,,137,92,data/taco-dataset/data/batch_15/000022.jpg
+taco-i0308-a000935,Crisp packet,pilot_verdicts_2026_11_26.csv,Mud with a small colored fragment. The packet is not identifiable.,,1477,1069,data/taco-dataset/data/batch_12/000007.jpg
+taco-i0879-a002772,Disposable plastic cup,pilot_verdicts_2026_11_26.csv,Tiny translucent square. Too little of the object is shown.,,61,57,data/taco-dataset/data/batch_4/000002.JPG
+taco-i0879-a002773,Disposable plastic cup,pilot_verdicts_2026_11_26.csv,Tiny cup-like fragment in a large blank frame.,,67,63,data/taco-dataset/data/batch_4/000002.JPG
+taco-i1008-a003008,Disposable plastic cup,pilot_verdicts_2026_11_26.csv,"Broken clear shards. They may be a cup, but the object is no longer identifiable as one.",,291,387,data/taco-dataset/data/batch_5/000120.JPG
+taco-i1062-a003147,Disposable plastic cup,pilot_verdicts_2026_11_26.csv,"Mostly grass, with a translucent piece.",,189,207,data/taco-dataset/data/batch_5/000047.JPG
+taco-i1064-a003152,Disposable plastic cup,pilot_verdicts_2026_11_26.csv,"Dark, soft image. No cup shape is readable.",,266,310,data/taco-dataset/data/batch_5/000049.JPG
+taco-i1064-a003153,Disposable plastic cup,pilot_verdicts_2026_11_26.csv,Dark frame. No readable object.,,165,163,data/taco-dataset/data/batch_5/000049.JPG
+taco-i0575-a001810,Styrofoam piece,pilot_verdicts_2026_11_26.csv,Grass with a small pale piece. The piece is not clearly foam.,,813,572,data/taco-dataset/data/batch_14/000074.jpg
+taco-i0656-a002118,Styrofoam piece,pilot_verdicts_2026_11_26.csv,Blurred pale lumps. Foam is not clear enough to label.,,161,140,data/taco-dataset/data/batch_15/000055.jpg
+taco-i0906-a002814,Styrofoam piece,pilot_verdicts_2026_11_26.csv,Small pale fragment. Material is not clear.,,67,132,data/taco-dataset/data/batch_4/000034.JPG
+taco-i1136-a003474,Aluminium foil,pilot_verdicts_2026_11_26.csv,Dark brown strip. It does not show the foil surface seen in the neighboring crops.,,213,107,data/taco-dataset/data/batch_6/000041.JPG
+taco-i1202-a003705,Paper cup,pilot_verdicts_2026_11_26.csv,Small pale cup fragment. The material is not clear at this size.,,84,64,data/taco-dataset/data/batch_7/000035.JPG
+taco-i1213-a003767,Paper cup,pilot_verdicts_2026_11_26.csv,Tiny partial cup in a blank frame.,,90,71,data/taco-dataset/data/batch_7/000049.JPG
+taco-i0457-a001617,Tissues,pilot_verdicts_2026_11_26.csv,Crumpled red and white material. It may be paper or textile rather than tissue.,,407,331,data/taco-dataset/data/batch_13/000056.jpg
+taco-i0630-a002040,Tissues,pilot_verdicts_2026_11_26.csv,"Brown crumpled sheet. It looks like kraft paper, not a soft tissue.",,233,240,data/taco-dataset/data/batch_15/000029.jpg
+taco-i0685-a002196,Tissues,pilot_verdicts_2026_11_26.csv,White material wrapped around a bottle. The bottle and the sheet compete.,,578,426,data/taco-dataset/data/batch_15/000084.jpg
+taco-i0712-a002264,Tissues,pilot_verdicts_2026_11_26.csv,"A neat stack of white sheets in a tray. This looks like paper sheets, not loose tissue.",,835,584,data/taco-dataset/data/batch_2/000032.JPG
+taco-i0815-a002552,Tissues,pilot_verdicts_2026_11_26.csv,A cup or container with a straw and white material. Several objects share the crop.,,273,309,data/taco-dataset/data/batch_3/IMG_4860.JPG
+taco-i0864-a002684,Tissues,pilot_verdicts_2026_11_26.csv,A flat white rectangle. It matches a paper sheet more than a crumpled tissue.,,316,197,data/taco-dataset/data/batch_3/IMG_4950.JPG
+taco-i0245-a000787,Garbage bag,pilot_verdicts_2026_11_26.csv,"Mostly blank, with a small black area. The bag is not shown well enough.",,1379,615,data/taco-dataset/data/batch_11/000044.jpg
+taco-i0689-a002207,Garbage bag,pilot_verdicts_2026_11_26.csv,"The visible objects are a cardboard box and papers, not a garbage bag.",,1276,1155,data/taco-dataset/data/batch_2/000005.JPG
+taco-i0705-a002242,Garbage bag,pilot_verdicts_2026_11_26.csv,Red bin containing waste. The bin is not a garbage bag.,,1344,699,data/taco-dataset/data/batch_2/000023.JPG
+taco-i0098-a000257,Garbage bag,continuation_verdicts_2026_11_26.csv,Source crop is a black tray and a printed mozzarella label. A bag is not the subject.,yes,2447,1097,data/taco-dataset/data/batch_1/000127.JPG
+taco-i1456-a004627,Tissues,continuation_verdicts_2026_11_26.csv,"Source crop is a small flat silver rectangle. It could be foil or a coated sheet, not crumpled tissue.",yes,119,109,data/taco-dataset/data/batch_9/000056.jpg
+taco-i0099-a000274,Aluminium foil,continuation_verdicts_2026_11_26.csv,Source crop shows bare foil with a green glass bottle across it. The bottle is a different class and fills much of the frame.,yes,704,570,data/taco-dataset/data/batch_1/000128.JPG
+taco-i0860-a002677,Paper cup,continuation_verdicts_2026_11_26.csv,"Source crop is a tiny green and white curve in grass. It may be a cup rim, but it is too small to identify.",yes,69,60,data/taco-dataset/data/batch_3/IMG_4969.JPG
+taco-i0318-a000955,Paper cup,continuation_verdicts_2026_11_26.csv,Source crop is wet gravel with one small white ridged corner.,yes,263,234,data/taco-dataset/data/batch_12/000017.jpg
+taco-i0460-a001633,Paper cup,continuation_verdicts_2026_11_26.csv,"Source crop is mostly dry leaves, with a white cup edge and a blue can sharing the frame.",yes,1207,1060,data/taco-dataset/data/batch_13/000059.jpg
+taco-i0275-a000842,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Rectangular white porous block on the contact sheet. Foam and a masonry block both remain possible.,no,498,456,data/taco-dataset/data/batch_11/000074.jpg
+taco-i0275-a000845,Styrofoam piece,continuation_verdicts_2026_11_26.csv,"Source crop is a white porous block among leaves. The surface does not clearly show foam beads, so foam and masonry both remain possible.",yes,1009,374,data/taco-dataset/data/batch_11/000074.jpg
+taco-i0276-a000855,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Tiny pale fragment.,no,62,51,data/taco-dataset/data/batch_11/000075.jpg
+taco-i0280-a000869,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Blurred pale fragment.,no,108,94,data/taco-dataset/data/batch_11/000079.jpg
+taco-i0363-a001284,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Small pale fragment.,no,99,116,data/taco-dataset/data/batch_12/000062.jpg
+taco-i0363-a001293,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Blurred partial white piece.,no,101,100,data/taco-dataset/data/batch_12/000062.jpg
+taco-i0954-a002879,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Small foam fragment in a large blank frame.,no,93,56,data/taco-dataset/data/batch_4/000088.JPG
+taco-i1010-a003015,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Tiny foam fragment.,no,67,68,data/taco-dataset/data/batch_5/000111.JPG
+taco-i1189-a003666,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Tiny foam fragment.,no,68,54,data/taco-dataset/data/batch_7/000018.JPG
+taco-i1192-a003670,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Flat gray piece. It may be stone or dirty foam.,no,393,220,data/taco-dataset/data/batch_7/000021.JPG
+taco-i1268-a003934,Styrofoam piece,continuation_verdicts_2026_11_26.csv,Blue residue on wood. A separate foam object is not clear.,no,152,184,data/taco-dataset/data/batch_7/000109.JPG
+taco-i1346-a004293,Styrofoam piece,continuation_verdicts_2026_11_26.csv,"Dirty flat white sheet. It may be foam, paper, or a coated board.",no,204,113,data/taco-dataset/data/batch_8/000046.jpg
+taco-i0098-a000262,Tissues,continuation_verdicts_2026_11_26.csv,Dark frame with a small pale area. The material is not identifiable.,no,291,188,data/taco-dataset/data/batch_1/000127.JPG
+taco-i0112-a000386,Tissues,continuation_verdicts_2026_11_26.csv,"Pink plastic mat or folder. The tissue annotation does not match, and the object could fit plastic or trash.",no,230,325,data/taco-dataset/data/batch_10/000011.jpg
+taco-i0112-a000388,Tissues,continuation_verdicts_2026_11_26.csv,Crumpled white material. It could be tissue or a thin plastic bag.,no,165,112,data/taco-dataset/data/batch_10/000011.jpg
+taco-i0404-a001429,Single-use carrier bag,continuation_verdicts_2026_11_26.csv,Mostly blank frame with a narrow strip of grass or plastic.,no,1623,1007,data/taco-dataset/data/batch_13/000003.jpg
+taco-i0838-a002599,Single-use carrier bag,continuation_verdicts_2026_11_26.csv,Mostly blank frame. A bag is not identifiable.,no,1755,1094,data/taco-dataset/data/batch_3/IMG_4913.JPG
+taco-i1463-a004648,Plastic film,continuation_verdicts_2026_11_26.csv,Blurred blue and white area. Film is not clearly separable from the background.,no,69,133,data/taco-dataset/data/batch_9/000063.jpg
+taco-i1463-a004650,Plastic film,continuation_verdicts_2026_11_26.csv,Blurred blue area in a large blank frame.,no,64,124,data/taco-dataset/data/batch_9/000063.jpg
+taco-i0110-a000372,Single-use carrier bag,continuation_verdicts_2026_11_26.csv,Small pale fragment. A bag is not identifiable.,no,132,112,data/taco-dataset/data/batch_10/000009.jpg
+taco-i0190-a000637,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Dark blurred cup-like shape. The object is not clear enough to label.,no,137,118,data/taco-dataset/data/batch_10/000089.jpg
+taco-i0418-a001482,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,A clear cup and a separate clear plastic bag share the crop.,no,1147,1679,data/taco-dataset/data/batch_13/000017.jpg
+taco-i0460-a001632,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,A white disposable cup and a blue can share the crop.,no,1082,1054,data/taco-dataset/data/batch_13/000059.jpg
+taco-i0567-a001798,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Grass with only a curved clear edge. A cup is not identifiable.,no,1562,1231,data/taco-dataset/data/batch_14/000066.jpg
+taco-i0620-a001959,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Tiny clear fragment in a blank frame.,no,80,70,data/taco-dataset/data/batch_15/000019.jpg
+taco-i0649-a002097,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Broken clear shards. The cup shape is gone.,no,1028,1745,data/taco-dataset/data/batch_15/000048.jpg
+taco-i0677-a002176,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Broken clear shards in leaves.,no,245,245,data/taco-dataset/data/batch_15/000076.jpg
+taco-i0804-a002531,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Tiny dark fragment in a blank frame.,no,75,55,data/taco-dataset/data/batch_3/IMG_5054.JPG
+taco-i0859-a002666,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Blurred gray reflection. No cup is identifiable.,no,131,192,data/taco-dataset/data/batch_3/IMG_4967.JPG
+taco-i1124-a003455,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Dark blurred cup-like area.,no,195,229,data/taco-dataset/data/batch_6/000054.JPG
+taco-i1135-a003472,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Very dark frame. No readable cup.,no,200,231,data/taco-dataset/data/batch_6/000042.JPG
+taco-i1248-a003900,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,Blurred dark cup-like shape.,no,184,208,data/taco-dataset/data/batch_7/000087.JPG
+taco-i1464-a004652,Disposable plastic cup,continuation_verdicts_2026_11_26.csv,White shape among leaves. A cup is not identifiable.,no,191,201,data/taco-dataset/data/batch_9/000064.jpg
+taco-i0143-a000521,Other plastic wrapper,continuation_verdicts_2026_11_26.csv,Small dark fragment. A wrapper is not identifiable.,no,120,90,data/taco-dataset/data/batch_10/000042.jpg
+taco-i0187-a000625,Other plastic wrapper,continuation_verdicts_2026_11_26.csv,"Crumpled silver material. It could be bare foil, which would be metal, or a foil wrapper, which would be trash.",no,375,266,data/taco-dataset/data/batch_10/000086.jpg

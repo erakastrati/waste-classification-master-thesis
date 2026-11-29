@@ -1,0 +1,59 @@
+{
+  "identity_binding": "A review-band pair is cleared only when its canonical paths, file SHA-256 values, decoded-pixel SHA-256 values, dHash, pHash, and 32x32 ZNCC match one stored REJECTED_DIFFERENT_IMAGE decision. A count of four is not clearance. Hash candidates below the review correlation are not whitelisted.",
+  "n_pairs": 4,
+  "pairs": [
+    {
+      "household": "data/comment10_corrected/household/metal/aluminum_food_cans__Image_145.png",
+      "household_file_sha256": "4ee68446422fa18612215df3f001979fb6b03ab9bd83f1897ed3b923ea1a609e",
+      "household_pixel_sha256": "662960536e2d879b6e31648811e36548210588ec0101ba3a161b6d8d5d84574f",
+      "observation": "studio silver food can versus a crushed gold can lid",
+      "pair_id": "HH-VAL-001",
+      "screen_dhash_distance": 8,
+      "screen_phash_distance": 12,
+      "screen_zncc_32": 0.8155196192449224,
+      "validation": "data/trashNet-dataset/metal/metal2.jpg",
+      "validation_file_sha256": "da59c3fa97ea7e9ef2e374a7ccc4cc84d350f3a3e4bcefc6e601d0cc4ecae7ed",
+      "validation_pixel_sha256": "ef2087616bcaf1ebefc70dcac0324c2b1f4bbd17f7df6e67ea5fce2466770b93"
+    },
+    {
+      "household": "data/comment10_corrected/household/metal/aluminum_food_cans__Image_165.png",
+      "household_file_sha256": "f24760a311865f554d76a117fd6d8292061d668cdc8821d9be57e9402590f4b6",
+      "household_pixel_sha256": "f1dbcf6cc793a50de9fddab7d29f5f2f973c6037e18bf86141d13b68ade5abac",
+      "observation": "studio food can with a gold pull-tab versus the same crushed lid",
+      "pair_id": "HH-VAL-002",
+      "screen_dhash_distance": 10,
+      "screen_phash_distance": 14,
+      "screen_zncc_32": 0.7789821475428177,
+      "validation": "data/trashNet-dataset/metal/metal2.jpg",
+      "validation_file_sha256": "da59c3fa97ea7e9ef2e374a7ccc4cc84d350f3a3e4bcefc6e601d0cc4ecae7ed",
+      "validation_pixel_sha256": "ef2087616bcaf1ebefc70dcac0324c2b1f4bbd17f7df6e67ea5fce2466770b93"
+    },
+    {
+      "household": "data/comment10_corrected/household/metal/aluminum_soda_cans__Image_181.png",
+      "household_file_sha256": "d5fb478a41e7670c808c5c77ffb0395544b8124cedb12c50fc714847bb76b790",
+      "household_pixel_sha256": "f4d7a44d19390fe46758c686ab762329a6b610ad4b8c5a6e00d1ec1e787b31b1",
+      "observation": "studio soda-can top versus the same crushed lid",
+      "pair_id": "HH-VAL-003",
+      "screen_dhash_distance": 8,
+      "screen_phash_distance": 16,
+      "screen_zncc_32": 0.7565074190063377,
+      "validation": "data/trashNet-dataset/metal/metal2.jpg",
+      "validation_file_sha256": "da59c3fa97ea7e9ef2e374a7ccc4cc84d350f3a3e4bcefc6e601d0cc4ecae7ed",
+      "validation_pixel_sha256": "ef2087616bcaf1ebefc70dcac0324c2b1f4bbd17f7df6e67ea5fce2466770b93"
+    },
+    {
+      "household": "data/comment10_corrected/household/cardboard/cardboard_packaging__Image_62.png",
+      "household_file_sha256": "b6a0955a5afa274db3f5f5747e4487d4f388e22077eb2cc1f02dd3db19f6e9ed",
+      "household_pixel_sha256": "840e69d946c48640b9a8a661927c028e21ad01cc2ff7e7c85c230b24787e30e0",
+      "observation": "open cardboard cartons versus a green bottle cap",
+      "pair_id": "HH-VAL-004",
+      "screen_dhash_distance": 8,
+      "screen_phash_distance": 20,
+      "screen_zncc_32": 0.7500767419340111,
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "validation_file_sha256": "1bdb6cb2949721018b1a4cb80cfee4c0eea5965df935a5ff2a28603b946ed3ee",
+      "validation_pixel_sha256": "22056cacf3972336f5c00e5b139be29622c004168330d924254bf50908958229"
+    }
+  ],
+  "transforms": "identity only"
+}

@@ -1,0 +1,5961 @@
+{
+  "n_pairs": 247,
+  "pairs": [
+    {
+      "pair_id": 1,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_13.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard150.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "cardboard",
+      "same_class": true,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7661560773849487,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.7661561338629914
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 2,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_13.jpg",
+      "validation": "data/trashNet-dataset/metal/metal331.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7770673036575317,
+      "best_transform": {
+        "transform_index": 6,
+        "phash_distance": 30,
+        "dhash_distance": 15,
+        "zncc_32": 0.7867936331323209
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 8,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.0
+      }
+    },
+    {
+      "pair_id": 3,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_18.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.753462016582489,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.7534622180304429
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 4,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_197.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic359.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 16,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.794067919254303,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 16,
+        "dhash_distance": 10,
+        "zncc_32": 0.7940675119963245
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 8,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.008903550946659964
+      }
+    },
+    {
+      "pair_id": 5,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_24.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7518218755722046,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.7518218274290626
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 4,
+        "usable": true,
+        "scale": 0.6929655033761507
+      }
+    },
+    {
+      "pair_id": 6,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/glass/glass456.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.752836287021637,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 6,
+        "zncc_32": 0.8463811059032573
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 7,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8333278894424438,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 8,
+        "zncc_32": 0.8333278881096464
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 8,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7948206663131714,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 34,
+        "dhash_distance": 8,
+        "zncc_32": 0.7948208674032599
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 9,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 38,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.7618248462677002,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 38,
+        "dhash_distance": 6,
+        "zncc_32": 0.7618249434341209
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 10,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8002777695655823,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 6,
+        "zncc_32": 0.8002781151814441
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 11,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7561016082763672,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 20,
+        "dhash_distance": 12,
+        "zncc_32": 0.7921707880394232
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 12,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_274.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "cardboard",
+      "same_class": true,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8244257569313049,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 34,
+        "dhash_distance": 9,
+        "zncc_32": 0.8244257738898617
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 13,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_274.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7509876489639282,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.7509877138859659
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 14,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_274.jpg",
+      "validation": "data/trashNet-dataset/glass/glass456.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7571293115615845,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.7571293905375373
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 15,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_274.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic232.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8063053488731384,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.8063052692324498
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 16,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_277.jpg",
+      "validation": "data/trashNet-dataset/glass/glass207.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 18,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7863341569900513,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 18,
+        "dhash_distance": 10,
+        "zncc_32": 0.786334156427301
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 17,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_277.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7776684761047363,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 9,
+        "zncc_32": 0.7776685259963533
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 18,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_283.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic234.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7541213035583496,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.7541211612679525
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 19,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_314.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.762902557849884,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 10,
+        "zncc_32": 0.7629026233749524
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 20,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.757767915725708,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 8,
+        "zncc_32": 0.7577679240932172
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 3,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 21,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 3,
+      "screen_zncc_32": 0.8160610795021057,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 18,
+        "dhash_distance": 3,
+        "zncc_32": 0.8604206848558043
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 22,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8206998705863953,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 7,
+        "zncc_32": 0.8273325723465107
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 23,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7607510089874268,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.7913161264752016
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 7,
+        "ransac_inliers": 4,
+        "usable": true,
+        "scale": 0.6281626111017834
+      }
+    },
+    {
+      "pair_id": 24,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.754205048084259,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 7,
+        "zncc_32": 0.8094826224987078
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 25,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_334.jpg",
+      "validation": "data/trashNet-dataset/trash/trash27.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "trash",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7759047746658325,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 8,
+        "zncc_32": 0.7759047523005975
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 3,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 2,
+        "usable": true,
+        "scale": 0.589919556442625
+      }
+    },
+    {
+      "pair_id": 26,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_34.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7906562089920044,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.7906562085562546
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 27,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_349.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7601447701454163,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.7601445435664222
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 28,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_349.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7704634666442871,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.770463447835532
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 29,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_349.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.774122953414917,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 7,
+        "zncc_32": 0.7741229819624668
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 7,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.005090721355173731
+      }
+    },
+    {
+      "pair_id": 30,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper277.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7608829736709595,
+      "best_transform": {
+        "transform_index": 7,
+        "phash_distance": 32,
+        "dhash_distance": 19,
+        "zncc_32": 0.7732474164196913
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 30,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.0
+      }
+    },
+    {
+      "pair_id": 31,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8516645431518555,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.8516645451654118
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 32,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7884528636932373,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 9,
+        "zncc_32": 0.7884528331829411
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 9,
+        "ransac_inliers": 2,
+        "usable": true,
+        "scale": 0.47774217382979234
+      }
+    },
+    {
+      "pair_id": 33,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8482650518417358,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 7,
+        "zncc_32": 0.8482652201736859
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 34,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_364.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic399.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.7791730165481567,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 6,
+        "zncc_32": 0.7791730312559717
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 35,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_418.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8920376300811768,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.8920376483759581
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 36,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_420.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7704650163650513,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 9,
+        "zncc_32": 0.7704650868105647
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 4,
+        "usable": true,
+        "scale": 1.3234256139302902
+      }
+    },
+    {
+      "pair_id": 37,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_421.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7931373715400696,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.7931374880295741
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 38,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_421.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7936278581619263,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 9,
+        "zncc_32": 0.7936278597804207
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 39,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_45.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard170.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "cardboard",
+      "same_class": true,
+      "screen_phash_distance": 18,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7707054615020752,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 18,
+        "dhash_distance": 10,
+        "zncc_32": 0.7707054887470608
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 40,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_50.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7543749213218689,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.7543750118836791
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 41,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_50.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "cardboard",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7686628103256226,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.7686629546105843
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 42,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_111.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7600569725036621,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 5,
+        "zncc_32": 0.766755839708835
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 43,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_111.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8509621620178223,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 7,
+        "zncc_32": 0.8509622518965514
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 44,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_111.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.794073224067688,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.7940733921155602
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 45,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_126.jpg",
+      "validation": "data/trashNet-dataset/paper/paper306.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.792517900466919,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.7925179243763232
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 46,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_152.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7575986385345459,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.7823322911535981
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 47,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7845228910446167,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 10,
+        "zncc_32": 0.7845229911931939
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 48,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/glass/glass2.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "glass",
+      "same_class": true,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.86802077293396,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 34,
+        "dhash_distance": 7,
+        "zncc_32": 0.8680208232583707
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 49,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "glass",
+      "same_class": true,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8616466522216797,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.8616467617224657
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 50,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic232.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7807762622833252,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 7,
+        "zncc_32": 0.780776365692901
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 51,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/trash/trash43.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "trash",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.78798508644104,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 9,
+        "zncc_32": 0.7879850580011531
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 52,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_159.jpg",
+      "validation": "data/trashNet-dataset/paper/paper507.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7543106079101562,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.7543107221218647
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 53,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_16.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard353.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.7512680292129517,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 6,
+        "zncc_32": 0.7512680608358302
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 54,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_16.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "glass",
+      "same_class": true,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7511501312255859,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.7511502389118863
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 55,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_170.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "glass",
+      "same_class": true,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7903755307197571,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 10,
+        "zncc_32": 0.7903752779340646
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 7,
+        "ransac_inliers": 2,
+        "usable": true,
+        "scale": 0.4065111565885745
+      }
+    },
+    {
+      "pair_id": 56,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_170.jpg",
+      "validation": "data/trashNet-dataset/trash/trash43.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "trash",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8148910403251648,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 9,
+        "zncc_32": 0.8148908531492358
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 57,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_198.jpg",
+      "validation": "data/trashNet-dataset/glass/glass2.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "glass",
+      "same_class": true,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7659920454025269,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.7659921501966354
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 58,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_230.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "glass",
+      "same_class": true,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.820296049118042,
+      "best_transform": {
+        "transform_index": 6,
+        "phash_distance": 16,
+        "dhash_distance": 9,
+        "zncc_32": 0.8279123826473033
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 59,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_307.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 16,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8316733837127686,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 16,
+        "dhash_distance": 6,
+        "zncc_32": 0.8316734629043976
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 60,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_307.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7831258773803711,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 34,
+        "dhash_distance": 10,
+        "zncc_32": 0.7831260246120668
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 61,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_307.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7573682069778442,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 8,
+        "zncc_32": 0.7573682082872621
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 62,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_329.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7593239545822144,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 9,
+        "zncc_32": 0.7593236698984358
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 63,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_329.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7895917892456055,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.7978879406577422
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 64,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7697048783302307,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 7,
+        "zncc_32": 0.791637883733147
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 65,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 5,
+      "screen_zncc_32": 0.7780885696411133,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 5,
+        "zncc_32": 0.7780885196144995
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 8,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 6.181121927782939e-17
+      }
+    },
+    {
+      "pair_id": 66,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper277.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.7505900263786316,
+      "best_transform": {
+        "transform_index": 7,
+        "phash_distance": 30,
+        "dhash_distance": 19,
+        "zncc_32": 0.7756696760490674
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 25,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.0
+      }
+    },
+    {
+      "pair_id": 67,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8436084985733032,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 7,
+        "zncc_32": 0.8436085377420018
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 68,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8235812187194824,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 7,
+        "zncc_32": 0.8235811157988403
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 69,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 5,
+      "screen_zncc_32": 0.8364163041114807,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 5,
+        "zncc_32": 0.8364165756585914
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 70,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_346.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 4,
+      "screen_zncc_32": 0.7657052278518677,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 4,
+        "zncc_32": 0.7657051793024872
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 71,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_353.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7519955635070801,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 9,
+        "zncc_32": 0.7805941699324994
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 72,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 5,
+      "screen_zncc_32": 0.8537617921829224,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 5,
+        "zncc_32": 0.8537615944057521
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 73,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8660380244255066,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 9,
+        "zncc_32": 0.8660379324979468
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 74,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8859453201293945,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 7,
+        "zncc_32": 0.8859452008427722
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 75,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8552609086036682,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 7,
+        "zncc_32": 0.8552609271334665
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 76,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic372.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8009883165359497,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.8253100839823004
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 77,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7904144525527954,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.7904145378025109
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 78,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.7862226366996765,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.802851710271051
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 79,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7788262367248535,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 8,
+        "zncc_32": 0.778826258968511
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 80,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic232.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7860804200172424,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.786080530114155
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 81,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7609277963638306,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 11,
+        "zncc_32": 0.7707127075838384
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 82,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7649638652801514,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.764963890731008
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 83,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_375.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.770977258682251,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 8,
+        "zncc_32": 0.7709774244084818
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 84,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_375.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7658629417419434,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 11,
+        "zncc_32": 0.7921485774529177
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 85,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_375.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 4,
+      "screen_zncc_32": 0.7866143584251404,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 18,
+        "dhash_distance": 6,
+        "zncc_32": 0.8478722216016977
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 86,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_393.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7858576774597168,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 10,
+        "zncc_32": 0.7858576433245789
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 87,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_393.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7755733132362366,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 22,
+        "dhash_distance": 8,
+        "zncc_32": 0.7777691702210554
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 88,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_394.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 16,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7579089403152466,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 16,
+        "dhash_distance": 10,
+        "zncc_32": 0.7579088496764546
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 89,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_398.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.77549809217453,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 16,
+        "dhash_distance": 9,
+        "zncc_32": 0.8818708991767533
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 90,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_398.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8190693259239197,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.8242338986202968
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 91,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_403.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "realwaste_class": "glass",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7530273795127869,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.7549440500780077
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 92,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_14.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "metal",
+      "same_class": true,
+      "screen_phash_distance": 16,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.849107027053833,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 16,
+        "dhash_distance": 9,
+        "zncc_32": 0.8491066830957622
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.0
+      }
+    },
+    {
+      "pair_id": 93,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_200.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "metal",
+      "same_class": true,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7919747829437256,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.7919746365510176
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 94,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_200.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7650609016418457,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 12,
+        "zncc_32": 0.7770067569226771
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 95,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_215.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "metal",
+      "same_class": true,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7962573170661926,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 8,
+        "zncc_32": 0.7962571929170359
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 96,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_216.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7889660596847534,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.788965878814265
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 97,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_216.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 40,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7536357641220093,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 40,
+        "dhash_distance": 9,
+        "zncc_32": 0.7536357159490997
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 98,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_216.jpg",
+      "validation": "data/trashNet-dataset/glass/glass456.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7526618242263794,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 9,
+        "zncc_32": 0.7526617834250541
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 99,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_216.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8057651519775391,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 7,
+        "zncc_32": 0.8256825883027422
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 100,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_217.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7782819271087646,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.8041794480535126
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 101,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_219.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8096221685409546,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.8096219928618517
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 102,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_219.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7520430088043213,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 12,
+        "zncc_32": 0.7557499541971785
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 103,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_219.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7693827152252197,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 36,
+        "dhash_distance": 12,
+        "zncc_32": 0.7933903786627808
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 104,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_221.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8073616027832031,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 9,
+        "zncc_32": 0.80736153396405
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 105,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_221.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7787085771560669,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 9,
+        "zncc_32": 0.7787085086792687
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 106,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_221.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7787469625473022,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 34,
+        "dhash_distance": 11,
+        "zncc_32": 0.8053095145529666
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 107,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_221.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8076516389846802,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 9,
+        "zncc_32": 0.8229617138706603
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 2,
+        "usable": true,
+        "scale": 2.0530020273778766
+      }
+    },
+    {
+      "pair_id": 108,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_250.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "metal",
+      "same_class": true,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7688502073287964,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 8,
+        "zncc_32": 0.7688501991349564
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 109,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_250.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8102707862854004,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 8,
+        "zncc_32": 0.8102708700340309
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 110,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7613229751586914,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 34,
+        "dhash_distance": 7,
+        "zncc_32": 0.761322820077371
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 111,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8369607925415039,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 6,
+        "zncc_32": 0.8369606465600741
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 112,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8445339202880859,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 8,
+        "zncc_32": 0.8445338337912726
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 113,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8108513355255127,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 8,
+        "zncc_32": 0.8108510775262331
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 114,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/glass/glass456.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.7597935199737549,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 6,
+        "zncc_32": 0.7597934103928317
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 115,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7552093863487244,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 20,
+        "dhash_distance": 8,
+        "zncc_32": 0.831558891883612
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 116,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8238877654075623,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 6,
+        "zncc_32": 0.9065339023779124
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 117,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 38,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8666326999664307,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 4,
+        "zncc_32": 0.8804065158740909
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 118,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 4,
+      "screen_zncc_32": 0.7746742963790894,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 4,
+        "zncc_32": 0.894955725256032
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 119,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper91.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.778457522392273,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 8,
+        "zncc_32": 0.7784574651240904
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 120,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic2.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7586089968681335,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.836224113444395
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 121,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.804171085357666,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.8041711445278152
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 122,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8315510153770447,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 6,
+        "zncc_32": 0.8315510624304768
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 123,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7760574817657471,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 7,
+        "zncc_32": 0.7922068262662092
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 124,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 36,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.812708854675293,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.8299713672993465
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 125,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8542182445526123,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.8557072619145694
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 2,
+        "usable": true,
+        "scale": 1.207213015558087
+      }
+    },
+    {
+      "pair_id": 126,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.7821478843688965,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 7,
+        "zncc_32": 0.8210098533692237
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 127,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_255.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8083232641220093,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 8,
+        "zncc_32": 0.8083232751784813
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 128,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_255.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 36,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7780240774154663,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.8164618725478651
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 129,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_258.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7635878324508667,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 7,
+        "zncc_32": 0.7635877416337704
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 130,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_263.jpg",
+      "validation": "data/trashNet-dataset/trash/trash121.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "trash",
+      "same_class": false,
+      "screen_phash_distance": 10,
+      "screen_dhash_distance": 31,
+      "screen_zncc_32": 0.8463854789733887,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 10,
+        "dhash_distance": 31,
+        "zncc_32": 0.8463854638900777
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 131,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_264.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8467972278594971,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.8467971874068664
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 132,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_284.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7975754737854004,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 7,
+        "zncc_32": 0.829583862576559
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 133,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_30.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "metal",
+      "same_class": true,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7689560651779175,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 20,
+        "dhash_distance": 9,
+        "zncc_32": 0.7895178904507588
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 134,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_324.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic43.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7670421600341797,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 7,
+        "zncc_32": 0.8061973658003463
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 11,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 1.0973285517496077e-19
+      }
+    },
+    {
+      "pair_id": 135,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_33.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7891251444816589,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 9,
+        "zncc_32": 0.7891251318205558
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 136,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_395.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7903764247894287,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.7903763271563526
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 8,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.01463709330480061
+      }
+    },
+    {
+      "pair_id": 137,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_396.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8058199882507324,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.805820043502082
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.01290087656166398
+      }
+    },
+    {
+      "pair_id": 138,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_396.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7969552278518677,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.7969553983145174
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 139,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_396.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 38,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7649426460266113,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 36,
+        "dhash_distance": 9,
+        "zncc_32": 0.7785584802931856
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 140,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_577.jpg",
+      "validation": "data/trashNet-dataset/trash/trash27.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "trash",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7709200978279114,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 9,
+        "zncc_32": 0.7709201743316292
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 141,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_578.jpg",
+      "validation": "data/trashNet-dataset/trash/trash43.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "trash",
+      "same_class": false,
+      "screen_phash_distance": 10,
+      "screen_dhash_distance": 13,
+      "screen_zncc_32": 0.7686792612075806,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 10,
+        "dhash_distance": 13,
+        "zncc_32": 0.7686791753041612
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 142,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_616.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "metal",
+      "same_class": true,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7848284840583801,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 7,
+        "zncc_32": 0.7848283556727803
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 143,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_619.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "metal",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8803859949111938,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.8803859632226098
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 144,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_210.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8003389835357666,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 9,
+        "zncc_32": 0.800338954602528
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 2,
+        "usable": true,
+        "scale": 0.5759243977026267
+      }
+    },
+    {
+      "pair_id": 145,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_210.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7785972356796265,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 7,
+        "zncc_32": 0.7785972598873561
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 146,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_350.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8110396862030029,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.8110395330814784
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 3,
+        "usable": true,
+        "scale": 0.24951269337949056
+      }
+    },
+    {
+      "pair_id": 147,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_351.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8050510883331299,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.8050508907728853
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 8,
+        "ransac_inliers": 4,
+        "usable": true,
+        "scale": 0.26987963750942257
+      }
+    },
+    {
+      "pair_id": 148,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_351.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7958853244781494,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.7958856037585439
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 149,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7661269903182983,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 8,
+        "zncc_32": 0.7661269088325026
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 150,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard353.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7978204488754272,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.797820177994956
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 151,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8174879550933838,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.8174878161259918
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 152,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8079341650009155,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 10,
+        "zncc_32": 0.807934028949692
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 153,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8541055917739868,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 6,
+        "zncc_32": 0.854105355468126
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 154,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8043820261955261,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 8,
+        "zncc_32": 0.8043821651376396
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 155,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic372.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8219819068908691,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.825541288800863
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 156,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic399.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7648980617523193,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 9,
+        "zncc_32": 0.7648984764335915
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 9,
+        "ransac_inliers": 2,
+        "usable": true,
+        "scale": 0.3496202656615565
+      }
+    },
+    {
+      "pair_id": 157,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.815639317035675,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 22,
+        "dhash_distance": 7,
+        "zncc_32": 0.8424135902554356
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 158,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7843434810638428,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.7843435023820313
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 12,
+        "ransac_inliers": 5,
+        "usable": true,
+        "scale": 0.2549013301410986
+      }
+    },
+    {
+      "pair_id": 159,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_355.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7659456729888916,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 34,
+        "dhash_distance": 9,
+        "zncc_32": 0.7659455798482622
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 160,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_355.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.851026177406311,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 9,
+        "zncc_32": 0.8510260481754263
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 7,
+        "ransac_inliers": 3,
+        "usable": true,
+        "scale": 0.3426749497938656
+      }
+    },
+    {
+      "pair_id": 161,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_355.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8026632070541382,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 22,
+        "dhash_distance": 7,
+        "zncc_32": 0.813978762165424
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 162,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_360.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7818726301193237,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 8,
+        "zncc_32": 0.781872612706063
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 163,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_360.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7826050519943237,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 8,
+        "zncc_32": 0.7826049955078663
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 164,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8352935314178467,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 22,
+        "dhash_distance": 8,
+        "zncc_32": 0.854828168604186
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 165,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_385.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "paper",
+      "validation_class": "paper",
+      "same_class": true,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7589353919029236,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 11,
+        "zncc_32": 0.7808743155939893
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 166,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_304.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7826757431030273,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 22,
+        "dhash_distance": 14,
+        "zncc_32": 0.7933153295257349
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 167,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_308.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7571443915367126,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 8,
+        "zncc_32": 0.7571441420261219
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 168,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_310.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic45.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7731828093528748,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 10,
+        "zncc_32": 0.7731829387934506
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 169,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_322.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.778396487236023,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 16,
+        "dhash_distance": 12,
+        "zncc_32": 0.8215306187825274
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 170,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_331.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7760933041572571,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.7760932706425236
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 171,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_331.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8101311326026917,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 11,
+        "zncc_32": 0.812260141317863
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 172,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_331.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8303453922271729,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 9,
+        "zncc_32": 0.8303454488169864
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 173,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_331.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7748630046844482,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 9,
+        "zncc_32": 0.8028413734653816
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 174,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_332.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic8.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 16,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7508299946784973,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 16,
+        "dhash_distance": 10,
+        "zncc_32": 0.7508300974434375
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 175,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_333.jpg",
+      "validation": "data/trashNet-dataset/metal/metal113.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 18,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7976669073104858,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 18,
+        "dhash_distance": 10,
+        "zncc_32": 0.7976669452690435
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 176,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_336.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8257732391357422,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.8257729822444558
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 177,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_336.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7895990610122681,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.8122920505066265
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 178,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_336.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7568185329437256,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 9,
+        "zncc_32": 0.7979713175445164
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 179,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_337.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 18,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8232189416885376,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 18,
+        "dhash_distance": 9,
+        "zncc_32": 0.8232191312328839
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 180,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_339.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 18,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7663832902908325,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 18,
+        "dhash_distance": 10,
+        "zncc_32": 0.7663833209142581
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 181,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_341.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8008198142051697,
+      "best_transform": {
+        "transform_index": 3,
+        "phash_distance": 10,
+        "dhash_distance": 22,
+        "zncc_32": 0.8131322289684054
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 182,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_354.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.750514030456543,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 8,
+        "zncc_32": 0.7505139787279518
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 183,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.769497275352478,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 8,
+        "zncc_32": 0.8192105976609608
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 184,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "plastic",
+      "same_class": true,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7802403569221497,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 22,
+        "dhash_distance": 13,
+        "zncc_32": 0.8151646007948298
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 185,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_355.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard353.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8034771084785461,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.8034771703276217
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 186,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_355.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8380084037780762,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.838008225747177
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 187,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_355.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8496142625808716,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.8496140473501818
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 188,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_355.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 38,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8486266136169434,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 12,
+        "zncc_32": 0.8643766660508072
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 189,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_358.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8071804642677307,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.8071802942202991
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 190,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8293746709823608,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 34,
+        "dhash_distance": 10,
+        "zncc_32": 0.8293743643670886
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 191,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8277938961982727,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 34,
+        "dhash_distance": 10,
+        "zncc_32": 0.827793806402909
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 192,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8144156336784363,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.8144156584341047
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 193,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8282030820846558,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 32,
+        "dhash_distance": 10,
+        "zncc_32": 0.8602161760681756
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 194,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.867122232913971,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.8898933595075197
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 195,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7678554058074951,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.8708348158506616
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 196,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_564.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 16,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7514374256134033,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 16,
+        "dhash_distance": 10,
+        "zncc_32": 0.7514375474689603
+      },
+      "sift_inliers_identity": 3,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 6,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 0.0
+      }
+    },
+    {
+      "pair_id": 197,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_564.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7511066198348999,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.7511066948396474
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 198,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_564.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7755654454231262,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 16,
+        "zncc_32": 0.7877611675118993
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 199,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_57.jpg",
+      "validation": "data/trashNet-dataset/glass/glass2.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.808869481086731,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 8,
+        "zncc_32": 0.8088695099114517
+      },
+      "sift_inliers_identity": 3,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 200,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_57.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 22,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8102807998657227,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 22,
+        "dhash_distance": 9,
+        "zncc_32": 0.810280959260149
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 201,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_624.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8389971852302551,
+      "best_transform": {
+        "transform_index": 6,
+        "phash_distance": 12,
+        "dhash_distance": 8,
+        "zncc_32": 0.8638081352643969
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 9,
+        "ransac_inliers": 5,
+        "usable": true,
+        "scale": 0.4268953949255413
+      }
+    },
+    {
+      "pair_id": 202,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_624.jpg",
+      "validation": "data/trashNet-dataset/trash/trash43.jpg",
+      "realwaste_class": "plastic",
+      "validation_class": "trash",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8518750071525574,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 9,
+        "zncc_32": 0.8518749992474867
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 203,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_253.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7793189287185669,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.7793190145041338
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 204,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_272.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7713026404380798,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 16,
+        "dhash_distance": 7,
+        "zncc_32": 0.913112813413894
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 205,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_272.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 20,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.8107500076293945,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 20,
+        "dhash_distance": 7,
+        "zncc_32": 0.8107500789348464
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 206,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8238549828529358,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 8,
+        "zncc_32": 0.8238548570808155
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 207,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 4,
+      "screen_zncc_32": 0.8141065835952759,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 4,
+        "zncc_32": 0.8141065860681108
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 208,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8104002475738525,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 6,
+        "zncc_32": 0.8104003278830535
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 209,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.810448408126831,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.8335938673256242
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 210,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic2.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "plastic",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7803494930267334,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.7803493255840623
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 211,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_281.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 36,
+      "screen_dhash_distance": 5,
+      "screen_zncc_32": 0.791926920413971,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 36,
+        "dhash_distance": 5,
+        "zncc_32": 0.7919268233898383
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 212,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_281.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.7907599806785583,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 7,
+        "zncc_32": 0.7907599428162743
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 213,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_281.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 5,
+      "screen_zncc_32": 0.7644059062004089,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 32,
+        "dhash_distance": 6,
+        "zncc_32": 0.7753437134803323
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 214,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_281.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 5,
+      "screen_zncc_32": 0.7551940083503723,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 6,
+        "zncc_32": 0.7655679635748938
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 215,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_286.jpg",
+      "validation": "data/trashNet-dataset/metal/metal2.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "metal",
+      "same_class": false,
+      "screen_phash_distance": 12,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8404968976974487,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 12,
+        "dhash_distance": 9,
+        "zncc_32": 0.8404966331314756
+      },
+      "sift_inliers_identity": 2,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 216,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 38,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7976870536804199,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 38,
+        "dhash_distance": 8,
+        "zncc_32": 0.7976871604515324
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 217,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8243950605392456,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 6,
+        "zncc_32": 0.824394870344756
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 218,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 4,
+      "screen_zncc_32": 0.7709426879882812,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 4,
+        "zncc_32": 0.7709426456280972
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 219,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.862195611000061,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 8,
+        "zncc_32": 0.8621953521338351
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 220,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 36,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8549116849899292,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 24,
+        "dhash_distance": 8,
+        "zncc_32": 0.8771331448400288
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 221,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8127281665802002,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 22,
+        "dhash_distance": 6,
+        "zncc_32": 0.8314281201054009
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 222,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_313.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 18,
+      "screen_dhash_distance": 5,
+      "screen_zncc_32": 0.7764371633529663,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 18,
+        "dhash_distance": 5,
+        "zncc_32": 0.7764373116153757
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 223,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_315.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7858538627624512,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.7858540987233879
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 224,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_315.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7944360971450806,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.8147104144458874
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 225,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_315.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8055640459060669,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 9,
+        "zncc_32": 0.8248690626881621
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 226,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_318.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8044736385345459,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 34,
+        "dhash_distance": 10,
+        "zncc_32": 0.8672179955379571
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 227,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8385189771652222,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.8385189452158258
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 228,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.8357785940170288,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 8,
+        "zncc_32": 0.8357784509875464
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 229,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/paper/paper228.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7736923694610596,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 9,
+        "zncc_32": 0.8007296603234391
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 230,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 4,
+      "screen_zncc_32": 0.8221956491470337,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 32,
+        "dhash_distance": 7,
+        "zncc_32": 0.8406503157063415
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 231,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 6,
+      "screen_zncc_32": 0.8187757730484009,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 34,
+        "dhash_distance": 7,
+        "zncc_32": 0.8278887694736734
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 232,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 4,
+      "screen_zncc_32": 0.7506839036941528,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 5,
+        "zncc_32": 0.8115510658105317
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 233,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_320.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 7,
+      "screen_zncc_32": 0.820337176322937,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 7,
+        "zncc_32": 0.8203369099469584
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 234,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_320.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8280661702156067,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 9,
+        "zncc_32": 0.8280659795984954
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 2,
+      "orb": {
+        "good_matches": 4,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 235,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_320.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7732690572738647,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.8209460135472657
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 1,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 236,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_320.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 38,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8144917488098145,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 30,
+        "dhash_distance": 8,
+        "zncc_32": 0.8401616301586377
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 237,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_40.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.7525882720947266,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 38,
+        "dhash_distance": 12,
+        "zncc_32": 0.7862590174441804
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 7,
+        "ransac_inliers": 6,
+        "usable": true,
+        "scale": 0.28833779928271003
+      }
+    },
+    {
+      "pair_id": 238,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_408.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8360390663146973,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.836039205457549
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 239,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_408.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 28,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8437454104423523,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.8437453933324423
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 240,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_408.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 34,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8394533395767212,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 28,
+        "dhash_distance": 11,
+        "zncc_32": 0.8546094408128737
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 241,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_410.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8624024391174316,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.8624023880735974
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 242,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_410.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.8268400430679321,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.8268397529220145
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 243,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 9,
+      "screen_zncc_32": 0.8083441853523254,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 9,
+        "zncc_32": 0.8083442705162207
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 9,
+        "ransac_inliers": 0,
+        "usable": true,
+        "scale_rejected": 6.478942443564433e-19
+      }
+    },
+    {
+      "pair_id": 244,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "cardboard",
+      "same_class": false,
+      "screen_phash_distance": 26,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7771500945091248,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.7771501023463189
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 0,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 245,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/glass/glass2.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 24,
+      "screen_dhash_distance": 10,
+      "screen_zncc_32": 0.7769702672958374,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.7769701850293641
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 3,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 246,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "glass",
+      "same_class": false,
+      "screen_phash_distance": 32,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7969768047332764,
+      "best_transform": {
+        "transform_index": 0,
+        "phash_distance": 32,
+        "dhash_distance": 8,
+        "zncc_32": 0.7969766625055772
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 5,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    },
+    {
+      "pair_id": 247,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "realwaste_class": "trash",
+      "validation_class": "paper",
+      "same_class": false,
+      "screen_phash_distance": 30,
+      "screen_dhash_distance": 8,
+      "screen_zncc_32": 0.7755217552185059,
+      "best_transform": {
+        "transform_index": 2,
+        "phash_distance": 26,
+        "dhash_distance": 11,
+        "zncc_32": 0.7946082593098912
+      },
+      "sift_inliers_identity": 0,
+      "sift_inliers_mirrored_realwaste": 0,
+      "orb": {
+        "good_matches": 2,
+        "ransac_inliers": 0,
+        "usable": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+review_id,original_category,sheet_file,proposed_target,decision,visual_justification,confidence,intended_object_present,ambiguous_multiple_or_background,reason,source_checked,inspected,review_batch
+taco-i0058-a000142,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,,NEEDS REVIEW,Thin white bag. Paper and plastic both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch2
+taco-i0059-a000143,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,,NEEDS REVIEW,Crumpled white bag. Paper and plastic both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch2
+taco-i0066-a000157,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,Brown printed paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0385-a001337,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,Brown paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0457-a001624,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,Crumpled brown paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0523-a001734,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,White paper bag with red print.,medium,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0533-a001751,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,,NEEDS REVIEW,Thin white sheet. Paper and plastic both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch2
+taco-i0611-a001917,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,,EXCLUDE,Stone and grass. No paper bag.,high,no,yes,background_only,no,yes,ambiguous_batch2
+taco-i0677-a002174,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,Crumpled brown paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0679-a002184,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,,EXCLUDE,Rusted metal. No paper bag.,high,no,yes,incorrect_annotation,no,yes,ambiguous_batch2
+taco-i0679-a002185,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,,EXCLUDE,Pavement. No paper bag.,high,no,yes,background_only,no,yes,ambiguous_batch2
+taco-i0679-a002186,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,,EXCLUDE,A wall edge. No paper bag.,high,no,yes,background_only,no,yes,ambiguous_batch2
+taco-i0754-a002344,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,Brown printed paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0852-a002634,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,White printed paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0853-a002651,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,Printed paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0983-a002957,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,Brown paper bag with red print.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1039-a003097,Paper bag,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,paper,KEEP,White paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1039-a003098,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,,EXCLUDE,"A cardboard tube, not a paper bag.",high,no,yes,incorrect_annotation,no,yes,ambiguous_batch2
+taco-i1041-a003100,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,paper,KEEP,Brown paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1064-a003161,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,,NEEDS REVIEW,White bag. Paper and plastic both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch2
+taco-i1111-a003395,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,paper,KEEP,White paper bag with a red printed mark.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1111-a003396,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,paper,KEEP,White paper in leaves.,medium,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1136-a003475,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,paper,KEEP,Crumpled brown paper.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1154-a003538,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,paper,KEEP,Crumpled brown paper.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1242-a003865,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,paper,KEEP,Brown paper bag.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1390-a004456,Paper bag,taco_contact_sheets/taco_025_Paper_bag.png,,NEEDS REVIEW,Paper and green plastic share the crop.,medium,yes,yes,multiple_objects,no,yes,ambiguous_batch2
+taco-i0013-a000045,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,,NEEDS REVIEW,Produce inside a container. The food and the container compete.,medium,yes,yes,multiple_objects,no,yes,ambiguous_batch2
+taco-i0030-a000084,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,plastic,KEEP,Clear plastic tray.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0088-a000230,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,plastic,KEEP,Clear plastic tray.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0089-a000235,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,plastic,KEEP,Clear plastic container.,medium,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0098-a000260,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,plastic,KEEP,Black plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0106-a000355,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,,NEEDS REVIEW,A container and a wire fence share the crop.,medium,yes,yes,multiple_objects,no,yes,ambiguous_batch2
+taco-i0317-a000954,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,plastic,KEEP,Clear plastic lid.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0320-a000966,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,,EXCLUDE,Grass. No container.,high,no,yes,background_only,no,yes,ambiguous_batch2
+taco-i0460-a001635,Disposable food container,taco_contact_sheets/taco_070_Aluminium_foil.png,plastic,KEEP,Round plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0499-a001698,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0614-a001929,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,,EXCLUDE,A plant. No container.,high,no,yes,background_only,no,yes,ambiguous_batch2
+taco-i0630-a002030,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,,NEEDS REVIEW,Small clear fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i0688-a002203,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic lid.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0694-a002222,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic cup-like container.,medium,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0809-a002543,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Black plastic tray.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0822-a002566,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0835-a002592,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,,EXCLUDE,"A printed snack packet, not a rigid food container.",high,no,yes,incorrect_annotation,no,yes,ambiguous_batch2
+taco-i0837-a002597,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic tray.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0841-a002610,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic lid.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0846-a002621,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0870-a002710,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic tray.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0952-a002870,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0963-a002897,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,,EXCLUDE,"A printed packet, not a rigid food container.",high,no,yes,incorrect_annotation,no,yes,ambiguous_batch2
+taco-i0978-a002950,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0989-a002967,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,,NEEDS REVIEW,Small clear fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i1013-a003019,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1013-a003020,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1060-a003141,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1092-a003269,Disposable food container,taco_contact_sheets/taco_071_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1117-a003415,Disposable food container,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1130-a003463,Disposable food container,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1190-a003668,Disposable food container,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1228-a003815,Disposable food container,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,White plastic divided container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1319-a004115,Disposable food container,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,medium,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1389-a004453,Disposable food container,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Clear divided plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1399-a004472,Disposable food container,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i1408-a004502,Disposable food container,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Clear plastic container.,high,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0011-a000031,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,NEEDS REVIEW,Small fragment in soil.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i0106-a000361,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,NEEDS REVIEW,Small plastic fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i0107-a000365,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,NEEDS REVIEW,Narrow plastic piece.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i0128-a000436,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,NEEDS REVIEW,Small fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i0158-a000562,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,NEEDS REVIEW,Small fragment in sand.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i0160-a000565,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,NEEDS REVIEW,Narrow clear piece. A bottle is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i0172-a000581,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,EXCLUDE,A white cord. It is not an identifiable plastic object.,high,no,yes,incorrect_annotation,no,yes,ambiguous_batch2
+taco-i0173-a000583,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Small red plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0175-a000586,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,EXCLUDE,A white cord. No plastic object is identifiable.,high,no,yes,incorrect_annotation,no,yes,ambiguous_batch2
+taco-i0179-a000596,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,plastic,KEEP,Pink plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch2
+taco-i0183-a000604,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,NEEDS REVIEW,Narrow blue-white fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch2
+taco-i0185-a000611,Other plastic,taco_contact_sheets/taco_072_Disposable_food_container.png,,EXCLUDE,Sunglasses. The object is not the annotated plastic litter.,high,no,yes,incorrect_annotation,no,yes,ambiguous_batch2

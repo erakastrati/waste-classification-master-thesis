@@ -1,0 +1,140 @@
+review_id,original_category,original_target,confirmed_defect,visual_justification,evidence_file,already_removed_by_category_policy
+taco-i0513-a001717,Plastic film,plastic,background_or_empty,Twigs and soil. No identifiable film object.,priority_review_effective_2026_11_26.csv,no
+taco-i0527-a001744,Plastic film,plastic,background_or_empty,Green grass only.,priority_review_effective_2026_11_26.csv,no
+taco-i0528-a001745,Plastic film,plastic,background_or_empty,Weeds only.,priority_review_effective_2026_11_26.csv,no
+taco-i0563-a001793,Plastic film,plastic,background_or_empty,Grass with a speck.,priority_review_effective_2026_11_26.csv,no
+taco-i0565-a001796,Plastic film,plastic,background_or_empty,Grass. No recoverable object.,priority_review_effective_2026_11_26.csv,no
+taco-i0568-a001800,Plastic film,plastic,background_or_empty,Dry vegetation.,priority_review_effective_2026_11_26.csv,no
+taco-i0568-a001801,Plastic film,plastic,background_or_empty,Dry leaves.,priority_review_effective_2026_11_26.csv,no
+taco-i0569-a001802,Other plastic wrapper,plastic,background_or_empty,A green leaf fills the crop.,priority_review_effective_2026_11_26.csv,no
+taco-i0584-a001828,Other plastic wrapper,plastic,background_or_empty,Grass and pine needles.,priority_review_effective_2026_11_26.csv,no
+taco-i0585-a001830,Other plastic wrapper,plastic,background_or_empty,Twigs. No wrapper is identifiable.,priority_review_effective_2026_11_26.csv,no
+taco-i0588-a001833,Other plastic wrapper,plastic,background_or_empty,Dry straw.,priority_review_effective_2026_11_26.csv,no
+taco-i0590-a001838,Other plastic wrapper,plastic,background_or_empty,Dry straw.,priority_review_effective_2026_11_26.csv,no
+taco-i0591-a001839,Other plastic wrapper,plastic,background_or_empty,Grass.,priority_review_effective_2026_11_26.csv,no
+taco-i0623-a001976,Other plastic wrapper,plastic,incorrect_annotation,"Source crop is torn cardboard or paper, not a plastic wrapper.",priority_review_effective_2026_11_26.csv,no
+taco-i0308-a000935,Crisp packet,plastic,incorrect_annotation,Source crop is mud and a torn cardboard piece. A crisp packet is not identifiable.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001244,Crisp packet,plastic,background_or_empty,Pavement. No packet.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001245,Crisp packet,plastic,background_or_empty,Pavement. No packet.,priority_review_effective_2026_11_26.csv,no
+taco-i1064-a003152,Disposable plastic cup,plastic,incorrect_annotation,"Source crop is a blurred printed paper or card, not a cup.",priority_review_effective_2026_11_26.csv,no
+taco-i0553-a001782,Styrofoam piece,plastic,background_or_empty,Gravel. No foam.,priority_review_effective_2026_11_26.csv,no
+taco-i0553-a001783,Styrofoam piece,plastic,background_or_empty,Gravel and soil.,priority_review_effective_2026_11_26.csv,no
+taco-i0575-a001810,Styrofoam piece,plastic,background_or_empty,Source crop is grass. No foam piece is identifiable.,priority_review_effective_2026_11_26.csv,no
+taco-i0940-a002856,Styrofoam piece,plastic,incorrect_annotation,"Gray rectangular tray. It looks like concrete or stone, not expanded foam.",priority_review_effective_2026_11_26.csv,no
+taco-i0941-a002857,Styrofoam piece,plastic,background_or_empty,Soil.,priority_review_effective_2026_11_26.csv,no
+taco-i1136-a003474,Aluminium foil,metal,incorrect_annotation,"Source crop is a dark brown textured strip, not aluminium foil.",priority_review_effective_2026_11_26.csv,no
+taco-i0234-a000771,Tissues,paper,background_or_empty,Asphalt only.,priority_review_effective_2026_11_26.csv,no
+taco-i0329-a001061,Tissues,paper,background_or_empty,Rocks and gravel.,priority_review_effective_2026_11_26.csv,no
+taco-i0457-a001617,Tissues,paper,incorrect_annotation,"Source crop is pink patterned material, not a tissue.",priority_review_effective_2026_11_26.csv,no
+taco-i0608-a001902,Tissues,paper,background_or_empty,Twigs and dry stems.,priority_review_effective_2026_11_26.csv,no
+taco-i0630-a002040,Tissues,paper,background_or_empty,Source crop is dry leaves. No tissue is identifiable.,priority_review_effective_2026_11_26.csv,no
+taco-i0815-a002552,Tissues,paper,incorrect_annotation,"Source crop is white foam or cream with a utensil, not tissue.",priority_review_effective_2026_11_26.csv,no
+taco-i0674-a002167,Garbage bag,plastic,background_or_empty,Green leaves. No bag.,priority_review_effective_2026_11_26.csv,no
+taco-i0689-a002207,Garbage bag,plastic,incorrect_annotation,"Source crop shows cardboard boxes and papers, not a garbage bag.",priority_review_effective_2026_11_26.csv,no
+taco-i1239-a003835,Garbage bag,plastic,background_or_empty,Blank frame with a narrow dark edge.,priority_review_effective_2026_11_26.csv,no
+taco-i1239-a003836,Garbage bag,plastic,background_or_empty,Blank frame with a narrow edge.,priority_review_effective_2026_11_26.csv,no
+taco-i1461-a004644,Tissues,paper,background_or_empty,Source crop is brown leaves on sand. No tissue is identifiable.,priority_review_effective_2026_11_26.csv,no
+taco-i0243-a000785,Paper cup,paper,background_or_empty,Grass. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0253-a000800,Paper cup,paper,background_or_empty,Gravel. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0302-a000927,Paper cup,paper,background_or_empty,Grass. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0321-a000968,Paper cup,paper,background_or_empty,Grass. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0327-a001033,Paper cup,paper,background_or_empty,Pavement. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0327-a001034,Paper cup,paper,background_or_empty,Pavement. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0336-a001105,Paper cup,paper,background_or_empty,Rocks and scraps. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0229-a000755,Styrofoam piece,plastic,background_or_empty,Source crop is water and pebbles. No foam.,priority_review_effective_2026_11_26.csv,no
+taco-i1268-a003934,Styrofoam piece,plastic,background_or_empty,Source crop is blue residue on wood. A separate foam object is not present.,priority_review_effective_2026_11_26.csv,no
+taco-i0112-a000386,Tissues,paper,incorrect_annotation,"Source crop is a pink textured mat, not tissue.",priority_review_effective_2026_11_26.csv,no
+taco-i0359-a001210,Single-use carrier bag,plastic,background_or_empty,Paving stones. No bag.,priority_review_effective_2026_11_26.csv,no
+taco-i1490-a004754,Plastic film,plastic,background_or_empty,Dry twigs. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0229-a000761,Single-use carrier bag,plastic,background_or_empty,Green vegetation. No bag.,priority_review_effective_2026_11_26.csv,no
+taco-i0229-a000762,Single-use carrier bag,plastic,background_or_empty,Green vegetation. No bag.,priority_review_effective_2026_11_26.csv,no
+taco-i0323-a000972,Disposable plastic cup,plastic,background_or_empty,Pavement. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0353-a001194,Disposable plastic cup,plastic,background_or_empty,Sand. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0355-a001196,Disposable plastic cup,plastic,background_or_empty,Dry leaves. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0532-a001749,Disposable plastic cup,plastic,background_or_empty,Grass. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0534-a001752,Disposable plastic cup,plastic,background_or_empty,Grass. No cup.,priority_review_effective_2026_11_26.csv,no
+taco-i0186-a000618,Other plastic wrapper,plastic,background_or_empty,Orange leaves or food scraps. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0241-a000781,Other plastic wrapper,plastic,background_or_empty,Grass. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0301-a000923,Other plastic wrapper,plastic,background_or_empty,Gravel. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0310-a000938,Other plastic wrapper,plastic,background_or_empty,Bare soil or pavement. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0329-a001057,Other plastic wrapper,plastic,background_or_empty,Gravel. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0331-a001075,Other plastic wrapper,plastic,background_or_empty,Gravel. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0331-a001077,Other plastic wrapper,plastic,background_or_empty,Blank frame and a tiny speck.,priority_review_effective_2026_11_26.csv,no
+taco-i0332-a001078,Other plastic wrapper,plastic,background_or_empty,Plant leaves. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0332-a001079,Other plastic wrapper,plastic,background_or_empty,Gravel. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0332-a001085,Other plastic wrapper,plastic,background_or_empty,A green leaf. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0333-a001089,Other plastic wrapper,plastic,background_or_empty,Gravel. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0334-a001090,Other plastic wrapper,plastic,background_or_empty,Green leaves. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0335-a001097,Other plastic wrapper,plastic,background_or_empty,Clover. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0335-a001102,Other plastic wrapper,plastic,background_or_empty,Dark water and thin stems. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0335-a001103,Other plastic wrapper,plastic,background_or_empty,Grass. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0360-a001221,Other plastic wrapper,plastic,background_or_empty,Gray pavement texture. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0360-a001222,Other plastic wrapper,plastic,background_or_empty,Blank frame.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001224,Other plastic wrapper,plastic,background_or_empty,Dark blank frame.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001225,Other plastic wrapper,plastic,background_or_empty,Dry leaves. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001226,Other plastic wrapper,plastic,background_or_empty,Leaves. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001231,Other plastic wrapper,plastic,background_or_empty,Leaves and a white speck. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001247,Other plastic wrapper,plastic,background_or_empty,Dry leaves. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001249,Other plastic wrapper,plastic,background_or_empty,Twigs and leaves. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001250,Other plastic wrapper,plastic,background_or_empty,Pavement with painted marks. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001253,Other plastic wrapper,plastic,background_or_empty,Pavement. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001255,Other plastic wrapper,plastic,background_or_empty,Pale pavement. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001260,Other plastic wrapper,plastic,background_or_empty,A green leaf. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001261,Other plastic wrapper,plastic,background_or_empty,Pavement marks. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0392-a001404,Other plastic wrapper,plastic,background_or_empty,Grass. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0536-a001754,Other plastic wrapper,plastic,background_or_empty,Blank frame and dry straw. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0568-a001799,Other plastic wrapper,plastic,background_or_empty,Dry vegetation. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0680-a002187,Other plastic wrapper,plastic,background_or_empty,Grass. No wrapper.,priority_review_effective_2026_11_26.csv,no
+taco-i0141-a000513,Plastic film,plastic,background_or_empty,Dry twigs. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0233-a000770,Plastic film,plastic,background_or_empty,Gravel. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0296-a000896,Plastic film,plastic,background_or_empty,Blank frame with a green edge. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0305-a000932,Plastic film,plastic,incorrect_annotation,"Cigarette carton in grass. The annotated object is not film, and cigarette waste is outside the recommended scope.",priority_review_effective_2026_11_26.csv,no
+taco-i0320-a000959,Plastic film,plastic,background_or_empty,Grass. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001227,Plastic film,plastic,background_or_empty,Dry leaves. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001234,Plastic film,plastic,background_or_empty,Dry leaves. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001235,Plastic film,plastic,background_or_empty,Dry leaves. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001236,Plastic film,plastic,background_or_empty,Pavement with painted marks. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001237,Plastic film,plastic,background_or_empty,A leaf. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001238,Plastic film,plastic,background_or_empty,Pavement with painted marks. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001239,Plastic film,plastic,background_or_empty,Leaves. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0362-a001240,Plastic film,plastic,background_or_empty,Dry leaves. No film is identifiable.,priority_review_effective_2026_11_26.csv,no
+taco-i0363-a001278,Plastic film,plastic,background_or_empty,Fern leaves. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0420-a001488,Plastic film,plastic,incorrect_annotation,Toothpaste tube. The visible object is not plastic film.,priority_review_effective_2026_11_26.csv,no
+taco-i0630-a002033,Plastic film,plastic,background_or_empty,A green plant stem. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0653-a002112,Plastic film,plastic,background_or_empty,Bare soil. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i0694-a002223,Plastic film,plastic,incorrect_annotation,A cup containing liquid. The visible object is not plastic film.,priority_review_effective_2026_11_26.csv,no
+taco-i0763-a002365,Plastic film,plastic,background_or_empty,Dark soil. No film.,priority_review_effective_2026_11_26.csv,no
+taco-i1430-a004563,Plastic film,plastic,background_or_empty,Stones. No film is identifiable.,priority_review_effective_2026_11_26.csv,no
+taco-i0320-a000960,Foam cup,plastic,background_or_empty,Grass. No foam cup.,ambiguous_review_batch1_2026_11_26.csv,no
+taco-i0460-a001627,Foam cup,plastic,incorrect_annotation,"A labeled bottle, not a foam cup.",ambiguous_review_batch1_2026_11_26.csv,no
+taco-i0599-a001877,Foam cup,plastic,background_or_empty,Wood. No foam cup.,ambiguous_review_batch1_2026_11_26.csv,no
+taco-i0601-a001880,Foam cup,plastic,background_or_empty,Weathered wood. No foam cup.,ambiguous_review_batch1_2026_11_26.csv,no
+taco-i0601-a001881,Foam cup,plastic,background_or_empty,Stone. No foam cup.,ambiguous_review_batch1_2026_11_26.csv,no
+taco-i0396-a001419,Foam food container,plastic,background_or_empty,Grass. No foam container.,ambiguous_review_batch1_2026_11_26.csv,no
+taco-i0112-a000380,Glass cup,glass,incorrect_annotation,"Printed plastic cup, not glass.",ambiguous_review_batch1_2026_11_26.csv,no
+taco-i0112-a000381,Glass cup,glass,incorrect_annotation,"Printed plastic cup, not glass.",ambiguous_review_batch1_2026_11_26.csv,no
+taco-i0611-a001917,Paper bag,cardboard,background_or_empty,Stone and grass. No paper bag.,ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0679-a002184,Paper bag,cardboard,incorrect_annotation,Rusted metal. No paper bag.,ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0679-a002185,Paper bag,cardboard,background_or_empty,Pavement. No paper bag.,ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0679-a002186,Paper bag,cardboard,background_or_empty,A wall edge. No paper bag.,ambiguous_review_batch2_2026_11_26.csv,no
+taco-i1039-a003098,Paper bag,cardboard,incorrect_annotation,"A cardboard tube, not a paper bag.",ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0320-a000966,Disposable food container,plastic,background_or_empty,Grass. No container.,ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0614-a001929,Disposable food container,plastic,background_or_empty,A plant. No container.,ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0835-a002592,Disposable food container,plastic,incorrect_annotation,"A printed snack packet, not a rigid food container.",ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0963-a002897,Disposable food container,plastic,incorrect_annotation,"A printed packet, not a rigid food container.",ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0185-a000611,Other plastic,plastic,incorrect_annotation,Sunglasses. The object is not the annotated plastic litter.,ambiguous_review_batch2_2026_11_26.csv,no
+taco-i0230-a000766,Other plastic,plastic,background_or_empty,Grass. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0230-a000767,Other plastic,plastic,background_or_empty,Grass. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0280-a000865,Other plastic,plastic,background_or_empty,Asphalt. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0301-a000926,Other plastic,plastic,background_or_empty,Gravel. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0326-a001005,Other plastic,plastic,background_or_empty,Stone. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0326-a001006,Other plastic,plastic,background_or_empty,Stone. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0326-a001017,Other plastic,plastic,background_or_empty,Stone. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0326-a001025,Other plastic,plastic,background_or_empty,Gravel. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0326-a001026,Other plastic,plastic,background_or_empty,Gravel. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0334-a001096,Other plastic,plastic,background_or_empty,Plants. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0571-a001805,Other plastic,plastic,background_or_empty,Plants. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0574-a001809,Other plastic,plastic,background_or_empty,Soil. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0589-a001835,Other plastic,plastic,background_or_empty,Dry straw. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0594-a001842,Other plastic,plastic,background_or_empty,Soil. No plastic object.,ambiguous_review_batch3_2026_11_26.csv,no
+taco-i0853-a002639,Other plastic,plastic,incorrect_annotation,A tennis ball. It is not the annotated plastic litter.,ambiguous_review_batch3_2026_11_26.csv,no

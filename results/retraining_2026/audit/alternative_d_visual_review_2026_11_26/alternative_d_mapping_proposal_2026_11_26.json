@@ -1,0 +1,892 @@
+{
+  "usable_crops": 3601,
+  "reconciled_unique_ids": 3601,
+  "candidate_counts_are_not_training_counts": true,
+  "duplicate_filtering": "not performed and not included in these counts",
+  "trashnet_files_modified": false,
+  "taco_files_modified": false,
+  "groups": {
+    "priority": 1164,
+    "ambiguous": 716,
+    "broad": 139,
+    "scope": 155,
+    "name_specific_fully_reviewed_n_le_10": 69,
+    "name_specific_not_inspected": 1358
+  },
+  "inspected_decisions": {
+    "KEEP": 1500,
+    "NEEDS REVIEW": 352,
+    "EXCLUDE": 391
+  },
+  "keep_by_class_inspected_only": {
+    "cardboard": 119,
+    "plastic": 198,
+    "metal": 73,
+    "glass": 10,
+    "trash": 1081,
+    "paper": 19
+  },
+  "categories": [
+    {
+      "original_category": "Plastic film",
+      "usable_count": 438,
+      "group": "priority_visual_review",
+      "keep": 361,
+      "exclude": 33,
+      "unresolved": 44,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 361
+      },
+      "exclude_by_reason": {
+        "incorrect_annotation": 5,
+        "background_only": 16,
+        "scope_exclusion": 1,
+        "": 11
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Unlabeled litter",
+      "usable_count": 333,
+      "group": "ambiguous_visual_review",
+      "keep": 169,
+      "exclude": 42,
+      "unresolved": 122,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 164,
+        "plastic": 5
+      },
+      "exclude_by_reason": {
+        "background_only": 42
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Clear plastic bottle",
+      "usable_count": 272,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 272,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Other plastic wrapper",
+      "usable_count": 239,
+      "group": "priority_visual_review",
+      "keep": 153,
+      "exclude": 49,
+      "unresolved": 37,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 153
+      },
+      "exclude_by_reason": {
+        "background_only": 32,
+        "incorrect_annotation": 5,
+        "": 12
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Drink can",
+      "usable_count": 215,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 215,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Other plastic",
+      "usable_count": 198,
+      "group": "ambiguous_visual_review",
+      "keep": 108,
+      "exclude": 25,
+      "unresolved": 65,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 102,
+        "trash": 6
+      },
+      "exclude_by_reason": {
+        "incorrect_annotation": 5,
+        "background_only": 20
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Plastic bottle cap",
+      "usable_count": 141,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 141,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Cigarette",
+      "usable_count": 139,
+      "group": "scope_policy",
+      "keep": 0,
+      "exclude": 139,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {},
+      "exclude_by_reason": {
+        "scope_exclusion": 139
+      },
+      "review_method": "Proposed study-scope policy. Not a visual verdict."
+    },
+    {
+      "original_category": "Plastic straw",
+      "usable_count": 119,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 119,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Disposable plastic cup",
+      "usable_count": 102,
+      "group": "priority_visual_review",
+      "keep": 82,
+      "exclude": 7,
+      "unresolved": 13,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 82
+      },
+      "exclude_by_reason": {
+        "background_only": 6,
+        "incorrect_annotation": 1
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Glass bottle",
+      "usable_count": 100,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 100,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Styrofoam piece",
+      "usable_count": 100,
+      "group": "priority_visual_review",
+      "keep": 90,
+      "exclude": 8,
+      "unresolved": 2,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 90
+      },
+      "exclude_by_reason": {
+        "background_only": 2,
+        "": 5,
+        "incorrect_annotation": 1
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Other carton",
+      "usable_count": 87,
+      "group": "broad_visual_review",
+      "keep": 71,
+      "exclude": 8,
+      "unresolved": 8,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "cardboard": 71
+      },
+      "exclude_by_reason": {
+        "incorrect_annotation": 3,
+        "background_only": 5
+      },
+      "review_method": "broad_visual_review"
+    },
+    {
+      "original_category": "Normal paper",
+      "usable_count": 78,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 78,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Plastic lid",
+      "usable_count": 71,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 71,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Corrugated carton",
+      "usable_count": 64,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 64,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Paper cup",
+      "usable_count": 64,
+      "group": "priority_visual_review",
+      "keep": 52,
+      "exclude": 9,
+      "unresolved": 3,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 52
+      },
+      "exclude_by_reason": {
+        "background_only": 7,
+        "incorrect_annotation": 1,
+        "": 1
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Aluminium foil",
+      "usable_count": 59,
+      "group": "priority_visual_review",
+      "keep": 56,
+      "exclude": 2,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "metal": 55,
+        "trash": 1
+      },
+      "exclude_by_reason": {
+        "background_only": 1,
+        "incorrect_annotation": 1
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Metal bottle cap",
+      "usable_count": 57,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 57,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Single-use carrier bag",
+      "usable_count": 55,
+      "group": "priority_visual_review",
+      "keep": 50,
+      "exclude": 4,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 50
+      },
+      "exclude_by_reason": {
+        "background_only": 3,
+        "": 1
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Pop tab",
+      "usable_count": 53,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 53,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Broken glass",
+      "usable_count": 51,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 51,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Other plastic bottle",
+      "usable_count": 48,
+      "group": "broad_visual_review",
+      "keep": 38,
+      "exclude": 6,
+      "unresolved": 4,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 38
+      },
+      "exclude_by_reason": {
+        "background_only": 6
+      },
+      "review_method": "broad_visual_review"
+    },
+    {
+      "original_category": "Drink carton",
+      "usable_count": 42,
+      "group": "ambiguous_visual_review",
+      "keep": 33,
+      "exclude": 1,
+      "unresolved": 8,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "cardboard": 33
+      },
+      "exclude_by_reason": {
+        "background_only": 1
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Crisp packet",
+      "usable_count": 39,
+      "group": "priority_visual_review",
+      "keep": 35,
+      "exclude": 4,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 35
+      },
+      "exclude_by_reason": {
+        "incorrect_annotation": 1,
+        "": 3
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Tissues",
+      "usable_count": 38,
+      "group": "priority_visual_review",
+      "keep": 25,
+      "exclude": 10,
+      "unresolved": 3,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 25
+      },
+      "exclude_by_reason": {
+        "incorrect_annotation": 6,
+        "": 3,
+        "background_only": 1
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Disposable food container",
+      "usable_count": 37,
+      "group": "ambiguous_visual_review",
+      "keep": 29,
+      "exclude": 4,
+      "unresolved": 4,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 29
+      },
+      "exclude_by_reason": {
+        "background_only": 2,
+        "incorrect_annotation": 2
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Food Can",
+      "usable_count": 34,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 34,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Plastic utensils",
+      "usable_count": 33,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 33,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Garbage bag",
+      "usable_count": 30,
+      "group": "priority_visual_review",
+      "keep": 23,
+      "exclude": 5,
+      "unresolved": 2,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 23
+      },
+      "exclude_by_reason": {
+        "": 4,
+        "incorrect_annotation": 1
+      },
+      "review_method": "priority_visual_review"
+    },
+    {
+      "original_category": "Meal carton",
+      "usable_count": 30,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 30,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Rope & strings",
+      "usable_count": 27,
+      "group": "ambiguous_visual_review",
+      "keep": 16,
+      "exclude": 0,
+      "unresolved": 11,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 16
+      },
+      "exclude_by_reason": {},
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Paper bag",
+      "usable_count": 26,
+      "group": "ambiguous_visual_review",
+      "keep": 16,
+      "exclude": 5,
+      "unresolved": 5,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "paper": 16
+      },
+      "exclude_by_reason": {
+        "background_only": 3,
+        "incorrect_annotation": 2
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Scrap metal",
+      "usable_count": 17,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 17,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Foam food container",
+      "usable_count": 15,
+      "group": "ambiguous_visual_review",
+      "keep": 12,
+      "exclude": 1,
+      "unresolved": 2,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 12
+      },
+      "exclude_by_reason": {
+        "background_only": 1
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Foam cup",
+      "usable_count": 13,
+      "group": "ambiguous_visual_review",
+      "keep": 6,
+      "exclude": 6,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 6
+      },
+      "exclude_by_reason": {
+        "background_only": 4,
+        "incorrect_annotation": 2
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Magazine paper",
+      "usable_count": 12,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 12,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Wrapping paper",
+      "usable_count": 11,
+      "group": "name_specific_sample_not_inspected",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 11,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "Deterministic sample listed; crop not visually inspected."
+    },
+    {
+      "original_category": "Aerosol",
+      "usable_count": 10,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 9,
+      "exclude": 0,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "metal": 9
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Egg carton",
+      "usable_count": 10,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 9,
+      "exclude": 0,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "cardboard": 9
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Metal lid",
+      "usable_count": 10,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 9,
+      "exclude": 1,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "metal": 9
+      },
+      "exclude_by_reason": {
+        "incorrect_annotation": 1
+      },
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Spread tub",
+      "usable_count": 9,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 8,
+      "exclude": 0,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 8
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Food waste",
+      "usable_count": 7,
+      "group": "scope_policy",
+      "keep": 0,
+      "exclude": 7,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {},
+      "exclude_by_reason": {
+        "scope_exclusion": 7
+      },
+      "review_method": "Proposed study-scope policy. Not a visual verdict."
+    },
+    {
+      "original_category": "Shoe",
+      "usable_count": 7,
+      "group": "scope_policy",
+      "keep": 0,
+      "exclude": 7,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {},
+      "exclude_by_reason": {
+        "scope_exclusion": 7
+      },
+      "review_method": "Proposed study-scope policy. Not a visual verdict."
+    },
+    {
+      "original_category": "Squeezable tube",
+      "usable_count": 7,
+      "group": "ambiguous_visual_review",
+      "keep": 2,
+      "exclude": 0,
+      "unresolved": 5,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 2
+      },
+      "exclude_by_reason": {},
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Aluminium blister pack",
+      "usable_count": 6,
+      "group": "ambiguous_visual_review",
+      "keep": 0,
+      "exclude": 2,
+      "unresolved": 4,
+      "not_inspected": 0,
+      "keep_by_class": {},
+      "exclude_by_reason": {
+        "incorrect_annotation": 1,
+        "background_only": 1
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Glass cup",
+      "usable_count": 6,
+      "group": "ambiguous_visual_review",
+      "keep": 4,
+      "exclude": 2,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "glass": 4
+      },
+      "exclude_by_reason": {
+        "incorrect_annotation": 2
+      },
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Glass jar",
+      "usable_count": 6,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 6,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "glass": 6
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Six pack rings",
+      "usable_count": 5,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 5,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 5
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Other plastic container",
+      "usable_count": 4,
+      "group": "broad_visual_review",
+      "keep": 3,
+      "exclude": 1,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 3
+      },
+      "exclude_by_reason": {
+        "background_only": 1
+      },
+      "review_method": "broad_visual_review"
+    },
+    {
+      "original_category": "Paper straw",
+      "usable_count": 4,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 3,
+      "exclude": 0,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "paper": 3
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Plastic glooves",
+      "usable_count": 4,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 3,
+      "exclude": 1,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 3
+      },
+      "exclude_by_reason": {
+        "background_only": 1
+      },
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Toilet tube",
+      "usable_count": 4,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 3,
+      "exclude": 0,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "cardboard": 3
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Tupperware",
+      "usable_count": 4,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 3,
+      "exclude": 0,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "plastic": 3
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Pizza box",
+      "usable_count": 3,
+      "group": "name_specific_full_review_n_le_10",
+      "keep": 3,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "cardboard": 3
+      },
+      "exclude_by_reason": {},
+      "review_method": "name_specific_full_review_n_le_10"
+    },
+    {
+      "original_category": "Polypropylene bag",
+      "usable_count": 3,
+      "group": "ambiguous_visual_review",
+      "keep": 3,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 3
+      },
+      "exclude_by_reason": {},
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Battery",
+      "usable_count": 2,
+      "group": "scope_policy",
+      "keep": 0,
+      "exclude": 2,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {},
+      "exclude_by_reason": {
+        "scope_exclusion": 2
+      },
+      "review_method": "Proposed study-scope policy. Not a visual verdict."
+    },
+    {
+      "original_category": "Other plastic cup",
+      "usable_count": 2,
+      "group": "ambiguous_visual_review",
+      "keep": 2,
+      "exclude": 0,
+      "unresolved": 0,
+      "not_inspected": 0,
+      "keep_by_class": {
+        "trash": 2
+      },
+      "exclude_by_reason": {},
+      "review_method": "ambiguous_visual_review"
+    },
+    {
+      "original_category": "Carded blister pack",
+      "usable_count": 1,
+      "group": "ambiguous_visual_review",
+      "keep": 0,
+      "exclude": 0,
+      "unresolved": 1,
+      "not_inspected": 0,
+      "keep_by_class": {},
+      "exclude_by_reason": {},
+      "review_method": "ambiguous_visual_review"
+    }
+  ]
+}

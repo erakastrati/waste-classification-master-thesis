@@ -1,0 +1,66 @@
+{
+  "created_under": "results/retraining_2026/audit/comment10_mapping_decision_2026_11_27",
+  "note": "This inventory file is excluded from its own hash list.",
+  "files": {
+    "_emit_records.py": {
+      "bytes": 29557,
+      "sha256": "e75b7901868c8a6a2452358dd2b7f97a83eccd143619f76f126b86835d9e4226"
+    },
+    "appendix_comment10_tables.md": {
+      "bytes": 16320,
+      "sha256": "29b93e1cac624b9fe3f469235c380366cb4e1a4823be2a880e892deb9c7cd568"
+    },
+    "comment14_resolution.md": {
+      "bytes": 7026,
+      "sha256": "769eaeaeaa4cce880cbc10c71b3dc4505055a0acaff59afa6d88810edd05e336"
+    },
+    "decision.json": {
+      "bytes": 2510,
+      "sha256": "8c0913b80c3435996f4cde6d66d9be7106af4ac6040d21f4b7482cb001e3ac87"
+    },
+    "decision.md": {
+      "bytes": 5936,
+      "sha256": "567ab51428c04ada2c980b70975f53a2bef0e00f79ebdaff57d52e4ea5d2378c"
+    },
+    "exclusions_40.csv": {
+      "bytes": 3935,
+      "sha256": "c83da23998a5af32f1d5d53b70aa6d80f8fe45fa73ebedbd86d742ddee214513"
+    },
+    "exp005_reconstructed_run_envelope.json": {
+      "bytes": 10538,
+      "sha256": "16375a84f4b570f0f2408bf8f0c9ab936ab6155c38337b9e0a4f3a1c43e9a9b0"
+    },
+    "exp005_reconstructed_run_envelope.md": {
+      "bytes": 4332,
+      "sha256": "563ec59d5acddf58c549a788c98a1e053a79e0a2b4b34c8e0f2d997c37e615aa"
+    },
+    "exp011_execution_plan.md": {
+      "bytes": 10048,
+      "sha256": "1f82a5628e4a9e4713fa5ec3f718fb33fad6c430b2e057852debef0365779e8a"
+    },
+    "garbage_trained_category_counts.json": {
+      "bytes": 1713,
+      "sha256": "0bd50c795b0aefe1ba8623d6527a5451366aae6bc33896a72f3df784f0d049c3"
+    },
+    "household_trained_category_counts.json": {
+      "bytes": 5855,
+      "sha256": "60c814ca9a9bdbbca2b9c3a5dbf56fa26d322162d94aa5912c77c3cded275f31"
+    },
+    "official_acceptance_005_007_008.md": {
+      "bytes": 4040,
+      "sha256": "13891cff0a600f58fd7d384742f8184c676bce78741efd203813b0e5d4a01230"
+    },
+    "report.md": {
+      "bytes": 6453,
+      "sha256": "b84ed3069702e4994cdaab46ff9e52367ba9a643d0f540cbd16259f3d2fdbe61"
+    },
+    "taco_trained_category_counts.json": {
+      "bytes": 12277,
+      "sha256": "29c4c457181e886252c1ed4e273c3a3111d7339c6ff1234e9689f677fe611dae"
+    },
+    "thesis_comment10_clauses.md": {
+      "bytes": 4614,
+      "sha256": "c87effed0e2dbcf9a72eece39f6e976656f5c1730563570f428b65ec4f812baa"
+    }
+  }
+}

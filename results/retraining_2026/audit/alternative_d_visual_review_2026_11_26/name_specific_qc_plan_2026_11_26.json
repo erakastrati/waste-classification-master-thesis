@@ -1,0 +1,203 @@
+{
+  "population": 1427,
+  "rule": "Categories with 10 or fewer crops are listed for individual review. Larger categories use deterministic even spacing: k=min(n, max(8, ceil(sqrt(n)))), position round(i*(n-1)/(k-1)), sorted by review_id. This file lists the sample. It does not record visual verdicts.",
+  "sample_size": 232,
+  "categories": [
+    {
+      "category": "Aerosol",
+      "n": 10,
+      "sample_n": 10,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Broken glass",
+      "n": 51,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.1569
+    },
+    {
+      "category": "Clear plastic bottle",
+      "n": 272,
+      "sample_n": 17,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.0625
+    },
+    {
+      "category": "Corrugated carton",
+      "n": 64,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.125
+    },
+    {
+      "category": "Drink can",
+      "n": 215,
+      "sample_n": 15,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.0698
+    },
+    {
+      "category": "Egg carton",
+      "n": 10,
+      "sample_n": 10,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Food Can",
+      "n": 34,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.2353
+    },
+    {
+      "category": "Glass bottle",
+      "n": 100,
+      "sample_n": 10,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.1
+    },
+    {
+      "category": "Glass jar",
+      "n": 6,
+      "sample_n": 6,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Magazine paper",
+      "n": 12,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.6667
+    },
+    {
+      "category": "Meal carton",
+      "n": 30,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.2667
+    },
+    {
+      "category": "Metal bottle cap",
+      "n": 57,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.1404
+    },
+    {
+      "category": "Metal lid",
+      "n": 10,
+      "sample_n": 10,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Normal paper",
+      "n": 78,
+      "sample_n": 9,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.1154
+    },
+    {
+      "category": "Paper straw",
+      "n": 4,
+      "sample_n": 4,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Pizza box",
+      "n": 3,
+      "sample_n": 3,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Plastic bottle cap",
+      "n": 141,
+      "sample_n": 12,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.0851
+    },
+    {
+      "category": "Plastic glooves",
+      "n": 4,
+      "sample_n": 4,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Plastic lid",
+      "n": 71,
+      "sample_n": 9,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.1268
+    },
+    {
+      "category": "Plastic straw",
+      "n": 119,
+      "sample_n": 11,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.0924
+    },
+    {
+      "category": "Plastic utensils",
+      "n": 33,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.2424
+    },
+    {
+      "category": "Pop tab",
+      "n": 53,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.1509
+    },
+    {
+      "category": "Scrap metal",
+      "n": 17,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.4706
+    },
+    {
+      "category": "Six pack rings",
+      "n": 5,
+      "sample_n": 5,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Spread tub",
+      "n": 9,
+      "sample_n": 9,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Toilet tube",
+      "n": 4,
+      "sample_n": 4,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Tupperware",
+      "n": 4,
+      "sample_n": 4,
+      "rule": "full_review_because_n_at_most_10",
+      "fraction": 1.0
+    },
+    {
+      "category": "Wrapping paper",
+      "n": 11,
+      "sample_n": 8,
+      "rule": "even_spacing_min_8_or_ceil_sqrt",
+      "fraction": 0.7273
+    }
+  ]
+}

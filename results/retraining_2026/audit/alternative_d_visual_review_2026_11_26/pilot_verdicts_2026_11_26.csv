@@ -1,0 +1,201 @@
+review_id,original_category,sheet_file,proposed_target,decision,visual_justification,confidence,intended_object_present,ambiguous_multiple_or_background,inspected
+taco-i0475-a001652,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,trash,KEEP,Crumpled clear film lying on vegetation.,medium,yes,background present but film is the subject,yes
+taco-i0477-a001654,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,trash,KEEP,Yellow and clear flexible packaging fragment.,medium,yes,partial object,yes
+taco-i0479-a001657,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,NEEDS REVIEW,Clear sleeve over a printed disc or booklet. The sleeve and the enclosed object compete.,low,partial,multiple objects,yes
+taco-i0484-a001664,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,trash,KEEP,"White crumpled thin film, the same appearance as TrashNet film in trash.",high,yes,no,yes
+taco-i0486-a001676,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,trash,KEEP,Blue printed plastic bag with handwritten marks.,high,yes,no,yes
+taco-i0500-a001699,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Grass fills the crop. Only a thin translucent edge is visible.,medium,no,background,yes
+taco-i0504-a001704,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,trash,KEEP,"Green flexible bag, identifiable and filling the crop.",high,yes,no,yes
+taco-i0511-a001715,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,trash,KEEP,Blue and white printed film.,medium,yes,film is smaller than the surrounding ground,yes
+taco-i0513-a001717,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Twigs and soil. No identifiable film object.,high,no,background,yes
+taco-i0519-a001726,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,trash,KEEP,Clear crumpled film against a green surface.,high,yes,no,yes
+taco-i0527-a001744,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Green grass only.,high,no,background,yes
+taco-i0528-a001745,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Weeds only.,high,no,background,yes
+taco-i0529-a001746,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Almost empty frame with a narrow sliver.,high,no,fragment,yes
+taco-i0535-a001753,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Grass and a narrow unidentifiable strip.,medium,no,background,yes
+taco-i0549-a001778,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,trash,KEEP,Clear bag with blue writing on pavement.,medium,yes,bag does not fill the frame,yes
+taco-i0558-a001788,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Mostly blank frame and a dark sliver.,high,no,fragment,yes
+taco-i0563-a001793,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Grass with a speck.,high,no,background,yes
+taco-i0565-a001796,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Grass. No recoverable object.,high,no,background,yes
+taco-i0568-a001800,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Dry vegetation.,high,no,background,yes
+taco-i0568-a001801,Plastic film,taco_contact_sheets/taco_036_Plastic_film.png,,EXCLUDE,Dry leaves.,high,no,background,yes
+taco-i0569-a001802,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,A green leaf fills the crop.,high,no,background,yes
+taco-i0584-a001828,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,Grass and pine needles.,high,no,background,yes
+taco-i0585-a001830,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,Twigs. No wrapper is identifiable.,high,no,background,yes
+taco-i0586-a001831,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,"Blurred gray texture, no object.",medium,no,not identifiable,yes
+taco-i0588-a001833,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,Dry straw.,high,no,background,yes
+taco-i0590-a001838,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,Dry straw.,high,no,background,yes
+taco-i0591-a001839,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,Grass.,high,no,background,yes
+taco-i0594-a001843,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,Dark blurred patch.,medium,no,not identifiable,yes
+taco-i0613-a001923,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,"Pale fibers, like hair or dry grass.",medium,no,not a wrapper,yes
+taco-i0622-a001970,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,trash,KEEP,"Blue printed flexible wrapper, brand text visible.",high,yes,some soil around it,yes
+taco-i0622-a001971,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,trash,KEEP,Another view of the same kind of blue printed wrapper.,high,yes,soil at the edge,yes
+taco-i0623-a001974,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,trash,KEEP,Blue printed packaging with large lettering.,high,yes,no,yes
+taco-i0623-a001975,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,trash,KEEP,"Silver flexible fragment in soil. It reads as foil or wrapper, not a rigid object.",medium,yes,partial and dirty,yes
+taco-i0623-a001976,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,NEEDS REVIEW,A pale flat printed piece. It may be paper rather than a plastic wrapper.,low,uncertain,category and appearance disagree,yes
+taco-i0629-a002011,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,trash,KEEP,Small crumpled pale material among leaves.,low,yes,small and partly hidden,yes
+taco-i0630-a002029,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,A green sliver among leaves.,medium,no,fragment,yes
+taco-i0630-a002032,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,Tiny green fragment in a blank frame.,high,no,fragment,yes
+taco-i0630-a002034,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,,EXCLUDE,Tiny green fragment.,high,no,fragment,yes
+taco-i0640-a002084,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,trash,KEEP,Purple printed wrapper with a barcode.,high,yes,lying on the ground,yes
+taco-i0648-a002093,Other plastic wrapper,taco_contact_sheets/taco_018_Other_plastic_wrapper.png,trash,KEEP,Yellow printed packet.,high,yes,no,yes
+taco-i0308-a000935,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,,NEEDS REVIEW,Mud with a small colored fragment. The packet is not identifiable.,low,uncertain,background dominates,yes
+taco-i0318-a000956,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,,EXCLUDE,Dark soil and a tiny edge.,high,no,background,yes
+taco-i0356-a001198,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Red and yellow snack bag in grass.,high,yes,grass around the bag,yes
+taco-i0358-a001201,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,White and pink snack bag.,high,yes,no,yes
+taco-i0362-a001244,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,,EXCLUDE,Pavement. No packet.,high,no,background,yes
+taco-i0362-a001245,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,,EXCLUDE,Pavement. No packet.,high,no,background,yes
+taco-i0656-a002117,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Blue snack bag with a nutrition panel.,high,yes,no,yes
+taco-i0689-a002205,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Red Walkers bag.,high,yes,other items behind it,yes
+taco-i0690-a002212,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Purple snack bag.,high,yes,no,yes
+taco-i0698-a002228,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Orange snack bag.,high,yes,on the ground,yes
+taco-i0705-a002240,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Open red snack bag.,high,yes,no,yes
+taco-i0705-a002241,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Red snack packaging.,high,yes,no,yes
+taco-i0708-a002254,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,White and orange snack bag.,medium,yes,partly blown out,yes
+taco-i0734-a002314,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Blue and yellow snack bag.,high,yes,no,yes
+taco-i0747-a002332,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Pink Walkers bag.,high,yes,no,yes
+taco-i0757-a002351,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Purple snack bag.,high,yes,no,yes
+taco-i0771-a002383,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Blue and pink snack bag.,high,yes,no,yes
+taco-i0772-a002384,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Several snack bags together. They are the same kind of object.,medium,yes,multiple bags,yes
+taco-i0791-a002511,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Yellow snack bag.,high,yes,no,yes
+taco-i0792-a002512,Crisp packet,taco_contact_sheets/taco_009_Crisp_packet.png,trash,KEEP,Yellow Lay's bag.,high,yes,no,yes
+taco-i0879-a002772,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,,NEEDS REVIEW,Tiny translucent square. Too little of the object is shown.,low,uncertain,fragment,yes
+taco-i0879-a002773,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,,NEEDS REVIEW,Tiny cup-like fragment in a large blank frame.,low,uncertain,fragment,yes
+taco-i0882-a002780,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear ridged disposable cup.,high,yes,no,yes
+taco-i0910-a002818,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear disposable cup lying on its side.,high,yes,no,yes
+taco-i0911-a002819,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear cup in sand.,high,yes,sand around it,yes
+taco-i0948-a002866,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear ridged cup.,high,yes,no,yes
+taco-i0986-a002964,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Crushed clear cup.,high,yes,deformed but identifiable,yes
+taco-i0987-a002965,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear cup interior.,high,yes,no,yes
+taco-i0994-a002973,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear cup among twigs.,medium,yes,twigs cross the cup,yes
+taco-i1007-a003004,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear cup lying down.,high,yes,no,yes
+taco-i1008-a003008,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,,NEEDS REVIEW,"Broken clear shards. They may be a cup, but the object is no longer identifiable as one.",low,uncertain,fragments,yes
+taco-i1018-a003029,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Blue-tinted disposable cup.,high,yes,no,yes
+taco-i1032-a003066,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear disposable cup.,high,yes,no,yes
+taco-i1032-a003067,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear cup with a drink can visible inside or beside it. The cup is still the main object.,medium,yes,a second object is present,yes
+taco-i1042-a003101,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear purple-tinted cup.,high,yes,no,yes
+taco-i1043-a003102,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Red disposable party cup.,high,yes,no,yes
+taco-i1062-a003147,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,,NEEDS REVIEW,"Mostly grass, with a translucent piece.",low,uncertain,background,yes
+taco-i1064-a003152,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,,NEEDS REVIEW,"Dark, soft image. No cup shape is readable.",low,no,not identifiable,yes
+taco-i1064-a003153,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,,NEEDS REVIEW,Dark frame. No readable object.,low,no,not identifiable,yes
+taco-i1074-a003180,Disposable plastic cup,taco_contact_sheets/taco_053_Disposable_plastic_cup.png,trash,KEEP,Clear upright disposable cup.,high,yes,no,yes
+taco-i0454-a001593,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,White expanded-foam chunk with a bead texture.,high,yes,leaves at the edge,yes
+taco-i0454-a001595,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,White foam with a leaf on it. The foam is still the object.,medium,yes,a leaf covers part of it,yes
+taco-i0464-a001641,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,Close view of foam beads.,high,yes,no,yes
+taco-i0553-a001782,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,,EXCLUDE,Gravel. No foam.,high,no,background,yes
+taco-i0553-a001783,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,,EXCLUDE,Gravel and soil.,high,no,background,yes
+taco-i0559-a001789,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,Dirty white foam chunk.,high,yes,soil on the surface,yes
+taco-i0575-a001810,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,,NEEDS REVIEW,Grass with a small pale piece. The piece is not clearly foam.,low,uncertain,background,yes
+taco-i0589-a001836,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,,EXCLUDE,Blank frame and a tiny sliver.,high,no,fragment,yes
+taco-i0622-a001968,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,Small foam piece with visible beads.,medium,yes,small in the frame,yes
+taco-i0622-a001969,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,White foam chunk.,high,yes,no,yes
+taco-i0623-a001973,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,Crumbled foam beads.,high,yes,broken into pieces,yes
+taco-i0623-a001980,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,Cluster of foam beads.,high,yes,no,yes
+taco-i0646-a002091,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,Large white foam block.,high,yes,no,yes
+taco-i0656-a002118,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,,NEEDS REVIEW,Blurred pale lumps. Foam is not clear enough to label.,low,uncertain,out of focus,yes
+taco-i0906-a002814,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,,NEEDS REVIEW,Small pale fragment. Material is not clear.,low,uncertain,fragment,yes
+taco-i0907-a002815,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,Light blue foam piece.,high,yes,no,yes
+taco-i0940-a002856,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,,EXCLUDE,"Gray rectangular tray. It looks like concrete or stone, not expanded foam.",medium,no,different material,yes
+taco-i0941-a002857,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,,EXCLUDE,Soil.,high,no,background,yes
+taco-i0949-a002867,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,White foam edge against a dark surface.,medium,yes,only part of the piece,yes
+taco-i0953-a002871,Styrofoam piece,taco_contact_sheets/taco_063_Styrofoam_piece.png,trash,KEEP,Light blue foam block.,high,yes,no,yes
+taco-i1120-a003423,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,"Crumpled bare foil, no printed product face.",high,yes,no,yes
+taco-i1121-a003428,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1121-a003429,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1125-a003457,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Shiny bare foil sheet.,high,yes,no,yes
+taco-i1136-a003473,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1136-a003474,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,,NEEDS REVIEW,Dark brown strip. It does not show the foil surface seen in the neighboring crops.,low,no,not the expected material,yes
+taco-i1138-a003477,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1138-a003478,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1142-a003499,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1142-a003500,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1142-a003501,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1142-a003502,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1142-a003503,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1142-a003504,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1152-a003532,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Bare foil on grass.,medium,yes,grass around it,yes
+taco-i1154-a003539,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1154-a003540,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1154-a003541,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1154-a003542,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1154-a003543,Aluminium foil,taco_contact_sheets/taco_069_Aluminium_foil.png,metal,KEEP,Crumpled bare foil.,high,yes,no,yes
+taco-i1071-a003177,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White carrier bag filled with items. The bag is the subject.,high,yes,contents visible inside,yes
+taco-i1079-a003239,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White knotted carrier bag.,high,yes,no,yes
+taco-i1113-a003406,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White printed shopping bag with handles.,high,yes,no,yes
+taco-i1123-a003447,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,Orange Sainsbury's carrier bag.,high,yes,a can beside it,yes
+taco-i1129-a003461,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White H&M carrier bag.,high,yes,foliage behind it,yes
+taco-i1203-a003710,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,Blue carrier bag.,high,yes,no,yes
+taco-i1203-a003711,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White bag beside a round container.,medium,yes,a second object is beside the bag,yes
+taco-i1213-a003745,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White carrier bag with red and blue print.,high,yes,no,yes
+taco-i1215-a003775,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,Large white bag.,high,yes,bright highlight,yes
+taco-i1215-a003776,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White and blue printed bag.,high,yes,no,yes
+taco-i1218-a003785,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,Clear or white bag.,medium,yes,small in the frame,yes
+taco-i1227-a003810,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White bag containing red and yellow packaging.,medium,yes,contents compete with the bag,yes
+taco-i1233-a003824,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White printed carrier bag.,high,yes,no,yes
+taco-i1239-a003839,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White bag with a yellow package.,medium,yes,contents visible,yes
+taco-i1239-a003842,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,Tied white bag.,high,yes,no,yes
+taco-i1248-a003902,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,Clear crumpled bag over other waste.,medium,yes,multiple objects underneath,yes
+taco-i1290-a003982,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,Large clear crumpled bag.,high,yes,no,yes
+taco-i1323-a004174,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,Full white tied bag.,high,yes,contents implied by the shape,yes
+taco-i1354-a004340,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,,EXCLUDE,Tiny blurred patch. No bag is identifiable.,high,no,fragment,yes
+taco-i1355-a004341,Single-use carrier bag,taco_contact_sheets/taco_049_Single-use_carrier_bag.png,trash,KEEP,White bag with a drawn mark.,high,yes,no,yes
+taco-i1052-a003120,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Burger King paper cup.,high,yes,no,yes
+taco-i1057-a003136,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Printed paper cup on its side.,high,yes,no,yes
+taco-i1057-a003137,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Orange and white paper cup in grass.,high,yes,grass around it,yes
+taco-i1064-a003154,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Printed paper cup.,high,yes,no,yes
+taco-i1069-a003170,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,McDonald's paper cup.,high,yes,no,yes
+taco-i1070-a003174,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Upper Crust paper cup.,high,yes,a second cup edge is visible,yes
+taco-i1103-a003292,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Häagen-Dazs paper cup.,high,yes,no,yes
+taco-i1160-a003556,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Empty paper-cup interior.,high,yes,no,yes
+taco-i1166-a003566,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Crushed printed paper cup.,medium,yes,crushed flat,yes
+taco-i1197-a003693,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Red paper cup with a white lid.,high,yes,lid attached,yes
+taco-i1199-a003697,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Red lidded paper cup.,high,yes,no,yes
+taco-i1200-a003699,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Red paper cup.,high,yes,no,yes
+taco-i1200-a003700,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Red Iberia paper cup.,high,yes,no,yes
+taco-i1202-a003705,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,,NEEDS REVIEW,Small pale cup fragment. The material is not clear at this size.,low,uncertain,fragment,yes
+taco-i1208-a003724,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Crushed Pepsi paper cup.,high,yes,crushed,yes
+taco-i1212-a003740,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Printed paper cup lying down.,high,yes,no,yes
+taco-i1213-a003767,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,,NEEDS REVIEW,Tiny partial cup in a blank frame.,low,uncertain,fragment,yes
+taco-i1215-a003780,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,,EXCLUDE,Dark unidentifiable shape.,medium,no,not identifiable,yes
+taco-i1217-a003783,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,McDonald's paper cup lying on its side.,high,yes,no,yes
+taco-i1240-a003858,Paper cup,taco_contact_sheets/taco_059_Paper_cup.png,trash,KEEP,Green and orange printed paper cup.,high,yes,no,yes
+taco-i0115-a000394,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Small crumpled white tissue.,medium,yes,small in the frame,yes
+taco-i0136-a000472,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Crumpled blue and white soft material.,medium,yes,color is unusual for tissue,yes
+taco-i0189-a000634,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Crumpled white and yellow soft sheet.,medium,yes,no,yes
+taco-i0192-a000647,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,White tissue caught in plants.,medium,yes,plants around it,yes
+taco-i0234-a000771,Tissues,taco_contact_sheets/taco_066_Tissues.png,,EXCLUDE,Asphalt only.,high,no,background,yes
+taco-i0329-a001061,Tissues,taco_contact_sheets/taco_066_Tissues.png,,EXCLUDE,Rocks and gravel.,high,no,background,yes
+taco-i0457-a001617,Tissues,taco_contact_sheets/taco_066_Tissues.png,,NEEDS REVIEW,Crumpled red and white material. It may be paper or textile rather than tissue.,low,uncertain,material is unclear,yes
+taco-i0517-a001724,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Crumpled white tissue.,high,yes,no,yes
+taco-i0608-a001902,Tissues,taco_contact_sheets/taco_066_Tissues.png,,EXCLUDE,Twigs and dry stems.,high,no,background,yes
+taco-i0630-a002040,Tissues,taco_contact_sheets/taco_066_Tissues.png,,NEEDS REVIEW,"Brown crumpled sheet. It looks like kraft paper, not a soft tissue.",low,uncertain,closer to residual paper than tissue,yes
+taco-i0642-a002086,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Crumpled white tissue.,high,yes,no,yes
+taco-i0652-a002105,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Crumpled white and beige soft sheets.,medium,yes,two pieces,yes
+taco-i0685-a002196,Tissues,taco_contact_sheets/taco_066_Tissues.png,,NEEDS REVIEW,White material wrapped around a bottle. The bottle and the sheet compete.,low,yes,multiple objects,yes
+taco-i0712-a002264,Tissues,taco_contact_sheets/taco_066_Tissues.png,,NEEDS REVIEW,"A neat stack of white sheets in a tray. This looks like paper sheets, not loose tissue.",medium,uncertain,could match the paper class,yes
+taco-i0789-a002507,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Small crumpled white tissue.,medium,yes,small,yes
+taco-i0815-a002552,Tissues,taco_contact_sheets/taco_066_Tissues.png,,NEEDS REVIEW,A cup or container with a straw and white material. Several objects share the crop.,low,uncertain,multiple objects,yes
+taco-i0815-a002553,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Crumpled white soft paper.,medium,yes,no,yes
+taco-i0864-a002684,Tissues,taco_contact_sheets/taco_066_Tissues.png,,NEEDS REVIEW,A flat white rectangle. It matches a paper sheet more than a crumpled tissue.,medium,uncertain,looks like ordinary paper,yes
+taco-i0864-a002685,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Crumpled white tissue.,high,yes,no,yes
+taco-i0939-a002855,Tissues,taco_contact_sheets/taco_066_Tissues.png,trash,KEEP,Large crumpled white tissue on the ground.,high,yes,no,yes
+taco-i0185-a000613,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Black plastic sack.,high,yes,no,yes
+taco-i0210-a000710,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Tied black garbage bag.,high,yes,no,yes
+taco-i0245-a000787,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,,NEEDS REVIEW,"Mostly blank, with a small black area. The bag is not shown well enough.",low,uncertain,fragment,yes
+taco-i0281-a000871,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Long black filled sack.,high,yes,no,yes
+taco-i0674-a002167,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,,EXCLUDE,Green leaves. No bag.,high,no,background,yes
+taco-i0674-a002168,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Black bag among plants.,medium,yes,foliage covers part of it,yes
+taco-i0689-a002207,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,,NEEDS REVIEW,"The visible objects are a cardboard box and papers, not a garbage bag.",medium,no,different objects,yes
+taco-i0705-a002242,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,,NEEDS REVIEW,Red bin containing waste. The bin is not a garbage bag.,high,no,different object,yes
+taco-i0868-a002706,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Tied black garbage bag.,high,yes,no,yes
+taco-i0993-a002971,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Black bag on soil.,high,yes,no,yes
+taco-i1202-a003704,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Large black garbage bag.,high,yes,no,yes
+taco-i1239-a003835,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,,EXCLUDE,Blank frame with a narrow dark edge.,high,no,fragment,yes
+taco-i1239-a003836,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,,EXCLUDE,Blank frame with a narrow edge.,high,no,fragment,yes
+taco-i1239-a003837,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Pile of black bags.,high,yes,several bags of the same kind,yes
+taco-i1239-a003838,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Tied black bags.,high,yes,several bags,yes
+taco-i1242-a003868,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Black bag.,medium,yes,dark and partly cropped,yes
+taco-i1353-a004313,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,,EXCLUDE,"A dark horizontal band, not an identifiable bag.",medium,no,fragment,yes
+taco-i1354-a004335,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Bulging black garbage bag.,high,yes,no,yes
+taco-i1354-a004336,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Black garbage bag.,high,yes,no,yes
+taco-i1354-a004337,Garbage bag,taco_contact_sheets/taco_011_Garbage_bag.png,trash,KEEP,Black bag at the edge of the frame.,medium,yes,cropped by the frame,yes

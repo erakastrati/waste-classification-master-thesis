@@ -1,0 +1,107 @@
+review_id,prior_verdict,category,mapped_class,exif_orientation,bbox_fit,exceeds_raw_pixels,root_cause
+taco-i0362-a001244,confirmed_background_or_empty,Crisp packet,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001245,confirmed_background_or_empty,Crisp packet,plastic,6,both,0,orientation_cropping_defect
+taco-i0320-a000966,confirmed_background_or_empty,Disposable food container,plastic,6,both,0,orientation_cropping_defect
+taco-i0614-a001929,confirmed_background_or_empty,Disposable food container,plastic,6,both,0,orientation_cropping_defect
+taco-i0323-a000972,confirmed_background_or_empty,Disposable plastic cup,plastic,6,both,0,orientation_cropping_defect
+taco-i0353-a001194,confirmed_background_or_empty,Disposable plastic cup,plastic,6,both,0,orientation_cropping_defect
+taco-i0532-a001749,confirmed_background_or_empty,Disposable plastic cup,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0534-a001752,confirmed_background_or_empty,Disposable plastic cup,plastic,6,both,0,orientation_cropping_defect
+taco-i0320-a000960,confirmed_background_or_empty,Foam cup,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0599-a001877,confirmed_background_or_empty,Foam cup,plastic,6,both,0,orientation_cropping_defect
+taco-i0601-a001880,confirmed_background_or_empty,Foam cup,plastic,6,both,0,orientation_cropping_defect
+taco-i0601-a001881,confirmed_background_or_empty,Foam cup,plastic,6,both,0,orientation_cropping_defect
+taco-i0396-a001419,confirmed_background_or_empty,Foam food container,plastic,1,both,0,correct_region_background
+taco-i0230-a000766,confirmed_background_or_empty,Other plastic,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0230-a000767,confirmed_background_or_empty,Other plastic,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0280-a000865,confirmed_background_or_empty,Other plastic,plastic,none,both,0,correct_region_background
+taco-i0301-a000926,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0326-a001005,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0326-a001006,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0326-a001017,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0326-a001025,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0326-a001026,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0574-a001809,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_cropping_defect
+taco-i0589-a001835,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_cropping_defect
+taco-i0594-a001842,confirmed_background_or_empty,Other plastic,plastic,6,both,0,orientation_cropping_defect
+taco-i0241-a000781,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0301-a000923,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0329-a001057,confirmed_background_or_empty,Other plastic wrapper,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0331-a001075,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0332-a001079,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0332-a001085,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0333-a001089,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0334-a001090,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0335-a001097,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0335-a001102,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0335-a001103,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0360-a001221,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0360-a001222,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001224,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0362-a001225,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001226,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001247,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001249,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001250,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001253,confirmed_background_or_empty,Other plastic wrapper,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0362-a001255,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001260,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0362-a001261,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0536-a001754,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0568-a001799,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0569-a001802,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0584-a001828,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0585-a001830,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0588-a001833,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0590-a001838,confirmed_background_or_empty,Other plastic wrapper,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0591-a001839,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0680-a002187,confirmed_background_or_empty,Other plastic wrapper,plastic,6,both,0,orientation_cropping_defect
+taco-i0679-a002185,confirmed_background_or_empty,Paper bag,cardboard,6,oriented_only,1,orientation_cropping_defect
+taco-i0679-a002186,confirmed_background_or_empty,Paper bag,cardboard,6,both,0,orientation_cropping_defect
+taco-i0243-a000785,confirmed_background_or_empty,Paper cup,paper,6,both,0,orientation_cropping_defect
+taco-i0253-a000800,confirmed_background_or_empty,Paper cup,paper,none,both,0,correct_region_background
+taco-i0302-a000927,confirmed_background_or_empty,Paper cup,paper,6,oriented_only,1,orientation_cropping_defect
+taco-i0321-a000968,confirmed_background_or_empty,Paper cup,paper,6,both,0,orientation_cropping_defect
+taco-i0327-a001033,confirmed_background_or_empty,Paper cup,paper,6,both,0,orientation_cropping_defect
+taco-i0327-a001034,confirmed_background_or_empty,Paper cup,paper,6,both,0,orientation_cropping_defect
+taco-i0336-a001105,confirmed_background_or_empty,Paper cup,paper,6,both,0,orientation_cropping_defect
+taco-i0233-a000770,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0296-a000896,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_defect_corrected_crop_unclear
+taco-i0320-a000959,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001227,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001234,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001235,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001236,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001237,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001238,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0362-a001239,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0363-a001278,confirmed_background_or_empty,Plastic film,plastic,1,both,0,correct_region_background
+taco-i0527-a001744,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0528-a001745,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0568-a001800,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0568-a001801,confirmed_background_or_empty,Plastic film,plastic,6,both,0,orientation_cropping_defect
+taco-i0630-a002033,confirmed_background_or_empty,Plastic film,plastic,none,both,0,correct_region_background
+taco-i1430-a004563,confirmed_background_or_empty,Plastic film,plastic,none,both,0,correct_region_background
+taco-i0229-a000761,confirmed_background_or_empty,Single-use carrier bag,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0229-a000762,confirmed_background_or_empty,Single-use carrier bag,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0359-a001210,confirmed_background_or_empty,Single-use carrier bag,plastic,6,both,0,orientation_cropping_defect
+taco-i0229-a000755,confirmed_background_or_empty,Styrofoam piece,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i0553-a001782,confirmed_background_or_empty,Styrofoam piece,plastic,6,both,0,orientation_cropping_defect
+taco-i0575-a001810,confirmed_background_or_empty,Styrofoam piece,plastic,6,oriented_only,1,orientation_cropping_defect
+taco-i1268-a003934,confirmed_background_or_empty,Styrofoam piece,plastic,none,both,0,correct_region_background
+taco-i0234-a000771,confirmed_background_or_empty,Tissues,paper,6,oriented_only,1,orientation_cropping_defect
+taco-i0329-a001061,confirmed_background_or_empty,Tissues,paper,6,both,0,orientation_cropping_defect
+taco-i0608-a001902,confirmed_background_or_empty,Tissues,paper,6,oriented_only,1,orientation_cropping_defect
+taco-i1461-a004644,confirmed_background_or_empty,Tissues,paper,none,both,0,correct_region_background
+taco-i0460-a001627,confirmed_wrong_six_class,Foam cup,plastic,6,both,0,orientation_cropping_defect
+taco-i0689-a002207,confirmed_wrong_six_class,Garbage bag,plastic,none,both,0,correct_region_wrong_object
+taco-i0112-a000380,confirmed_wrong_six_class,Glass cup,glass,none,both,0,correct_region_wrong_object
+taco-i0112-a000381,confirmed_wrong_six_class,Glass cup,glass,none,both,0,correct_region_wrong_object
+taco-i0853-a002639,confirmed_wrong_six_class,Other plastic,plastic,none,both,0,correct_region_wrong_object
+taco-i0623-a001976,confirmed_wrong_six_class,Other plastic wrapper,plastic,none,both,0,correct_region_wrong_object
+taco-i0679-a002184,confirmed_wrong_six_class,Paper bag,cardboard,6,both,0,orientation_cropping_defect
+taco-i0305-a000932,confirmed_wrong_six_class,Plastic film,plastic,none,both,0,correct_region_wrong_object
+taco-i0940-a002856,confirmed_wrong_six_class,Styrofoam piece,plastic,none,both,0,correct_region_wrong_object
+taco-i0112-a000386,confirmed_wrong_six_class,Tissues,paper,none,both,0,correct_region_wrong_object
+taco-i0457-a001617,confirmed_wrong_six_class,Tissues,paper,none,both,0,correct_region_wrong_object
+taco-i0815-a002552,confirmed_wrong_six_class,Tissues,paper,none,both,0,correct_region_wrong_object

@@ -1,0 +1,48 @@
+{
+  "confirm_zncc": 0.9,
+  "decisions": [
+    {
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "household": "data/comment10_corrected/household/metal/aluminum_food_cans__Image_145.png",
+      "images_removed": false,
+      "pair_id": "HH-VAL-001",
+      "review_provenance": "visual comparison during the authorized EXP-008 preparation",
+      "validation": "data/trashNet-dataset/metal/metal2.jpg"
+    },
+    {
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "household": "data/comment10_corrected/household/metal/aluminum_food_cans__Image_165.png",
+      "images_removed": false,
+      "pair_id": "HH-VAL-002",
+      "review_provenance": "visual comparison during the authorized EXP-008 preparation",
+      "validation": "data/trashNet-dataset/metal/metal2.jpg"
+    },
+    {
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "household": "data/comment10_corrected/household/metal/aluminum_soda_cans__Image_181.png",
+      "images_removed": false,
+      "pair_id": "HH-VAL-003",
+      "review_provenance": "visual comparison during the authorized EXP-008 preparation",
+      "validation": "data/trashNet-dataset/metal/metal2.jpg"
+    },
+    {
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "household": "data/comment10_corrected/household/cardboard/cardboard_packaging__Image_62.png",
+      "images_removed": false,
+      "pair_id": "HH-VAL-004",
+      "review_provenance": "visual comparison during the authorized EXP-008 preparation",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg"
+    }
+  ],
+  "hash_threshold": 10,
+  "review_zncc": 0.75,
+  "screen_limit": "The perceptual screen uses the identity transform only. It does not apply the eight dihedral transforms, and it does not prove the absence of rotated, cropped, or semantic duplicates. Hash candidates with 32x32 ZNCC below 0.75 are rejected by the numeric rule and are not individually whitelisted. A new review-band pair blocks training until it has its own stored decision.",
+  "summary": {
+    "CONFIRMED_DUPLICATE": 0,
+    "REJECTED_DIFFERENT_IMAGE": 4,
+    "UNRESOLVED": 0,
+    "n_pairs": 4,
+    "whitelist_scope": "these four pairs only"
+  },
+  "transforms": "identity only"
+}

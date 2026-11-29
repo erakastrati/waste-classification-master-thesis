@@ -1,0 +1,46 @@
+{
+  "proposed": 139,
+  "verdicts": {
+    "confirmed_background_or_empty": 94,
+    "rejected_object_present": 14,
+    "unresolved_ambiguous_or_same_class": 19,
+    "confirmed_wrong_six_class": 12
+  },
+  "confirmed_exclusion": 106,
+  "do_not_exclude": 33,
+  "semantic_taco": {
+    "glass": 163,
+    "cardboard": 266,
+    "plastic": 1989,
+    "metal": 461,
+    "paper": 207,
+    "trash": 499
+  },
+  "semantic_total": 3585,
+  "raw_taco": {
+    "glass": 163,
+    "cardboard": 266,
+    "plastic": 1989,
+    "metal": 461,
+    "paper": 207,
+    "trash": 515
+  },
+  "raw_total": 3601,
+  "after_confirmed_only": {
+    "glass": 161,
+    "cardboard": 263,
+    "plastic": 1902,
+    "metal": 461,
+    "paper": 193,
+    "trash": 499
+  },
+  "after_confirmed_total": 3479,
+  "confirmed_class_reduction": {
+    "cardboard": 3,
+    "glass": 2,
+    "metal": 0,
+    "paper": 14,
+    "plastic": 87,
+    "trash": 0
+  }
+}

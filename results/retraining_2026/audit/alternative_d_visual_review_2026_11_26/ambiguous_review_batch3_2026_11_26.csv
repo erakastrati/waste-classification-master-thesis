@@ -1,0 +1,121 @@
+review_id,original_category,sheet_file,proposed_target,decision,visual_justification,confidence,intended_object_present,ambiguous_multiple_or_background,reason,source_checked,inspected,review_batch
+taco-i0229-a000756,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,NEEDS REVIEW,Small dark strip. A plastic object is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0230-a000766,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Grass. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0230-a000767,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Grass. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0261-a000813,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,NEEDS REVIEW,Small pale fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0275-a000850,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,NEEDS REVIEW,White edge. The object is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0280-a000862,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,plastic,KEEP,Black plastic sheet.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0280-a000863,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,NEEDS REVIEW,Small black fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0280-a000864,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,plastic,KEEP,Black plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0280-a000865,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Asphalt. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0280-a000866,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,NEEDS REVIEW,Mixed debris. A plastic object is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0280-a000867,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,plastic,KEEP,Black plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0280-a000868,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,plastic,KEEP,Black plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0301-a000926,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Gravel. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0326-a001005,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Stone. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0326-a001006,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Stone. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0326-a001017,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Stone. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0326-a001018,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Debris without an identifiable plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0326-a001019,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Debris without an identifiable plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0326-a001025,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Gravel. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0326-a001026,Other plastic,taco_contact_sheets/taco_073_Other_plastic.png,,EXCLUDE,Gravel. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0334-a001096,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,EXCLUDE,Plants. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0335-a001098,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,NEEDS REVIEW,Small green fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0349-a001157,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,White and brown plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0351-a001172,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,NEEDS REVIEW,Small blue fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0352-a001177,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,NEEDS REVIEW,Small green fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0352-a001181,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,White plastic strip.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0352-a001184,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,NEEDS REVIEW,Small green fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0352-a001187,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,Clear plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0394-a001409,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,Clear plastic cup-like piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0415-a001472,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,Printed plastic lid.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0420-a001485,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,NEEDS REVIEW,Yellow porous piece. Foam and plastic both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch3
+taco-i0423-a001502,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,trash,KEEP,"Bubble wrap. It is flexible plastic film, consistent with the film review.",high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0423-a001503,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,trash,KEEP,"Bubble wrap. It is flexible plastic film, consistent with the film review.",high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0426-a001541,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,NEEDS REVIEW,Small yellow fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0432-a001553,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,Blue plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0436-a001560,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,NEEDS REVIEW,Printed card. Paper and plastic both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch3
+taco-i0453-a001592,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,,NEEDS REVIEW,White fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0469-a001646,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,White plastic object.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0473-a001650,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,Green plastic strap.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0476-a001653,Other plastic,taco_contact_sheets/taco_074_Other_plastic.png,plastic,KEEP,Plastic lid with a turquoise cap.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0488-a001680,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,plastic,KEEP,Grey plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0497-a001695,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,plastic,KEEP,Grey plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0498-a001696,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,plastic,KEEP,Black plastic strap.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0498-a001697,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,plastic,KEEP,Black plastic strap.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0510-a001713,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,plastic,KEEP,Blue plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0554-a001784,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,NEEDS REVIEW,Brown ridged piece. A shoe sole and a plastic fragment both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch3
+taco-i0555-a001785,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,plastic,KEEP,Green plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0561-a001791,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,plastic,KEEP,Blue plastic ring.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0571-a001805,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,EXCLUDE,Plants. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0574-a001809,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,EXCLUDE,Soil. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0580-a001819,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,NEEDS REVIEW,Dark crop. No object is identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0581-a001820,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,NEEDS REVIEW,Brown strip. Wood and plastic both remain possible.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0589-a001835,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,EXCLUDE,Dry straw. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0594-a001842,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,EXCLUDE,Soil. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0605-a001894,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,EXCLUDE,Dark crop. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0608-a001903,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,NEEDS REVIEW,Small fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0611-a001912,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,NEEDS REVIEW,Small fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0611-a001913,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,plastic,KEEP,Orange plastic pipe fragment.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0611-a001914,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,EXCLUDE,Grey texture. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0611-a001915,Other plastic,taco_contact_sheets/taco_075_Other_plastic.png,,EXCLUDE,Grey texture. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0611-a001916,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,EXCLUDE,Blue texture. No plastic object.,high,no,yes,background_only,no,yes,ambiguous_batch3
+taco-i0625-a001989,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,NEEDS REVIEW,Small pink fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0625-a001991,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,NEEDS REVIEW,Thin white strip.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0627-a002004,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,trash,KEEP,Crumpled white plastic film.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0629-a002010,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,Beige plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0629-a002015,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,Clear plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0644-a002089,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,Plastic dental pick.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0647-a002092,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,NEEDS REVIEW,Yellow porous piece. Foam and plastic both remain possible.,medium,yes,yes,semantic_ambiguity,no,yes,ambiguous_batch3
+taco-i0657-a002123,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,trash,KEEP,Crumpled white plastic film.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0664-a002135,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,Yellow plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0665-a002137,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,Plastic dental pick.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0665-a002141,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,NEEDS REVIEW,Small clear fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0665-a002143,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,NEEDS REVIEW,Thin strip.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0666-a002147,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,Black plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0667-a002149,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,NEEDS REVIEW,Small white fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0667-a002155,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,NEEDS REVIEW,Small blue fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0737-a002319,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,Clear plastic.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0739-a002322,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,White plastic object.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0826-a002573,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,,NEEDS REVIEW,Small blue fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0853-a002638,Other plastic,taco_contact_sheets/taco_076_Other_plastic.png,plastic,KEEP,Orange and white plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0853-a002639,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,,EXCLUDE,A tennis ball. It is not the annotated plastic litter.,high,no,yes,incorrect_annotation,no,yes,ambiguous_batch3
+taco-i0859-a002665,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,,NEEDS REVIEW,Small coloured fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0877-a002766,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,White plastic cord.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0877-a002767,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,White plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0877-a002768,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,,NEEDS REVIEW,Small green fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0883-a002781,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,White plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0886-a002784,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,,NEEDS REVIEW,Small red fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0887-a002785,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Light-blue plastic strip.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0887-a002787,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,White and black plastic pieces.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0888-a002788,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Blue plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0888-a002789,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Curved white plastic.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0889-a002791,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Clear plastic.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0891-a002793,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,,NEEDS REVIEW,Small clear fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0893-a002796,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Clear plastic shards.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0894-a002797,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Green plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0895-a002798,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Clear plastic.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0897-a002800,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Black plastic clip.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0898-a002801,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Blue plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0902-a002805,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,White plastic ring.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0903-a002806,Other plastic,taco_contact_sheets/taco_077_Other_plastic.png,plastic,KEEP,Red plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0903-a002807,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Small green fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0904-a002810,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,White and blue plastic ring.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0904-a002811,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,Red plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0908-a002816,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Black line on sand. A plastic object is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0919-a002830,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Small textured fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0924-a002836,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,Pink plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0924-a002837,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,White plastic ring.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0924-a002838,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Wire and plastic share the crop.,medium,yes,yes,multiple_objects,no,yes,ambiguous_batch3
+taco-i0926-a002840,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,Blue plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0927-a002841,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Thin pale strip.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0929-a002844,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,White plastic stick.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0930-a002845,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,Curved clear plastic.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0935-a002850,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,Blue plastic piece.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0935-a002851,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Thin dark strip.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0936-a002852,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,Stacked translucent plastic.,high,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0946-a002864,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Small orange fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0959-a002884,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,Black circular plastic piece.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0962-a002895,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Small blue fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3
+taco-i0964-a002927,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,plastic,KEEP,Grey plastic arc.,medium,yes,no,clear_object,no,yes,ambiguous_batch3
+taco-i0964-a002928,Other plastic,taco_contact_sheets/taco_078_Other_plastic.png,,NEEDS REVIEW,Small blue fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,ambiguous_batch3

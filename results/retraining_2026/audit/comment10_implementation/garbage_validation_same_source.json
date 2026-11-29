@@ -1,0 +1,112 @@
+[
+  {
+    "garbage_path": "data/garbage-v2/original/glass/glass_1180.jpg",
+    "approved_validation_path": "data/trashNet-dataset/glass/glass500.jpg",
+    "garbage_sha256": "722acbb526810feda6ad6a768610f1ea145c023bf29747b8ac48bb615c017aab",
+    "validation_sha256": "701b0c07b8d804190393f323cf76527ca05c719a84d8064dec4021115c798d44",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/glass/glass_1334.jpg",
+    "approved_validation_path": "data/trashNet-dataset/glass/glass50.jpg",
+    "garbage_sha256": "ae28306416fcb61cdd0ff897531b912c2f2503267a43bd2853560de637ff72f9",
+    "validation_sha256": "e0e13136225fff90313ee42abc08634db2b39b0517dc832f0c2e58843607f05d",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/glass/glass_1372.jpg",
+    "approved_validation_path": "data/trashNet-dataset/glass/glass87.jpg",
+    "garbage_sha256": "bb59e5b13a58cb9308d5002f226565bbf81857756b61fab2993c5de12504cbe6",
+    "validation_sha256": "d117e7901d180b39bb9e23bcbdc3202f77b87de6d5ef089f6e50da189a4875b6",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/glass/glass_1516.jpg",
+    "approved_validation_path": "data/trashNet-dataset/glass/glass130.jpg",
+    "garbage_sha256": "0d39ee1730216dd377e1dd3faf4ee8ff8d310c792dd65b249a82b0cac4684697",
+    "validation_sha256": "e4c44a3993914c6deb7864333de2fa1711d28ee5af2f95cd6fa2499c6f048792",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/glass/glass_1657.jpg",
+    "approved_validation_path": "data/trashNet-dataset/glass/glass490.jpg",
+    "garbage_sha256": "a152bf5e604df8a6998a0ed361b8b2c84300bc59ea7a212316cd1738dc1b5680",
+    "validation_sha256": "148241b10a89ba47d73e54e19de0bcd19e3504e70ee6504580fd431b164e14c9",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/glass/glass_1658.jpg",
+    "approved_validation_path": "data/trashNet-dataset/glass/glass146.jpg",
+    "garbage_sha256": "254410a7ca35b089698f6c8c096842599d8ea97deaede30ad8d24f4e75c0fd5a",
+    "validation_sha256": "203050f1489b3941b808b018c627288e73a65871120a60dc172aa2846a83f4b5",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/glass/glass_203.jpg",
+    "approved_validation_path": "data/trashNet-dataset/glass/glass359.jpg",
+    "garbage_sha256": "8605b3565aadd0fc26861ee0a64fea845fcedf418c8b941330ee7f75ef75a77a",
+    "validation_sha256": "4f185d7eff8a582de2f6344293f9083420b34bd6e635486def96e86a216133c6",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/glass/glass_456.jpg",
+    "approved_validation_path": "data/trashNet-dataset/glass/glass172.jpg",
+    "garbage_sha256": "bb1087ab7b8474524d0bcc08a1c24901433b9c38f5e2d8fc23e04f315c7e1e5f",
+    "validation_sha256": "aaf789bac9bdad7cb409a3733ada74c80e76eefa58fd415aa70cbdd159e9bd72",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/paper/paper_518.jpg",
+    "approved_validation_path": "data/trashNet-dataset/paper/paper180.jpg",
+    "garbage_sha256": "08d8d85108c138824c66df05dce02dde50342d846881f4de81f4a64c8acd3391",
+    "validation_sha256": "b4de69dc4cf31f6874d209614426fc8c1601cbf497f9809500cebc607271cfff",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": "data/trashNet-dataset/paper/paper284.jpg",
+    "sibling_sha256": "08d8d85108c138824c66df05dce02dde50342d846881f4de81f4a64c8acd3391",
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/paper/paper_583.jpg",
+    "approved_validation_path": "data/trashNet-dataset/paper/paper214.jpg",
+    "garbage_sha256": "4d0e04c5a0f9eb4bbadf4ca5058d4f7e340262d980cd339f21ae594c3c16b506",
+    "validation_sha256": "2f3f3552a8d8fa4e80648fa19af5c83e21f0c0c20b013545ebfd1f8cd833c8f6",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": null,
+    "sibling_sha256": null,
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  },
+  {
+    "garbage_path": "data/garbage-v2/original/paper/paper_706.jpg",
+    "approved_validation_path": "data/trashNet-dataset/paper/paper185.jpg",
+    "garbage_sha256": "dd00e15032cd6170cabab90835752a890c665c8be1b4595629adbba4c35ed38e",
+    "validation_sha256": "ec171f0df010d4a74f2e0caa59f24cabc06f9aa307d8d9d2ca27d64ad48b1c7b",
+    "same_sha256": false,
+    "byte_identical_excluded_sibling": "data/trashNet-dataset/paper/paper390.jpg",
+    "sibling_sha256": "dd00e15032cd6170cabab90835752a890c665c8be1b4595629adbba4c35ed38e",
+    "evidence": "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+  }
+]

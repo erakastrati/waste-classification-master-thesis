@@ -1,0 +1,188 @@
+{
+  "stages": {
+    "historical_2022_505": {
+      "train": 2022,
+      "val": 505,
+      "train_counts": {
+        "paper": 471,
+        "glass": 399,
+        "cardboard": 334,
+        "metal": 322,
+        "plastic": 393,
+        "trash": 103
+      },
+      "val_counts": {
+        "glass": 102,
+        "cardboard": 69,
+        "paper": 123,
+        "metal": 88,
+        "trash": 34,
+        "plastic": 89
+      }
+    },
+    "corrected_2021_503": {
+      "train": 2021,
+      "val": 503,
+      "train_counts": {
+        "cardboard": 323,
+        "glass": 400,
+        "metal": 328,
+        "paper": 475,
+        "plastic": 385,
+        "trash": 110
+      },
+      "val_counts": {
+        "cardboard": 80,
+        "glass": 100,
+        "metal": 81,
+        "paper": 119,
+        "plastic": 96,
+        "trash": 27
+      }
+    },
+    "dedup_2016_501": {
+      "train": 2016,
+      "val": 501,
+      "train_counts": {
+        "cardboard": 323,
+        "glass": 400,
+        "metal": 327,
+        "paper": 471,
+        "plastic": 385,
+        "trash": 110
+      },
+      "val_counts": {
+        "cardboard": 80,
+        "glass": 100,
+        "metal": 81,
+        "paper": 117,
+        "plastic": 96,
+        "trash": 27
+      }
+    },
+    "provisional_2016_492": {
+      "train": 2016,
+      "val": 492,
+      "train_counts": {
+        "cardboard": 323,
+        "glass": 400,
+        "metal": 327,
+        "paper": 471,
+        "plastic": 385,
+        "trash": 110
+      },
+      "val_counts": {
+        "cardboard": 80,
+        "glass": 100,
+        "metal": 78,
+        "paper": 112,
+        "plastic": 96,
+        "trash": 26
+      }
+    },
+    "frozen_2016_492": {
+      "train": 2016,
+      "val": 492,
+      "train_counts": {
+        "cardboard": 323,
+        "glass": 400,
+        "metal": 327,
+        "paper": 471,
+        "plastic": 385,
+        "trash": 110
+      },
+      "val_counts": {
+        "cardboard": 80,
+        "glass": 100,
+        "metal": 78,
+        "paper": 112,
+        "plastic": 96,
+        "trash": 26
+      }
+    }
+  },
+  "transitions": [
+    {
+      "from": "historical_2022_505",
+      "to": "corrected_2021_503",
+      "membership": {
+        "train_to_train": 1626,
+        "val_to_train": 395,
+        "train_to_val": 395,
+        "val_to_val": 108,
+        "val_to_absent": 2,
+        "train_to_absent": 1
+      },
+      "changed_by_class": {
+        "val_to_train": {
+          "cardboard": 55,
+          "glass": 78,
+          "metal": 68,
+          "paper": 97,
+          "plastic": 69,
+          "trash": 28
+        },
+        "train_to_val": {
+          "cardboard": 66,
+          "glass": 77,
+          "metal": 61,
+          "paper": 93,
+          "plastic": 77,
+          "trash": 21
+        },
+        "val_to_absent": {
+          "glass": 1,
+          "plastic": 1
+        },
+        "train_to_absent": {
+          "metal": 1
+        }
+      }
+    },
+    {
+      "from": "corrected_2021_503",
+      "to": "dedup_2016_501",
+      "membership": {
+        "train_to_train": 2016,
+        "val_to_val": 501,
+        "train_to_absent": 5,
+        "val_to_absent": 2
+      },
+      "changed_by_class": {
+        "train_to_absent": {
+          "metal": 1,
+          "paper": 4
+        },
+        "val_to_absent": {
+          "paper": 2
+        }
+      }
+    },
+    {
+      "from": "dedup_2016_501",
+      "to": "provisional_2016_492",
+      "membership": {
+        "train_to_train": 2016,
+        "val_to_val": 492,
+        "val_to_absent": 9
+      },
+      "changed_by_class": {
+        "val_to_absent": {
+          "metal": 3,
+          "paper": 5,
+          "trash": 1
+        }
+      }
+    },
+    {
+      "from": "provisional_2016_492",
+      "to": "frozen_2016_492",
+      "membership": {
+        "train_to_train": 2016,
+        "val_to_val": 492
+      },
+      "changed_by_class": {}
+    }
+  ],
+  "provisional_equals_frozen_in_order": true
+}

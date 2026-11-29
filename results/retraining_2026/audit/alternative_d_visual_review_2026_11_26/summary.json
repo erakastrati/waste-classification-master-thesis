@@ -1,0 +1,53 @@
+{
+  "taco_review_rows": 2035,
+  "taco_category_counts": {
+    "Battery": 2,
+    "Cigarette": 139,
+    "Food waste": 7,
+    "Shoe": 7,
+    "Crisp packet": 39,
+    "Garbage bag": 30,
+    "Other plastic wrapper": 239,
+    "Paper bag": 26,
+    "Plastic film": 438,
+    "Polypropylene bag": 3,
+    "Single-use carrier bag": 55,
+    "Disposable plastic cup": 102,
+    "Foam cup": 13,
+    "Foam food container": 15,
+    "Glass cup": 6,
+    "Other plastic cup": 2,
+    "Paper cup": 64,
+    "Squeezable tube": 7,
+    "Styrofoam piece": 100,
+    "Tissues": 38,
+    "Aluminium foil": 59,
+    "Disposable food container": 37,
+    "Other plastic": 198,
+    "Unlabeled litter": 333,
+    "Aluminium blister pack": 6,
+    "Carded blister pack": 1,
+    "Drink carton": 42,
+    "Rope & strings": 27
+  },
+  "taco_sheets": 102,
+  "trashnet_train_counts": {
+    "cardboard": 323,
+    "glass": 400,
+    "metal": 327,
+    "paper": 471,
+    "plastic": 385,
+    "trash": 110
+  },
+  "trashnet_sheet_rows": 210,
+  "trashnet_sheets": 11,
+  "verdicts_recorded": 0,
+  "datasets_modified": false,
+  "annotation_id_collision": {
+    "raw_annotations_json": {
+      "309": "image 93 was below 48 pixels and is absent; image 101 remains",
+      "4040": "both copies were below 48 pixels and are absent"
+    },
+    "stable_id": "taco-i{image_id}-a{annotation_id}"
+  }
+}

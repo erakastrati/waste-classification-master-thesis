@@ -1,0 +1,2488 @@
+{
+  "summary": {
+    "n_pairs": 247,
+    "CONFIRMED_DUPLICATE": 0,
+    "REJECTED_DIFFERENT_IMAGE": 247,
+    "UNRESOLVED": 0,
+    "same_class_rejected": 38,
+    "cross_class_rejected": 209,
+    "flip_thumbnail_rule_rejected_by_inspection": [
+      116,
+      204
+    ],
+    "unresolved_contact_sheets": null,
+    "inspection_sheets": "review/sheets/page_01_same.png through page_62_mixed.png"
+  },
+  "decisions": [
+    {
+      "pair_id": 1,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_13.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard150.jpg",
+      "same_class": true,
+      "sheet_page": 9,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7662, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7662, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 2,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_13.jpg",
+      "validation": "data/trashNet-dataset/metal/metal331.jpg",
+      "same_class": false,
+      "sheet_page": 43,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7771, dHash 9, pHash 32. Best of eight dihedral transforms is index 6 with correlation 0.7868, dHash 15, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 3,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_18.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": false,
+      "sheet_page": 59,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7535, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7535, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 4,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_197.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic359.jpg",
+      "same_class": false,
+      "sheet_page": 33,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7941, dHash 10, pHash 16. Best of eight dihedral transforms is index 0 with correlation 0.7941, dHash 10, pHash 16. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 5,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_24.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": false,
+      "sheet_page": 60,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7518, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7518, dHash 10, pHash 22. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 4. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 6,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/glass/glass456.jpg",
+      "same_class": false,
+      "sheet_page": 59,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7528, dHash 8, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8464, dHash 6, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 7,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 18,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8333, dHash 8, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.8333, dHash 8, pHash 20. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 8,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 32,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7948, dHash 8, pHash 34. Best of eight dihedral transforms is index 0 with correlation 0.7948, dHash 8, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 9,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 53,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7618, dHash 6, pHash 38. Best of eight dihedral transforms is index 0 with correlation 0.7618, dHash 6, pHash 38. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 10,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 31,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8003, dHash 6, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8003, dHash 6, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 11,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_266.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "same_class": false,
+      "sheet_page": 57,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7561, dHash 10, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.7922, dHash 12, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 12,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_274.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "same_class": true,
+      "sheet_page": 2,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8244, dHash 9, pHash 34. Best of eight dihedral transforms is index 0 with correlation 0.8244, dHash 9, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 13,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_274.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 61,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7510, dHash 10, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7510, dHash 10, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 14,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_274.jpg",
+      "validation": "data/trashNet-dataset/glass/glass456.jpg",
+      "same_class": false,
+      "sheet_page": 56,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7571, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7571, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 15,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_274.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic232.jpg",
+      "same_class": false,
+      "sheet_page": 28,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8063, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8063, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 16,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_277.jpg",
+      "validation": "data/trashNet-dataset/glass/glass207.jpg",
+      "same_class": false,
+      "sheet_page": 37,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7863, dHash 10, pHash 18. Best of eight dihedral transforms is index 0 with correlation 0.7863, dHash 10, pHash 18. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 17,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_277.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "same_class": false,
+      "sheet_page": 43,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7777, dHash 9, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7777, dHash 9, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 18,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_283.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic234.jpg",
+      "same_class": false,
+      "sheet_page": 58,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7541, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7541, dHash 10, pHash 30. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 19,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_314.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 52,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7629, dHash 10, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.7629, dHash 10, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 20,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "same_class": false,
+      "sheet_page": 55,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7578, dHash 8, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7578, dHash 8, pHash 30. SIFT inliers 0 identity and 3 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 21,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 23,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8161, dHash 3, pHash 24. Best of eight dihedral transforms is index 2 with correlation 0.8604, dHash 3, pHash 18. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 22,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "same_class": false,
+      "sheet_page": 22,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8207, dHash 7, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.8273, dHash 7, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 23,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": false,
+      "sheet_page": 54,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7608, dHash 10, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.7913, dHash 10, pHash 26. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 4. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 24,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_320.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": false,
+      "sheet_page": 58,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7542, dHash 7, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8095, dHash 7, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 25,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_334.jpg",
+      "validation": "data/trashNet-dataset/trash/trash27.jpg",
+      "same_class": false,
+      "sheet_page": 44,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7759, dHash 8, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7759, dHash 8, pHash 22. SIFT inliers 0 identity and 3 mirrored; ORB RANSAC inliers 2. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 26,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_34.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 35,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7907, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7907, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 27,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_349.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "same_class": false,
+      "sheet_page": 54,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7601, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7601, dHash 10, pHash 22. SIFT inliers 2 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 28,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_349.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 48,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7705, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7705, dHash 10, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 29,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_349.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": false,
+      "sheet_page": 46,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7741, dHash 7, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.7741, dHash 7, pHash 20. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 30,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper277.jpg",
+      "same_class": false,
+      "sheet_page": 53,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7609, dHash 8, pHash 32. Best of eight dihedral transforms is index 7 with correlation 0.7732, dHash 19, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 31,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 13,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8517, dHash 9, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8517, dHash 9, pHash 26. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 32,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 36,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7885, dHash 9, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7885, dHash 9, pHash 28. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 2. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 33,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 14,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8483, dHash 7, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8483, dHash 7, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 34,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_364.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic399.jpg",
+      "same_class": false,
+      "sheet_page": 40,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7792, dHash 6, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7792, dHash 6, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 35,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_418.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "same_class": false,
+      "sheet_page": 10,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8920, dHash 9, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8920, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 36,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_420.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": false,
+      "sheet_page": 48,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7705, dHash 9, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.7705, dHash 9, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 4. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 37,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_421.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 34,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7931, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7931, dHash 10, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 38,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_421.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": false,
+      "sheet_page": 33,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7936, dHash 9, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7936, dHash 9, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 39,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_45.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard170.jpg",
+      "same_class": true,
+      "sheet_page": 8,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7707, dHash 10, pHash 18. Best of eight dihedral transforms is index 0 with correlation 0.7707, dHash 10, pHash 18. SIFT inliers 2 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 40,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_50.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 57,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7544, dHash 10, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7544, dHash 10, pHash 28. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 41,
+      "realwaste": "data/comment10_corrected/realwaste/cardboard/Cardboard__Cardboard_50.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 49,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7687, dHash 10, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7687, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 42,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_111.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 54,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7601, dHash 7, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.7668, dHash 5, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 43,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_111.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 14,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8510, dHash 7, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.8510, dHash 7, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 44,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_111.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 33,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7941, dHash 9, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7941, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 45,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_126.jpg",
+      "validation": "data/trashNet-dataset/paper/paper306.jpg",
+      "same_class": false,
+      "sheet_page": 34,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7925, dHash 10, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7925, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 46,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_152.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": false,
+      "sheet_page": 56,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7576, dHash 9, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.7823, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 47,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "same_class": false,
+      "sheet_page": 38,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7845, dHash 10, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7845, dHash 10, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 48,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/glass/glass2.jpg",
+      "same_class": true,
+      "sheet_page": 1,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8680, dHash 7, pHash 34. Best of eight dihedral transforms is index 0 with correlation 0.8680, dHash 7, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 49,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "same_class": true,
+      "sheet_page": 1,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8616, dHash 10, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8616, dHash 10, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 50,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic232.jpg",
+      "same_class": false,
+      "sheet_page": 40,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7808, dHash 7, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7808, dHash 7, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 51,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_153.jpg",
+      "validation": "data/trashNet-dataset/trash/trash43.jpg",
+      "same_class": false,
+      "sheet_page": 36,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7880, dHash 9, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7880, dHash 9, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 52,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_159.jpg",
+      "validation": "data/trashNet-dataset/paper/paper507.jpg",
+      "same_class": false,
+      "sheet_page": 58,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7543, dHash 9, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7543, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 53,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_16.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard353.jpg",
+      "same_class": false,
+      "sheet_page": 61,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7513, dHash 6, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7513, dHash 6, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 54,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_16.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": true,
+      "sheet_page": 10,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7512, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7512, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 55,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_170.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "same_class": true,
+      "sheet_page": 6,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7904, dHash 10, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.7904, dHash 10, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 2. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 56,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_170.jpg",
+      "validation": "data/trashNet-dataset/trash/trash43.jpg",
+      "same_class": false,
+      "sheet_page": 23,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8149, dHash 9, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8149, dHash 9, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 57,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_198.jpg",
+      "validation": "data/trashNet-dataset/glass/glass2.jpg",
+      "same_class": true,
+      "sheet_page": 9,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7660, dHash 9, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7660, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 58,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_230.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "same_class": true,
+      "sheet_page": 3,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8203, dHash 8, pHash 20. Best of eight dihedral transforms is index 6 with correlation 0.8279, dHash 9, pHash 16. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 59,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_307.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 18,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8317, dHash 6, pHash 16. Best of eight dihedral transforms is index 0 with correlation 0.8317, dHash 6, pHash 16. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 60,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_307.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 39,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7831, dHash 10, pHash 34. Best of eight dihedral transforms is index 0 with correlation 0.7831, dHash 10, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 61,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_307.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 56,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7574, dHash 8, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7574, dHash 8, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 62,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_329.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 55,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7593, dHash 9, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7593, dHash 9, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 63,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_329.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": false,
+      "sheet_page": 35,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7896, dHash 7, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.7979, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 64,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 48,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7697, dHash 7, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.7916, dHash 7, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 65,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 42,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7781, dHash 5, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7781, dHash 5, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 66,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper277.jpg",
+      "same_class": false,
+      "sheet_page": 62,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7506, dHash 6, pHash 24. Best of eight dihedral transforms is index 7 with correlation 0.7757, dHash 19, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 67,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 16,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8436, dHash 7, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8436, dHash 7, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 68,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 21,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8236, dHash 7, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.8236, dHash 7, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 69,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_342.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 17,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8364, dHash 5, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8364, dHash 5, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 70,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_346.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 51,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7657, dHash 4, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7657, dHash 4, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 71,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_353.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 60,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7520, dHash 8, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.7806, dHash 9, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 72,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 13,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8538, dHash 5, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8538, dHash 5, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 73,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 11,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8660, dHash 9, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8660, dHash 9, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 74,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 10,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8859, dHash 7, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8859, dHash 7, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 75,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 12,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8553, dHash 7, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.8553, dHash 7, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 76,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_356.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic372.jpg",
+      "same_class": false,
+      "sheet_page": 30,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8010, dHash 10, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8253, dHash 10, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 77,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 35,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7904, dHash 10, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7904, dHash 10, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 78,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 37,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7862, dHash 6, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8029, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 79,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 41,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7788, dHash 8, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7788, dHash 8, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 80,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic232.jpg",
+      "same_class": false,
+      "sheet_page": 37,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7861, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7861, dHash 10, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 81,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "same_class": false,
+      "sheet_page": 53,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7609, dHash 10, pHash 24. Best of eight dihedral transforms is index 2 with correlation 0.7707, dHash 11, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 82,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_360.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": false,
+      "sheet_page": 51,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7650, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7650, dHash 10, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 83,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_375.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "same_class": false,
+      "sheet_page": 47,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7710, dHash 8, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7710, dHash 8, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 84,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_375.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": false,
+      "sheet_page": 50,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7659, dHash 9, pHash 20. Best of eight dihedral transforms is index 2 with correlation 0.7921, dHash 11, pHash 26. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 85,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_375.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": false,
+      "sheet_page": 37,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7866, dHash 4, pHash 24. Best of eight dihedral transforms is index 2 with correlation 0.8479, dHash 6, pHash 18. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 86,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_393.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "same_class": false,
+      "sheet_page": 38,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7859, dHash 10, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.7859, dHash 10, pHash 20. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 87,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_393.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 45,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7756, dHash 9, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.7778, dHash 8, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 88,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_394.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": false,
+      "sheet_page": 55,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7579, dHash 10, pHash 16. Best of eight dihedral transforms is index 0 with correlation 0.7579, dHash 10, pHash 16. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 89,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_398.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 45,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7755, dHash 9, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8819, dHash 9, pHash 16. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 90,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_398.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "same_class": false,
+      "sheet_page": 22,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8191, dHash 9, pHash 22. Best of eight dihedral transforms is index 2 with correlation 0.8242, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 91,
+      "realwaste": "data/comment10_corrected/realwaste/glass/Glass__Glass_403.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "same_class": false,
+      "sheet_page": 59,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7530, dHash 10, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.7549, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 92,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_14.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "same_class": true,
+      "sheet_page": 2,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8491, dHash 9, pHash 16. Best of eight dihedral transforms is index 0 with correlation 0.8491, dHash 9, pHash 16. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 93,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_200.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "same_class": true,
+      "sheet_page": 5,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7920, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7920, dHash 10, pHash 22. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 94,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_200.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": false,
+      "sheet_page": 51,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7651, dHash 10, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.7770, dHash 12, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 95,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_215.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "same_class": true,
+      "sheet_page": 5,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7963, dHash 8, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7963, dHash 8, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 96,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_216.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 36,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7890, dHash 9, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7890, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 97,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_216.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 58,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7536, dHash 9, pHash 40. Best of eight dihedral transforms is index 0 with correlation 0.7536, dHash 9, pHash 40. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 98,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_216.jpg",
+      "validation": "data/trashNet-dataset/glass/glass456.jpg",
+      "same_class": false,
+      "sheet_page": 59,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7527, dHash 9, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7527, dHash 9, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 99,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_216.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 29,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8058, dHash 7, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.8257, dHash 7, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 100,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_217.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 42,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7783, dHash 10, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.8042, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 101,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_219.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 27,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8096, dHash 9, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8096, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 102,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_219.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 60,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7520, dHash 9, pHash 24. Best of eight dihedral transforms is index 2 with correlation 0.7557, dHash 12, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 103,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_219.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 48,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7694, dHash 9, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.7934, dHash 12, pHash 36. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 104,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_221.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 28,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8074, dHash 9, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8074, dHash 9, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 105,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_221.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 41,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7787, dHash 9, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7787, dHash 9, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 106,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_221.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 41,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7787, dHash 9, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8053, dHash 11, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 107,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_221.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 28,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8077, dHash 7, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8230, dHash 9, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 2. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 108,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_250.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "same_class": true,
+      "sheet_page": 8,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7689, dHash 8, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7689, dHash 8, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 109,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_250.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 26,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8103, dHash 8, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.8103, dHash 8, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 110,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "same_class": false,
+      "sheet_page": 53,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7613, dHash 7, pHash 34. Best of eight dihedral transforms is index 0 with correlation 0.7613, dHash 7, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 111,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 17,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8370, dHash 6, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8370, dHash 6, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 112,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 15,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8445, dHash 8, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8445, dHash 8, pHash 30. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 113,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 25,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8109, dHash 8, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8109, dHash 8, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 114,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/glass/glass456.jpg",
+      "same_class": false,
+      "sheet_page": 54,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7598, dHash 6, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7598, dHash 6, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 115,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 57,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7552, dHash 8, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8316, dHash 8, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 116,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 21,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8239, dHash 6, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.9065, dHash 6, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection. A vertically flipped 32x32 thumbnail met the automatic confirmation cutoff. The full frames are different objects, so that thumbnail score is not a copy."
+    },
+    {
+      "pair_id": 117,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 11,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8666, dHash 6, pHash 38. Best of eight dihedral transforms is index 2 with correlation 0.8804, dHash 4, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 118,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 46,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7747, dHash 4, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.8950, dHash 4, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 119,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/paper/paper91.jpg",
+      "same_class": false,
+      "sheet_page": 42,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7785, dHash 8, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7785, dHash 8, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 120,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_251.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic2.jpg",
+      "same_class": false,
+      "sheet_page": 55,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7586, dHash 10, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8362, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 121,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 30,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8042, dHash 10, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8042, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 122,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 19,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8316, dHash 6, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8316, dHash 6, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 123,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 44,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7761, dHash 8, pHash 24. Best of eight dihedral transforms is index 2 with correlation 0.7922, dHash 7, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 124,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 25,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8127, dHash 8, pHash 36. Best of eight dihedral transforms is index 2 with correlation 0.8300, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 125,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 13,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8542, dHash 8, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8557, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 2. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 126,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_252.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 39,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7821, dHash 6, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8210, dHash 7, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 127,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_255.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 27,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8083, dHash 8, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8083, dHash 8, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 128,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_255.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 42,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7780, dHash 8, pHash 36. Best of eight dihedral transforms is index 2 with correlation 0.8165, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 129,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_258.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 52,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7636, dHash 7, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7636, dHash 7, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 130,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_263.jpg",
+      "validation": "data/trashNet-dataset/trash/trash121.jpg",
+      "same_class": false,
+      "sheet_page": 15,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8464, dHash 31, pHash 10. Best of eight dihedral transforms is index 0 with correlation 0.8464, dHash 31, pHash 10. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 131,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_264.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "same_class": false,
+      "sheet_page": 15,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8468, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.8468, dHash 10, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 132,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_284.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 32,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7976, dHash 7, pHash 24. Best of eight dihedral transforms is index 2 with correlation 0.8296, dHash 7, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 133,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_30.jpg",
+      "validation": "data/trashNet-dataset/metal/metal51.jpg",
+      "same_class": true,
+      "sheet_page": 8,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7690, dHash 10, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.7895, dHash 9, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 134,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_324.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic43.jpg",
+      "same_class": false,
+      "sheet_page": 49,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7670, dHash 7, pHash 24. Best of eight dihedral transforms is index 2 with correlation 0.8062, dHash 7, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 135,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_33.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 36,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7891, dHash 9, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7891, dHash 9, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 136,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_395.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 35,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7904, dHash 9, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7904, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 137,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_396.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 29,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8058, dHash 10, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.8058, dHash 10, pHash 22. SIFT inliers 2 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 138,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_396.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 32,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7970, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7970, dHash 10, pHash 30. SIFT inliers 2 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 139,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_396.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 51,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7649, dHash 10, pHash 38. Best of eight dihedral transforms is index 2 with correlation 0.7786, dHash 9, pHash 36. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 140,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_577.jpg",
+      "validation": "data/trashNet-dataset/trash/trash27.jpg",
+      "same_class": false,
+      "sheet_page": 47,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7709, dHash 9, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7709, dHash 9, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 141,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_578.jpg",
+      "validation": "data/trashNet-dataset/trash/trash43.jpg",
+      "same_class": false,
+      "sheet_page": 49,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7687, dHash 13, pHash 10. Best of eight dihedral transforms is index 0 with correlation 0.7687, dHash 13, pHash 10. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 142,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_616.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "same_class": true,
+      "sheet_page": 6,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7848, dHash 7, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7848, dHash 7, pHash 22. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 143,
+      "realwaste": "data/comment10_corrected/realwaste/metal/Metal__Metal_619.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 11,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8804, dHash 9, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8804, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 144,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_210.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": true,
+      "sheet_page": 5,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8003, dHash 9, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8003, dHash 9, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 2. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 145,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_210.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "same_class": false,
+      "sheet_page": 41,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7786, dHash 7, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7786, dHash 7, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 146,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_350.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": true,
+      "sheet_page": 3,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8110, dHash 10, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8110, dHash 10, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 3. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 147,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_351.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": true,
+      "sheet_page": 4,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8051, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8051, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 4. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 148,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_351.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": true,
+      "sheet_page": 5,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7959, dHash 10, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7959, dHash 10, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 149,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 50,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7661, dHash 8, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7661, dHash 8, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 150,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard353.jpg",
+      "same_class": false,
+      "sheet_page": 31,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7978, dHash 10, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7978, dHash 10, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 151,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": true,
+      "sheet_page": 3,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8175, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8175, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 152,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": true,
+      "sheet_page": 4,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8079, dHash 10, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.8079, dHash 10, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 153,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": true,
+      "sheet_page": 1,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8541, dHash 6, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.8541, dHash 6, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 154,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": true,
+      "sheet_page": 4,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8044, dHash 8, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8044, dHash 8, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 155,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic372.jpg",
+      "same_class": false,
+      "sheet_page": 22,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8220, dHash 7, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8255, dHash 8, pHash 28. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 156,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic399.jpg",
+      "same_class": false,
+      "sheet_page": 52,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7649, dHash 9, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7649, dHash 9, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 2. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 157,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "same_class": false,
+      "sheet_page": 23,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8156, dHash 8, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.8424, dHash 7, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 158,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": false,
+      "sheet_page": 38,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7843, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7843, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 5. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 159,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_355.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 50,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7659, dHash 9, pHash 34. Best of eight dihedral transforms is index 0 with correlation 0.7659, dHash 9, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 160,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_355.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": true,
+      "sheet_page": 1,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8510, dHash 9, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8510, dHash 9, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 3. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 161,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_355.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "same_class": false,
+      "sheet_page": 30,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8027, dHash 9, pHash 22. Best of eight dihedral transforms is index 2 with correlation 0.8140, dHash 7, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 162,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_360.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 39,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7819, dHash 8, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7819, dHash 8, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 163,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_360.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 39,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7826, dHash 8, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7826, dHash 8, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 164,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": true,
+      "sheet_page": 2,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8353, dHash 10, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8548, dHash 8, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 165,
+      "realwaste": "data/comment10_corrected/realwaste/paper/Paper__Paper_385.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": true,
+      "sheet_page": 9,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7589, dHash 8, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.7809, dHash 11, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 166,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_304.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "same_class": true,
+      "sheet_page": 6,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7827, dHash 9, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.7933, dHash 14, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 167,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_308.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 56,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7571, dHash 8, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.7571, dHash 8, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 168,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_310.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic45.jpg",
+      "same_class": true,
+      "sheet_page": 7,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7732, dHash 10, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.7732, dHash 10, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 169,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_322.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": true,
+      "sheet_page": 7,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7784, dHash 9, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8215, dHash 12, pHash 16. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 170,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_331.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 44,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7761, dHash 9, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7761, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 171,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_331.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 26,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8101, dHash 9, pHash 34. Best of eight dihedral transforms is index 2 with correlation 0.8123, dHash 11, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 172,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_331.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "same_class": true,
+      "sheet_page": 2,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8303, dHash 9, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.8303, dHash 9, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 173,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_331.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "same_class": true,
+      "sheet_page": 7,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7749, dHash 9, pHash 24. Best of eight dihedral transforms is index 2 with correlation 0.8028, dHash 9, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 174,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_332.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic8.jpg",
+      "same_class": true,
+      "sheet_page": 10,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7508, dHash 10, pHash 16. Best of eight dihedral transforms is index 0 with correlation 0.7508, dHash 10, pHash 16. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 175,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_333.jpg",
+      "validation": "data/trashNet-dataset/metal/metal113.jpg",
+      "same_class": false,
+      "sheet_page": 31,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7977, dHash 10, pHash 18. Best of eight dihedral transforms is index 0 with correlation 0.7977, dHash 10, pHash 18. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 176,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_336.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "same_class": false,
+      "sheet_page": 20,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8258, dHash 10, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8258, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 177,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_336.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": true,
+      "sheet_page": 6,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7896, dHash 9, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8123, dHash 8, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 178,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_336.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": true,
+      "sheet_page": 9,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7568, dHash 10, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.7980, dHash 9, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 179,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_337.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": true,
+      "sheet_page": 3,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8232, dHash 9, pHash 18. Best of eight dihedral transforms is index 0 with correlation 0.8232, dHash 9, pHash 18. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 180,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_339.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "same_class": false,
+      "sheet_page": 50,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7664, dHash 10, pHash 18. Best of eight dihedral transforms is index 0 with correlation 0.7664, dHash 10, pHash 18. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 181,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_341.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": true,
+      "sheet_page": 4,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8008, dHash 6, pHash 28. Best of eight dihedral transforms is index 3 with correlation 0.8131, dHash 22, pHash 10. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 182,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_354.jpg",
+      "validation": "data/trashNet-dataset/metal/metal203.jpg",
+      "same_class": false,
+      "sheet_page": 62,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7505, dHash 8, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7505, dHash 8, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 183,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": true,
+      "sheet_page": 8,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7695, dHash 7, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8192, dHash 8, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 184,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_354.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "same_class": true,
+      "sheet_page": 7,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7802, dHash 8, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.8152, dHash 13, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 185,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_355.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard353.jpg",
+      "same_class": false,
+      "sheet_page": 30,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8035, dHash 10, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8035, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 186,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_355.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 17,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8380, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8380, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 187,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_355.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 14,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8496, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8496, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 188,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_355.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 14,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8486, dHash 10, pHash 38. Best of eight dihedral transforms is index 2 with correlation 0.8644, dHash 12, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 189,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_358.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 28,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8072, dHash 8, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8072, dHash 8, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 190,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 19,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8294, dHash 10, pHash 34. Best of eight dihedral transforms is index 0 with correlation 0.8294, dHash 10, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 191,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 20,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8278, dHash 10, pHash 34. Best of eight dihedral transforms is index 0 with correlation 0.8278, dHash 10, pHash 34. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 192,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 24,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8144, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8144, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 193,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 19,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8282, dHash 10, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8602, dHash 10, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 194,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 11,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8671, dHash 10, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8899, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 195,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_360.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 49,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7679, dHash 8, pHash 34. Best of eight dihedral transforms is index 2 with correlation 0.8708, dHash 8, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 196,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_564.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 61,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7514, dHash 10, pHash 16. Best of eight dihedral transforms is index 0 with correlation 0.7514, dHash 10, pHash 16. SIFT inliers 3 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 197,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_564.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 61,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7511, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7511, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 198,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_564.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 45,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7756, dHash 10, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.7878, dHash 16, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 199,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_57.jpg",
+      "validation": "data/trashNet-dataset/glass/glass2.jpg",
+      "same_class": false,
+      "sheet_page": 27,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8089, dHash 8, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.8089, dHash 8, pHash 20. SIFT inliers 3 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 200,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_57.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "same_class": false,
+      "sheet_page": 26,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8103, dHash 9, pHash 22. Best of eight dihedral transforms is index 0 with correlation 0.8103, dHash 9, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 201,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_624.jpg",
+      "validation": "data/trashNet-dataset/glass/glass4.jpg",
+      "same_class": false,
+      "sheet_page": 16,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8390, dHash 10, pHash 20. Best of eight dihedral transforms is index 6 with correlation 0.8638, dHash 8, pHash 12. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 5. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 202,
+      "realwaste": "data/comment10_corrected/realwaste/plastic/Plastic__Plastic_624.jpg",
+      "validation": "data/trashNet-dataset/trash/trash43.jpg",
+      "same_class": false,
+      "sheet_page": 13,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8519, dHash 9, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.8519, dHash 9, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 203,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_253.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 40,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7793, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7793, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 204,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_272.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic256.jpg",
+      "same_class": false,
+      "sheet_page": 47,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7713, dHash 7, pHash 26. Best of eight dihedral transforms is index 2 with correlation 0.9131, dHash 7, pHash 16. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection. A vertically flipped 32x32 thumbnail met the automatic confirmation cutoff. The full frames are different objects, so that thumbnail score is not a copy."
+    },
+    {
+      "pair_id": 205,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_272.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic294.jpg",
+      "same_class": false,
+      "sheet_page": 25,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8108, dHash 7, pHash 20. Best of eight dihedral transforms is index 0 with correlation 0.8108, dHash 7, pHash 20. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 206,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 21,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8239, dHash 8, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8239, dHash 8, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 207,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 24,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8141, dHash 4, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8141, dHash 4, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 208,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 26,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8104, dHash 6, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.8104, dHash 6, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 209,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 25,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8104, dHash 8, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8336, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 210,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_280.jpg",
+      "validation": "data/trashNet-dataset/plastic/plastic2.jpg",
+      "same_class": false,
+      "sheet_page": 40,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7803, dHash 8, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.7803, dHash 8, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 211,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_281.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 34,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7919, dHash 5, pHash 36. Best of eight dihedral transforms is index 0 with correlation 0.7919, dHash 5, pHash 36. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 212,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_281.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 34,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7908, dHash 7, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7908, dHash 7, pHash 32. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 213,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_281.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 52,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7644, dHash 5, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.7753, dHash 6, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 214,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_281.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 57,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7552, dHash 5, pHash 34. Best of eight dihedral transforms is index 2 with correlation 0.7656, dHash 6, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 215,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_286.jpg",
+      "validation": "data/trashNet-dataset/metal/metal2.jpg",
+      "same_class": false,
+      "sheet_page": 16,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8405, dHash 9, pHash 12. Best of eight dihedral transforms is index 0 with correlation 0.8405, dHash 9, pHash 12. SIFT inliers 2 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 216,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 31,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7977, dHash 8, pHash 38. Best of eight dihedral transforms is index 0 with correlation 0.7977, dHash 8, pHash 38. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 217,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 20,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8244, dHash 6, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8244, dHash 6, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 218,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/paper/paper151.jpg",
+      "same_class": false,
+      "sheet_page": 47,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7709, dHash 4, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.7709, dHash 4, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 219,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 12,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8622, dHash 8, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8622, dHash 8, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 220,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 12,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8549, dHash 8, pHash 36. Best of eight dihedral transforms is index 2 with correlation 0.8771, dHash 8, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 221,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_311.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 24,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8127, dHash 6, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.8314, dHash 6, pHash 22. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 222,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_313.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 44,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7764, dHash 5, pHash 18. Best of eight dihedral transforms is index 0 with correlation 0.7764, dHash 5, pHash 18. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 223,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_315.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 38,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7859, dHash 9, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7859, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 224,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_315.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 33,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7944, dHash 9, pHash 34. Best of eight dihedral transforms is index 2 with correlation 0.8147, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 225,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_315.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 29,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8056, dHash 9, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8249, dHash 9, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 226,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_318.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 29,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8045, dHash 9, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.8672, dHash 10, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 227,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 17,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8385, dHash 8, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8385, dHash 8, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 228,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 18,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8358, dHash 8, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.8358, dHash 8, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 229,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/paper/paper228.jpg",
+      "same_class": false,
+      "sheet_page": 46,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7737, dHash 10, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8007, dHash 9, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 230,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 21,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8222, dHash 4, pHash 32. Best of eight dihedral transforms is index 2 with correlation 0.8407, dHash 7, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 231,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 23,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8188, dHash 6, pHash 34. Best of eight dihedral transforms is index 2 with correlation 0.8279, dHash 7, pHash 34. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 232,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_319.jpg",
+      "validation": "data/trashNet-dataset/paper/paper50.jpg",
+      "same_class": false,
+      "sheet_page": 62,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7507, dHash 4, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.8116, dHash 5, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 233,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_320.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 22,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8203, dHash 7, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.8203, dHash 7, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 234,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_320.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 19,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8281, dHash 9, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8281, dHash 9, pHash 28. SIFT inliers 0 identity and 2 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 235,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_320.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 46,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7733, dHash 9, pHash 28. Best of eight dihedral transforms is index 2 with correlation 0.8209, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 236,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_320.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 24,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8145, dHash 9, pHash 38. Best of eight dihedral transforms is index 2 with correlation 0.8402, dHash 8, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 237,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_40.jpg",
+      "validation": "data/trashNet-dataset/paper/paper444.jpg",
+      "same_class": false,
+      "sheet_page": 60,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7526, dHash 9, pHash 34. Best of eight dihedral transforms is index 2 with correlation 0.7863, dHash 12, pHash 38. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 6. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 238,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_408.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 18,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8360, dHash 10, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8360, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 239,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_408.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 15,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8437, dHash 10, pHash 28. Best of eight dihedral transforms is index 0 with correlation 0.8437, dHash 10, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 240,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_408.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 16,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8395, dHash 10, pHash 34. Best of eight dihedral transforms is index 2 with correlation 0.8546, dHash 11, pHash 28. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 241,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_410.jpg",
+      "validation": "data/trashNet-dataset/glass/glass393.jpg",
+      "same_class": false,
+      "sheet_page": 12,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8624, dHash 10, pHash 30. Best of eight dihedral transforms is index 0 with correlation 0.8624, dHash 10, pHash 30. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 242,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_410.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 20,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8268, dHash 10, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.8268, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 243,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "same_class": false,
+      "sheet_page": 27,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.8083, dHash 9, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.8083, dHash 9, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 244,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "same_class": false,
+      "sheet_page": 43,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7772, dHash 10, pHash 26. Best of eight dihedral transforms is index 0 with correlation 0.7772, dHash 10, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 245,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/glass/glass2.jpg",
+      "same_class": false,
+      "sheet_page": 43,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7770, dHash 10, pHash 24. Best of eight dihedral transforms is index 0 with correlation 0.7770, dHash 10, pHash 24. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 246,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/glass/glass257.jpg",
+      "same_class": false,
+      "sheet_page": 32,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7970, dHash 8, pHash 32. Best of eight dihedral transforms is index 0 with correlation 0.7970, dHash 8, pHash 32. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    },
+    {
+      "pair_id": 247,
+      "realwaste": "data/comment10_corrected/realwaste/trash/Miscellaneous Trash__Miscellaneous Trash_417.jpg",
+      "validation": "data/trashNet-dataset/paper/paper493.jpg",
+      "same_class": false,
+      "sheet_page": 45,
+      "decision": "REJECTED_DIFFERENT_IMAGE",
+      "images_removed": false,
+      "reason": "Visual inspection shows a different object, arrangement, and scene from the validation image. Identity 32x32 correlation 0.7755, dHash 8, pHash 30. Best of eight dihedral transforms is index 2 with correlation 0.7946, dHash 11, pHash 26. SIFT inliers 0 identity and 0 mirrored; ORB RANSAC inliers 0. The feature counts are recorded context. A low count is not the reason for rejection."
+    }
+  ]
+}

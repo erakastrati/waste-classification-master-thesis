@@ -1,0 +1,615 @@
+review_id,original_category,sheet_file,proposed_target,decision,visual_justification,confidence,intended_object_present,ambiguous_multiple_or_background,reason,source_checked,inspected,review_batch
+taco-i0241-a000781,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,EXCLUDE,Grass. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0244-a000786,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,Two pink printed Durex sachets.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0246-a000790,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,White and green printed wrapper in leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0247-a000792,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,Crumpled yellow printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0248-a000793,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,NEEDS REVIEW,Intact flat printed Hot Creme sachet. It resembles the flexible pouch plastic464.jpg as well as a trash wrapper.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0252-a000798,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,Blue printed sachet.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0273-a000839,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,Blue and white Extra wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0283-a000873,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,Gold Twix Bites bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0283-a000874,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,Crumpled blue and yellow wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0287-a000879,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,Crumpled printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0293-a000888,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,White and blue printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0293-a000889,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,NEEDS REVIEW,"Pale crumpled piece in a blank frame. Wrapper, paper, and film all remain possible.",low,uncertain,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0301-a000923,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,EXCLUDE,Gravel. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0308-a000936,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,NEEDS REVIEW,Straw with a small white speck. No identifiable wrapper.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0310-a000938,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,EXCLUDE,Bare soil or pavement. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0311-a000944,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,trash,KEEP,Clear crumpled film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0311-a000945,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,NEEDS REVIEW,Narrow sliver of material.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0329-a001057,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,EXCLUDE,Gravel. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0329-a001058,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny silver fragment. It could be foil or a wrapper scrap.,low,uncertain,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0331-a001074,Other plastic wrapper,taco_contact_sheets/taco_013_Other_plastic_wrapper.png,,NEEDS REVIEW,Moss with a small unidentifiable pale piece.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0331-a001075,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Gravel. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0331-a001077,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Blank frame and a tiny speck.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0332-a001078,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Plant leaves. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0332-a001079,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Gravel. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0332-a001085,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,A green leaf. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0333-a001089,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Gravel. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0334-a001090,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Green leaves. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0335-a001097,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Clover. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0335-a001102,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Dark water and thin stems. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0335-a001103,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Grass. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0340-a001121,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,trash,KEEP,Clear plastic film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0348-a001154,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,NEEDS REVIEW,Small black and white fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0356-a001197,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,trash,KEEP,Dark crumpled wrapper among stems.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0356-a001199,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,trash,KEEP,Red printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0357-a001200,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,trash,KEEP,Blue and green printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0360-a001218,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny white speck.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0360-a001219,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,NEEDS REVIEW,Blue sliver. No wrapper face is readable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0360-a001221,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Gray pavement texture. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0360-a001222,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,,EXCLUDE,Blank frame.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0361-a001223,Other plastic wrapper,taco_contact_sheets/taco_014_Other_plastic_wrapper.png,trash,KEEP,Pink Mentos packet.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0362-a001224,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Dark blank frame.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001225,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Dry leaves. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001226,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Leaves. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001228,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,trash,KEEP,Red printed wrapper in leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0362-a001229,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,NEEDS REVIEW,Leaves with a small pale fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0362-a001230,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,trash,KEEP,"Green and red printed wrapper, partly buried.",medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0362-a001231,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Leaves and a white speck. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001232,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,trash,KEEP,Clear crumpled bag among leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0362-a001233,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,trash,KEEP,Clear crumpled film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0362-a001247,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Dry leaves. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001248,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,NEEDS REVIEW,Green and white sliver among leaves.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0362-a001249,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Twigs and leaves. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001250,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Pavement with painted marks. No wrapper.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i0362-a001253,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Pavement. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001255,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Pale pavement. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001256,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Dark blurred patch. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001258,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,NEEDS REVIEW,Green and white sliver.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0362-a001259,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Dark blurred patch. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001260,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,A green leaf. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001261,Other plastic wrapper,taco_contact_sheets/taco_015_Other_plastic_wrapper.png,,EXCLUDE,Pavement marks. No wrapper.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i0363-a001264,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Yellow printed snack wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001270,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Yellow printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001272,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny yellow fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0363-a001274,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Yellow printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001291,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Gray printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001295,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,,NEEDS REVIEW,Small wrapper fragment in a blank frame.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0367-a001304,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,White printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0379-a001329,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,White and blue wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0382-a001333,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Green printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0383-a001334,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Green and white wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0389-a001376,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Green printed wrapper beside a branch.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0389-a001378,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,,NEEDS REVIEW,Small pink fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0391-a001388,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Orange and white snack bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0391-a001389,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Green and silver printed wrapper. The printed face matches trash rather than bare foil.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0392-a001404,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,,EXCLUDE,Grass. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0393-a001406,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Green printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0405-a001435,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,White and red wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0406-a001436,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Yellow snack wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0406-a001440,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,White wrapper in leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0407-a001441,Other plastic wrapper,taco_contact_sheets/taco_016_Other_plastic_wrapper.png,trash,KEEP,Yellow printed packet.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0410-a001448,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Printed wrapper in vegetation.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0410-a001450,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,,NEEDS REVIEW,Blurred partial wrapper.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0414-a001460,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Red and silver snack wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0415-a001470,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Yellow printed snack bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0416-a001477,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,,EXCLUDE,Blurred brown patch. No wrapper.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i0419-a001483,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,,NEEDS REVIEW,Intact printed Vinamilk pouch. It resembles plastic464.jpg as well as a trash wrapper.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0424-a001504,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Blue printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0426-a001535,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Yellow and black wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0436-a001559,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,White and green printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0441-a001568,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,White crumpled film bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0445-a001575,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Red crumpled wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0452-a001590,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,White printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0458-a001625,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Purple printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0462-a001639,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Orange Reese's packet.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0484-a001663,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Crumpled white wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0501-a001700,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Printed flexible packet with a barcode.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0505-a001706,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,trash,KEEP,Pink printed snack bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0536-a001754,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,,EXCLUDE,Blank frame and dry straw. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0566-a001797,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,,NEEDS REVIEW,Small purple and white fragment in grass.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0568-a001799,Other plastic wrapper,taco_contact_sheets/taco_017_Other_plastic_wrapper.png,,EXCLUDE,Dry vegetation. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0652-a002106,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,,NEEDS REVIEW,Flat yellow printed card. It may be paper rather than a plastic wrapper.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0653-a002107,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Brown printed confectionery wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0653-a002111,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny blue-green fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0657-a002122,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Blue printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0675-a002169,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,White printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0680-a002187,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,,EXCLUDE,Grass. No wrapper.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0682-a002191,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Blue printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0687-a002202,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Blue and red printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0688-a002204,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Red KitKat wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0689-a002206,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,,NEEDS REVIEW,A cookie carton and several wrappers share the crop.,medium,yes,yes,multiple_objects,no,yes,batch3_2026_11_26
+taco-i0696-a002226,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Red Maltesers bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0702-a002232,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,,NEEDS REVIEW,Red and white fragment in a blank frame.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0715-a002270,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Blue and white snack wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0735-a002315,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Open red snack bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0736-a002316,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Red printed snack bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0744-a002327,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Yellow and green wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0762-a002363,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Black and white wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0768-a002380,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Blue and orange wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0769-a002381,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Pink printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0777-a002390,Other plastic wrapper,taco_contact_sheets/taco_019_Other_plastic_wrapper.png,trash,KEEP,Gold Twix wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0781-a002490,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,"Red, white and blue printed wrapper.",high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0796-a002517,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Green and gold printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0798-a002522,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Green printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0831-a002583,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Red and white printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0834-a002589,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Blue and white printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0853-a002650,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Red printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0871-a002711,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,,NEEDS REVIEW,Intact blue and white Spirulina pouch. It resembles plastic464.jpg as well as a trash wrapper.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0872-a002714,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,,NEEDS REVIEW,Intact green and silver pouch. It resembles plastic464.jpg as well as a trash wrapper.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0955-a002880,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Crumpled red wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0957-a002882,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny yellow fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0962-a002890,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,,NEEDS REVIEW,Flat brown printed sheet. It may be paper rather than a plastic wrapper.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0998-a002983,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,"Silver and white printed foil packet. The printed face matches trash, not bare foil.",high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1021-a003036,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Crumpled silver printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1023-a003045,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Printed wrapper in leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1023-a003046,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Yellow and pink printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1029-a003057,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Blue and yellow printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1029-a003058,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Crumpled blue and yellow wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1039-a003095,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Silver and pink crumpled wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1046-a003111,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny colorful fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1049-a003116,Other plastic wrapper,taco_contact_sheets/taco_020_Other_plastic_wrapper.png,trash,KEEP,Purple Cadbury snack bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1080-a003243,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,,NEEDS REVIEW,Orange and white fragment in a large blank frame.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1084-a003257,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,White and blue printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1086-a003260,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,,NEEDS REVIEW,Flat purple and yellow printed packet. It resembles plastic464.jpg as well as a trash wrapper.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i1094-a003273,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Clear crumpled film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1107-a003363,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Red and white printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1107-a003365,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1107-a003366,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Orange printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1107-a003367,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Yellow printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1107-a003369,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Blue printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1107-a003370,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Printed wrapper on the ground.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1111-a003398,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1111-a003399,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,White and blue wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1122-a003432,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Yellow and red snack wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1122-a003433,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,,NEEDS REVIEW,Small blue and yellow fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1134-a003470,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Pink and white crumpled wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1140-a003486,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny blue and white fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1156-a003546,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Pink printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1169-a003572,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Blue and red printed snack wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1172-a003576,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Green printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1172-a003577,Other plastic wrapper,taco_contact_sheets/taco_021_Other_plastic_wrapper.png,trash,KEEP,Blue printed packet with a barcode.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1173-a003636,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Red printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1177-a003645,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Dark crumpled printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1206-a003721,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny red fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1213-a003747,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1213-a003748,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Purple and white printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1223-a003792,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Purple printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1224-a003796,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Yellow-green printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1224-a003797,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Yellow and red printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1224-a003798,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Black printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1226-a003807,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Red and yellow printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1230-a003819,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Purple and red printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1246-a003884,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,,NEEDS REVIEW,Small blue fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1246-a003885,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Red and white snack wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1282-a003963,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Yellow and silver crumpled wrappers.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1287-a003974,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Yellow printed snack bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1291-a003983,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Teal printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1298-a004001,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Green and yellow printed bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1303-a004046,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Purple and yellow crumpled wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1305-a004049,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,trash,KEEP,Red printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1323-a004178,Other plastic wrapper,taco_contact_sheets/taco_022_Other_plastic_wrapper.png,,EXCLUDE,Dark blurred band. No wrapper is identifiable.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i1344-a004287,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Crumpled white and clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1358-a004351,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1368-a004398,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,White printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1392-a004460,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,,NEEDS REVIEW,Blue reflection through bars. A wrapper is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1402-a004479,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,,NEEDS REVIEW,Tiny red fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1407-a004492,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Blue printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1414-a004517,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Red and white crumpled wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1414-a004518,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Red and white wrapper fragment.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1414-a004520,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Red and white wrapper fragment.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1424-a004537,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Green printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1425-a004538,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Green printed wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1434-a004568,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Orange and white crumpled wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1456-a004628,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,"Blue printed foil wrapper. The printed face matches trash, not bare foil.",high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1460-a004637,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Blue printed foil wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1461-a004640,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Blue printed packet.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1468-a004662,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,,NEEDS REVIEW,Intact wipes-style flexible pack. It resembles plastic464.jpg as well as a trash wrapper.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i1475-a004685,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Blue and white printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1481-a004710,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Blue printed wrapper.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1482-a004711,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Green and gold crumpled wrapper.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1486-a004731,Other plastic wrapper,taco_contact_sheets/taco_023_Other_plastic_wrapper.png,trash,KEEP,Several small printed wrappers. They are the same kind of object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1495-a004771,Other plastic wrapper,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,trash,KEEP,Clear crumpled film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1495-a004772,Other plastic wrapper,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1499-a004781,Other plastic wrapper,taco_contact_sheets/taco_024_Other_plastic_wrapper.png,trash,KEEP,Clear printed film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0011-a000029,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,trash,KEEP,Clear crumpled film on the ground.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0013-a000044,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,,NEEDS REVIEW,"Mesh bag containing green items. The mesh is not the clear film used as the trash reference, and the contents compete.",medium,yes,yes,multiple_objects,no,yes,batch3_2026_11_26
+taco-i0038-a000099,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0072-a000170,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,,NEEDS REVIEW,Clear film wrapped around a loaf. The food and the film both occupy the crop.,high,yes,yes,multiple_objects,no,yes,batch3_2026_11_26
+taco-i0075-a000182,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,trash,KEEP,Clear film among leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0075-a000183,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,trash,KEEP,Clear film among branches.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0075-a000184,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0083-a000213,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,trash,KEEP,Clear film with a yellow printed label.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0093-a000245,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0098-a000255,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,,NEEDS REVIEW,Clear film beside a drink can. The can is a different class.,medium,yes,yes,multiple_objects,no,yes,batch3_2026_11_26
+taco-i0098-a000256,Plastic film,taco_contact_sheets/taco_025_Paper_bag.png,,NEEDS REVIEW,"Intact printed cereal pouch beside other packaging. It resembles plastic464.jpg, and more than one object is visible.",medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0099-a000273,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film with a blue and green printed label.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0103-a000328,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Small piece of clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0104-a000329,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0104-a000332,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0104-a000333,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Small clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0104-a000338,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film among twigs.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0104-a000339,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Green film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0105-a000344,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0105-a000347,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film among twigs.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0105-a000352,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0106-a000356,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film in grass.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0106-a000358,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0106-a000359,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0109-a000369,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film among branches.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0109-a000370,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear and dark film among branches.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0109-a000371,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0112-a000387,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Printed clear film held in a hand.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0117-a000401,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0121-a000405,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,trash,KEEP,Yellow-tinted film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0123-a000423,Plastic film,taco_contact_sheets/taco_026_Plastic_film.png,,NEEDS REVIEW,Pink-brown sheet. It may be paper or coated film.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0136-a000486,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,,EXCLUDE,Dark strip. No film is identifiable.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i0141-a000513,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,,EXCLUDE,Dry twigs. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0142-a000515,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0142-a000516,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film beside a flower.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0142-a000517,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film on a plant.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0142-a000518,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0143-a000519,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0143-a000520,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Small blue-green film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0144-a000526,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film among twigs.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0144-a000527,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0144-a000528,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film on sand.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0149-a000540,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,,NEEDS REVIEW,Small pale film fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0149-a000541,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,,NEEDS REVIEW,Small pale film fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0151-a000544,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film in dry grass.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0151-a000549,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0151-a000552,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,,NEEDS REVIEW,Tiny film fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0151-a000553,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0154-a000556,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film among stems.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0155-a000557,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film on sand.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0156-a000559,Plastic film,taco_contact_sheets/taco_027_Plastic_film.png,trash,KEEP,Clear film on gravel.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0157-a000560,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film on sand.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0158-a000561,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Yellow film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0159-a000563,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0160-a000564,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0161-a000566,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0163-a000568,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0163-a000570,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0164-a000571,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0164-a000572,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0166-a000574,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0167-a000575,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0168-a000576,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0169-a000577,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0174-a000585,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0177-a000590,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0178-a000595,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0186-a000617,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,,NEEDS REVIEW,Dark blurred sheet. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0191-a000641,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film among twigs.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0192-a000649,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,,NEEDS REVIEW,Small white film fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0193-a000650,Plastic film,taco_contact_sheets/taco_028_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0194-a000664,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0219-a000734,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0233-a000770,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,,EXCLUDE,Gravel. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0245-a000788,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film among twigs.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0245-a000789,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film among leaves.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0251-a000797,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0254-a000802,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film with blue printing.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0260-a000811,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0262-a000814,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film among branches.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0264-a000818,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0264-a000819,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0264-a000820,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0265-a000822,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0267-a000824,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0270-a000828,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0272-a000832,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Blue film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0272-a000833,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Small blue film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0272-a000835,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Blue film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0272-a000836,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film among twigs.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0272-a000837,Plastic film,taco_contact_sheets/taco_029_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0272-a000838,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Blue and clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0274-a000840,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film in grass.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0275-a000843,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0275-a000844,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0275-a000846,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0275-a000847,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0275-a000848,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Small clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0275-a000849,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0276-a000854,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film in a plant.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0277-a000857,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film among branches.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0280-a000861,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Blue film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0281-a000870,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0283-a000875,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0284-a000876,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film with blue printing.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0285-a000877,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film on the ground.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0288-a000880,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0296-a000896,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,,EXCLUDE,Blank frame with a green edge. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0305-a000932,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,,EXCLUDE,"Cigarette carton in grass. The annotated object is not film, and cigarette waste is outside the recommended scope.",high,no,yes,scope_exclusion,no,yes,batch3_2026_11_26
+taco-i0306-a000933,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Yellow and clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0311-a000941,Plastic film,taco_contact_sheets/taco_030_Plastic_film.png,trash,KEEP,Printed clear film bag.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0311-a000942,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,Clear film with purple printing.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0311-a000943,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,Purple printed film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0320-a000959,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,EXCLUDE,Grass. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0336-a001106,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,Pale crumpled film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0339-a001114,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,NEEDS REVIEW,Blurred blue-gray area. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0339-a001115,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,NEEDS REVIEW,Blurred reflective area. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0339-a001116,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,NEEDS REVIEW,Mostly blank frame. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0341-a001123,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,Clear film on a dark surface.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0344-a001131,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,White crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0348-a001155,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,White crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0358-a001202,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,Clear film in grass.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0358-a001207,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,White crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0358-a001209,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,trash,KEEP,Clear film in grass.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0362-a001227,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,EXCLUDE,Dry leaves. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001234,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,EXCLUDE,Dry leaves. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001235,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,EXCLUDE,Dry leaves. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001236,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,EXCLUDE,Pavement with painted marks. No film.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i0362-a001237,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,EXCLUDE,A leaf. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001238,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,EXCLUDE,Pavement with painted marks. No film.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i0362-a001239,Plastic film,taco_contact_sheets/taco_031_Plastic_film.png,,EXCLUDE,Leaves. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001240,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,,EXCLUDE,Dry leaves. No film is identifiable.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0362-a001241,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0362-a001242,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,,NEEDS REVIEW,Leaves with a small yellow fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0363-a001262,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001265,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear printed film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001266,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film with colored scraps.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001267,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Blue and clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001268,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001278,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,,EXCLUDE,Fern leaves. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0363-a001279,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film among leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001280,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001281,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001287,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001288,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Yellow film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001289,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0363-a001290,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,,NEEDS REVIEW,Tiny colored fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0364-a001300,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear film bag with contents visible through it.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0365-a001301,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0366-a001302,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0371-a001311,Plastic film,taco_contact_sheets/taco_032_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0374-a001314,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film in grass.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0384-a001335,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0385-a001341,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film among leaves.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0385-a001342,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0385-a001343,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Small clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0385-a001344,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001346,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film in grass.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001347,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001348,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001349,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film in grass.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001350,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001351,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001352,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001353,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001356,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0386-a001357,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,White crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0387-a001359,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0387-a001360,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film in grass.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0388-a001363,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0388-a001364,Plastic film,taco_contact_sheets/taco_033_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0389-a001371,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film among leaves.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0389-a001372,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film with red printing.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0389-a001373,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0389-a001380,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0389-a001381,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film among leaves.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0390-a001383,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Printed clear film strip.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0390-a001384,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film in water.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0390-a001386,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0390-a001387,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,,NEEDS REVIEW,Dark strip. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0392-a001397,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film in grass.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0392-a001401,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,,NEEDS REVIEW,Grass with a narrow pale sliver.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0392-a001402,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,,NEEDS REVIEW,Grass with a narrow pale sliver.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0392-a001403,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0394-a001410,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,,NEEDS REVIEW,Small film fragment among stems.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0398-a001421,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0400-a001425,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Printed clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0406-a001437,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film among leaves.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0409-a001447,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0410-a001449,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0420-a001488,Plastic film,taco_contact_sheets/taco_034_Plastic_film.png,,EXCLUDE,Toothpaste tube. The visible object is not plastic film.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i0420-a001490,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0420-a001491,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film among leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0421-a001493,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0421-a001494,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,,NEEDS REVIEW,Small pale fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0423-a001500,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0425-a001505,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,White crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0426-a001530,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0426-a001531,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0426-a001533,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,,NEEDS REVIEW,Small green fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0426-a001534,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,,NEEDS REVIEW,Dark strip. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0426-a001537,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film beside other debris. The film is the dominant annotated object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0426-a001538,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Dark material with a film edge.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0426-a001539,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0432-a001552,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0432-a001554,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0439-a001565,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,,NEEDS REVIEW,Narrow film sliver.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0442-a001570,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0447-a001581,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0459-a001626,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear film on the ground.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0466-a001643,Plastic film,taco_contact_sheets/taco_035_Plastic_film.png,trash,KEEP,Clear printed film bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0587-a001832,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear and blue film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0612-a001920,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,,NEEDS REVIEW,Dark textured strip. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0616-a001940,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,White and blue film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0623-a001972,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0627-a002003,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear film on grass.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0630-a002020,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0630-a002022,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0630-a002033,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,,EXCLUDE,A green plant stem. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0630-a002041,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,,NEEDS REVIEW,Tiny fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0632-a002052,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0633-a002058,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0653-a002112,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,,EXCLUDE,Bare soil. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0657-a002121,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Printed film fragments.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0659-a002127,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,,NEEDS REVIEW,Pink sheet beside a yellow piece. It may be paper or foam rather than film.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0663-a002132,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Printed clear film bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0675-a002170,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear film in grass.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0676-a002171,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,,NEEDS REVIEW,Dirty white sheet. It may be paper or film.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0676-a002172,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Gold printed film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0689-a002211,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,trash,KEEP,Clear film with blue printing.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0694-a002223,Plastic film,taco_contact_sheets/taco_037_Plastic_film.png,,EXCLUDE,A cup containing liquid. The visible object is not plastic film.,high,no,yes,incorrect_annotation,no,yes,batch3_2026_11_26
+taco-i0715-a002271,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0732-a002307,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film among leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0732-a002309,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0743-a002326,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film strip.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0750-a002336,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0758-a002358,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,,NEEDS REVIEW,Small film fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0763-a002365,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,,EXCLUDE,Dark soil. No film.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i0766-a002378,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film on grass.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0767-a002379,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0773-a002386,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film on a dark surface.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0799-a002523,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0813-a002547,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,White crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0814-a002548,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0814-a002549,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film on pavement.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0815-a002550,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Printed clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0817-a002558,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,,NEEDS REVIEW,Intact Dove flexible pack. It resembles plastic464.jpg as well as film.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0819-a002561,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,,NEEDS REVIEW,Intact green printed pouch. It resembles plastic464.jpg as well as film.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0820-a002562,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,,NEEDS REVIEW,Intact white pouch with a barcode. It resembles plastic464.jpg as well as film.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0822-a002567,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0823-a002569,Plastic film,taco_contact_sheets/taco_038_Plastic_film.png,,NEEDS REVIEW,A printed card or box lying on clear film. The card and the film compete.,medium,yes,yes,multiple_objects,no,yes,batch3_2026_11_26
+taco-i0824-a002571,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Printed clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0829-a002579,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film among leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0831-a002584,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0832-a002585,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0832-a002586,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0832-a002587,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Black film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0835-a002593,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Printed snack film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0835-a002594,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Small clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0837-a002598,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Printed snack film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0846-a002622,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear printed film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0856-a002658,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0858-a002660,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Yellow printed film bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0862-a002681,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear crumpled film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0863-a002683,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Printed snack film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0864-a002686,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film with a pink label.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0867-a002704,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0873-a002718,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,,NEEDS REVIEW,Intact printed flexible pouch. It resembles plastic464.jpg as well as film.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i0877-a002770,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0879-a002774,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film with a white circular piece.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0884-a002782,Plastic film,taco_contact_sheets/taco_039_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0892-a002795,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0896-a002799,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0900-a002803,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0904-a002808,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0904-a002809,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0905-a002812,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0905-a002813,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0915-a002824,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0915-a002825,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0918-a002829,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0922-a002833,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0923-a002834,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0933-a002848,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0943-a002860,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0944-a002861,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0945-a002862,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0950-a002868,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0953-a002873,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0953-a002874,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0954-a002876,Plastic film,taco_contact_sheets/taco_040_Plastic_film.png,trash,KEEP,Clear or colored film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0954-a002877,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0958-a002883,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Black film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0963-a002896,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Printed film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0971-a002938,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0973-a002940,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i0976-a002947,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,,NEEDS REVIEW,Dark strip. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i0990-a002968,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Printed film fragments.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1002-a002990,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Small clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1005-a002999,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,,NEEDS REVIEW,Thin strip. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1005-a003000,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1005-a003001,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1009-a003010,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1010-a003014,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1011-a003016,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1012-a003018,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,,NEEDS REVIEW,A green printed box and a film sheet share the crop.,medium,yes,yes,multiple_objects,no,yes,batch3_2026_11_26
+taco-i1014-a003024,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1015-a003026,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,,NEEDS REVIEW,Small pale fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1037-a003090,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film among leaves.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1038-a003093,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Printed Haribo snack film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1039-a003096,Plastic film,taco_contact_sheets/taco_041_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1040-a003099,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,,NEEDS REVIEW,Open mesh bag. The mesh is not the clear film used as the trash reference.,medium,yes,yes,semantic_ambiguity,no,yes,batch3_2026_11_26
+taco-i1052-a003122,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film on leaves.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1052-a003123,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1054-a003131,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1060-a003144,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1060-a003145,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1065-a003165,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,,NEEDS REVIEW,Dark blurred area. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1075-a003182,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear printed film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1079-a003241,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1087-a003261,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film on stones.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1098-a003279,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1107-a003368,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Printed film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1107-a003371,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Small blue film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1111-a003397,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1116-a003413,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film in water.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1134-a003469,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1139-a003481,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Printed film.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1150-a003528,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Printed film bag.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1167-a003567,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1172-a003578,Plastic film,taco_contact_sheets/taco_042_Plastic_film.png,trash,KEEP,Printed clear film.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1178-a003647,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1183-a003655,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1194-a003688,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1203-a003712,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1209-a003731,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1209-a003732,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1213-a003746,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1213-a003749,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1215-a003777,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1219-a003787,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1224-a003795,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1224-a003799,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1224-a003804,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1226-a003808,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1226-a003809,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1228-a003816,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1229-a003817,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1231-a003820,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1239-a003840,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,trash,KEEP,Clear or lightly printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1206-a003722,Plastic film,taco_contact_sheets/taco_043_Plastic_film.png,,NEEDS REVIEW,Gray strip. Film is not identifiable.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1240-a003860,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1240-a003861,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1244-a003870,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1258-a003921,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1263-a003927,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1264-a003928,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1267-a003931,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1279-a003954,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1280-a003955,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1286-a003973,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1349-a004300,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1356-a004347,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1360-a004355,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1366-a004394,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1367-a004396,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1375-a004426,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1386-a004448,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1389-a004454,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1398-a004469,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1400-a004475,Plastic film,taco_contact_sheets/taco_044_Plastic_film.png,trash,KEEP,Clear or printed film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1402-a004478,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1403-a004481,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1406-a004488,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1410-a004509,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1411-a004510,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1411-a004513,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1412-a004514,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1417-a004524,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1418-a004525,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1420-a004528,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1421-a004529,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1423-a004536,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1425-a004539,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1427-a004544,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1427-a004545,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1428-a004548,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1428-a004549,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1430-a004562,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1422-a004530,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,,NEEDS REVIEW,Small pale fragment in a mostly blank frame.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1430-a004563,Plastic film,taco_contact_sheets/taco_045_Plastic_film.png,,EXCLUDE,Stones. No film is identifiable.,high,no,yes,background_only,no,yes,batch3_2026_11_26
+taco-i1431-a004564,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1432-a004566,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1435-a004569,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1436-a004571,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1436-a004572,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1438-a004574,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1442-a004583,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1443-a004584,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1444-a004585,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1445-a004586,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1446-a004588,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1447-a004589,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1447-a004590,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1457-a004631,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1458-a004633,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1459-a004635,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1460-a004638,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,medium,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1462-a004647,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,trash,KEEP,Clear film is the visible object.,high,yes,no,clear_object,no,yes,batch3_2026_11_26
+taco-i1441-a004582,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,,NEEDS REVIEW,Narrow film sliver.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26
+taco-i1446-a004587,Plastic film,taco_contact_sheets/taco_046_Plastic_film.png,,NEEDS REVIEW,Small film fragment.,low,uncertain,yes,fragment_or_unidentifiable,no,yes,batch3_2026_11_26

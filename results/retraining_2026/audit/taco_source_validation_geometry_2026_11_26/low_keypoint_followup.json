@@ -1,0 +1,47 @@
+[
+  {
+    "validation_path": "data/trashNet-dataset/cardboard/cardboard110.jpg",
+    "keypoints": 0,
+    "geometry": "insufficient_keypoints"
+  },
+  {
+    "validation_path": "data/trashNet-dataset/glass/glass212.jpg",
+    "keypoints": 9,
+    "geometry": "no_vote"
+  },
+  {
+    "validation_path": "data/trashNet-dataset/metal/metal12.jpg",
+    "keypoints": 7,
+    "geometry": "no_vote"
+  },
+  {
+    "validation_path": "data/trashNet-dataset/paper/paper294.jpg",
+    "keypoints": 1,
+    "geometry": "insufficient_keypoints"
+  },
+  {
+    "validation_path": "data/trashNet-dataset/paper/paper95.jpg",
+    "keypoints": 7,
+    "geometry": "no_vote"
+  },
+  {
+    "validation_path": "data/trashNet-dataset/plastic/plastic12.jpg",
+    "keypoints": 6,
+    "geometry": "no_vote"
+  },
+  {
+    "validation_path": "data/trashNet-dataset/plastic/plastic150.jpg",
+    "keypoints": 4,
+    "geometry": "no_vote"
+  },
+  {
+    "validation_path": "data/trashNet-dataset/plastic/plastic2.jpg",
+    "keypoints": 0,
+    "geometry": "insufficient_keypoints"
+  },
+  {
+    "validation_path": "data/trashNet-dataset/plastic/plastic59.jpg",
+    "keypoints": 3,
+    "geometry": "insufficient_keypoints"
+  }
+]

@@ -1,0 +1,191 @@
+{
+  "priority_ids": 1164,
+  "unique_effective_ids": 1164,
+  "decision_counts": {
+    "KEEP": 927,
+    "NEEDS REVIEW": 106,
+    "EXCLUDE": 131
+  },
+  "keep_by_target": {
+    "trash": 872,
+    "metal": 55
+  },
+  "exclude_by_reason": {
+    "unspecified": 40,
+    "incorrect_annotation": 22,
+    "background_only": 68,
+    "scope_exclusion": 1
+  },
+  "unresolved_count": 106,
+  "unresolved_by_reason": {
+    "multiple_objects": 13,
+    "fragment_or_unidentifiable": 70,
+    "incorrect_annotation": 1,
+    "semantic_ambiguity": 22
+  },
+  "unresolved_ids": [
+    "taco-i0479-a001657",
+    "taco-i0879-a002772",
+    "taco-i0879-a002773",
+    "taco-i1064-a003153",
+    "taco-i0906-a002814",
+    "taco-i0685-a002196",
+    "taco-i0705-a002242",
+    "taco-i0098-a000257",
+    "taco-i1456-a004627",
+    "taco-i0099-a000274",
+    "taco-i0860-a002677",
+    "taco-i0318-a000955",
+    "taco-i0460-a001633",
+    "taco-i0275-a000845",
+    "taco-i0112-a000388",
+    "taco-i0110-a000372",
+    "taco-i0190-a000637",
+    "taco-i0418-a001482",
+    "taco-i0460-a001632",
+    "taco-i0567-a001798",
+    "taco-i0620-a001959",
+    "taco-i0804-a002531",
+    "taco-i0859-a002666",
+    "taco-i1124-a003455",
+    "taco-i1135-a003472",
+    "taco-i1464-a004652",
+    "taco-i0143-a000521",
+    "taco-i0248-a000793",
+    "taco-i0293-a000889",
+    "taco-i0308-a000936",
+    "taco-i0311-a000945",
+    "taco-i0329-a001058",
+    "taco-i0331-a001074",
+    "taco-i0348-a001154",
+    "taco-i0360-a001218",
+    "taco-i0360-a001219",
+    "taco-i0362-a001229",
+    "taco-i0362-a001248",
+    "taco-i0362-a001258",
+    "taco-i0363-a001272",
+    "taco-i0363-a001295",
+    "taco-i0389-a001378",
+    "taco-i0410-a001450",
+    "taco-i0419-a001483",
+    "taco-i0566-a001797",
+    "taco-i0652-a002106",
+    "taco-i0653-a002111",
+    "taco-i0689-a002206",
+    "taco-i0702-a002232",
+    "taco-i0871-a002711",
+    "taco-i0872-a002714",
+    "taco-i0957-a002882",
+    "taco-i0962-a002890",
+    "taco-i1046-a003111",
+    "taco-i1080-a003243",
+    "taco-i1086-a003260",
+    "taco-i1122-a003433",
+    "taco-i1140-a003486",
+    "taco-i1206-a003721",
+    "taco-i1246-a003884",
+    "taco-i1392-a004460",
+    "taco-i1402-a004479",
+    "taco-i1468-a004662",
+    "taco-i0013-a000044",
+    "taco-i0072-a000170",
+    "taco-i0098-a000255",
+    "taco-i0098-a000256",
+    "taco-i0123-a000423",
+    "taco-i0149-a000540",
+    "taco-i0149-a000541",
+    "taco-i0151-a000552",
+    "taco-i0186-a000617",
+    "taco-i0192-a000649",
+    "taco-i0339-a001114",
+    "taco-i0339-a001115",
+    "taco-i0339-a001116",
+    "taco-i0362-a001242",
+    "taco-i0363-a001290",
+    "taco-i0390-a001387",
+    "taco-i0392-a001401",
+    "taco-i0392-a001402",
+    "taco-i0394-a001410",
+    "taco-i0421-a001494",
+    "taco-i0426-a001533",
+    "taco-i0426-a001534",
+    "taco-i0439-a001565",
+    "taco-i0612-a001920",
+    "taco-i0630-a002041",
+    "taco-i0659-a002127",
+    "taco-i0676-a002171",
+    "taco-i0758-a002358",
+    "taco-i0817-a002558",
+    "taco-i0819-a002561",
+    "taco-i0820-a002562",
+    "taco-i0823-a002569",
+    "taco-i0873-a002718",
+    "taco-i0976-a002947",
+    "taco-i1005-a002999",
+    "taco-i1012-a003018",
+    "taco-i1015-a003026",
+    "taco-i1040-a003099",
+    "taco-i1065-a003165",
+    "taco-i1206-a003722",
+    "taco-i1422-a004530",
+    "taco-i1441-a004582",
+    "taco-i1446-a004587"
+  ],
+  "by_category": {
+    "Aluminium foil": {
+      "KEEP": 56,
+      "EXCLUDE": 2,
+      "NEEDS REVIEW": 1
+    },
+    "Crisp packet": {
+      "EXCLUDE": 4,
+      "KEEP": 35
+    },
+    "Disposable plastic cup": {
+      "NEEDS REVIEW": 13,
+      "KEEP": 82,
+      "EXCLUDE": 7
+    },
+    "Garbage bag": {
+      "KEEP": 23,
+      "EXCLUDE": 5,
+      "NEEDS REVIEW": 2
+    },
+    "Other plastic wrapper": {
+      "EXCLUDE": 49,
+      "KEEP": 153,
+      "NEEDS REVIEW": 37
+    },
+    "Paper cup": {
+      "KEEP": 52,
+      "EXCLUDE": 9,
+      "NEEDS REVIEW": 3
+    },
+    "Plastic film": {
+      "KEEP": 361,
+      "NEEDS REVIEW": 44,
+      "EXCLUDE": 33
+    },
+    "Single-use carrier bag": {
+      "KEEP": 50,
+      "EXCLUDE": 4,
+      "NEEDS REVIEW": 1
+    },
+    "Styrofoam piece": {
+      "KEEP": 90,
+      "EXCLUDE": 8,
+      "NEEDS REVIEW": 2
+    },
+    "Tissues": {
+      "KEEP": 25,
+      "EXCLUDE": 10,
+      "NEEDS REVIEW": 3
+    }
+  },
+  "source_checked_yes": 75,
+  "batch3_counts": {
+    "EXCLUDE": 56,
+    "KEEP": 479,
+    "NEEDS REVIEW": 79
+  }
+}

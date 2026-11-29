@@ -1,0 +1,247 @@
+{
+  "policy": [
+    {
+      "original_category": "aerosol_cans",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "metal",
+      "reason": ""
+    },
+    {
+      "original_category": "aluminum_food_cans",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "metal",
+      "reason": ""
+    },
+    {
+      "original_category": "aluminum_soda_cans",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "metal",
+      "reason": ""
+    },
+    {
+      "original_category": "cardboard_boxes",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "cardboard",
+      "reason": ""
+    },
+    {
+      "original_category": "cardboard_packaging",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "cardboard",
+      "reason": ""
+    },
+    {
+      "original_category": "clothing",
+      "images": 250,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "apparel"
+    },
+    {
+      "original_category": "coffee_grounds",
+      "images": 250,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "organic_waste"
+    },
+    {
+      "original_category": "disposable_plastic_cutlery",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "eggshells",
+      "images": 250,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "organic_waste"
+    },
+    {
+      "original_category": "food_waste",
+      "images": 250,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "organic_waste"
+    },
+    {
+      "original_category": "glass_beverage_bottles",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "glass",
+      "reason": ""
+    },
+    {
+      "original_category": "glass_cosmetic_containers",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "glass",
+      "reason": ""
+    },
+    {
+      "original_category": "glass_food_jars",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "glass",
+      "reason": ""
+    },
+    {
+      "original_category": "magazines",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "paper",
+      "reason": ""
+    },
+    {
+      "original_category": "newspaper",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "paper",
+      "reason": ""
+    },
+    {
+      "original_category": "office_paper",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "paper",
+      "reason": ""
+    },
+    {
+      "original_category": "paper_cups",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "paper",
+      "reason": "align_paper_cups_to_paper"
+    },
+    {
+      "original_category": "plastic_cup_lids",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "plastic_detergent_bottles",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "plastic_food_containers",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "plastic_shopping_bags",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "plastic_soda_bottles",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "plastic_straws",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "plastic_trash_bags",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "plastic_water_bottles",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "shoes",
+      "images": 250,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "apparel"
+    },
+    {
+      "original_category": "steel_food_cans",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "metal",
+      "reason": ""
+    },
+    {
+      "original_category": "styrofoam_cups",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "styrofoam_food_containers",
+      "images": 250,
+      "decision": "include",
+      "proposed_class": "plastic",
+      "reason": ""
+    },
+    {
+      "original_category": "tea_bags",
+      "images": 250,
+      "decision": "exclude",
+      "proposed_class": "",
+      "reason": "organic_waste"
+    }
+  ],
+  "trained_5657": {
+    "aerosol_cans": 243,
+    "aluminum_food_cans": 241,
+    "aluminum_soda_cans": 240,
+    "cardboard_boxes": 243,
+    "cardboard_packaging": 199,
+    "disposable_plastic_cutlery": 245,
+    "glass_beverage_bottles": 234,
+    "glass_cosmetic_containers": 236,
+    "glass_food_jars": 235,
+    "magazines": 245,
+    "newspaper": 247,
+    "office_paper": 245,
+    "paper_cups": 236,
+    "plastic_cup_lids": 232,
+    "plastic_detergent_bottles": 246,
+    "plastic_food_containers": 239,
+    "plastic_shopping_bags": 244,
+    "plastic_soda_bottles": 238,
+    "plastic_straws": 244,
+    "plastic_trash_bags": 241,
+    "plastic_water_bottles": 225,
+    "steel_food_cans": 175,
+    "styrofoam_cups": 240,
+    "styrofoam_food_containers": 244
+  },
+  "trained_class_counts": {
+    "metal": 899,
+    "cardboard": 442,
+    "plastic": 2638,
+    "glass": 705,
+    "paper": 973
+  }
+}

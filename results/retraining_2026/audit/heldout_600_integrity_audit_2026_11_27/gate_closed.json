@@ -1,0 +1,39 @@
+{
+  "gate_closed": true,
+  "closed_at": "2026-11-27T17:51:28.879859+00:00",
+  "author": "thesis author",
+  "permitted_scope_was": "Integrity-only duplicate audit of the 600 Real World Dataset photographs versus the 22,100-record comparison universe, including the unfrozen 16,538-image EXP-011 proposal and inherited EXP-007 RealWaste exposures.",
+  "authorized_at": "2026-11-27T13:58:36.549904+00:00",
+  "authorization_as_executed_sha256": "a45de320725e80861cb13fc8bcd81fcb45dd28ddfa5eabce6111686fc5071228",
+  "authorization_live_sha256": "a0f9778c04ea96a78b82a6d381479416b33a1bd261b63cec1cd8bfcc5616f993",
+  "execution_start_sha256": "fa30f733fc6ae936f045beb5a077d5ab2aae6fa60c00d99fa6053689cc247792",
+  "execution_complete_sha256": "a496b95f6f404eb715fe7ee1ab33df59362dcd2225065c9bb6614fd2e5e5e673",
+  "report_json_sha256": "99f3e3335906a64f3b164cabd543ab2f515fd2f4eed2a9015c4431cd66f6ee50",
+  "protocol_py_after_close_sha256": "2b38f35fb5ad12387e9735dab008a45c39b3f0c39ef1d8c305582672acde0507",
+  "flags_after_close": {
+    "HELD_OUT_600_AUTHORIZED": false,
+    "EXECUTE_HELD_OUT_GLOB": false
+  },
+  "held_out_images_modified": false,
+  "classifier_evaluation": false,
+  "training": false,
+  "exp011_freeze": false,
+  "checkpoint_selection": false,
+  "query_n": 600,
+  "gallery_n": 22100,
+  "elapsed_seconds": 13849.405022144318,
+  "elapsed_hours": 3.847,
+  "started_at": "2026-11-27T13:58:43.696933+00:00",
+  "completed_at": "2026-11-27T17:49:33.101958+00:00",
+  "environment": {
+    "executable": "/usr/local/opt/python@3.9/bin/python3.9",
+    "version": "3.9.21",
+    "numpy": "1.26.4",
+    "cv2": "4.9.0",
+    "PIL": "11.3.0",
+    "scipy": "1.13.1",
+    "tensorflow_loaded": false,
+    "keras_loaded": false,
+    "workers": 4
+  }
+}

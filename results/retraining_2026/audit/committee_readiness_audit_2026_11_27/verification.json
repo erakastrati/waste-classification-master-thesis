@@ -1,0 +1,265 @@
+{
+  "held_out": {
+    "HELD_OUT_600_AUTHORIZED": false,
+    "EXECUTE_HELD_OUT_GLOB": false,
+    "held_out_access_permitted": false,
+    "path_b_gate_closed": true,
+    "adjudication_sha256": "366e2aadaf15deb62ef697ebdde0b8c64c4193826963a25adf687e743a62fb0b",
+    "report_json_sha256": "99f3e3335906a64f3b164cabd543ab2f515fd2f4eed2a9015c4431cd66f6ee50",
+    "candidates_sha256": "9bcf0a36ec4fcea2276c998e2dbfcb64f22121c4ce17b940d31dd2fb4dc8495e",
+    "verdicts": {
+      "empty": 45851,
+      "DIFFERENT_PHOTOGRAPHS": 133
+    }
+  },
+  "frozen_split": {
+    "train_n": 2016,
+    "val_n": 492,
+    "train_sha256": "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549",
+    "val_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc"
+  },
+  "checkpoints": {
+    "EXP-004_freeze_seed42_published": {
+      "path": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/published.keras",
+      "exists": true,
+      "sha256": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926",
+      "bytes": 19036466
+    },
+    "EXP-004_historical_seed42_published": {
+      "path": "experiments/EXP-004/runs/seed_42/published.keras",
+      "exists": true,
+      "sha256": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2",
+      "bytes": 19036414
+    },
+    "EXP-005_historical_seed42": {
+      "path": "experiments/EXP-005/runs/seed_42/best.keras",
+      "exists": true,
+      "sha256": "e9004155df6a0517e4804cf69a39273cdfe7a3608cc3097b85ce8e39f2269d10",
+      "bytes": 19028606
+    },
+    "EXP-005_proposed_weighted": {
+      "path": "experiments/EXP-005-proposed-2026_11_26/weighted/seed_42/best.keras",
+      "exists": true,
+      "sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+      "bytes": 19028658
+    },
+    "EXP-005_proposed_unweighted": {
+      "path": "experiments/EXP-005-proposed-2026_11_26/unweighted/seed_42/best.keras",
+      "exists": true,
+      "sha256": "53805cd79c3f2622e02d508214ef332374504fdd8e43b844fd728afacaff6836",
+      "bytes": 19028658
+    },
+    "EXP-007_proposed_weighted": {
+      "path": "experiments/EXP-007-proposed-2026_11_26/weighted/seed_42/best.keras",
+      "exists": true,
+      "sha256": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513",
+      "bytes": 19028658
+    },
+    "EXP-008_proposed_weighted": {
+      "path": "experiments/EXP-008-proposed-2026_11_26/weighted/seed_42/best.keras",
+      "exists": true,
+      "sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+      "bytes": 19028658
+    },
+    "EXP-011_contaminated_interrupted": {
+      "path": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42_CONTAMINATED_INTERRUPTED_epoch3_2026_11_27/best.keras",
+      "exists": true,
+      "sha256": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+      "bytes": 19028658
+    }
+  },
+  "recorded": {
+    "exp004_freeze_selection": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926",
+    "exp007_parent": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+    "exp007_selection": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513",
+    "exp008_parent": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513",
+    "exp008_selection": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+    "exp011_contaminated_parent": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4"
+  },
+  "exp005_proposed_files": {
+    "weighted": [
+      "best.keras",
+      "class_weight.json",
+      "evaluation.json",
+      "history.json",
+      "val_predictions.csv"
+    ],
+    "unweighted": [
+      "best.keras",
+      "class_weight.json",
+      "evaluation.json",
+      "history.json",
+      "val_predictions.csv"
+    ]
+  },
+  "exp011_membership": {
+    "contaminated_manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+    "contaminated_manifest_expected": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+    "contaminated_n": 16578,
+    "proposed_n": 16538,
+    "source_counts": {
+      "TrashNet": 2016,
+      "TACO": 3652,
+      "Household": 5657,
+      "Garbage v2": 5213
+    },
+    "class_counts": {
+      "cardboard": 2061,
+      "glass": 2615,
+      "metal": 2219,
+      "paper": 2416,
+      "plastic": 6189,
+      "trash": 1038
+    },
+    "class_weights": {
+      "cardboard": 1.3373766779880316,
+      "glass": 1.0540471637985978,
+      "metal": 1.242151119122728,
+      "paper": 1.1408664459161149,
+      "plastic": 0.4453600473959175,
+      "trash": 2.655427103403982
+    },
+    "recorded_class_counts": {
+      "cardboard": 2061,
+      "glass": 2615,
+      "metal": 2219,
+      "paper": 2416,
+      "plastic": 6189,
+      "trash": 1038
+    },
+    "recorded_class_weights": {
+      "cardboard": 1.3373766779880316,
+      "glass": 1.0540471637985978,
+      "metal": 1.242151119122728,
+      "paper": 1.1408664459161149,
+      "plastic": 0.4453600473959175,
+      "trash": 2.655427103403982
+    },
+    "counts_match_recorded": true,
+    "weights_match_recorded": true,
+    "excluded_n": 40,
+    "excluded_unique": 40,
+    "excluded_match_recorded_40": true,
+    "biological_paths_n": 0,
+    "held_marker_paths_n": 0,
+    "held_out_path_overlap_n": 0,
+    "query_paths_from_cache_n": 600,
+    "missing_files_n": 0,
+    "missing_files_sample": [],
+    "webp_in_proposal": [
+      "data/garbage-v2/original/paper/paper_1227.jpg",
+      "data/garbage-v2/original/paper/paper_1272.jpg"
+    ],
+    "frozen_flag_json": false,
+    "training_authorized_json": false,
+    "protocol_execution_authorized": false,
+    "protocol_manifest_frozen": false,
+    "protocol_parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+    "contaminated_checkpoint_sha256_protocol": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+    "contaminated_csv_data_rows": 16578,
+    "proposed_membership_json_sha256": "7d4c08f4deaa7590dc4d1a97c429f398859477ae8990ba5d17daa8dba6cee007",
+    "versioned_16538_training_csv": false
+  },
+  "exp005_manifest": {
+    "exists": true,
+    "sha256": "c28dce98b40b405ea0c86420884bc06ceefb44926dbc184658f3821808fb2e6c",
+    "n": 5668
+  },
+  "exp008_manifest": {
+    "exists": true,
+    "sha256": "4c45ad1a434eca0e4d7f68d8b2a0e22fd2ced29dd9d63c5e0787a68176c2826a",
+    "n": 11325,
+    "columns": [
+      "source",
+      "relative_path",
+      "class_name",
+      "label",
+      "sha256",
+      "bytes"
+    ],
+    "source_counts": {
+      "TrashNet": 2016,
+      "TACO": 3652,
+      "Household": 5657
+    }
+  },
+  "exp007_manifest_dirs": [
+    "exp007_proposed_5603_2026_11_26"
+  ],
+  "lineage_checks": {
+    "exp004_freeze_bytes_match_selection": true,
+    "exp005w_is_exp007_parent": true,
+    "exp007_bytes_match_selection": true,
+    "exp007_is_exp008_parent": true,
+    "exp008_bytes_match_selection": true,
+    "exp008_is_exp011_contaminated_parent": true,
+    "e2bdff0b_is_exp007_not_exp008": true,
+    "exp011_intended_parent_is_93d33179": true,
+    "exp004_freeze_not_historical": true,
+    "contaminated_ckpt_not_exp008": true,
+    "contaminated_ckpt_matches_protocol": true
+  },
+  "comment10_vs_proposed": {
+    "comment10_taco_total": 2827,
+    "comment10_household_total": 4750,
+    "comment10_garbage_total": 5238,
+    "comment10_realwaste_total": 3587,
+    "proposed_taco": 3652,
+    "proposed_household": 5657,
+    "proposed_garbage": 5213
+  },
+  "exp006_parent": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+  "exp009_config_keys": [
+    "experiment",
+    "checkpoint_sha256",
+    "baseline_predictions_sha256",
+    "validation_manifest_sha256",
+    "views",
+    "crop_ratios",
+    "resize",
+    "aggregation",
+    "inference_class_weight",
+    "training_mode",
+    "tensorflow",
+    "keras",
+    "python",
+    "platform",
+    "code_hashes",
+    "held_out_600_accessed"
+  ],
+  "exp009_parent": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "exp010_config_keys": [
+    "experiment",
+    "members",
+    "member_order",
+    "model_weights",
+    "view_weights",
+    "views",
+    "crop_ratios",
+    "resize",
+    "aggregation",
+    "primary_variant",
+    "secondary_variant",
+    "primary_reference",
+    "validation_manifest_sha256",
+    "validation_images",
+    "training_seed",
+    "inference_class_weight",
+    "training_mode",
+    "tensorflow",
+    "keras",
+    "python",
+    "platform",
+    "code_hashes",
+    "limitations",
+    "held_out_600_accessed"
+  ],
+  "garbage_class_counts": {
+    "cardboard": 1024,
+    "glass": 1344,
+    "metal": 531,
+    "paper": 766,
+    "plastic": 1146,
+    "trash": 402
+  }
+}

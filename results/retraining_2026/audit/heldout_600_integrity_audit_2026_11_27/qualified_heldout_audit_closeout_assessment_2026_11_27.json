@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-11-27T19:28:44.299385+00:00",
+  "assessment_type": "qualified_heldout_integrity_closeout",
+  "officially_closed": false,
+  "requires_written_author_acceptance_of_residual_risk": true,
+  "photograph_level_independence_of_all_600_claimed": false,
+  "path_b_is_statistical_sample": false,
+  "verified": {
+    "exact_sha_overlap": 0,
+    "priority_adjudications_different": 10,
+    "path_b_adjudications_different": 123,
+    "total_manually_adjudicated_different": 133,
+    "confirmed_same_photograph": 0,
+    "uncertain_among_reviewed": 0,
+    "remaining_pending": 45851,
+    "remaining_pending_assigned_verdicts": false
+  },
+  "residual_uncertainty": [
+    "45851 unreviewed candidate pairs",
+    "Path B covered 108 queries as cluster representatives, not all leftover pairs",
+    "non-TACO candidate-based SIFT miss risk",
+    "low-texture hash/ZNCC/NCC false-positive volume",
+    "pair sampling is not photograph-level independence"
+  ],
+  "author_declared_versus_independently_verified": {
+    "independently_verified": [
+      "zero exact file/pixel SHA-256 identities",
+      "author visual identity on 133 exported pairs"
+    ],
+    "not_independently_verified": [
+      "complete visual census of 45984 candidates",
+      "collection provenance of every Real World photograph beyond the reviewed pairs"
+    ]
+  },
+  "decisions": {
+    "record_path_b_verdicts": "GO",
+    "qualified_statement_if_author_accepts_residual_risk": "GO",
+    "official_audit_close_without_author_acceptance": "NO-GO",
+    "claim_exhaustive_independence": "NO-GO",
+    "use_600_as_scored_test_set": "NO-GO",
+    "exp011_freeze": "NO-GO",
+    "training_scoring_checkpoint_selection": "NO-GO",
+    "assign_verdicts_to_leftover": "NO-GO",
+    "another_general_review_cycle": "NO-GO"
+  }
+}

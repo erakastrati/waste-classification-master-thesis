@@ -1,0 +1,22 @@
+{
+  "record_type": "official_exp011_closeout",
+  "created_at": "2026-11-27T22:42:10.541686+00:00",
+  "scientific_validity": "VALID_FOR_OFFICIAL_492_VALIDATION_NOT_INDEPENDENT_TEST",
+  "status": "completed_execution_closed",
+  "path": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras",
+  "sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+  "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "manifest_sha256": "bfad441b4f74bb7d75984b3697035dfb5e9fd830645a01f4baa5ff0db1622437",
+  "selected_epoch": 1,
+  "epochs_completed": 6,
+  "validation_accuracy": 0.8943089430894309,
+  "validation_macro_f1": 0.8895657138223894,
+  "held_out_600_accessed": false,
+  "contaminated_preserved": {
+    "path": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42_CONTAMINATED_INTERRUPTED_epoch3_2026_11_27/best.keras",
+    "sha256": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+    "scientific_validity": "INVALID_FOR_OFFICIAL_RESULTS",
+    "manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce"
+  },
+  "historical_501_registry_entry_overwritten": false
+}

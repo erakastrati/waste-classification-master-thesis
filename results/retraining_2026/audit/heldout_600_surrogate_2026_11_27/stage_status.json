@@ -1,0 +1,28 @@
+{
+  "completed": [
+    "bind",
+    "extract_gallery",
+    "extract_queries",
+    "exact",
+    "perceptual",
+    "geometry",
+    "export",
+    "report"
+  ],
+  "allow_held_out": false,
+  "last_stage": "report",
+  "updated_at": "2026-11-27T13:28:39.717945+00:00",
+  "gallery_n": 38,
+  "query_n": 16,
+  "exact_hits": 15,
+  "stages": [
+    "bind",
+    "extract_gallery",
+    "extract_queries",
+    "exact",
+    "perceptual",
+    "geometry",
+    "export",
+    "report"
+  ]
+}

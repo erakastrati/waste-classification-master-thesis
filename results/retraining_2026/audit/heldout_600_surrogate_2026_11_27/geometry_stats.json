@@ -1,0 +1,12 @@
+{
+  "exhaustive_taco_pairs": 144,
+  "perceptual_union_pairs": 608,
+  "verified_pairs": 608,
+  "strong": 13,
+  "weak": 0,
+  "cross_class_strong": 1,
+  "kept_after_sift": 21,
+  "same_class_only": false,
+  "geometry_workers": 4,
+  "taco_source_pyramid_ncc_pairs": 28
+}

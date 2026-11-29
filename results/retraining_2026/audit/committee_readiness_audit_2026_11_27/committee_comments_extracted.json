@@ -1,0 +1,282 @@
+[
+  {
+    "seq": 1,
+    "word_id": "1",
+    "author": "Reviewer",
+    "date": "2026-10-25T09:11:00Z",
+    "initials": "R",
+    "text": "'NEVORE' duhet te jete 'NERVORE'."
+  },
+  {
+    "seq": 2,
+    "word_id": "3",
+    "author": "Reviewer",
+    "date": "2026-10-25T09:18:00Z",
+    "initials": "R",
+    "text": "Edhe ketu duhet te shkruhet ' 'NERVORE'."
+  },
+  {
+    "seq": 3,
+    "word_id": "12",
+    "author": "Reviewer",
+    "date": "2026-10-25T09:39:00Z",
+    "initials": "R",
+    "text": "Perkufizim i pasakte: F1-score NUK eshte mesatarja e thjeshte, por mesatarja HARMONIKE e precision dhe recall: F1 = 2·P·R/(P+R). Korrigjojeni qe te perputhet me Kap. 2.6."
+  },
+  {
+    "seq": 4,
+    "word_id": "16",
+    "author": "Reviewer",
+    "date": "2026-10-25T09:47:00Z",
+    "initials": "R",
+    "text": "Termat ne anglisht (deep learning, fine-tuning, dataset, pipeline, crop etj.) shkruajini ne ne kllapa, pas ekuivalentit ne gjuhen shqipe."
+  },
+  {
+    "seq": 5,
+    "word_id": "54",
+    "author": "Reviewer",
+    "date": "2026-10-25T09:55:00Z",
+    "initials": "R",
+    "text": "Paragrafet per parametrat e data augmentation, fine-tuning progresiv dhe konfigurimin e TTA jane detaje metodologjike dhe perseriten fjale per fjale ne Kap. 4.5. Hyrja duhet te paraqese problemin, motivimin, qellimin dhe kontributin, jo parametrat (−54°/+54°, fill_mode etj.). Hiqni keto detaje nga Hyrja dhe mbajini vetem ne Kap. 4."
+  },
+  {
+    "seq": 6,
+    "word_id": "91",
+    "author": "Reviewer",
+    "date": "2026-10-25T10:11:00Z",
+    "initials": "R",
+    "text": "Fjalia 'Studime te ndryshme kane raportuar performance te larte ne TrashNet ... CNN, ResNet, VGG, MobileNet dhe EfficientNet' nuk ka asnje reference. Shqyrtimi i literatures per klasifikimin e mbeturinave eshte i dobet: shumica e referencave jane punime themelore (AlexNet, ResNet, ImageNet) dhe jo studime per mbeturinat.Kerkohet: (a) shtoni te pakten 8–10 studime te publikuara (mundesisht 2019–2026) per klasifikimin e mbeturinave me TrashNet ose datasete reale; (b) shtoni nje TABELE KRAHASUESE: autori/viti, dataseti, modeli, saktesia, a eshte bere vleresim cross-dataset/real-world; (c) ne fund te kapitullit shpjegoni qarte hapesiren kerkimore (research gap) qe ploteson ky studim."
+  },
+  {
+    "seq": 7,
+    "word_id": "92",
+    "author": "Reviewer",
+    "date": "2026-10-25T10:17:00Z",
+    "initials": "R",
+    "text": "'Literatura rekomandon teknika si class weighting, oversampling...'; mungon referenca."
+  },
+  {
+    "seq": 8,
+    "word_id": "94",
+    "author": "Reviewer",
+    "date": "2026-10-25T10:23:00Z",
+    "initials": "R",
+    "text": "Paragrafi per TTA nuk ka asnje reference. Kjo nevojitet edhe sepse ne Kap. 6.10 thuhet se konfigurimi me 5 pamje 'u zgjodh bazuar ne praktikat e literatures'."
+  },
+  {
+    "seq": 9,
+    "word_id": "118",
+    "author": "Reviewer",
+    "date": "2026-10-25T10:57:00Z",
+    "initials": "R",
+    "text": "(a) Specifikoni nese ndarja 80/20 ishte e stratifikuar sipas klasave (rendesishme per klasen trash me 137 imazhe). (b) I njejti set validimi perdoret per EarlyStopping/ModelCheckpoint dhe per raportimin e saktesise perfundimtare, ndaj saktesia ne TrashNet eshte pak optimiste. Kjo duhet permendur te kufizimet, ose duhet perdorur ndarja train/val/test (p.sh. 70/15/15). (c) Per EXP-001–EXP-003 rekomandohet te ekzekutohen me te pakten 3 seeds dhe te raportohet mesatarja ± devijimi standard."
+  },
+  {
+    "seq": 10,
+    "word_id": "119",
+    "author": "Reviewer",
+    "date": "2026-10-25T11:06:00Z",
+    "initials": "R",
+    "text": "(a) Shtoni ne shtojce nje tabele per çdo dataset, ku tregohet mapimi nga klasat origjinale te klasat e studimit, sidomos per 60 kategorite e TACO dhe 10 kategorite e Garbage v2.(b) Jepni numrin e sakte te imazheve per çdo klase pas mapimit dhe filtrimit. Numri i perafert prej 12,259 imazhesh nuk mjafton.(c) Sqaroni pse klasa biological e Garbage v2 perfshihet te trash, ndersa mbeturinat organike perjashtohen nga kriteret e studimit dhe nga RealWaste. Arsyetojeni kete zgjedhje ose hiqeni kategorine dhe shpjegoni ndikimin ne klasen trash.(d) Shpjegoni si u kombinuan datasetet TrashNet, TACO dhe Household ne EXP-008. Specifikoni raportet e perdorura, menyren e balancimit dhe nese imazhet e validimit te TrashNet u perjashtuan nga trajnimi."
+  },
+  {
+    "seq": 11,
+    "word_id": "120",
+    "author": "Reviewer",
+    "date": "2026-10-25T11:14:00Z",
+    "initials": "R",
+    "text": "Dataseti i testit final (v2) eshte shtylla e gjithe punimit, por pershkrimi i tij eshte shume i shkurter. Kerkohet:(a) Sa imazhe jane fotografi tuajat dhe sa jane marre nga interneti, per secilen klase? Nga cilat burime/faqe, me çfare kriteresh u zgjodhen?(b) Sqaroni lidhjen ndermjet v1 (78) dhe v2 (600)."
+  },
+  {
+    "seq": 12,
+    "word_id": "122",
+    "author": "Reviewer",
+    "date": "2026-10-25T11:29:00Z",
+    "initials": "R",
+    "text": "Kriteri perjashton duplikatet vetem 'brenda te njejtit subset'. Per vleresim te vlefshem, duplikatet duhen kontrolluar edhe ne mes te subseteve, sidomos ndermjet testit final dhe dataseteve te trajnimit/fine-tuning. Pershkruani metoden me te cilen u kontrolluan duplikatet."
+  },
+  {
+    "seq": 13,
+    "word_id": "130",
+    "author": "Reviewer",
+    "date": "2026-10-25T11:36:00Z",
+    "initials": "R",
+    "text": "Mungojne detaje per riprodhueshmeri. Shtoni nje TABELE me hiperparametrat e çdo eksperimenti (EXP-001–EXP-011), qe perfshin: optimizer-in (Adam?), funksionin e humbjes (categorical cross-entropy? label smoothing?), numrin e epokave dhe learning rate per çdo faze te fine-tuning progresiv, numrin e shtresave te zhbllokuara, nese shtresat BatchNormalization mbeten te ngrira gjate fine-tuning, metriken qe monitoron EarlyStopping (val_loss apo val_accuracy) dhe setin e validimit ne fazat EXP-005–EXP-011. Per CNN baseline: normalizimi i inputit (rescale 1/255?), numri i epokave, learning rate dhe nese u perdor augmentation."
+  },
+  {
+    "seq": 14,
+    "word_id": "131",
+    "author": "Reviewer",
+    "date": "2026-10-25T11:45:00Z",
+    "initials": "R",
+    "text": "Jepni vlerat konkrete te class weights per secilin eksperiment. Propozimi premtonte analizen e 'ndikimit te dataset imbalance', por kjo mungon. Shtoni te pakten nje krahasim me dhe pa class weighting, ose diskutoni ndikimin bazuar ne metrikat per klase."
+  },
+  {
+    "seq": 15,
+    "word_id": "134",
+    "author": "Reviewer",
+    "date": "2026-10-25T11:53:00Z",
+    "initials": "R",
+    "text": "(a) Tregoni qarte se cili model u perdor ne eksperimentin EXP-012 (p.sh. EfficientNetB0, Faza 1) dhe sa epoka u perdoren.(b) Gjate testimit te learning rate (shpejtesise se te mesuarit) dhe batch size (madhesise se grupit), u perdoren vlera te ndryshme te learning rate (1e-3 dhe 1e-4). Per kete arsye, rezultatet nuk mund te krahasohen drejtperdrejt. Per nje krahasim me te drejte, testoni vlera te ndryshme te batch size duke perdorur te njejten vlere te learning rate (1e-3), ose testoni kombinime te ndryshme te te dy parametrave ne nje tabele me 3 × 3 kombinime.(c) Ne propozim ishte parashikuar edhe analiza e numrit te epokave, por ajo mungon. Shtojeni kete analize ose shpjegoni pse nuk u realizua, per shembull, nese u perdor EarlyStopping (ndalimi automatik i trajnimit kur modeli nuk permiresohet me)."
+  },
+  {
+    "seq": 16,
+    "word_id": "140",
+    "author": "Reviewer",
+    "date": "2026-10-25T13:21:00Z",
+    "initials": "R",
+    "text": "Ky paragraf flet per 'Rezultatet e tabeles', por vjen pas Tabeles 2 dhe para Tabeles 3, keshtu qe nuk eshte e qarte cila tabele. Zhvendoseni pas Tabeles 3 dhe referojuni me numer ('Tabela 3 tregon...')."
+  },
+  {
+    "seq": 17,
+    "word_id": "142",
+    "author": "Reviewer",
+    "date": "2026-10-25T13:26:00Z",
+    "initials": "R",
+    "text": "'Karakteristikat e ketij dataseti': nuk eshte e qarte se per cilin dataset behet fjale. Prezantoni shprehimisht 'Real Test Dataset v2' para Tabeles 4. Ne Tabelen 4 korrigjoni 'Numri totali imazheve' -> 'Numri total i imazheve' dhe jepni ndarjen fotografi tuajat / internet per klase."
+  },
+  {
+    "seq": 18,
+    "word_id": "145",
+    "author": "Reviewer",
+    "date": "2026-10-25T13:32:00Z",
+    "initials": "R",
+    "text": "(a) Rezultati 56.44% per CNN baseline eshte i ulet. Diskutoni nese modeli u testua ne kushte te drejta: a u perdor augmentation (shtimi artificial i te dhenave), class weights (pesha te ndryshme per klasat) dhe sa epoka zgjati trajnimi?(b) Ne Fig. 12, recall per klasen trash eshte 0. Shpjegoni pse modeli nuk arriti te identifikonte asnje moster te kesaj klase.(c) Ne versionin v1, CNN arriti vetem 11.54% saktesi, nen nivelin e rastesise prej 16.7% per 6 klasa. Hetoni dhe shpjegoni arsyen. A parashikon modeli gjithmone te njejten klase? A ka gabime ne preprocessing (perpunimin paraprak) te imazheve reale, si p.sh. mungesa e rescale (normalizimit te vlerave te pikselave)?(d) Shtoni grafiket e kurbave te trajnimit per CNN baseline, duke perfshire saktesine dhe humbjen (accuracy dhe loss) per trajnim dhe validim."
+  },
+  {
+    "seq": 19,
+    "word_id": "149",
+    "author": "Reviewer",
+    "date": "2026-10-25T13:41:00Z",
+    "initials": "R",
+    "text": "Diference kritike e pashpjeguar: i njejti model EXP-003 arrin 39.74% ne v1 dhe 78.33% ne v2 (Tabela 19). Diferenca prej rreth 39 pp tregon se v2 eshte shume me i lehte dhe me i afert me shperndarjen e trajnimit se v1, pjeserisht ndoshta per shkak te imazheve nga interneti. Kjo e ve ne pikepyetje nese v2 perfaqeson 'kushtet reale' dhe nese −11.57 pp eshte matja e sakte e domain shift.Kerkohet: (a) analizoni dhe shpjegoni dallimet ndermjet v1 dhe v2 (burimi, prapavija, madhesia e objektit, cilesia); (b) raportoni modelin final (EXP-011 + TTA) edhe mbi v1, dhe shtojeni ne Tabelen 19 (aktualisht mungon); (c) diskutoni domain shift si interval (−11.57 pp ne v2, rreth −50 pp ne v1), jo si nje vlere e vetme."
+  },
+  {
+    "seq": 20,
+    "word_id": "153",
+    "author": "Reviewer",
+    "date": "2026-10-25T13:47:00Z",
+    "initials": "R",
+    "text": "Shtoni referencen per secilen figure qe nuk eshte krijuar nga ju."
+  },
+  {
+    "seq": 21,
+    "word_id": "174",
+    "author": "Reviewer",
+    "date": "2026-10-25T13:52:00Z",
+    "initials": "R",
+    "text": "Modelet EXP-005 dhe EXP-007 jane te ruajtura, keshtu qe mund te vleresohen ne v2 pa ritrajnim. Vlereso dhe ploteson Tabelen 8 dhe 19, qe te shihet ndikimi i secilit dataset (TACO, RealWaste) ne te njejtin test. Fakti qe 'u realizuan para krijimit te v2' nuk e pengon vleresimin tani."
+  },
+  {
+    "seq": 22,
+    "word_id": "176",
+    "author": "Reviewer",
+    "date": "2026-10-25T13:58:00Z",
+    "initials": "R",
+    "text": "Rendesia statistike: disa permiresime jane shume te vogla, p.sh. Garbage v2 FT +0.67 pp (vetem 4 imazhe nga 600). Ndryshimet ndermjet modeleve ne te njejtin test duhen testuar me testin McNemar mbi parashikimet e çiftuara (p.sh. EXP-008 kundrejt EXP-011, EXP-011 me dhe pa TTA, EXP-003 kundrejt EXP-004). Raportoni p-vlerat dhe mos e quani permiresim ndryshimin qe nuk eshte statistikisht i rendesishem."
+  },
+  {
+    "seq": 23,
+    "word_id": "178",
+    "author": "Reviewer",
+    "date": "2026-10-25T14:05:00Z",
+    "initials": "R",
+    "text": "(a) Nese TTA u mbajt sepse permiresoi rezultatin ne v2, atehere v2 eshte perdorur per te marre vendime dizajni.(b) Ne Tabelen 19, EXP-009 quhet 'EfficientNetB0 + TTA', por ne fakt eshte Household FT (EXP-008) + TTA; riemertojeni. (c) Ne v1 diferenca +5.13 pp jane vetem 4 imazhe nga 78; theksojeni."
+  },
+  {
+    "seq": 24,
+    "word_id": "180",
+    "author": "Reviewer",
+    "date": "2026-10-25T14:12:00Z",
+    "initials": "R",
+    "text": "EXP-006 dhe EXP-010 u vleresuan vetem ne v1 (78 imazhe): −2.56 pp = 2 imazhe dhe −3.85 pp = 3 imazhe. Ne Tabelen 10 shtoni kolonen 'Dataseti i vleresimit (n=78)' dhe numrin e imazheve. Perfundimi duhet te jete 'jo konkluziv', jo 'rezultat negativ'. Nese modelet ekzistojne, vleresojini ne v2."
+  },
+  {
+    "seq": 25,
+    "word_id": "183",
+    "author": "Reviewer",
+    "date": "2026-10-25T14:21:00Z",
+    "initials": "R",
+    "text": "I njejti konfigurim (LR=1e-3, BS=32, baza e ngrire) jep 86.08% ne EXP-012 dhe 89.90% ne EXP-003. Kjo luhatje rreth 3.8 pp eshte me e madhe se disa nga diferencat mbi te cilat bazohen perfundimet (p.sh. EfficientNetB0 kundrejt MobileNetV2: +2.77 pp). Fjalia 'keto rezultate i perkasin dy eksperimenteve te ndryshme' nuk mjafton.Kerkohet:(a) shpjegoni cili eshte ndryshimi konkret (seed, numri i epokave, versioni i kodit?);(b) ekzekutoni modelet kryesore (CNN, MobileNetV2, EfficientNetB0) me te pakten 3 seeds dhe raportoni mesataren ± devijimin standard;(c) perfundimi qe EfficientNetB0 > MobileNetV2 duhet formuluar me kujdes nese diferenca eshte brenda luhatjes."
+  },
+  {
+    "seq": 26,
+    "word_id": "191",
+    "author": "Reviewer",
+    "date": "2026-10-25T14:44:00Z",
+    "initials": "R",
+    "text": "Mosperputhje ne analizen e gabimeve: ketu dhe ne Tabelen 16 qiftet me te shpeshta jane paper–cardboard dhe cardboard–trash, ndersa ne Kap. 5.13, 6.6 dhe 6.8 shkruhet se me i shpeshti eshte 'glass–plastic me 6 raste', i ndjekur nga 'paper–cardboard me 5 raste'. Duhet te jete konsistente."
+  },
+  {
+    "seq": 27,
+    "word_id": "193",
+    "author": "Reviewer",
+    "date": "2026-10-25T14:49:00Z",
+    "initials": "R",
+    "text": "'diagonae' te jete  'diagonale'. Figura 14 ne Shtojcen B eshte i njejti imazh si Figura 3, hiqeni njeren ose referojuni Figures 3."
+  },
+  {
+    "seq": 28,
+    "word_id": "272",
+    "author": "Reviewer",
+    "date": "2026-10-25T15:12:00Z",
+    "initials": "R",
+    "text": "Shenimi thote se disa eksperimente 'nuk u rivleresuan mbi v2'. Pasi modelet jane te ruajtura (.keras), vleresimi ne v2 kerkon vetem disa minuta. Plotesoni kolonen RW v2 per te gjitha modelet (EXP-001, 002, 005, 006, 007, 010) dhe kolonen RW v1 per EXP-011. Keshtu Tabela 19 behet e plote dhe krahasimi i drejte."
+  },
+  {
+    "seq": 29,
+    "word_id": "458",
+    "author": "Reviewer",
+    "date": "2026-10-25T15:15:00Z",
+    "initials": "R",
+    "text": "Shtoni lakoret (curves) e trajnimit edhe per fazat e fine-tuning progresiv (se paku EXP-008 dhe EXP-011) dhe per CNN baseline. Ato tregojne stabilitetin e trajnimit dhe pranine ose mungesen e overfitting ne modelin final."
+  },
+  {
+    "seq": 30,
+    "word_id": "473",
+    "author": "Reviewer",
+    "date": "2026-10-25T15:26:00Z",
+    "initials": "R",
+    "text": "Kapitulli i Diskutimit kryesisht perserit rezultatet e Kap. 5 dhe vetem nje here krahasohet me literaturen ([14]). Diskutimi duhet ta vendose punen ne kontekstin e studimeve te tjera. Kerkohet: (a) krahasoni 89.90% ne TrashNet me rezultatet e publikuara per TrashNet (shume studime me fine-tuning raportojne rreth 90–98%) dhe shpjegoni pse rezultati juaj eshte ne kete nivel (CPU, pa fine-tuning te plote, rezolucioni 224); (b) krahasoni rezultatet cross-dataset me studimet per RealWaste dhe TACO;(c) shpjegoni çfare eshte e re ne krahasim me punimet ekzistuese."
+  },
+  {
+    "seq": 31,
+    "word_id": "479",
+    "author": "Reviewer",
+    "date": "2026-10-25T15:38:00Z",
+    "initials": "R",
+    "text": "Kontrollo qiftet edhe nje here dhe te raportohet ne menyre konsistene edhe ne kapitujt e meparshem."
+  },
+  {
+    "seq": 32,
+    "word_id": "487",
+    "author": "Reviewer",
+    "date": "2026-10-25T15:47:00Z",
+    "initials": "R",
+    "text": "Pyetjet Q1 to Q3 ajne pergjigjur. Mirpo, hipotezat H1–H3 nuk pranohen ose refuzohen askund. Shtoni nje tabele: Hipoteza/Evidenca/Statusi (e pranuar / pjeserisht e pranuar / e refuzuar). Vleresimi i pritur: H1 – e pranuar (−11.57 pp ne v2); H2 – pjeserisht, sepse eshte testuar vetem ne TrashNet dhe v1 (shih komentin te H2); H3 – pjeserisht, sepse paper–cardboard dhe cardboard–trash dominojne me shume se glass–plastic."
+  },
+  {
+    "seq": 33,
+    "word_id": "502",
+    "author": "Reviewer",
+    "date": "2026-10-25T16:01:00Z",
+    "initials": "R",
+    "text": "'u zgjodh bazuar ne praktikat e perdorura ne literature': shtoni referencen konkrete. Perndryshe riformulojeni si zgjedhje e autorit."
+  },
+  {
+    "seq": 34,
+    "word_id": "507",
+    "author": "Reviewer",
+    "date": "2026-10-25T16:07:00Z",
+    "initials": "R",
+    "text": "Kontributi duhet formuluar ne raport me literaturen: qfare ofron ky studim qe nuk e kane studimet e tjera per TrashNet/RealWaste? P.sh. vleresim i kontrolluar cross-dataset me nje set te ri te balancuar, analiza hap pas hapi e fine-tuning progresiv dhe dokumentimi i rezultateve negative."
+  },
+  {
+    "seq": 35,
+    "word_id": "508",
+    "author": "Reviewer",
+    "date": "2026-10-25T16:12:00Z",
+    "initials": "R",
+    "text": "Ky pretendim ('dataset i pavarur ... te ndara nga procesi i zhvillimit') bie ndesh me perdorimin e v2 per perzgjedhjen e modelit dhe TTA."
+  }
+]

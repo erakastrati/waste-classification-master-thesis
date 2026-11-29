@@ -1,0 +1,270 @@
+{
+  "n": 600,
+  "correct": 431,
+  "incorrect": 169,
+  "accuracy": 0.7183333333333334,
+  "accuracy_wilson": {
+    "successes": 431,
+    "trials": 600,
+    "estimate": 0.7183333333333334,
+    "z": 1.959963984540054,
+    "lower": 0.6810403824737422,
+    "upper": 0.7528483414169419,
+    "method": "Wilson",
+    "confidence": 0.95
+  },
+  "macro_precision": 0.730868899248589,
+  "macro_recall": 0.7183333333333334,
+  "macro_f1": 0.7143376909476172,
+  "weighted_precision": 0.730868899248589,
+  "weighted_recall": 0.7183333333333334,
+  "weighted_f1": 0.7143376909476171,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.6884057971014492,
+      "recall": 0.95,
+      "f1": 0.7983193277310924,
+      "support": 100,
+      "recall_wilson": {
+        "successes": 95,
+        "trials": 100,
+        "estimate": 0.95,
+        "z": 1.959963984540054,
+        "lower": 0.8882495307680808,
+        "upper": 0.9784563208456319,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    },
+    "glass": {
+      "precision": 0.6521739130434783,
+      "recall": 0.75,
+      "f1": 0.6976744186046512,
+      "support": 100,
+      "recall_wilson": {
+        "successes": 75,
+        "trials": 100,
+        "estimate": 0.75,
+        "z": 1.959963984540054,
+        "lower": 0.656955364519384,
+        "upper": 0.8245478863771232,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    },
+    "metal": {
+      "precision": 0.7528089887640449,
+      "recall": 0.67,
+      "f1": 0.708994708994709,
+      "support": 100,
+      "recall_wilson": {
+        "successes": 67,
+        "trials": 100,
+        "estimate": 0.67,
+        "z": 1.959963984540054,
+        "lower": 0.5730534379509052,
+        "upper": 0.7543687726587197,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    },
+    "paper": {
+      "precision": 0.7227722772277227,
+      "recall": 0.73,
+      "f1": 0.7263681592039801,
+      "support": 100,
+      "recall_wilson": {
+        "successes": 73,
+        "trials": 100,
+        "estimate": 0.73,
+        "z": 1.959963984540054,
+        "lower": 0.6356788323205499,
+        "upper": 0.8073041585042365,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    },
+    "plastic": {
+      "precision": 0.7096774193548387,
+      "recall": 0.66,
+      "f1": 0.683937823834197,
+      "support": 100,
+      "recall_wilson": {
+        "successes": 66,
+        "trials": 100,
+        "estimate": 0.66,
+        "z": 1.959963984540054,
+        "lower": 0.5627772885472463,
+        "upper": 0.7453847920265183,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    },
+    "trash": {
+      "precision": 0.859375,
+      "recall": 0.55,
+      "f1": 0.6707317073170732,
+      "support": 100,
+      "recall_wilson": {
+        "successes": 55,
+        "trials": 100,
+        "estimate": 0.55,
+        "z": 1.959963984540054,
+        "lower": 0.45244602997442135,
+        "upper": 0.6438546202048803,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "confusion_matrix": [
+    [
+      95,
+      0,
+      0,
+      2,
+      0,
+      3
+    ],
+    [
+      0,
+      75,
+      5,
+      2,
+      18,
+      0
+    ],
+    [
+      2,
+      19,
+      67,
+      6,
+      4,
+      2
+    ],
+    [
+      25,
+      0,
+      1,
+      73,
+      0,
+      1
+    ],
+    [
+      1,
+      18,
+      5,
+      7,
+      66,
+      3
+    ],
+    [
+      15,
+      3,
+      11,
+      11,
+      5,
+      55
+    ]
+  ],
+  "confusion_matrix_normalized_true": [
+    [
+      0.95,
+      0.0,
+      0.0,
+      0.02,
+      0.0,
+      0.03
+    ],
+    [
+      0.0,
+      0.75,
+      0.05,
+      0.02,
+      0.18,
+      0.0
+    ],
+    [
+      0.02,
+      0.19,
+      0.67,
+      0.06,
+      0.04,
+      0.02
+    ],
+    [
+      0.25,
+      0.0,
+      0.01,
+      0.73,
+      0.0,
+      0.01
+    ],
+    [
+      0.01,
+      0.18,
+      0.05,
+      0.07,
+      0.66,
+      0.03
+    ],
+    [
+      0.15,
+      0.03,
+      0.11,
+      0.11,
+      0.05,
+      0.55
+    ]
+  ],
+  "class_names": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "config_id": "EXP-009",
+  "experiment": "EXP-009",
+  "seed": 42,
+  "mode": "tta",
+  "family": "efficientnet",
+  "members": [],
+  "independent_test_set": true,
+  "dataset_name": "Real World Dataset",
+  "held_out_used_for_selection": false,
+  "official_trained_final_model": false,
+  "checkpoint_path": "experiments/EXP-008-proposed-2026_11_26/weighted/seed_42/best.keras",
+  "checkpoint_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "inference_configuration": {
+    "id": "EXP-009",
+    "mode": "tta",
+    "family": "efficientnet",
+    "seed": 42,
+    "views": [
+      "original",
+      "horizontal_flip",
+      "center_crop_0.85",
+      "center_crop_0.70",
+      "horizontal_flip_of_center_crop_0.85"
+    ]
+  },
+  "started_utc": "2026-11-27T23:18:31Z",
+  "completed_utc": "2026-11-27T23:26:13Z",
+  "duration_s": 462.359747171402,
+  "environment": {
+    "python": "3.9.21 (main, Dec  3 2024, 17:50:13) \n[Clang 16.0.0 (clang-1600.0.26.4)]",
+    "executable": "/usr/local/opt/python@3.9/bin/python3.9",
+    "platform": "macOS-15.7.9-x86_64-i386-64bit",
+    "machine": "x86_64",
+    "processor": "i386",
+    "numpy": "1.26.4",
+    "tensorflow": "2.16.2",
+    "tensorflow_devices": [
+      "CPU:/physical_device:CPU:0"
+    ],
+    "keras": "3.10.0"
+  },
+  "n_inference_configurations_in_protocol": 21
+}

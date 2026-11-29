@@ -1,0 +1,25 @@
+{
+  "request_type": "narrow_integrity_only_contact_sheet_export",
+  "requested_at": "2026-11-27T18:13:24.312759+00:00",
+  "do_not_reuse_closed_held_out_gate": true,
+  "do_not_set_HELD_OUT_600_AUTHORIZED": true,
+  "do_not_set_EXECUTE_HELD_OUT_GLOB": true,
+  "reason_original_access_required": "Cached query artifacts are 32x32 dihedral thumbs and SIFT keypoints/descriptors. They cannot produce readable side-by-side photographs. Only 6 of 123 pairs already have a contact sheet. Query photographs live under data/real_test_dataset. Gallery files are not held-out.",
+  "permitted_scope_if_author_approves": "Integrity-only decode of the query files named in path_b_123_review_manifest.csv (at most 108 unique query photographs) and the corresponding gallery files, solely to write 123 contact sheets under results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/. No glob of the full 600 beyond those query paths. No detector rerun. No scoring. No adjudication. No gate flag change in protocol.py unless a new record grants this scope.",
+  "forbidden": [
+    "classifier evaluation",
+    "accuracy or F1",
+    "training",
+    "EXP-011 freeze",
+    "checkpoint selection",
+    "dataset modification",
+    "deleting or replacing held-out images",
+    "marking unreviewed candidates DIFFERENT_PHOTOGRAPHS",
+    "reopening HELD_OUT_600_AUTHORIZED / EXECUTE_HELD_OUT_GLOB for a full 600 glob"
+  ],
+  "unique_query_photographs_needed": 108,
+  "unique_gallery_files_needed": 85,
+  "sheets_requested": 117,
+  "existing_sheets_reusable": 6,
+  "status": "NOT_GRANTED"
+}

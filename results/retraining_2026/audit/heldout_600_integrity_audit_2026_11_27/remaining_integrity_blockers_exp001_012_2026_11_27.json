@@ -1,0 +1,103 @@
+{
+  "record_type": "remaining_integrity_blockers_exp001_012",
+  "date": "2026-11-27",
+  "recorded_at": "2026-11-27T19:31:12.958518+00:00",
+  "held_out_integrity_audit": "qualified-closed",
+  "table19_modified": false,
+  "training_initiated": false,
+  "exp011_frozen": false,
+  "held_out_600_scoring_authorized": false,
+  "experiments": {
+    "EXP-001": {
+      "decision": "GO",
+      "scope": "frozen-split validation record, three seeds",
+      "no_go": ["600-image scoring", "historical 501-image cells as current"]
+    },
+    "EXP-002": {
+      "decision": "GO",
+      "scope": "frozen-split validation record, three seeds",
+      "no_go": ["600-image scoring"]
+    },
+    "EXP-003": {
+      "decision": "GO",
+      "scope": "frozen-split validation record, three seeds; McNemar vs EXP-002/004 recorded 2026-11-25",
+      "no_go": ["600-image scoring"]
+    },
+    "EXP-004": {
+      "decision": "GO",
+      "scope": "frozen-split validation record and designated parent of proposed EXP-005",
+      "parent_sha256_seed42": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926",
+      "no_go": ["600-image scoring", "historical 501-selected checkpoints as parents"]
+    },
+    "EXP-005": {
+      "decision": "NEEDS VERIFICATION",
+      "scope": "proposed seed-42 weighted and unweighted TACO fine-tunes on frozen 492 validation",
+      "no_go": ["600-image scoring", "additional TACO training without new authorization"]
+    },
+    "EXP-006": {
+      "decision": "GO",
+      "scope": "validation-only rembg inference on proposed EXP-005 weighted seed 42",
+      "no_go": ["600-image rembg scoring"]
+    },
+    "EXP-007": {
+      "decision": "NEEDS VERIFICATION",
+      "scope": "proposed seed-42 RealWaste fine-tune from proposed EXP-005 weighted",
+      "parent_sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+      "no_go": ["600-image scoring"]
+    },
+    "EXP-008": {
+      "decision": "NEEDS VERIFICATION",
+      "scope": "proposed seed-42 Household fine-tune from proposed EXP-007 weighted",
+      "parent_sha256": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513",
+      "no_go": ["600-image scoring", "use as EXP-011 parent before EXP-011 membership freeze"]
+    },
+    "EXP-009": {
+      "decision": "GO",
+      "scope": "validation-only five-view TTA on proposed EXP-008 seed 42",
+      "no_go": ["600-image TTA"]
+    },
+    "EXP-010": {
+      "decision": "GO",
+      "scope": "validation-only ensemble of proposed EXP-005/007/008",
+      "no_go": ["600-image ensemble scoring", "use as a training parent"]
+    },
+    "EXP-011": {
+      "decision": "NO-GO",
+      "scope": "unfrozen 16538 proposed membership; contaminated interrupted run invalid",
+      "proposed_training_images": 16538,
+      "frozen": false,
+      "training_authorized": false,
+      "no_go": ["freeze without new authorization", "training", "resume contaminated run", "600-image scoring"]
+    },
+    "EXP-012": {
+      "decision": "NO-GO",
+      "scope": "historical 505-image LR/batch study; not a parent of EXP-001–011",
+      "no_go": ["use as parent", "treat 505-image cells as current frozen-split results"]
+    }
+  },
+  "next_scientifically_valid_action": {
+    "action": "read-only EXP-011 freeze preflight of the existing 16538-image proposal",
+    "decision": "NEEDS VERIFICATION",
+    "await_author_approval": true,
+    "implement_now": false,
+    "must_not": [
+      "freeze EXP-011",
+      "train",
+      "score the 600-image set",
+      "edit Table 19",
+      "rerun held-out detectors",
+      "reopen held-out photographs",
+      "resume contaminated EXP-011"
+    ]
+  },
+  "protocol_decision": {
+    "held_out_qualified_closeout": "GO",
+    "exhaustive_independence_claim": "NO-GO",
+    "exp011_freeze": "NO-GO",
+    "training": "NO-GO",
+    "held_out_600_scoring": "NO-GO",
+    "table19_edit": "NO-GO",
+    "next_action_implementation": "NO-GO",
+    "retraining_impact_from_heldout_closeout": "none from confirmed overlap"
+  }
+}

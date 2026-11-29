@@ -1,0 +1,31 @@
+{
+  "phase": "completed",
+  "started_utc": "2026-11-27T22:52:11Z",
+  "n_configs": 21,
+  "scored": [
+    "EXP-001-seed42",
+    "EXP-001-seed123",
+    "EXP-001-seed456",
+    "EXP-002-seed42",
+    "EXP-002-seed123",
+    "EXP-002-seed456",
+    "EXP-003-seed42",
+    "EXP-003-seed123",
+    "EXP-003-seed456",
+    "EXP-004-seed42",
+    "EXP-004-seed123",
+    "EXP-004-seed456",
+    "EXP-005",
+    "EXP-006-rembg",
+    "EXP-007",
+    "EXP-008",
+    "EXP-009",
+    "EXP-010-ensemble_original",
+    "EXP-010-ensemble_tta",
+    "EXP-011",
+    "EXP-011-tta"
+  ],
+  "failures": [],
+  "last_completed_utc": "2026-11-27T23:50:35Z",
+  "completed_utc": "2026-11-27T23:50:35Z"
+}

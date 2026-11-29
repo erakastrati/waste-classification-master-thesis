@@ -1,0 +1,66 @@
+{
+  "record_type": "author_residual_uncertainty_acceptance",
+  "date": "2026-11-27",
+  "recorded_at": "2026-11-27T19:31:12.958518+00:00",
+  "audit": "heldout_600_integrity_audit_2026_11_27",
+  "author_role": "thesis_author",
+  "explicit_acceptance": true,
+  "qualified_closeout_authorized": true,
+  "author_declared_provenance": {
+    "statement": "The thesis author confirms that all 600 Real World Dataset photographs were personally captured by the author.",
+    "n_photographs": 600,
+    "dataset_name": "Real World Dataset",
+    "held_out_root": "data/real_test_dataset",
+    "evidence_class": "author_declared_provenance",
+    "independently_verified": false,
+    "must_remain_distinguishable_from_independently_verified_evidence": true
+  },
+  "accepted_findings": {
+    "exact_sha_duplicates_against_22100_gallery": 0,
+    "manually_reviewed_candidate_pairs": 133,
+    "manually_reviewed_adjudicated_as_different_photographs": 133,
+    "confirmed_same_photograph_overlaps_among_reviewed_pairs": 0,
+    "unreviewed_candidate_pairs_remaining_pending": 45851,
+    "path_b_is_targeted_review_not_representative_sample_or_exhaustive_census": true,
+    "detector_coverage_and_transformed_copy_detection_have_documented_limitations": true,
+    "audit_does_not_establish_absolute_photograph_level_independence": true
+  },
+  "accepted_methodological_limitations": [
+    "The remaining 45,851 candidate pairs have not been manually adjudicated and remain pending.",
+    "Path B was a targeted review of 123 unique pairs, not a representative statistical sample and not an exhaustive census.",
+    "Detector coverage is incomplete for some transformed copies; documented limitations include decoder and EXIF policy, low-keypoint images, Hamming and ZNCC thresholds, SIFT inlier counts without exported correspondences, and unused pyramid NCC rescue (zero pairs).",
+    "This audit does not establish absolute photograph-level independence of the 600 held-out images from the 22,100-record gallery.",
+    "Author-declared provenance is not independently verified photographic evidence."
+  ],
+  "verified_live_counts_at_acceptance": {
+    "adjudication_csv_sha256": "366e2aadaf15deb62ef697ebdde0b8c64c4193826963a25adf687e743a62fb0b",
+    "adjudication_rows": 45984,
+    "verdict_DIFFERENT_PHOTOGRAPHS": 133,
+    "verdict_CONFIRMED_SAME_PHOTOGRAPH": 0,
+    "verdict_UNCERTAIN": 0,
+    "verdict_empty_pending": 45851,
+    "exact_matches_csv_rows": 0,
+    "candidates_csv_sha256": "9bcf0a36ec4fcea2276c998e2dbfcb64f22121c4ce17b940d31dd2fb4dc8495e",
+    "report_json_sha256": "99f3e3335906a64f3b164cabd543ab2f515fd2f4eed2a9015c4431cd66f6ee50"
+  },
+  "actions_not_authorized_by_this_acceptance": [
+    "reopening the original 600 photographs",
+    "reopening the full-audit access gate or the Path B sheet-export gate",
+    "rerunning detectors",
+    "generating additional contact sheets",
+    "modifying dataset membership or remediation maps",
+    "overwriting historical detector evidence",
+    "claiming exhaustive independence or zero possible leakage",
+    "freezing EXP-011",
+    "training, scoring, checkpoint selection, or evaluation",
+    "modifying Table 19 or historical results",
+    "scoring the 600-image held-out set"
+  ],
+  "consequences": {
+    "held_out_integrity_audit_requirement": "qualified-closed subject to documented limitations",
+    "unreviewed_rows": "preserve 45851 pending; do not auto-adjudicate",
+    "dataset_remediation_required_by_confirmed_heldout_overlap": false,
+    "retraining_required_by_confirmed_heldout_overlap": false,
+    "actual_test_set_scoring": "subject to separate final evaluation authorization and all experiment-level integrity requirements"
+  }
+}

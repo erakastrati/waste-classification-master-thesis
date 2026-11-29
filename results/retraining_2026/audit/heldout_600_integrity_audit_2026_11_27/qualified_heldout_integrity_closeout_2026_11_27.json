@@ -1,0 +1,89 @@
+{
+  "record_type": "qualified_heldout_integrity_closeout",
+  "date": "2026-11-27",
+  "recorded_at": "2026-11-27T19:31:12.958518+00:00",
+  "audit": "heldout_600_integrity_audit_2026_11_27",
+  "qualified_closed": true,
+  "officially_closed_exhaustive_independence": false,
+  "successor_of": "qualified_heldout_audit_closeout_assessment_2026_11_27.json",
+  "author_acceptance_records": [
+    "author_residual_uncertainty_acceptance_2026_11_27.json",
+    "author_residual_uncertainty_acceptance_2026_11_27.md"
+  ],
+  "markdown_report": "qualified_heldout_integrity_closeout_2026_11_27.md",
+  "gates": {
+    "HELD_OUT_600_AUTHORIZED": false,
+    "EXECUTE_HELD_OUT_GLOB": false,
+    "held_out_access_permitted": false,
+    "full_audit_gate_closed": true,
+    "path_b_sheet_export_gate_closed": true,
+    "original_600_reopened": false,
+    "detectors_rerun": false,
+    "additional_contact_sheets": false
+  },
+  "frozen_detector_evidence": {
+    "report_json_sha256": "99f3e3335906a64f3b164cabd543ab2f515fd2f4eed2a9015c4431cd66f6ee50",
+    "candidates_csv_sha256": "9bcf0a36ec4fcea2276c998e2dbfcb64f22121c4ce17b940d31dd2fb4dc8495e",
+    "execution_complete_sha256": "a496b95f6f404eb715fe7ee1ab33df59362dcd2225065c9bb6614fd2e5e5e673",
+    "authorization_as_executed_sha256": "a45de320725e80861cb13fc8bcd81fcb45dd28ddfa5eabce6111686fc5071228",
+    "overwritten": false
+  },
+  "adjudication": {
+    "adjudication_csv_sha256": "366e2aadaf15deb62ef697ebdde0b8c64c4193826963a25adf687e743a62fb0b",
+    "rows": 45984,
+    "DIFFERENT_PHOTOGRAPHS": 133,
+    "CONFIRMED_SAME_PHOTOGRAPH": 0,
+    "UNCERTAIN": 0,
+    "pending_empty": 45851,
+    "priority_reviewed": 10,
+    "path_b_reviewed": 123,
+    "pending_auto_adjudicated": false,
+    "pending_preserved": true
+  },
+  "exact_sha_duplicates": 0,
+  "confirmed_same_photograph_overlaps": 0,
+  "path_b": {
+    "n_unique_pairs": 123,
+    "is_representative_statistical_sample": false,
+    "is_exhaustive_census": false,
+    "is_targeted_review": true
+  },
+  "author_declared_provenance": {
+    "all_600_personally_captured_by_author": true,
+    "independently_verified": false
+  },
+  "claims_supported": [
+    "zero exact SHA-256 identity matches against the 22100 gallery references",
+    "133 of 133 reviewed pairs adjudicated DIFFERENT_PHOTOGRAPHS",
+    "zero confirmed same-photograph overlaps among reviewed pairs",
+    "45851 candidate pairs remain pending",
+    "no confirmed held-out overlap currently requires dataset remediation or retraining"
+  ],
+  "claims_not_supported": [
+    "absolute photograph-level independence of all 600 queries from all 22100 gallery records",
+    "zero possible leakage",
+    "exhaustive transformed-copy detection",
+    "Path B as a statistical sample of leftover risk"
+  ],
+  "dataset_membership_modified": false,
+  "remediation_maps_modified": false,
+  "retraining_required_by_confirmed_heldout_overlap": false,
+  "held_out_integrity_audit_requirement": "qualified-closed subject to documented limitations",
+  "actual_test_set_scoring": {
+    "authorized": false,
+    "requires_separate_final_evaluation_authorization": true,
+    "subject_to_experiment_level_integrity_requirements": true
+  },
+  "exp011_frozen": false,
+  "table19_modified": false,
+  "training_initiated": false,
+  "protocol_decision": {
+    "qualified_closeout": "GO",
+    "exhaustive_independence_claim": "NO-GO",
+    "membership_or_remediation_edit": "NO-GO",
+    "detector_rerun_or_new_sheets": "NO-GO",
+    "exp011_freeze": "NO-GO",
+    "training_scoring_checkpoint_selection_evaluation": "NO-GO",
+    "retraining_impact": "none from confirmed held-out overlap"
+  }
+}

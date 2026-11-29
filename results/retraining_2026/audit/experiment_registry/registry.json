@@ -1,0 +1,1044 @@
+{
+  "registry_version": "exp001-exp012-v1",
+  "official_thesis_chain_492_2026_11_27": "official_thesis_chain_492_2026_11_27.json",
+  "held_out_600_opened": false,
+  "historical_notes_copied_as_corrected_results": false,
+  "historical_78_image_results": "excluded from the final thesis; not reopened",
+  "comment_10_open": false,
+  "comment_24_open": true,
+  "experiments": [
+    {
+      "experiment_id": "EXP-001",
+      "scientific_objective": "CNN baseline trained from scratch",
+      "activity": "training",
+      "lineage_status": "corrected",
+      "runs": [
+        {
+          "seed": 42,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.5528942115768463,
+          "validation_macro_f1": 0.4711978146891786,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-001/runs/seed_42/model.keras",
+            "present": true,
+            "sha256": "6d8ee61879c8a52b02c9d62a85578358ec9e5c9ebe4bdb6a8adf78001f74841d"
+          },
+          "selection_file": "model.keras",
+          "val_prediction_rows": 501
+        },
+        {
+          "seed": 123,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.5429141716566867,
+          "validation_macro_f1": 0.46302574933135393,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-001/runs/seed_123/model.keras",
+            "present": true,
+            "sha256": "8cfa90b38ab4a7de3faa4c66b6be8138f08a445f5df49b94d09b5974bf7d0f1b"
+          },
+          "selection_file": "model.keras",
+          "val_prediction_rows": 501
+        },
+        {
+          "seed": 456,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.5429141716566867,
+          "validation_macro_f1": 0.46372724315385144,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-001/runs/seed_456/model.keras",
+            "present": true,
+            "sha256": "65e89ffa617d7f0783a0f2b4292ca059fbbc8f29d8e8db55534393d617d9eba9"
+          },
+          "selection_file": "model.keras",
+          "val_prediction_rows": 501
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-002",
+      "scientific_objective": "MobileNetV2 transfer learning",
+      "activity": "training",
+      "lineage_status": "corrected",
+      "runs": [
+        {
+          "seed": 42,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.8662674650698603,
+          "validation_macro_f1": 0.8562664553531283,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-002/runs/seed_42/best.keras",
+            "present": true,
+            "sha256": "d65485b09ab23eab49feae9e3da68a45170487c20e253d7c0d9328e4711483b1"
+          },
+          "selection_file": "best.keras",
+          "val_prediction_rows": 501
+        },
+        {
+          "seed": 123,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.8642714570858283,
+          "validation_macro_f1": 0.8562328215175969,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-002/runs/seed_123/best.keras",
+            "present": true,
+            "sha256": "d35ddc82884ef43ea06eb7936bd622899d1bc74091b3978377a2537e5d51eae4"
+          },
+          "selection_file": "best.keras",
+          "val_prediction_rows": 501
+        },
+        {
+          "seed": 456,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.8682634730538922,
+          "validation_macro_f1": 0.8616027799692499,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-002/runs/seed_456/best.keras",
+            "present": true,
+            "sha256": "184db4d1e5ecbe5633f43d7acf781e253177284488d04d0a222f22f2c1133320"
+          },
+          "selection_file": "best.keras",
+          "val_prediction_rows": 501
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-003",
+      "scientific_objective": "EfficientNetB0 transfer learning",
+      "activity": "training",
+      "lineage_status": "corrected",
+      "runs": [
+        {
+          "seed": 42,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.9021956087824351,
+          "validation_macro_f1": 0.8987330183454955,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-003/runs/seed_42/published.keras",
+            "present": true,
+            "sha256": "8771cfa958b23eabbb3224b1eec6da10da0b19970c267ed63fa41f93046d78c4"
+          },
+          "selection_file": "phase2_best.keras",
+          "val_prediction_rows": 501
+        },
+        {
+          "seed": 123,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.9041916167664671,
+          "validation_macro_f1": 0.8971580658267772,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-003/runs/seed_123/published.keras",
+            "present": true,
+            "sha256": "054b5d3bcd1477d576213a1dd463e87d521eae343ac319ac96364acc3d6b937c"
+          },
+          "selection_file": "phase1_best.keras",
+          "val_prediction_rows": 501
+        },
+        {
+          "seed": 456,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.9141716566866267,
+          "validation_macro_f1": 0.909777667221356,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-003/runs/seed_456/published.keras",
+            "present": true,
+            "sha256": "5d15efaee52183fae73c919fca3de352d42d4136ebdc19674b8d749ba44e2296"
+          },
+          "selection_file": "phase2_best.keras",
+          "val_prediction_rows": 501
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-004",
+      "scientific_objective": "EfficientNetB0 with augmentation",
+      "activity": "training",
+      "lineage_status": "corrected",
+      "runs": [
+        {
+          "seed": 42,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.908183632734531,
+          "validation_macro_f1": 0.9021894270061918,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-004/runs/seed_42/published.keras",
+            "present": true,
+            "sha256": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2"
+          },
+          "selection_file": "phase1_best.keras",
+          "val_prediction_rows": 501
+        },
+        {
+          "seed": 123,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.908183632734531,
+          "validation_macro_f1": 0.8960937644890389,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-004/runs/seed_123/published.keras",
+            "present": true,
+            "sha256": "9454eca9908ff90322a149ae2ad267e9cf269fa55f8880cf32257b2a25b602c4"
+          },
+          "selection_file": "phase2_best.keras",
+          "val_prediction_rows": 501
+        },
+        {
+          "seed": 456,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.906187624750499,
+          "validation_macro_f1": 0.9017290368590035,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-004/runs/seed_456/published.keras",
+            "present": true,
+            "sha256": "95c4ba97c9d0bfe62d0c72d56b2d6d8cb39f1111f8948e87e27072c214f960ec"
+          },
+          "selection_file": "phase2_best.keras",
+          "val_prediction_rows": 501
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-005-control",
+      "scientific_objective": "TrashNet-only control for the corrected TACO comparison",
+      "activity": "training",
+      "lineage_status": "corrected",
+      "runs": [
+        {
+          "seed": 42,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.908183632734531,
+          "validation_macro_f1": 0.901613929512984,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-005-control/runs/seed_42/best.keras",
+            "present": true,
+            "sha256": "681574837221efa16e28c8aa847801f3e4b41d1ee88898a427551f17b2fc6879"
+          },
+          "selection_file": "best.keras",
+          "val_prediction_rows": 501
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-005-corrected",
+      "scientific_objective": "Corrected unweighted TACO fine-tune",
+      "activity": "training",
+      "lineage_status": "corrected",
+      "runs": [
+        {
+          "seed": 42,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.9041916167664671,
+          "validation_macro_f1": 0.8987887296233633,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": false,
+          "checkpoint": {
+            "path": "experiments/EXP-005-corrected/runs/seed_42/best.keras",
+            "present": true,
+            "sha256": "12bc5447d05c2eeb08709e614106e459760608144eb0d02b79806824df33f62a"
+          },
+          "selection_file": "best.keras",
+          "val_prediction_rows": 501
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-005-weighted",
+      "scientific_objective": "Corrected weighted TACO fine-tune and EXP-007 parent",
+      "activity": "training",
+      "lineage_status": "corrected",
+      "runs": [
+        {
+          "seed": 42,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.9041916167664671,
+          "validation_macro_f1": 0.8988223359004611,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": true,
+          "checkpoint": {
+            "path": "experiments/EXP-005-weighted/runs/seed_42/best.keras",
+            "present": true,
+            "sha256": "2d1868f6db2ceca8cb53c35b94f58b1635499e733acb01e4059f274596ee621e"
+          },
+          "selection_file": "best.keras",
+          "val_prediction_rows": 501
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-007-corrected",
+      "scientific_objective": "Corrected RealWaste fine-tune",
+      "activity": "training",
+      "lineage_status": "corrected",
+      "runs": [
+        {
+          "seed": 42,
+          "evaluation_present": true,
+          "selection_present": true,
+          "config_present": true,
+          "validation_accuracy": 0.9021956087824351,
+          "validation_macro_f1": 0.8904731342944538,
+          "metric_set": "VALIDATION",
+          "independent_test_set": false,
+          "class_weight_enabled": true,
+          "checkpoint": {
+            "path": "experiments/EXP-007-corrected/runs/seed_42/best.keras",
+            "present": true,
+            "sha256": "cfde3798536c35626951da71d3fd5fb22b0de94a5e0fa74f2521f3239e39f087"
+          },
+          "selection_file": "best.keras",
+          "val_prediction_rows": 501
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-005-historical",
+      "scientific_objective": "Historical TACO fine-tune on the old crop folder and overlapping split",
+      "activity": "training",
+      "lineage_status": "historical_contaminated",
+      "corrected_result": null,
+      "checkpoint": {
+        "path": "experiments/EXP-005/runs/seed_42/best.keras",
+        "present": true,
+        "sha256": "e9004155df6a0517e4804cf69a39273cdfe7a3608cc3097b85ce8e39f2269d10"
+      },
+      "use_as_corrected_parent": false,
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": false
+    },
+    {
+      "experiment_id": "EXP-006",
+      "scientific_objective": "Background-removal comparison on the 501 validation images",
+      "activity": "inference_only",
+      "separate_checkpoint_created": false,
+      "lineage_status": "corrected_validation_only",
+      "studies": [
+        {
+          "name": "validation_exp004_seed42",
+          "evaluation_present": true,
+          "validation_accuracy": 0.908183632734531,
+          "validation_macro_f1": 0.9021894270061918,
+          "metric_set": "VALIDATION",
+          "predictions": 501,
+          "frozen_parent": {
+            "path": "experiments/EXP-004/runs/seed_42/published.keras",
+            "present": true,
+            "sha256": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2"
+          },
+          "preprocessing": "original image and rembg white composite",
+          "tta": null
+        },
+        {
+          "name": "validation_exp005_weighted_seed42",
+          "evaluation_present": true,
+          "validation_accuracy": 0.9041916167664671,
+          "validation_macro_f1": 0.8988223359004611,
+          "metric_set": "VALIDATION",
+          "predictions": 501,
+          "frozen_parent": {
+            "path": "experiments/EXP-005-weighted/runs/seed_42/best.keras",
+            "present": true,
+            "sha256": "2d1868f6db2ceca8cb53c35b94f58b1635499e733acb01e4059f274596ee621e"
+          },
+          "preprocessing": "original image and rembg white composite",
+          "tta": null
+        }
+      ],
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "corrected_validation_available": true
+    },
+    {
+      "experiment_id": "EXP-008-corrected",
+      "scientific_objective": "Design A Household fine-tune from the accepted EXP-007 checkpoint",
+      "activity": "training",
+      "parent": {
+        "path": "experiments/EXP-007-corrected/runs/seed_42/best.keras",
+        "sha256": "cfde3798536c35626951da71d3fd5fb22b0de94a5e0fa74f2521f3239e39f087",
+        "verified_by": "src/exp008/protocol.py"
+      },
+      "class_weights": "enabled, computed from the 6475-image Design A manifest, not capped",
+      "taco_replay": false,
+      "realwaste_replay": false,
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "validation_scope": "corrected 501-image TrashNet manifest; not real-world generalization",
+      "lineage_status": "corrected",
+      "run_directory_exists": true,
+      "training_seed": 42,
+      "checkpoint": {
+        "path": "experiments/EXP-008-corrected/runs/seed_42/best.keras",
+        "present": true,
+        "sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90"
+      },
+      "selected_epoch": 1,
+      "validation_accuracy": 0.8942115768463074,
+      "validation_macro_f1": 0.886694295235793,
+      "val_prediction_rows": 501,
+      "corrected_validation_available": true,
+      "paired_validation_comparison": "results/retraining_2026/audit/EXP-008_vs_EXP-007_validation_mcnemar.json",
+      "missing": [
+        "600-image evaluation"
+      ]
+    },
+    {
+      "experiment_id": "EXP-009",
+      "scientific_objective": "Inference-only five-view TTA on the frozen EXP-008 checkpoint",
+      "activity": "inference_only",
+      "separate_checkpoint_created": false,
+      "required_frozen_parent": {
+        "path": "experiments/EXP-008-corrected/runs/seed_42/best.keras",
+        "sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90",
+        "inference_started": false,
+        "note": "Checkpoint exists. EXP-009, EXP-010, and EXP-011 were not started."
+      },
+      "tta_views": [
+        "original",
+        "horizontal_flip",
+        "center_crop_0.85",
+        "center_crop_0.70",
+        "horizontal_flip_of_center_crop_0.85"
+      ],
+      "aggregation": "equal_arithmetic_mean_of_softmax",
+      "inference_class_weight": null,
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "validation_scope": "corrected 501-image TrashNet manifest; not real-world generalization",
+      "lineage_status": "corrected_validation_only",
+      "corrected_tta_approved": true,
+      "protocol_changed_after_result": false,
+      "corrected_validation_available": true,
+      "validation_accuracy": 0.8842315369261478,
+      "validation_macro_f1": 0.8701468585419395,
+      "validation_correct": 443,
+      "baseline_correct": 448,
+      "mcnemar_exact_p": 0.332305908203125,
+      "baseline_only_correct": 11,
+      "tta_only_correct": 6,
+      "both_correct": 437,
+      "both_wrong": 47,
+      "original_view_max_abs_difference": 4.997863789490964e-09,
+      "val_prediction_rows": 501,
+      "checkpoint_written": false,
+      "result_direction": "validation accuracy decreased",
+      "missing": [
+        "600-image evaluation"
+      ]
+    },
+    {
+      "experiment_id": "EXP-010",
+      "scientific_objective": "Equal-weight original-view ensemble of the three corrected role-mapped checkpoints",
+      "activity": "inference_only",
+      "separate_checkpoint_created": false,
+      "required_frozen_parents": [
+        "experiments/EXP-005-weighted/runs/seed_42/best.keras",
+        "experiments/EXP-007-corrected/runs/seed_42/best.keras",
+        "experiments/EXP-008-corrected/runs/seed_42/best.keras"
+      ],
+      "aggregation": "equal_arithmetic_mean_of_three_original_view_softmax_vectors",
+      "weight_rational": "1/3",
+      "weights_optimized": false,
+      "tta_applied": false,
+      "inference_class_weight": null,
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "validation_scope": "corrected 501-image TrashNet manifest; not real-world generalization",
+      "methodological_deviation": "Original-view equal-weight average. Not the historical three-model TTA ensemble.",
+      "lineage_status": "corrected_validation_only",
+      "corrected_validation_available": true,
+      "protocol_changed_after_result": false,
+      "validation_accuracy": 0.8982035928143712,
+      "validation_macro_f1": 0.8881855335215948,
+      "validation_correct": 450,
+      "baseline_correct": 448,
+      "mcnemar_exact_p": 0.6875,
+      "reference_only_correct": 2,
+      "ensemble_only_correct": 4,
+      "both_correct": 446,
+      "both_wrong": 49,
+      "val_prediction_rows": 501,
+      "checkpoint_written": false,
+      "result_direction": "validation accuracy increased",
+      "missing": [
+        "600-image evaluation"
+      ]
+    },
+    {
+      "experiment_id": "EXP-011",
+      "scientific_objective": "Garbage Classification v2 fine-tune after EXP-008",
+      "activity": "training",
+      "lineage_status": "not_started_leakage_audit_open",
+      "corrected_dataset_present": true,
+      "required_parent": {
+        "path": "experiments/EXP-008-corrected/runs/seed_42/best.keras",
+        "sha256": "45be14d912d1f603b694990896a936ad01dddfc98c04b9e918a6b238e2675e90",
+        "inference_started": false,
+        "note": "Checkpoint exists. EXP-009, EXP-010, and EXP-011 were not started."
+      },
+      "leakage_audit_complete": false,
+      "corrected_validation_available": false,
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true,
+      "historical_checkpoint_not_a_corrected_parent": {
+        "path": "results/efficientnet_garbage/efficientnet_garbage.keras",
+        "present": true,
+        "sha256": "cc2cbcd8e2a161db76cf7c4627a5c4a8ea290311f7949b9ee1062ccc22394fd9"
+      },
+      "historical_501_layer_preserved": true,
+      "official_492_record": "official_exp011_closeout_2026_11_27",
+      "official_checkpoint_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+      "lineage_status_note": "This experiments-array object remains the historical 501-image layer. The official 492-split EXP-011 is official_exp011_closeout_2026_11_27."
+    },
+    {
+      "experiment_id": "EXP-012",
+      "scientific_objective": "Six-configuration learning-rate and batch-size study, not one selected model",
+      "activity": "hyperparameter_study",
+      "lineage_status": "completed_on_historical_505_split",
+      "configurations": [
+        {
+          "id": "lr1e-3_bs16",
+          "learning_rate": 0.001,
+          "batch_size": 16,
+          "complete_status": "complete",
+          "validation_correct": 455,
+          "validation_total": 505,
+          "best_epoch": 8,
+          "checkpoint": {
+            "path": "results/exp012_comment15/full_runs/lr1e-3_bs16/best.keras",
+            "present": true,
+            "sha256": "6cb46127aa6c23fa0582d39ec384cf4a8f5d8e909a235018da0ddab23f66267e"
+          },
+          "evaluation_json": false,
+          "val_predictions": false,
+          "corrected_501_manifest": false
+        },
+        {
+          "id": "lr1e-3_bs32",
+          "learning_rate": 0.001,
+          "batch_size": 32,
+          "complete_status": "complete",
+          "validation_correct": 457,
+          "validation_total": 505,
+          "best_epoch": 6,
+          "checkpoint": {
+            "path": "results/exp012_comment15/full_runs/lr1e-3_bs32/best.keras",
+            "present": true,
+            "sha256": "2569a40e7a902d13f65b43e7362a052e090d70942eb567243e9dc58e1754c661"
+          },
+          "evaluation_json": false,
+          "val_predictions": false,
+          "corrected_501_manifest": false
+        },
+        {
+          "id": "lr1e-3_bs64",
+          "learning_rate": 0.001,
+          "batch_size": 64,
+          "complete_status": "complete",
+          "validation_correct": 456,
+          "validation_total": 505,
+          "best_epoch": 15,
+          "checkpoint": {
+            "path": "results/exp012_comment15/full_runs/lr1e-3_bs64/best.keras",
+            "present": true,
+            "sha256": "72b5e94f1cf43131db50d90b9de37c3f42d148e1a25bfbaf99645e1b40912c97"
+          },
+          "evaluation_json": false,
+          "val_predictions": false,
+          "corrected_501_manifest": false
+        },
+        {
+          "id": "lr1e-4_bs32",
+          "learning_rate": 0.0001,
+          "batch_size": 32,
+          "complete_status": "complete",
+          "validation_correct": 445,
+          "validation_total": 505,
+          "best_epoch": 12,
+          "checkpoint": {
+            "path": "results/exp012_comment15/full_runs/lr1e-4_bs32/best.keras",
+            "present": true,
+            "sha256": "a3a4fd01490b7d23a8d8c8673e880c729e5430d51db72392ea3b8f635921a4d1"
+          },
+          "evaluation_json": false,
+          "val_predictions": false,
+          "corrected_501_manifest": false
+        },
+        {
+          "id": "lr1e-5_bs32",
+          "learning_rate": 1e-05,
+          "batch_size": 32,
+          "complete_status": "complete",
+          "validation_correct": 353,
+          "validation_total": 505,
+          "best_epoch": 15,
+          "checkpoint": {
+            "path": "results/exp012_comment15/full_runs/lr1e-5_bs32/best.keras",
+            "present": true,
+            "sha256": "e88a76de78247963a7330be79155dcbb267227249058f40648d96294ed9cfa8e"
+          },
+          "evaluation_json": false,
+          "val_predictions": false,
+          "corrected_501_manifest": false
+        },
+        {
+          "id": "lr1e-6_bs32",
+          "learning_rate": 1e-06,
+          "batch_size": 32,
+          "complete_status": "complete",
+          "validation_correct": 139,
+          "validation_total": 505,
+          "best_epoch": 15,
+          "checkpoint": {
+            "path": "results/exp012_comment15/full_runs/lr1e-6_bs32/best.keras",
+            "present": true,
+            "sha256": "87916ce2eb901db78cd39c4cd1e9869a0a36be077542744e1958f11533078afd"
+          },
+          "evaluation_json": false,
+          "val_predictions": false,
+          "corrected_501_manifest": false
+        }
+      ],
+      "selected_single_checkpoint": null,
+      "corrected_validation_available": false,
+      "validation_note": "Each saved COMPLETE.json reports validation_total 505. That is the historical split, not the corrected 501-image manifest. No configuration has evaluation.json or val_predictions.csv.",
+      "final_600_ready": false,
+      "historical_78_excluded_from_thesis": true
+    }
+  ],
+  "frozen_split_exp001_004_2026_11_25": {
+    "recorded_on": "2026-11-25",
+    "role": "Current EXP-001\u2013EXP-004 validation results on the frozen 2016/492 split. The experiments array above remains the historical 501-image registry and was not replaced.",
+    "held_out_600_opened": false,
+    "statistical_tests_run": false,
+    "final_model_selected": false,
+    "runs": [
+      {
+        "experiment_id": "EXP-001",
+        "seed": 42,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.5508130081300813,
+        "validation_macro_precision": 0.462296318591572,
+        "validation_macro_recall": 0.49019536019536014,
+        "validation_macro_f1": 0.4693296861002522,
+        "selected_phase": 1,
+        "selected_epoch_in_phase": 10,
+        "selected_global_epoch": 10,
+        "selected_train_loss": 1.1669929027557373,
+        "selected_val_loss": 1.2005696296691895,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-001/runs/seed_42_freeze_2026_11_21/model.keras",
+          "sha256": "18b9b0a0141fc8ae9b347f245be1c6ba5d995cf71b7700b16e6c592e8d0fd55c"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-001",
+        "seed": 123,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.5447154471544715,
+        "validation_macro_precision": 0.4789142724361158,
+        "validation_macro_recall": 0.47455051892551897,
+        "validation_macro_f1": 0.4648432037104042,
+        "selected_phase": 1,
+        "selected_epoch_in_phase": 10,
+        "selected_global_epoch": 10,
+        "selected_train_loss": 1.148227334022522,
+        "selected_val_loss": 1.1518347263336182,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-001/runs/seed_123_freeze_2026_11_21/model.keras",
+          "sha256": "568d865e29110128ca3b0e41a243f0c01e3df227c2b6b22bce6d83108110e61a"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-001",
+        "seed": 456,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.5447154471544715,
+        "validation_macro_precision": 0.4725318833812966,
+        "validation_macro_recall": 0.47486797924297924,
+        "validation_macro_f1": 0.46460424926477023,
+        "selected_phase": 1,
+        "selected_epoch_in_phase": 10,
+        "selected_global_epoch": 10,
+        "selected_train_loss": 1.1694164276123047,
+        "selected_val_loss": 1.1344066858291626,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-001/runs/seed_456_freeze_2026_11_21/model.keras",
+          "sha256": "62972effb4288f2a9861d64f1aeb70b0da59d52f2d88e57492271a736569487a"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-002",
+        "seed": 42,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.8638211382113821,
+        "validation_macro_precision": 0.8689199530444048,
+        "validation_macro_recall": 0.8410294566544567,
+        "validation_macro_f1": 0.8527822040955249,
+        "selected_phase": 1,
+        "selected_epoch_in_phase": 5,
+        "selected_global_epoch": 5,
+        "selected_train_loss": 0.18974724411964417,
+        "selected_val_loss": 0.43268755078315735,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/best.keras",
+          "sha256": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-002",
+        "seed": 123,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.8678861788617886,
+        "validation_macro_precision": 0.8628117502357976,
+        "validation_macro_recall": 0.8587583943833943,
+        "validation_macro_f1": 0.8593143671478777,
+        "selected_phase": 2,
+        "selected_epoch_in_phase": 8,
+        "selected_global_epoch": 18,
+        "selected_train_loss": 0.13746018707752228,
+        "selected_val_loss": 0.3889632225036621,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-002/runs/seed_123_freeze_2026_11_21/best.keras",
+          "sha256": "d843524d2e98ce8cfea4cf42819ba43cf527b4520e478e673500cbe627cf979c"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-002",
+        "seed": 456,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.8658536585365854,
+        "validation_macro_precision": 0.8621183778296858,
+        "validation_macro_recall": 0.8557440476190475,
+        "validation_macro_f1": 0.8584768623797308,
+        "selected_phase": 1,
+        "selected_epoch_in_phase": 6,
+        "selected_global_epoch": 6,
+        "selected_train_loss": 0.14177453517913818,
+        "selected_val_loss": 0.4201975464820862,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/best.keras",
+          "sha256": "346253a3cd540e79096f4277b64616e8de34c3ddb404a1bced1c6c14adde7360"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-003",
+        "seed": 42,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.9004065040650406,
+        "validation_macro_precision": 0.9041942182981053,
+        "validation_macro_recall": 0.8900709706959705,
+        "validation_macro_f1": 0.8965186009777583,
+        "selected_phase": 2,
+        "selected_epoch_in_phase": 7,
+        "selected_global_epoch": 17,
+        "selected_train_loss": 0.033801570534706116,
+        "selected_val_loss": 0.34205830097198486,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-003/runs/seed_42_freeze_2026_11_21/published.keras",
+          "sha256": "94336e6f1d5f4b7347a8dffcfa05d68579b8f531e5f3474df7d917444d9df3e7"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-003",
+        "seed": 123,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.9044715447154471,
+        "validation_macro_precision": 0.901575289359715,
+        "validation_macro_recall": 0.8977213064713064,
+        "validation_macro_f1": 0.8994423057084374,
+        "selected_phase": 1,
+        "selected_epoch_in_phase": 4,
+        "selected_global_epoch": 4,
+        "selected_train_loss": 0.15624958276748657,
+        "selected_val_loss": 0.32713258266448975,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-003/runs/seed_123_freeze_2026_11_21/published.keras",
+          "sha256": "f88bf1070441a0b1242e0699f658d3a40a9e26ab89d59b0872a49822d5be0367"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-003",
+        "seed": 456,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.9126016260162602,
+        "validation_macro_precision": 0.9047392605816026,
+        "validation_macro_recall": 0.9125320512820513,
+        "validation_macro_f1": 0.9079168084245005,
+        "selected_phase": 2,
+        "selected_epoch_in_phase": 3,
+        "selected_global_epoch": 13,
+        "selected_train_loss": 0.043957099318504333,
+        "selected_val_loss": 0.2940939664840698,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-003/runs/seed_456_freeze_2026_11_21/published.keras",
+          "sha256": "a47f8e63d9d89737df72097c8d8aa0b403a1ac2bd104a0689f82365409bef67e"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-004",
+        "seed": 42,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.9065040650406504,
+        "validation_macro_precision": 0.897930431982444,
+        "validation_macro_recall": 0.9034768009768012,
+        "validation_macro_f1": 0.9000140371765922,
+        "selected_phase": 1,
+        "selected_epoch_in_phase": 7,
+        "selected_global_epoch": 7,
+        "selected_train_loss": 0.1711592972278595,
+        "selected_val_loss": 0.3291889727115631,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/published.keras",
+          "sha256": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-004",
+        "seed": 123,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.9085365853658537,
+        "validation_macro_precision": 0.9019185380782688,
+        "validation_macro_recall": 0.8963087606837606,
+        "validation_macro_f1": 0.8982501036165879,
+        "selected_phase": 2,
+        "selected_epoch_in_phase": 14,
+        "selected_global_epoch": 24,
+        "selected_train_loss": 0.07173536717891693,
+        "selected_val_loss": 0.3335851728916168,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-004/runs/seed_123_freeze_2026_11_21/published.keras",
+          "sha256": "79a63b8fa317530998d0e7e01e4806fcf0d48fcc73f6c010ecdda468417d98d2"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      },
+      {
+        "experiment_id": "EXP-004",
+        "seed": 456,
+        "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+        "metric_set": "VALIDATION",
+        "independent_test_set": false,
+        "n_validation": 492,
+        "validation_accuracy": 0.9065040650406504,
+        "validation_macro_precision": 0.9050060816923772,
+        "validation_macro_recall": 0.9037286324786326,
+        "validation_macro_f1": 0.9040228947267014,
+        "selected_phase": 2,
+        "selected_epoch_in_phase": 2,
+        "selected_global_epoch": 12,
+        "selected_train_loss": 0.11022195965051651,
+        "selected_val_loss": 0.3102964460849762,
+        "class_weight_enabled": false,
+        "status": "completed",
+        "checkpoint": {
+          "path": "experiments/EXP-004/runs/seed_456_freeze_2026_11_21/published.keras",
+          "sha256": "8a9e7390eaabb5d36fce321bc534d4242069df03d4da839895915b4dd67a388b"
+        },
+        "val_prediction_rows": 492,
+        "record_role": "current_frozen_split_validation"
+      }
+    ]
+  },
+  "comment_10_closed_record": "results/retraining_2026/audit/comment10_mapping_decision_2026_11_27/",
+  "official_exp011_closeout_2026_11_27": {
+    "record_type": "official_exp011_closeout",
+    "created_at": "2026-11-27T22:42:10.541686+00:00",
+    "scientific_validity": "VALID_FOR_OFFICIAL_492_VALIDATION_NOT_INDEPENDENT_TEST",
+    "status": "completed_execution_closed",
+    "path": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras",
+    "sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+    "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+    "manifest_sha256": "bfad441b4f74bb7d75984b3697035dfb5e9fd830645a01f4baa5ff0db1622437",
+    "selected_epoch": 1,
+    "epochs_completed": 6,
+    "validation_accuracy": 0.8943089430894309,
+    "validation_macro_f1": 0.8895657138223894,
+    "held_out_600_accessed": false,
+    "contaminated_preserved": {
+      "path": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42_CONTAMINATED_INTERRUPTED_epoch3_2026_11_27/best.keras",
+      "sha256": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+      "scientific_validity": "INVALID_FOR_OFFICIAL_RESULTS",
+      "manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce"
+    },
+    "historical_501_registry_entry_overwritten": false
+  },
+  "final_evaluation_protocol_2026_11_27": {
+    "path": "results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/protocol.md",
+    "locked_addendum": "results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/locked_addendum.md",
+    "json": "results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/protocol.json",
+    "status": "LOCKED_DESIGN_SCORING_NOT_AUTHORIZED",
+    "held_out_600_authorized": false,
+    "n_inference_configurations": 21,
+    "locked_manifest_sha256": "e2a74475fa5b9fedd1e0e1ae497b693badec977122608f60be9fbe61bd7bc856"
+  },
+  "comment_19_open": true,
+  "comment_28_open": true
+}

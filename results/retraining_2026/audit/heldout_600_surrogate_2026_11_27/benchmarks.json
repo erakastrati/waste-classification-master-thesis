@@ -1,0 +1,16 @@
+{
+  "n_extracted": 12,
+  "rss_mb": 226.546875,
+  "extract_images_per_s_serial": 9.719228728272935,
+  "vectorized_hash_zncc_pairs_per_s": 12048.704383940933,
+  "sift_pairs_per_s_serial": 715.8058252427185,
+  "workers": 4,
+  "estimated_hours": {
+    "extract_600_plus_22100_4_workers": 0.23,
+    "exhaustive_hash_zncc_600x22100": 0.306,
+    "exhaustive_taco_sift_4_workers": 0.43,
+    "candidate_sift_mean_desc_topk_plus_hash_union": 0.02,
+    "total_pipeline": 0.99
+  },
+  "note": "Estimates from measured surrogate throughput, not assumed constants. TACO SIFT is exhaustive; remaining geometry is candidate-based."
+}

@@ -1,0 +1,57 @@
+{
+  "method": "file or decoded-pixel SHA-256 against historical galleries; filenames ignored",
+  "bound": 21639,
+  "unbound": 461,
+  "by_dataset": {
+    "TrashNet_train": {
+      "n": 2016,
+      "file_bound": 2016,
+      "unbound": 0
+    },
+    "TrashNet_val": {
+      "n": 492,
+      "file_bound": 492,
+      "unbound": 0
+    },
+    "TACO_crops": {
+      "n": 3652,
+      "file_bound": 3191,
+      "unbound": 461
+    },
+    "Household": {
+      "n": 5657,
+      "file_bound": 5657,
+      "unbound": 0
+    },
+    "Garbage_v2": {
+      "n": 5213,
+      "file_bound": 5213,
+      "unbound": 0
+    },
+    "RealWaste": {
+      "n": 3587,
+      "file_bound": 3587,
+      "unbound": 0
+    },
+    "TACO_exif_sources": {
+      "n": 1483,
+      "file_bound": 1483,
+      "unbound": 0
+    }
+  },
+  "methodological_gap": {
+    "historical_hashing_omitted_exif_transpose": true,
+    "historical_taco_crops_were_data_taco_prepared_not_display_coordinate_crops": true,
+    "historical_sift_vs_non_taco_full_was_embedding_top5_not_exhaustive": true,
+    "historical_hash_gated_retrieval_was_exclusive_for_non_taco_full": true,
+    "content_identity_does_not_equal_methodological_coverage": true,
+    "include_entire_universe_in_new_geometry_audit": true
+  },
+  "exif_policy": {
+    "training_decoder": "tf.image.decode_image / PIL pixels as stored (no EXIF transpose)",
+    "historical_hashes": "raw pixels, no EXIF transpose",
+    "taco_sources": "ImageOps.exif_transpose for crop geometry",
+    "queries": "raw features versus training galleries; display features versus TACO sources",
+    "dihedral_hashes": "8 orientations on raw pixels cover EXIF-like 90-degree rotations"
+  }
+}

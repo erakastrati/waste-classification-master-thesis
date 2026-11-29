@@ -1,0 +1,81 @@
+{
+  "authorized": true,
+  "integrity_only": true,
+  "classifier_evaluation": false,
+  "accuracy_or_f1": false,
+  "training": false,
+  "exp011_freeze": false,
+  "checkpoint_selection": false,
+  "dataset_modification": false,
+  "delete_or_replace_held_out_images": false,
+  "author": "thesis author",
+  "authorized_at": "2026-11-27T13:58:36.549904+00:00",
+  "permitted_scope": "Integrity-only duplicate audit of the 600 Real World Dataset photographs versus the 22,100-record comparison universe, including the unfrozen 16,538-image EXP-011 proposal and inherited EXP-007 RealWaste exposures.",
+  "held_out_root": "data/real_test_dataset",
+  "protocol_version": {
+    "path": "docs/research_integrity_protocol.md",
+    "sha256": "e6a7094fda2c2c80dc833d3c1413aae4cc3067bbc181b38868c2a40eb000c5aa"
+  },
+  "detector_configuration": {
+    "files": {
+      "protocol.py": "4b536b8dedabc360bf6c9ce78b8094a36d2e3868f43b8d6c51bcc79d9008cb70",
+      "detect.py": "b24990efd1924753423ce503c0f2b9a2d1d3579e0f88295bc28b6281af670d96",
+      "retrieve.py": "738a4abfb4f419421b415efdcd8c10ef4b7b2fee1ad3d64ac5cc6b53b11f9d7a",
+      "pipeline.py": "8f4c22672c036628d5221f6c5be6ad147f3e460fd5825cdc6fc64f5635393c7c",
+      "features.py": "a960f81c63eca0553ec7086dcf15b8ab2796d85d193acd75cb3d0e53fe83eed0",
+      "execute.py": "709361e2886211e398427c2c8ffd65ab826f791d28f695da07673cbca50724d9",
+      "universe.py": "7e86a8c55bed55ebeff895cb75cdb845de825344deb19f999d6bb7780f2435f5"
+    },
+    "constants": {
+      "HASH_T": 12,
+      "WIDE_HASH_T": 16,
+      "REVIEW_ZNCC": 0.75,
+      "SIFT_STRONG": 15,
+      "SIFT_WEAK": 8,
+      "LOW_KEYPOINT": 10,
+      "MEAN_DESC_TOPK": 50,
+      "REVIEW_TEMPLATE": 0.72,
+      "STRONG_TEMPLATE": 0.85,
+      "WORKERS": 4,
+      "classes": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash"
+      ]
+    }
+  },
+  "universe_manifests": {
+    "proposed_exp011_membership": {
+      "path": "results/retraining_2026/audit/exp011_corrected_integrity_2026_11_27/proposed_membership.json",
+      "sha256": "7d4c08f4deaa7590dc4d1a97c429f398859477ae8990ba5d17daa8dba6cee007"
+    },
+    "exp007_training_manifest": {
+      "path": "results/retraining_2026/manifests/exp007_proposed_5603_2026_11_26/training_manifest.csv",
+      "sha256": "275a18612d3d49c5f46f3d57d7a419e7fafc13c55fb848bb746550a44c46cfa5"
+    },
+    "frozen_train_split": {
+      "path": "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/train.txt",
+      "sha256": "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549"
+    },
+    "frozen_val_split": {
+      "path": "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/val.txt",
+      "sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc"
+    },
+    "taco_included_crops": {
+      "path": "results/retraining_2026/candidate_datasets/taco_quality_excluded_proposal_2026_11_26/included_manifest.csv",
+      "sha256": "4b98e1019a069f16a952c9bb1f5efe4a38e0479040e62173b560f551cb9b8553"
+    },
+    "taco_crop_manifest": {
+      "path": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crop_manifest.csv",
+      "sha256": "b91516236aa44cf710ac0512c239fc4f31ce93e6697cbc5da4e447663e7cc004"
+    },
+    "research_integrity_protocol": {
+      "path": "docs/research_integrity_protocol.md",
+      "sha256": "e6a7094fda2c2c80dc833d3c1413aae4cc3067bbc181b38868c2a40eb000c5aa"
+    }
+  },
+  "gate_closed": false
+}

@@ -1,0 +1,31 @@
+{
+  "record_type": "final_held_out_scoring_readiness",
+  "created_at": "2026-11-27T22:47:35.084747+00:00",
+  "decision": "NO-GO",
+  "reason": "design locked and scorer implemented; scoring grant not issued",
+  "held_out_scoring_authorized": false,
+  "held_out_photographs_opened": false,
+  "historical_78_reopened": false,
+  "table19_edited": false,
+  "n_inference_configurations": 21,
+  "official_trained_final_model_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+  "locked_manifest_sha256": "e2a74475fa5b9fedd1e0e1ae497b693badec977122608f60be9fbe61bd7bc856",
+  "queries_meta_sha256": "81dbd4e814bfa7c3f219364052e024751685b95ee55285c4f6f5b7fcb48f64f3",
+  "path_order_sha256": "d8052fd56a245ace89aa16edb9a47b313f4edc05978b1b3dd4cb60c0abd32013",
+  "scorer_code_hashes": {
+    "__init__.py": "04687afacdcd4211d5e89ceb49d762516b998bf3b238c37272d716e1a179684c",
+    "catalog.py": "e4ca9aefcc7b758a56e2016f41df63daf6c8060e3cfb431597393711808dae0e",
+    "preprocess.py": "2b59d60fbd4969379a3b03baafb3471c901c676027a2cbd8e9edef264b54dba5",
+    "protocol.py": "6628678a27f772202afa2d1b835ddde9fc2cf8280f9fd4933e513e0b5c5a88f8",
+    "safeguards.py": "37ae6ecc5df3585e36553259417ae32b10d6a06b136e8731f8d48d8d96f3bbe0",
+    "scorer.py": "601e547fd1992a6c4dbf7ed0676e1f041f65a3ff63a5cf73d3146a13f081a4b3",
+    "stats.py": "b0126bb4b5a00db6ae0974c7cf676d46ebf757ed9ea87682f62568cb9e18b238",
+    "test_safeguards.py": "15dbc1fabbfc18ae5a92c8f5ada95a5214b2b89cdfd413d7757f5961e646b3b5"
+  },
+  "safeguard_tests": "9/9 PASS",
+  "checkpoints_verified": true,
+  "committee_clarifications_open": [
+    "comment_19",
+    "comment_28"
+  ]
+}

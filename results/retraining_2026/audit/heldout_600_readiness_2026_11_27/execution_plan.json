@@ -1,0 +1,31 @@
+{
+  "held_out_600_authorized": false,
+  "future_command": "./venv/bin/python -m src.data_audit.heldout_600_integrity_audit_2026_11_27.execute",
+  "requires": [
+    "Set HELD_OUT_600_AUTHORIZED = True in src/data_audit/heldout_600_integrity_audit_2026_11_27/protocol.py",
+    "Write results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/authorization.json with authorized=true, integrity_only=true, classifier_evaluation=false, accuracy_or_f1=false",
+    "Explicit user authorization in chat"
+  ],
+  "output_dir": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27",
+  "do_not_overwrite": [
+    "results/duplicate_check",
+    "results/final_dataset_audit"
+  ],
+  "stages_after_authorization": [
+    "Index the 600 held-out images under EXIF-aware decoding; refuse classifier loading",
+    "Exact file SHA-256 and decoded-pixel SHA-256 versus the 22,100-record universe",
+    "8-dihedral pHash/dHash and ZNCC; hash retrieval is additional, not exclusive",
+    "Exhaustive SIFT versus 3,652 TACO crops and 1,483 EXIF-oriented TACO sources",
+    "Class-stratified SIFT versus TrashNet train/val, Household, Garbage v2 5,213, RealWaste 3,587",
+    "Crop NCC as a cue only; confirm with geometry plus visual review",
+    "Low-keypoint images are not treated as unique; run NCC/ZNCC fallback",
+    "Record every candidate and unresolved case; no accuracy/F1/confidence/ranking"
+  ],
+  "runtime_estimate_hours_8_workers": {
+    "hash_and_extract": "1 to 2",
+    "taco_exhaustive_sift": "4 to 8",
+    "class_stratified_sift": "3 to 6",
+    "low_texture_and_review_pack": "1 to 2",
+    "total": "10 to 18"
+  }
+}

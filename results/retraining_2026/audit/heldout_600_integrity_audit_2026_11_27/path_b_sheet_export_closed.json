@@ -1,0 +1,15 @@
+{
+  "gate_closed": true,
+  "closed_at": "2026-11-27T18:40:10.750468+00:00",
+  "authorization_as_granted_sha256": "82d8391a426dbce187420c39298fe4981abe5bf79df3b80825ba726423e537c7",
+  "authorization_live_sha256": "1ceb8a80219e53973999f02ea504fb5fa191d82ac007594e23144ef0af6f385a",
+  "complete_sha256": "371822bf1ad0fc9bfb5ac4553c368be3f929f49f18086fffba646c01342ceba9",
+  "manifest_sha256": "0f2def3e01eeecb5b9f230aef3b4ac40e130ffa1d1aea592b04fb61703ff03b8",
+  "HELD_OUT_600_AUTHORIZED": false,
+  "EXECUTE_HELD_OUT_GLOB": false,
+  "held_out_access_permitted": false,
+  "reused_sheets": 6,
+  "generated_sheets": 117,
+  "unique_held_out_photographs_accessed": 102,
+  "elapsed_seconds": 25.24082088470459
+}

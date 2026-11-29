@@ -1,0 +1,11 @@
+{
+  "final_integrity_report.md": "b9c6c981193c77d40b12fb63d4f3a6c9e47d6293eb553504ab90e30c59f09715",
+  "results_table.csv": "b7d24233baefc00b142f594f1645ff4460b606d5646119256112d75e23df8209",
+  "mcnemar_holm.json": "c5a275101e02f3149978ab33b865ff3dcaba9841c6b23e512502ebc57dcfdb8f",
+  "multi_seed_aggregates.json": "d7da4a4abe25d75d81f62392c2945335f8798de78afd6b0f8e7fc31884ee7714",
+  "EXP-011_evaluation.json": "89f44196cace01d6d16152703cf580771f80f88f5b4564b0d383de3ef633a40a",
+  "EXP-011_predictions.csv": "1cbee33d6c7e3c083c9b398d56d51b82843c3f4db2381ed61236203ba8d48b5b",
+  "locked_manifest_sha256": "e2a74475fa5b9fedd1e0e1ae497b693badec977122608f60be9fbe61bd7bc856",
+  "locked_path_order_sha256": "d8052fd56a245ace89aa16edb9a47b313f4edc05978b1b3dd4cb60c0abd32013",
+  "official_trained_final_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2"
+}

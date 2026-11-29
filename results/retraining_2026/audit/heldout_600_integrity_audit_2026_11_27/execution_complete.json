@@ -1,0 +1,84 @@
+{
+  "completed_at": "2026-11-27T17:49:33.101958+00:00",
+  "elapsed_seconds": 13849.405022144318,
+  "elapsed_hours": 3.847,
+  "query_n": 600,
+  "gallery_n": 22100,
+  "findings": {
+    "exact_identity_rows": 0,
+    "exact_by_overlap_kind": {},
+    "exact_cross_class": 0,
+    "visual_review_rows": 45984,
+    "sift_strong_candidates": 2,
+    "sift_weak_candidates": 2,
+    "transformed_copy_candidates": 27156,
+    "cross_class_candidates": 36422,
+    "low_texture_candidates": 12459,
+    "taco_source_only_candidates": 1743,
+    "validation_pixel_candidates": 1397,
+    "inherited_training_pixel_candidates": 5212,
+    "training_pixel_candidates": 37632,
+    "auto_confirmed": 0,
+    "confirmation_rule": "Exact file or pixel SHA-256 is identity. All other candidates remain PENDING visual adjudication."
+  },
+  "classifier_evaluation": false,
+  "accuracy_f1_confidence_rankings": false,
+  "manifest_frozen": false,
+  "training": false,
+  "held_out_images_modified": false,
+  "remediation_policy": {
+    "do_not_automatically_remove_test_images": true,
+    "do_not_automatically_retrain": true,
+    "do_not_select_checkpoints_from_held_out": true,
+    "if_confirmed_in": {
+      "TrashNet": [
+        "EXP-001",
+        "EXP-002",
+        "EXP-003",
+        "EXP-004",
+        "EXP-005",
+        "EXP-007",
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "TACO": [
+        "EXP-005",
+        "EXP-007",
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "RealWaste_inherited_checkpoint": [
+        "EXP-007",
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "Household": [
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "Garbage_v2": [
+        "EXP-011"
+      ]
+    },
+    "inference_only_also_affected": {
+      "EXP-009": "TTA inference on EXP-008 weights; inherits EXP-008 training exposure",
+      "EXP-010": "ensemble of EXP-005, EXP-007, EXP-008; inherits those three exposures"
+    },
+    "overlap_kinds": [
+      "training_pixels",
+      "validation_pixels",
+      "source_only",
+      "inherited_training_pixels"
+    ]
+  },
+  "authorization_author": "thesis author",
+  "authorization_scope": "Integrity-only duplicate audit of the 600 Real World Dataset photographs versus the 22,100-record comparison universe, including the unfrozen 16,538-image EXP-011 proposal and inherited EXP-007 RealWaste exposures."
+}

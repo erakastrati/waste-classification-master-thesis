@@ -1,0 +1,28 @@
+{
+  "candidate_rows": 21,
+  "visual_review_rows": 21,
+  "review_sheets": [
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q000_G001.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q001_G000.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q001_G035.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q002_G002.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q003_G003.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q004_G004.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q005_G005.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q006_G008.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q007_G012.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q008_G016.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q009_G011.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q009_G012.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q009_G036.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q010_G037.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q013_G011.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q014_G027.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q014_G028.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q015_G028.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q015_G029.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q015_G030.jpg",
+    "results/retraining_2026/audit/heldout_600_surrogate_2026_11_27/review_sheets/Q015_G034.jpg"
+  ],
+  "verdicts_pending": 21
+}

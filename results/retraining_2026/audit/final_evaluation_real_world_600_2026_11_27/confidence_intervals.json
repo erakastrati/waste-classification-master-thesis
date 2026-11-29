@@ -1,0 +1,1556 @@
+{
+  "EXP-001-seed42": {
+    "accuracy_wilson": {
+      "successes": 126,
+      "trials": 600,
+      "estimate": 0.21,
+      "z": 1.959963984540054,
+      "lower": 0.17930553513436756,
+      "upper": 0.24438425145357887,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 29,
+        "trials": 100,
+        "estimate": 0.29,
+        "z": 1.959963984540054,
+        "lower": 0.2101483574912227,
+        "upper": 0.3853889117557111,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 1,
+        "trials": 100,
+        "estimate": 0.01,
+        "z": 1.959963984540054,
+        "lower": 0.0017674320641406505,
+        "upper": 0.054486196178705315,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 42,
+        "trials": 100,
+        "estimate": 0.42,
+        "z": 1.959963984540054,
+        "lower": 0.3279838267435473,
+        "upper": 0.5179351329695703,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 54,
+        "trials": 100,
+        "estimate": 0.54,
+        "z": 1.959963984540054,
+        "lower": 0.44264860323368227,
+        "upper": 0.6343919169097589,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 0,
+        "trials": 100,
+        "estimate": 0.0,
+        "z": 1.959963984540054,
+        "lower": 3.469446951953614e-18,
+        "upper": 0.03699349820698568,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 0,
+        "trials": 100,
+        "estimate": 0.0,
+        "z": 1.959963984540054,
+        "lower": 3.469446951953614e-18,
+        "upper": 0.03699349820698568,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-001-seed123": {
+    "accuracy_wilson": {
+      "successes": 130,
+      "trials": 600,
+      "estimate": 0.21666666666666667,
+      "z": 1.959963984540054,
+      "lower": 0.18556062427878084,
+      "upper": 0.2513776729623163,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 40,
+        "trials": 100,
+        "estimate": 0.4,
+        "z": 1.959963984540054,
+        "lower": 0.3094012864324589,
+        "upper": 0.4979974132089382,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 5,
+        "trials": 100,
+        "estimate": 0.05,
+        "z": 1.959963984540054,
+        "lower": 0.02154367915436796,
+        "upper": 0.11175046923191913,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 27,
+        "trials": 100,
+        "estimate": 0.27,
+        "z": 1.959963984540054,
+        "lower": 0.1926958414957634,
+        "upper": 0.36432116767944994,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 58,
+        "trials": 100,
+        "estimate": 0.58,
+        "z": 1.959963984540054,
+        "lower": 0.4820648670304296,
+        "upper": 0.6720161732564526,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 0,
+        "trials": 100,
+        "estimate": 0.0,
+        "z": 1.959963984540054,
+        "lower": 3.469446951953614e-18,
+        "upper": 0.03699349820698568,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 0,
+        "trials": 100,
+        "estimate": 0.0,
+        "z": 1.959963984540054,
+        "lower": 3.469446951953614e-18,
+        "upper": 0.03699349820698568,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-001-seed456": {
+    "accuracy_wilson": {
+      "successes": 117,
+      "trials": 600,
+      "estimate": 0.195,
+      "z": 1.959963984540054,
+      "lower": 0.165279730474359,
+      "upper": 0.22860090714399844,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 26,
+        "trials": 100,
+        "estimate": 0.26,
+        "z": 1.959963984540054,
+        "lower": 0.18404698464748132,
+        "upper": 0.3537098944918718,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 2,
+        "trials": 100,
+        "estimate": 0.02,
+        "z": 1.959963984540054,
+        "lower": 0.00550196755016235,
+        "upper": 0.07001179072854388,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 29,
+        "trials": 100,
+        "estimate": 0.29,
+        "z": 1.959963984540054,
+        "lower": 0.2101483574912227,
+        "upper": 0.3853889117557111,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 59,
+        "trials": 100,
+        "estimate": 0.59,
+        "z": 1.959963984540054,
+        "lower": 0.4920143005341078,
+        "upper": 0.6813268697886348,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 1,
+        "trials": 100,
+        "estimate": 0.01,
+        "z": 1.959963984540054,
+        "lower": 0.0017674320641406505,
+        "upper": 0.054486196178705315,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 0,
+        "trials": 100,
+        "estimate": 0.0,
+        "z": 1.959963984540054,
+        "lower": 3.469446951953614e-18,
+        "upper": 0.03699349820698568,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-002-seed42": {
+    "accuracy_wilson": {
+      "successes": 365,
+      "trials": 600,
+      "estimate": 0.6083333333333333,
+      "z": 1.959963984540054,
+      "lower": 0.568705240514882,
+      "upper": 0.6465830575988161,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 76,
+        "trials": 100,
+        "estimate": 0.76,
+        "z": 1.959963984540054,
+        "lower": 0.6676766365018553,
+        "upper": 0.8330867444305122,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 50,
+        "trials": 100,
+        "estimate": 0.5,
+        "z": 1.959963984540054,
+        "lower": 0.4038315303659956,
+        "upper": 0.5961684696340044,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 60,
+        "trials": 100,
+        "estimate": 0.6,
+        "z": 1.959963984540054,
+        "lower": 0.5020025867910618,
+        "upper": 0.6905987135675411,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 92,
+        "trials": 100,
+        "estimate": 0.92,
+        "z": 1.959963984540054,
+        "lower": 0.8500189229905127,
+        "upper": 0.9589065385156194,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 56,
+        "trials": 100,
+        "estimate": 0.56,
+        "z": 1.959963984540054,
+        "lower": 0.4622810465167699,
+        "upper": 0.6532797336983921,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 31,
+        "trials": 100,
+        "estimate": 0.31,
+        "z": 1.959963984540054,
+        "lower": 0.22779697212376038,
+        "upper": 0.40626055719489407,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-002-seed123": {
+    "accuracy_wilson": {
+      "successes": 384,
+      "trials": 600,
+      "estimate": 0.64,
+      "z": 1.959963984540054,
+      "lower": 0.6008140729852128,
+      "upper": 0.6774046507309509,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 85,
+        "trials": 100,
+        "estimate": 0.85,
+        "z": 1.959963984540054,
+        "lower": 0.7671644040916763,
+        "upper": 0.9069401471634337,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 59,
+        "trials": 100,
+        "estimate": 0.59,
+        "z": 1.959963984540054,
+        "lower": 0.4920143005341078,
+        "upper": 0.6813268697886348,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 61,
+        "trials": 100,
+        "estimate": 0.61,
+        "z": 1.959963984540054,
+        "lower": 0.5120301704584073,
+        "upper": 0.6998312599360558,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 90,
+        "trials": 100,
+        "estimate": 0.9,
+        "z": 1.959963984540054,
+        "lower": 0.8256343384950865,
+        "upper": 0.9447708629393249,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 58,
+        "trials": 100,
+        "estimate": 0.58,
+        "z": 1.959963984540054,
+        "lower": 0.4820648670304296,
+        "upper": 0.6720161732564526,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 31,
+        "trials": 100,
+        "estimate": 0.31,
+        "z": 1.959963984540054,
+        "lower": 0.22779697212376038,
+        "upper": 0.40626055719489407,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-002-seed456": {
+    "accuracy_wilson": {
+      "successes": 384,
+      "trials": 600,
+      "estimate": 0.64,
+      "z": 1.959963984540054,
+      "lower": 0.6008140729852128,
+      "upper": 0.6774046507309509,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 85,
+        "trials": 100,
+        "estimate": 0.85,
+        "z": 1.959963984540054,
+        "lower": 0.7671644040916763,
+        "upper": 0.9069401471634337,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 51,
+        "trials": 100,
+        "estimate": 0.51,
+        "z": 1.959963984540054,
+        "lower": 0.4134801193402717,
+        "upper": 0.6057800106955886,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 72,
+        "trials": 100,
+        "estimate": 0.72,
+        "z": 1.959963984540054,
+        "lower": 0.6251197129007884,
+        "upper": 0.7986031478881379,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 82,
+        "trials": 100,
+        "estimate": 0.82,
+        "z": 1.959963984540054,
+        "lower": 0.7333264161369926,
+        "upper": 0.8829977450105364,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 61,
+        "trials": 100,
+        "estimate": 0.61,
+        "z": 1.959963984540054,
+        "lower": 0.5120301704584073,
+        "upper": 0.6998312599360558,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 33,
+        "trials": 100,
+        "estimate": 0.33,
+        "z": 1.959963984540054,
+        "lower": 0.24563122734128034,
+        "upper": 0.4269465620490947,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-003-seed42": {
+    "accuracy_wilson": {
+      "successes": 392,
+      "trials": 600,
+      "estimate": 0.6533333333333333,
+      "z": 1.959963984540054,
+      "lower": 0.6143867503543639,
+      "upper": 0.6903289946681013,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 86,
+        "trials": 100,
+        "estimate": 0.86,
+        "z": 1.959963984540054,
+        "lower": 0.7786281178903616,
+        "upper": 0.9147365634006086,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 55,
+        "trials": 100,
+        "estimate": 0.55,
+        "z": 1.959963984540054,
+        "lower": 0.45244602997442135,
+        "upper": 0.6438546202048803,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 63,
+        "trials": 100,
+        "estimate": 0.63,
+        "z": 1.959963984540054,
+        "lower": 0.5322052958094291,
+        "upper": 0.7181763946567546,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 80,
+        "trials": 100,
+        "estimate": 0.8,
+        "z": 1.959963984540054,
+        "lower": 0.7111708344068411,
+        "upper": 0.8666330666689676,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 69,
+        "trials": 100,
+        "estimate": 0.69,
+        "z": 1.959963984540054,
+        "lower": 0.5937394428051057,
+        "upper": 0.7722030278762395,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 39,
+        "trials": 100,
+        "estimate": 0.39,
+        "z": 1.959963984540054,
+        "lower": 0.3001687400639441,
+        "upper": 0.4879698295415926,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-003-seed123": {
+    "accuracy_wilson": {
+      "successes": 398,
+      "trials": 600,
+      "estimate": 0.6633333333333333,
+      "z": 1.959963984540054,
+      "lower": 0.6245876395002602,
+      "upper": 0.7000008715019309,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 91,
+        "trials": 100,
+        "estimate": 0.91,
+        "z": 1.959963984540054,
+        "lower": 0.837737871472837,
+        "upper": 0.9519274599974348,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 60,
+        "trials": 100,
+        "estimate": 0.6,
+        "z": 1.959963984540054,
+        "lower": 0.5020025867910618,
+        "upper": 0.6905987135675411,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 66,
+        "trials": 100,
+        "estimate": 0.66,
+        "z": 1.959963984540054,
+        "lower": 0.5627772885472463,
+        "upper": 0.7453847920265183,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 84,
+        "trials": 100,
+        "estimate": 0.84,
+        "z": 1.959963984540054,
+        "lower": 0.7557973061072976,
+        "upper": 0.8990471151119521,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 65,
+        "trials": 100,
+        "estimate": 0.65,
+        "z": 1.959963984540054,
+        "lower": 0.5525444329688796,
+        "upper": 0.7363575175690247,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 32,
+        "trials": 100,
+        "estimate": 0.32,
+        "z": 1.959963984540054,
+        "lower": 0.23669147324999096,
+        "upper": 0.41662618610452384,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-003-seed456": {
+    "accuracy_wilson": {
+      "successes": 406,
+      "trials": 600,
+      "estimate": 0.6766666666666666,
+      "z": 1.959963984540054,
+      "lower": 0.6382180739439585,
+      "upper": 0.712867458364534,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 88,
+        "trials": 100,
+        "estimate": 0.88,
+        "z": 1.959963984540054,
+        "lower": 0.8018790057328857,
+        "upper": 0.9300059356298052,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 66,
+        "trials": 100,
+        "estimate": 0.66,
+        "z": 1.959963984540054,
+        "lower": 0.5627772885472463,
+        "upper": 0.7453847920265183,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 58,
+        "trials": 100,
+        "estimate": 0.58,
+        "z": 1.959963984540054,
+        "lower": 0.4820648670304296,
+        "upper": 0.6720161732564526,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 85,
+        "trials": 100,
+        "estimate": 0.85,
+        "z": 1.959963984540054,
+        "lower": 0.7671644040916763,
+        "upper": 0.9069401471634337,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 71,
+        "trials": 100,
+        "estimate": 0.71,
+        "z": 1.959963984540054,
+        "lower": 0.6146110882442888,
+        "upper": 0.7898516425087772,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 38,
+        "trials": 100,
+        "estimate": 0.38,
+        "z": 1.959963984540054,
+        "lower": 0.29097599252478734,
+        "upper": 0.47790244704488916,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-004-seed42": {
+    "accuracy_wilson": {
+      "successes": 409,
+      "trials": 600,
+      "estimate": 0.6816666666666666,
+      "z": 1.959963984540054,
+      "lower": 0.6433382914559322,
+      "upper": 0.7176836238424231,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 92,
+        "trials": 100,
+        "estimate": 0.92,
+        "z": 1.959963984540054,
+        "lower": 0.8500189229905127,
+        "upper": 0.9589065385156194,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 64,
+        "trials": 100,
+        "estimate": 0.64,
+        "z": 1.959963984540054,
+        "lower": 0.5423540245160874,
+        "upper": 0.7272877959859567,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 63,
+        "trials": 100,
+        "estimate": 0.63,
+        "z": 1.959963984540054,
+        "lower": 0.5322052958094291,
+        "upper": 0.7181763946567546,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 80,
+        "trials": 100,
+        "estimate": 0.8,
+        "z": 1.959963984540054,
+        "lower": 0.7111708344068411,
+        "upper": 0.8666330666689676,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 62,
+        "trials": 100,
+        "estimate": 0.62,
+        "z": 1.959963984540054,
+        "lower": 0.5220975529551107,
+        "upper": 0.7090240074752127,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 48,
+        "trials": 100,
+        "estimate": 0.48,
+        "z": 1.959963984540054,
+        "lower": 0.384645517580519,
+        "upper": 0.5768342223477603,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-004-seed123": {
+    "accuracy_wilson": {
+      "successes": 377,
+      "trials": 600,
+      "estimate": 0.6283333333333333,
+      "z": 1.959963984540054,
+      "lower": 0.5889641186290101,
+      "upper": 0.66606971144414,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 89,
+        "trials": 100,
+        "estimate": 0.89,
+        "z": 1.959963984540054,
+        "lower": 0.8136870349691969,
+        "upper": 0.9374580364293543,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 57,
+        "trials": 100,
+        "estimate": 0.57,
+        "z": 1.959963984540054,
+        "lower": 0.47215389549212305,
+        "upper": 0.6626670147588988,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 50,
+        "trials": 100,
+        "estimate": 0.5,
+        "z": 1.959963984540054,
+        "lower": 0.4038315303659956,
+        "upper": 0.5961684696340044,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 79,
+        "trials": 100,
+        "estimate": 0.79,
+        "z": 1.959963984540054,
+        "lower": 0.7002003116591013,
+        "upper": 0.858343459380847,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 66,
+        "trials": 100,
+        "estimate": 0.66,
+        "z": 1.959963984540054,
+        "lower": 0.5627772885472463,
+        "upper": 0.7453847920265183,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 36,
+        "trials": 100,
+        "estimate": 0.36,
+        "z": 1.959963984540054,
+        "lower": 0.2727122040140433,
+        "upper": 0.4576459754839126,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-004-seed456": {
+    "accuracy_wilson": {
+      "successes": 392,
+      "trials": 600,
+      "estimate": 0.6533333333333333,
+      "z": 1.959963984540054,
+      "lower": 0.6143867503543639,
+      "upper": 0.6903289946681013,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 88,
+        "trials": 100,
+        "estimate": 0.88,
+        "z": 1.959963984540054,
+        "lower": 0.8018790057328857,
+        "upper": 0.9300059356298052,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 59,
+        "trials": 100,
+        "estimate": 0.59,
+        "z": 1.959963984540054,
+        "lower": 0.4920143005341078,
+        "upper": 0.6813268697886348,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 58,
+        "trials": 100,
+        "estimate": 0.58,
+        "z": 1.959963984540054,
+        "lower": 0.4820648670304296,
+        "upper": 0.6720161732564526,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 82,
+        "trials": 100,
+        "estimate": 0.82,
+        "z": 1.959963984540054,
+        "lower": 0.7333264161369926,
+        "upper": 0.8829977450105364,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 68,
+        "trials": 100,
+        "estimate": 0.68,
+        "z": 1.959963984540054,
+        "lower": 0.5833738138954762,
+        "upper": 0.7633085267500092,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 37,
+        "trials": 100,
+        "estimate": 0.37,
+        "z": 1.959963984540054,
+        "lower": 0.2818236053432453,
+        "upper": 0.46779470419057084,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-005": {
+    "accuracy_wilson": {
+      "successes": 402,
+      "trials": 600,
+      "estimate": 0.67,
+      "z": 1.959963984540054,
+      "lower": 0.63139862659332,
+      "upper": 0.7064383950620219,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 94,
+        "trials": 100,
+        "estimate": 0.94,
+        "z": 1.959963984540054,
+        "lower": 0.8752318455410406,
+        "upper": 0.9722138760368118,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 64,
+        "trials": 100,
+        "estimate": 0.64,
+        "z": 1.959963984540054,
+        "lower": 0.5423540245160874,
+        "upper": 0.7272877959859567,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 59,
+        "trials": 100,
+        "estimate": 0.59,
+        "z": 1.959963984540054,
+        "lower": 0.4920143005341078,
+        "upper": 0.6813268697886348,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 77,
+        "trials": 100,
+        "estimate": 0.77,
+        "z": 1.959963984540054,
+        "lower": 0.6784561697712622,
+        "upper": 0.8415673411969654,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 64,
+        "trials": 100,
+        "estimate": 0.64,
+        "z": 1.959963984540054,
+        "lower": 0.5423540245160874,
+        "upper": 0.7272877959859567,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 44,
+        "trials": 100,
+        "estimate": 0.44,
+        "z": 1.959963984540054,
+        "lower": 0.346720266301608,
+        "upper": 0.5377189534832302,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-006-rembg": {
+    "accuracy_wilson": {
+      "successes": 400,
+      "trials": 600,
+      "estimate": 0.6666666666666666,
+      "z": 1.959963984540054,
+      "lower": 0.6279920835233802,
+      "upper": 0.7032206828053861,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 74,
+        "trials": 100,
+        "estimate": 0.74,
+        "z": 1.959963984540054,
+        "lower": 0.6462901055081282,
+        "upper": 0.8159530153525186,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 69,
+        "trials": 100,
+        "estimate": 0.69,
+        "z": 1.959963984540054,
+        "lower": 0.5937394428051057,
+        "upper": 0.7722030278762395,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 73,
+        "trials": 100,
+        "estimate": 0.73,
+        "z": 1.959963984540054,
+        "lower": 0.6356788323205499,
+        "upper": 0.8073041585042365,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 73,
+        "trials": 100,
+        "estimate": 0.73,
+        "z": 1.959963984540054,
+        "lower": 0.6356788323205499,
+        "upper": 0.8073041585042365,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 64,
+        "trials": 100,
+        "estimate": 0.64,
+        "z": 1.959963984540054,
+        "lower": 0.5423540245160874,
+        "upper": 0.7272877959859567,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 47,
+        "trials": 100,
+        "estimate": 0.47,
+        "z": 1.959963984540054,
+        "lower": 0.3751081795934127,
+        "upper": 0.5671114302990063,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-007": {
+    "accuracy_wilson": {
+      "successes": 408,
+      "trials": 600,
+      "estimate": 0.68,
+      "z": 1.959963984540054,
+      "lower": 0.6416310115811202,
+      "upper": 0.7160787760539477,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 94,
+        "trials": 100,
+        "estimate": 0.94,
+        "z": 1.959963984540054,
+        "lower": 0.8752318455410406,
+        "upper": 0.9722138760368118,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 68,
+        "trials": 100,
+        "estimate": 0.68,
+        "z": 1.959963984540054,
+        "lower": 0.5833738138954762,
+        "upper": 0.7633085267500092,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 63,
+        "trials": 100,
+        "estimate": 0.63,
+        "z": 1.959963984540054,
+        "lower": 0.5322052958094291,
+        "upper": 0.7181763946567546,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 74,
+        "trials": 100,
+        "estimate": 0.74,
+        "z": 1.959963984540054,
+        "lower": 0.6462901055081282,
+        "upper": 0.8159530153525186,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 63,
+        "trials": 100,
+        "estimate": 0.63,
+        "z": 1.959963984540054,
+        "lower": 0.5322052958094291,
+        "upper": 0.7181763946567546,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 46,
+        "trials": 100,
+        "estimate": 0.46,
+        "z": 1.959963984540054,
+        "lower": 0.36560808309024106,
+        "upper": 0.5573513967663177,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-008": {
+    "accuracy_wilson": {
+      "successes": 421,
+      "trials": 600,
+      "estimate": 0.7016666666666667,
+      "z": 1.959963984540054,
+      "lower": 0.6638687356059774,
+      "upper": 0.73689871165183,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 94,
+        "trials": 100,
+        "estimate": 0.94,
+        "z": 1.959963984540054,
+        "lower": 0.8752318455410406,
+        "upper": 0.9722138760368118,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 74,
+        "trials": 100,
+        "estimate": 0.74,
+        "z": 1.959963984540054,
+        "lower": 0.6462901055081282,
+        "upper": 0.8159530153525186,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 61,
+        "trials": 100,
+        "estimate": 0.61,
+        "z": 1.959963984540054,
+        "lower": 0.5120301704584073,
+        "upper": 0.6998312599360558,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 74,
+        "trials": 100,
+        "estimate": 0.74,
+        "z": 1.959963984540054,
+        "lower": 0.6462901055081282,
+        "upper": 0.8159530153525186,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 64,
+        "trials": 100,
+        "estimate": 0.64,
+        "z": 1.959963984540054,
+        "lower": 0.5423540245160874,
+        "upper": 0.7272877959859567,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 54,
+        "trials": 100,
+        "estimate": 0.54,
+        "z": 1.959963984540054,
+        "lower": 0.44264860323368227,
+        "upper": 0.6343919169097589,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-009": {
+    "accuracy_wilson": {
+      "successes": 431,
+      "trials": 600,
+      "estimate": 0.7183333333333334,
+      "z": 1.959963984540054,
+      "lower": 0.6810403824737422,
+      "upper": 0.7528483414169419,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 95,
+        "trials": 100,
+        "estimate": 0.95,
+        "z": 1.959963984540054,
+        "lower": 0.8882495307680808,
+        "upper": 0.9784563208456319,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 75,
+        "trials": 100,
+        "estimate": 0.75,
+        "z": 1.959963984540054,
+        "lower": 0.656955364519384,
+        "upper": 0.8245478863771232,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 67,
+        "trials": 100,
+        "estimate": 0.67,
+        "z": 1.959963984540054,
+        "lower": 0.5730534379509052,
+        "upper": 0.7543687726587197,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 73,
+        "trials": 100,
+        "estimate": 0.73,
+        "z": 1.959963984540054,
+        "lower": 0.6356788323205499,
+        "upper": 0.8073041585042365,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 66,
+        "trials": 100,
+        "estimate": 0.66,
+        "z": 1.959963984540054,
+        "lower": 0.5627772885472463,
+        "upper": 0.7453847920265183,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 55,
+        "trials": 100,
+        "estimate": 0.55,
+        "z": 1.959963984540054,
+        "lower": 0.45244602997442135,
+        "upper": 0.6438546202048803,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-010-ensemble_original": {
+    "accuracy_wilson": {
+      "successes": 409,
+      "trials": 600,
+      "estimate": 0.6816666666666666,
+      "z": 1.959963984540054,
+      "lower": 0.6433382914559322,
+      "upper": 0.7176836238424231,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 94,
+        "trials": 100,
+        "estimate": 0.94,
+        "z": 1.959963984540054,
+        "lower": 0.8752318455410406,
+        "upper": 0.9722138760368118,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 68,
+        "trials": 100,
+        "estimate": 0.68,
+        "z": 1.959963984540054,
+        "lower": 0.5833738138954762,
+        "upper": 0.7633085267500092,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 62,
+        "trials": 100,
+        "estimate": 0.62,
+        "z": 1.959963984540054,
+        "lower": 0.5220975529551107,
+        "upper": 0.7090240074752127,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 76,
+        "trials": 100,
+        "estimate": 0.76,
+        "z": 1.959963984540054,
+        "lower": 0.6676766365018553,
+        "upper": 0.8330867444305122,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 63,
+        "trials": 100,
+        "estimate": 0.63,
+        "z": 1.959963984540054,
+        "lower": 0.5322052958094291,
+        "upper": 0.7181763946567546,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 46,
+        "trials": 100,
+        "estimate": 0.46,
+        "z": 1.959963984540054,
+        "lower": 0.36560808309024106,
+        "upper": 0.5573513967663177,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-010-ensemble_tta": {
+    "accuracy_wilson": {
+      "successes": 420,
+      "trials": 600,
+      "estimate": 0.7,
+      "z": 1.959963984540054,
+      "lower": 0.6621547728115615,
+      "upper": 0.7353005467829581,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 93,
+        "trials": 100,
+        "estimate": 0.93,
+        "z": 1.959963984540054,
+        "lower": 0.8625048526092651,
+        "upper": 0.9656807389327273,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 72,
+        "trials": 100,
+        "estimate": 0.72,
+        "z": 1.959963984540054,
+        "lower": 0.6251197129007884,
+        "upper": 0.7986031478881379,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 64,
+        "trials": 100,
+        "estimate": 0.64,
+        "z": 1.959963984540054,
+        "lower": 0.5423540245160874,
+        "upper": 0.7272877959859567,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 73,
+        "trials": 100,
+        "estimate": 0.73,
+        "z": 1.959963984540054,
+        "lower": 0.6356788323205499,
+        "upper": 0.8073041585042365,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 68,
+        "trials": 100,
+        "estimate": 0.68,
+        "z": 1.959963984540054,
+        "lower": 0.5833738138954762,
+        "upper": 0.7633085267500092,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 50,
+        "trials": 100,
+        "estimate": 0.5,
+        "z": 1.959963984540054,
+        "lower": 0.4038315303659956,
+        "upper": 0.5961684696340044,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-011": {
+    "accuracy_wilson": {
+      "successes": 439,
+      "trials": 600,
+      "estimate": 0.7316666666666667,
+      "z": 1.959963984540054,
+      "lower": 0.6948210142467807,
+      "upper": 0.7655647309502048,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 91,
+        "trials": 100,
+        "estimate": 0.91,
+        "z": 1.959963984540054,
+        "lower": 0.837737871472837,
+        "upper": 0.9519274599974348,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 78,
+        "trials": 100,
+        "estimate": 0.78,
+        "z": 1.959963984540054,
+        "lower": 0.6892964648501421,
+        "upper": 0.8499871761539459,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 63,
+        "trials": 100,
+        "estimate": 0.63,
+        "z": 1.959963984540054,
+        "lower": 0.5322052958094291,
+        "upper": 0.7181763946567546,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 78,
+        "trials": 100,
+        "estimate": 0.78,
+        "z": 1.959963984540054,
+        "lower": 0.6892964648501421,
+        "upper": 0.8499871761539459,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 65,
+        "trials": 100,
+        "estimate": 0.65,
+        "z": 1.959963984540054,
+        "lower": 0.5525444329688796,
+        "upper": 0.7363575175690247,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 64,
+        "trials": 100,
+        "estimate": 0.64,
+        "z": 1.959963984540054,
+        "lower": 0.5423540245160874,
+        "upper": 0.7272877959859567,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  },
+  "EXP-011-tta": {
+    "accuracy_wilson": {
+      "successes": 449,
+      "trials": 600,
+      "estimate": 0.7483333333333333,
+      "z": 1.959963984540054,
+      "lower": 0.7121038568753553,
+      "upper": 0.7814031649545066,
+      "method": "Wilson",
+      "confidence": 0.95
+    },
+    "per_class_recall_wilson": {
+      "cardboard": {
+        "successes": 91,
+        "trials": 100,
+        "estimate": 0.91,
+        "z": 1.959963984540054,
+        "lower": 0.837737871472837,
+        "upper": 0.9519274599974348,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "glass": {
+        "successes": 79,
+        "trials": 100,
+        "estimate": 0.79,
+        "z": 1.959963984540054,
+        "lower": 0.7002003116591013,
+        "upper": 0.858343459380847,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "metal": {
+        "successes": 68,
+        "trials": 100,
+        "estimate": 0.68,
+        "z": 1.959963984540054,
+        "lower": 0.5833738138954762,
+        "upper": 0.7633085267500092,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "paper": {
+        "successes": 77,
+        "trials": 100,
+        "estimate": 0.77,
+        "z": 1.959963984540054,
+        "lower": 0.6784561697712622,
+        "upper": 0.8415673411969654,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "plastic": {
+        "successes": 66,
+        "trials": 100,
+        "estimate": 0.66,
+        "z": 1.959963984540054,
+        "lower": 0.5627772885472463,
+        "upper": 0.7453847920265183,
+        "method": "Wilson",
+        "confidence": 0.95
+      },
+      "trash": {
+        "successes": 68,
+        "trials": 100,
+        "estimate": 0.68,
+        "z": 1.959963984540054,
+        "lower": 0.5833738138954762,
+        "upper": 0.7633085267500092,
+        "method": "Wilson",
+        "confidence": 0.95
+      }
+    }
+  }
+}

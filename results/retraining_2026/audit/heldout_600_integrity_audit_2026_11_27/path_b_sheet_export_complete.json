@@ -1,0 +1,901 @@
+{
+  "completed_at": "2026-11-27T18:40:10.742077+00:00",
+  "started_at": "2026-11-27T18:39:45.501254+00:00",
+  "elapsed_seconds": 25.24082088470459,
+  "authorization_sha256_as_granted": "82d8391a426dbce187420c39298fe4981abe5bf79df3b80825ba726423e537c7",
+  "manifest_sha256": "0f2def3e01eeecb5b9f230aef3b4ac40e130ffa1d1aea592b04fb61703ff03b8",
+  "full_audit_gate": {
+    "HELD_OUT_600_AUTHORIZED": false,
+    "EXECUTE_HELD_OUT_GLOB": false,
+    "held_out_access_permitted": false
+  },
+  "allowlist": {
+    "unique_query_paths": 108,
+    "unique_gallery_paths": 85,
+    "pairs": 123
+  },
+  "unique_held_out_photographs_accessed": 102,
+  "accessed_query_paths": [
+    "data/real_test_dataset/cardboard/cardboard55_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard57_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard58_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard59_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard60_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard6_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard75_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard76_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard7_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard83_realworld.jpg",
+    "data/real_test_dataset/cardboard/cardboard94_realworld.jpg",
+    "data/real_test_dataset/glass/glass100_realworld.jpg",
+    "data/real_test_dataset/glass/glass15_realworld.jpg",
+    "data/real_test_dataset/glass/glass23_realworld.jpg",
+    "data/real_test_dataset/glass/glass26_realworld.jpg",
+    "data/real_test_dataset/glass/glass27_realworld.jpg",
+    "data/real_test_dataset/glass/glass2_realworld.jpg",
+    "data/real_test_dataset/glass/glass35_realworld.jpg",
+    "data/real_test_dataset/glass/glass37_realworld.jpg",
+    "data/real_test_dataset/glass/glass38_realworld.jpg",
+    "data/real_test_dataset/glass/glass39_realworld.jpg",
+    "data/real_test_dataset/glass/glass42_realworld.jpg",
+    "data/real_test_dataset/glass/glass45_realworld.jpg",
+    "data/real_test_dataset/glass/glass58_realworld.jpg",
+    "data/real_test_dataset/glass/glass66_realworld.jpg",
+    "data/real_test_dataset/glass/glass71_realworld.jpg",
+    "data/real_test_dataset/glass/glass73_realworld.jpg",
+    "data/real_test_dataset/glass/glass79_realworld.jpg",
+    "data/real_test_dataset/glass/glass80_realworld.jpg",
+    "data/real_test_dataset/glass/glass81_realworld.jpg",
+    "data/real_test_dataset/glass/glass86_realworld.jpg",
+    "data/real_test_dataset/glass/glass88_realworld.jpg",
+    "data/real_test_dataset/glass/glass90_realworld.jpg",
+    "data/real_test_dataset/metal/metal100_realworld.jpg",
+    "data/real_test_dataset/metal/metal12_realworld.jpg",
+    "data/real_test_dataset/metal/metal13_realworld.jpg",
+    "data/real_test_dataset/metal/metal15_realworld.jpg",
+    "data/real_test_dataset/metal/metal16_realworld.jpg",
+    "data/real_test_dataset/metal/metal2_realworld.jpg",
+    "data/real_test_dataset/metal/metal34_realworld.jpg",
+    "data/real_test_dataset/metal/metal47_realworld.jpg",
+    "data/real_test_dataset/metal/metal51_realworld.jpg",
+    "data/real_test_dataset/metal/metal62_realworld.jpg",
+    "data/real_test_dataset/metal/metal7_realworld.jpg",
+    "data/real_test_dataset/metal/metal80_realworld.jpg",
+    "data/real_test_dataset/metal/metal89_realworld.jpg",
+    "data/real_test_dataset/metal/metal92_realworld.jpg",
+    "data/real_test_dataset/metal/metal95_realworld.jpg",
+    "data/real_test_dataset/metal/metal97_realworld.jpg",
+    "data/real_test_dataset/paper/paper11_realworld.jpg",
+    "data/real_test_dataset/paper/paper23_realworld.jpg",
+    "data/real_test_dataset/paper/paper24_realworld.jpg",
+    "data/real_test_dataset/paper/paper25_realworld.jpg",
+    "data/real_test_dataset/paper/paper28_realworld.jpg",
+    "data/real_test_dataset/paper/paper2_realworld.jpg",
+    "data/real_test_dataset/paper/paper31_realworld.jpg",
+    "data/real_test_dataset/paper/paper33_realworld.jpg",
+    "data/real_test_dataset/paper/paper43_realworld.jpg",
+    "data/real_test_dataset/paper/paper47_realworld.jpg",
+    "data/real_test_dataset/paper/paper4_realworld.jpg",
+    "data/real_test_dataset/paper/paper50_realworld.jpg",
+    "data/real_test_dataset/paper/paper56_realworld.jpg",
+    "data/real_test_dataset/paper/paper57_realworld.jpg",
+    "data/real_test_dataset/paper/paper62_realworld.jpg",
+    "data/real_test_dataset/paper/paper66_realworld.jpg",
+    "data/real_test_dataset/paper/paper86_realworld.jpg",
+    "data/real_test_dataset/paper/paper98_realworld.jpg",
+    "data/real_test_dataset/paper/paper99_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic100_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic14_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic24_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic37_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic38_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic40_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic41_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic50_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic53_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic55_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic60_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic61_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic62_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic63_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic67_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic72_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic74_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic80_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic96_realworld.jpg",
+    "data/real_test_dataset/plastic/plastic98_realworld.jpg",
+    "data/real_test_dataset/trash/trash100_realworld.jpg",
+    "data/real_test_dataset/trash/trash14_realworld.jpg",
+    "data/real_test_dataset/trash/trash17_realworld.jpg",
+    "data/real_test_dataset/trash/trash18_realworld.jpg",
+    "data/real_test_dataset/trash/trash22_realworld.jpg",
+    "data/real_test_dataset/trash/trash27_realworld.jpg",
+    "data/real_test_dataset/trash/trash37_realworld.jpg",
+    "data/real_test_dataset/trash/trash5_realworld.jpg",
+    "data/real_test_dataset/trash/trash81_realworld.jpg",
+    "data/real_test_dataset/trash/trash85_realworld.jpg",
+    "data/real_test_dataset/trash/trash88_realworld.jpg",
+    "data/real_test_dataset/trash/trash95_realworld.jpg",
+    "data/real_test_dataset/trash/trash96_realworld.jpg",
+    "data/real_test_dataset/trash/trash98_realworld.jpg"
+  ],
+  "reused_sheets": 6,
+  "generated_sheets": 117,
+  "failures": [],
+  "missing_pair_ids": [],
+  "extra_pair_ids": [],
+  "duplicate_pair_ids": [],
+  "batch_counts": {
+    "B01": 16,
+    "B02": 16,
+    "B03": 16,
+    "B04": 16,
+    "B05": 16,
+    "B06": 16,
+    "B07": 16,
+    "B08": 11
+  },
+  "batch_directories": [
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08"
+  ],
+  "classifier_evaluation": false,
+  "auto_adjudication": false,
+  "not_a_statistical_sample": true,
+  "original_photographs_modified": false,
+  "author": "thesis author",
+  "reused": [
+    {
+      "pair_id": "Q007_G3638",
+      "batch": "B01",
+      "source": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/review_sheets/Q007_G3638.jpg",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q007_G3638.jpg",
+      "readability": "744x448"
+    },
+    {
+      "pair_id": "Q009_G2525",
+      "batch": "B01",
+      "source": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/review_sheets/Q009_G2525.jpg",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q009_G2525.jpg",
+      "readability": "744x448"
+    },
+    {
+      "pair_id": "Q010_G21156",
+      "batch": "B01",
+      "source": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/review_sheets/Q010_G21156.jpg",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q010_G21156.jpg",
+      "readability": "744x448"
+    },
+    {
+      "pair_id": "Q036_G21685",
+      "batch": "B01",
+      "source": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/review_sheets/Q036_G21685.jpg",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q036_G21685.jpg",
+      "readability": "744x448"
+    },
+    {
+      "pair_id": "Q044_G5623",
+      "batch": "B01",
+      "source": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/review_sheets/Q044_G5623.jpg",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q044_G5623.jpg",
+      "readability": "744x448"
+    },
+    {
+      "pair_id": "Q046_G3549",
+      "batch": "B01",
+      "source": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/review_sheets/Q046_G3549.jpg",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q046_G3549.jpg",
+      "readability": "744x448"
+    }
+  ],
+  "generated": [
+    {
+      "pair_id": "Q050_G4264",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q050_G4264.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q052_G213",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q052_G213.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q052_G1141",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q052_G1141.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q053_G3448",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q053_G3448.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q053_G3843",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q053_G3843.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q054_G5797",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q054_G5797.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q056_G4651",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q056_G4651.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q066_G4983",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q066_G4983.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q072_G21460",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q072_G21460.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q073_G5191",
+      "batch": "B01",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B01/Q073_G5191.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q077_G4992",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q077_G4992.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q081_G3660",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q081_G3660.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q093_G242",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q093_G242.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q093_G1431",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q093_G1431.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q100_G201",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q100_G201.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q100_G21147",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q100_G21147.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q106_G1141",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q106_G1141.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q106_G21460",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q106_G21460.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q115_G5848",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q115_G5848.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q118_G3549",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q118_G3549.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q119_G1953",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q119_G1953.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q119_G12842",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q119_G12842.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q122_G5465",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q122_G5465.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q128_G20981",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q128_G20981.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q130_G21689",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q130_G21689.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q131_G21460",
+      "batch": "B02",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B02/Q131_G21460.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q132_G3219",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q132_G3219.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q136_G2525",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q136_G2525.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q139_G5234",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q139_G5234.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q153_G5352",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q153_G5352.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q162_G20981",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q162_G20981.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q168_G21016",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q168_G21016.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q170_G21506",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q170_G21506.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q176_G458",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q176_G458.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q178_G20956",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q178_G20956.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q179_G20804",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q179_G20804.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q184_G117",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q184_G117.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q184_G21689",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q184_G21689.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q186_G17721",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q186_G17721.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q189_G22068",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q189_G22068.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q200_G4651",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q200_G4651.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q203_G2134",
+      "batch": "B03",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B03/Q203_G2134.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q203_G21746",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q203_G21746.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q204_G21147",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q204_G21147.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q206_G20981",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q206_G20981.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q207_G4944",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q207_G4944.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q222_G14270",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q222_G14270.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q227_G3843",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q227_G3843.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q241_G21711",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q241_G21711.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q246_G16609",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q246_G16609.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q246_G20981",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q246_G20981.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q258_G4304",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q258_G4304.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q277_G4983",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q277_G4983.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q278_G21861",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q278_G21861.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q287_G5030",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q287_G5030.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q291_G4002",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q291_G4002.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q294_G5064",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q294_G5064.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q296_G20956",
+      "batch": "B04",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B04/Q296_G20956.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q302_G1431",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q302_G1431.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q315_G3408",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q315_G3408.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q316_G135",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q316_G135.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q316_G21598",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q316_G21598.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q317_G4651",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q317_G4651.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q320_G20937",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q320_G20937.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q322_G5458",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q322_G5458.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q324_G2858",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q324_G2858.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q324_G14943",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q324_G14943.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q326_G2858",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q326_G2858.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q326_G15194",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q326_G15194.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q337_G2674",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q337_G2674.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q341_G15121",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q341_G15121.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q344_G21600",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q344_G21600.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q345_G21771",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q345_G21771.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q351_G15262",
+      "batch": "B05",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B05/Q351_G15262.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q352_G21705",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q352_G21705.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q358_G3843",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q358_G3843.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q362_G21978",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q362_G21978.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q384_G3544",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q384_G3544.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q397_G21340",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q397_G21340.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q398_G5848",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q398_G5848.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q400_G21746",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q400_G21746.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q405_G22068",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q405_G22068.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q416_G2717",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q416_G2717.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q430_G22068",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q430_G22068.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q431_G16161",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q431_G16161.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q434_G21931",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q434_G21931.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q435_G21460",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q435_G21460.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q445_G2920",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q445_G2920.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q448_G20937",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q448_G20937.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q450_G21598",
+      "batch": "B06",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B06/Q450_G21598.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q456_G4895",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q456_G4895.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q457_G20933",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q457_G20933.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q458_G21460",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q458_G21460.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q459_G4651",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q459_G4651.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q463_G21478",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q463_G21478.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q469_G2525",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q469_G2525.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q471_G2525",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q471_G2525.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q478_G4002",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q478_G4002.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q495_G1774",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q495_G1774.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q497_G1731",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q497_G1731.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q500_G21095",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q500_G21095.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q505_G21598",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q505_G21598.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q508_G1991",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q508_G1991.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q508_G17574",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q508_G17574.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q509_G20956",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q509_G20956.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q514_G3843",
+      "batch": "B07",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B07/Q514_G3843.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q519_G21530",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q519_G21530.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q530_G1327",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q530_G1327.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q530_G2525",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q530_G2525.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q555_G19084",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q555_G19084.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q579_G6145",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q579_G6145.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q583_G21156",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q583_G21156.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q586_G5234",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q586_G5234.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q594_G1339",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q594_G1339.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q594_G5191",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q594_G5191.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q595_G21924",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q595_G21924.jpg",
+      "readability": "744x488"
+    },
+    {
+      "pair_id": "Q597_G20981",
+      "batch": "B08",
+      "dest": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/path_b_123_review_sheets/B08/Q597_G20981.jpg",
+      "readability": "744x488"
+    }
+  ]
+}

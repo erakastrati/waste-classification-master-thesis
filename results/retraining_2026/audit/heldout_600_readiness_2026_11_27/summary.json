@@ -1,0 +1,224 @@
+{
+  "held_out_600_accessed": false,
+  "universe": {
+    "TrashNet_train": 2016,
+    "TrashNet_val": 492,
+    "TACO_crops": 3652,
+    "TACO_exif_sources": 1483,
+    "TACO_sources_with_included_crop": 1477,
+    "TACO_sources_without_included_crop": 6,
+    "Household": 5657,
+    "Garbage_v2": 5213,
+    "RealWaste_inherited": 3587,
+    "training_pixel_files": 20125,
+    "checkpoint_selection_files": 492,
+    "source_only_files": 1483,
+    "comparison_records": 22100
+  },
+  "taco_pixel_relation": {
+    "unchanged": 3191,
+    "modified": 376,
+    "newly_eligible": 85
+  },
+  "coverage": {
+    "method": "file or decoded-pixel SHA-256 against historical galleries; filenames ignored",
+    "file_or_pixel_bound": 21639,
+    "unbound": 461,
+    "by_dataset": {
+      "TrashNet_train": {
+        "n": 2016,
+        "file_bound": 2016,
+        "unbound": 0
+      },
+      "TrashNet_val": {
+        "n": 492,
+        "file_bound": 492,
+        "unbound": 0
+      },
+      "TACO_crops": {
+        "n": 3652,
+        "file_bound": 3191,
+        "unbound": 461
+      },
+      "Household": {
+        "n": 5657,
+        "file_bound": 5657,
+        "unbound": 0
+      },
+      "Garbage_v2": {
+        "n": 5213,
+        "file_bound": 5213,
+        "unbound": 0
+      },
+      "RealWaste": {
+        "n": 3587,
+        "file_bound": 3587,
+        "unbound": 0
+      },
+      "TACO_exif_sources": {
+        "n": 1483,
+        "file_bound": 1483,
+        "unbound": 0
+      }
+    },
+    "galleries": {
+      "trashnet": {
+        "n": 2527,
+        "historical_exif": false,
+        "historical_sift": "embedding_top5_then_sift"
+      },
+      "garbage_original": {
+        "n": 12259,
+        "historical_exif": false,
+        "historical_sift": "not_directly_sifted_prepared_variant_embedding_top5"
+      },
+      "household_raw": {
+        "n": 7500,
+        "historical_exif": false,
+        "historical_sift": "not_directly_sifted_prepared_variant_embedding_top5"
+      },
+      "realwaste_raw": {
+        "n": 3905,
+        "historical_exif": false,
+        "historical_sift": "not_directly_sifted_prepared_variant_embedding_top5"
+      },
+      "taco_crops": {
+        "n": 3601,
+        "historical_exif": false,
+        "historical_sift": "embedding_top5_then_sift"
+      },
+      "taco_full": {
+        "n": 1500,
+        "historical_exif": false,
+        "historical_sift": "exhaustive_sift_without_exif_transpose"
+      }
+    },
+    "methodological_gap": {
+      "historical_hashing_omitted_exif_transpose": true,
+      "historical_taco_crops_were_data_taco_prepared_not_display_coordinate_crops": true,
+      "historical_sift_vs_non_taco_full_was_embedding_top5_not_exhaustive": true,
+      "historical_hash_gated_retrieval_was_exclusive_for_non_taco_full": true,
+      "content_identity_does_not_equal_methodological_coverage": true,
+      "include_entire_universe_in_new_geometry_audit": true
+    }
+  },
+  "controls": {
+    "positive": {
+      "n_probes": 18,
+      "n_variants": 8,
+      "n_positive_pairs": 144,
+      "found_by_any": 143,
+      "missed": 1,
+      "by_variant": {
+        "identity_jpeg85": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 18,
+          "found_by_crop": 18,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "resize50_jpeg30": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 16,
+          "found_by_crop": 18,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "center_crop80": {
+          "n": 18,
+          "found_by_hash": 4,
+          "found_by_sift": 18,
+          "found_by_crop": 18,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "center_crop60_resized": {
+          "n": 18,
+          "found_by_hash": 0,
+          "found_by_sift": 16,
+          "found_by_crop": 2,
+          "found_without_hash_gate": 17,
+          "found_by_any": 17,
+          "missed": [
+            "data/trashNet-dataset/paper/paper281.jpg"
+          ]
+        },
+        "hflip": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 18,
+          "found_by_crop": 3,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "rotate90": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 18,
+          "found_by_crop": 1,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "brightness_contrast": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 18,
+          "found_by_crop": 18,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "squash224_jpeg85": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 15,
+          "found_by_crop": 17,
+          "found_without_hash_gate": 17,
+          "found_by_any": 18,
+          "missed": []
+        }
+      },
+      "hash_gate_alone_misses_crops": {
+        "center_crop80_hash": 4,
+        "center_crop80_no_hash_gate": 18,
+        "center_crop60_hash": 0,
+        "center_crop60_no_hash_gate": 17
+      }
+    },
+    "crop_source": {
+      "n": 6,
+      "found": 6,
+      "missed": 0
+    },
+    "negative": {
+      "n_pairs_requested": 400,
+      "n_pairs": 400,
+      "sift_mean": 0.3175,
+      "sift_p95": 2,
+      "sift_p99": 2,
+      "sift_max": 3,
+      "n_ge_weak": 0,
+      "n_ge_strong": 0,
+      "hash_confirm_screen_false_positives": 0,
+      "crop_ncc_false_positives_without_sift": 22
+    },
+    "hash_gated_retrieval_exclusive": false
+  },
+  "runtime_estimate": {
+    "control_seconds_per_pair": 0.22364279234907636,
+    "estimated_taco_exhaustive_sift_pairs": 3081000,
+    "estimated_class_stratified_sift_pairs": 2061700,
+    "estimated_hours_wall_single_process": 320.2,
+    "estimated_hours_wall_8_workers": 53.4,
+    "note": "Wall-clock shrinks with multiprocessing but not linearly. Includes hashing, exhaustive TACO crop/source SIFT, and class-stratified SIFT for other galleries. Low-texture NCC is extra."
+  },
+  "future_authorized_command": "./venv/bin/python -m src.data_audit.heldout_600_integrity_audit_2026_11_27.execute",
+  "elapsed_seconds": 149.6
+}

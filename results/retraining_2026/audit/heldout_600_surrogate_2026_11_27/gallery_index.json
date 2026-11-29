@@ -1,0 +1,268 @@
+[
+  {
+    "path": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "cardboard",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/paper/paper281.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "paper",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/glass/glass339.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "glass",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/plastic/plastic278.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/glass/glass435.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "glass",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/paper/paper162.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "paper",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/plastic/plastic32.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/cardboard/cardboard72.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "cardboard",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/household-waste/images/disposable_plastic_cutlery/real_world/Image_58.png",
+    "dataset": "Household",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/household-waste/images/magazines/real_world/Image_64.png",
+    "dataset": "Household",
+    "class_name": "paper",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+    "dataset": "Household",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+    "dataset": "Household",
+    "class_name": "glass",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/garbage-v2/original/glass/glass_794.jpg",
+    "dataset": "Garbage_v2",
+    "class_name": "glass",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+    "dataset": "Garbage_v2",
+    "class_name": "cardboard",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/garbage-v2/original/glass/glass_1371.jpg",
+    "dataset": "Garbage_v2",
+    "class_name": "glass",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+    "dataset": "Garbage_v2",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+    "dataset": "RealWaste",
+    "class_name": "cardboard",
+    "layer": "inherited_training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/realwaste-dataset/Glass/Glass_288.jpg",
+    "dataset": "RealWaste",
+    "class_name": "glass",
+    "layer": "inherited_training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/realwaste-dataset/Plastic/Plastic_448.jpg",
+    "dataset": "RealWaste",
+    "class_name": "plastic",
+    "layer": "inherited_training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/garbage-v2/original/plastic/plastic_320.jpg",
+    "dataset": "Garbage_v2",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/002951__i0979.jpg",
+    "dataset": "TACO_crops",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/metal/metal32.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "metal",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/plastic/plastic410.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/garbage-v2/original/metal/metal_815.jpg",
+    "dataset": "Garbage_v2",
+    "class_name": "metal",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/garbage-v2/original/trash/trash_428.jpg",
+    "dataset": "Garbage_v2",
+    "class_name": "trash",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/realwaste-dataset/Miscellaneous Trash/Miscellaneous Trash_300.jpg",
+    "dataset": "RealWaste",
+    "class_name": "trash",
+    "layer": "inherited_training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/realwaste-dataset/Glass/Glass_81.jpg",
+    "dataset": "RealWaste",
+    "class_name": "glass",
+    "layer": "inherited_training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/003702__i1201.jpg",
+    "dataset": "TACO_crops",
+    "class_name": "metal",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/taco-dataset/data/batch_7/000034.JPG",
+    "dataset": "TACO_exif_sources",
+    "class_name": "",
+    "layer": "source_only",
+    "apply_exif": true
+  },
+  {
+    "path": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/cardboard/002671__i0860.jpg",
+    "dataset": "TACO_crops",
+    "class_name": "cardboard",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/taco-dataset/data/batch_3/IMG_4969.JPG",
+    "dataset": "TACO_exif_sources",
+    "class_name": "",
+    "layer": "source_only",
+    "apply_exif": true
+  },
+  {
+    "path": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/002857__i0941.jpg",
+    "dataset": "TACO_crops",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/taco-dataset/data/batch_4/000073.JPG",
+    "dataset": "TACO_exif_sources",
+    "class_name": "",
+    "layer": "source_only",
+    "apply_exif": true
+  },
+  {
+    "path": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/004534__i1423.jpg",
+    "dataset": "TACO_crops",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/taco-dataset/data/batch_9/000023.jpg",
+    "dataset": "TACO_exif_sources",
+    "class_name": "",
+    "layer": "source_only",
+    "apply_exif": true
+  },
+  {
+    "path": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/cardboard/cardboard134.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "cardboard",
+    "layer": "training_pixels",
+    "apply_exif": false
+  },
+  {
+    "path": "data/trashNet-dataset/plastic/plastic334.jpg",
+    "dataset": "TrashNet_train",
+    "class_name": "plastic",
+    "layer": "training_pixels",
+    "apply_exif": false
+  }
+]

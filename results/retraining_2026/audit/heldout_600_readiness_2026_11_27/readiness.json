@@ -1,0 +1,3234 @@
+{
+  "created_at": "2026-11-27T12:38:53.247374+00:00",
+  "held_out_600_authorized": false,
+  "held_out_600_accessed": false,
+  "classifier_loaded": false,
+  "accuracy_f1_confidence_rankings": false,
+  "manifest_frozen": false,
+  "training_started": false,
+  "output_dir": "results/retraining_2026/audit/heldout_600_readiness_2026_11_27",
+  "future_authorized_output_dir": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27",
+  "forbidden_overwrite": [
+    "results/duplicate_check",
+    "results/final_dataset_audit"
+  ],
+  "planned_inventory": {
+    "held_out_authorized": false,
+    "output_dir": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27",
+    "forbidden_overwrite": [
+      "results/duplicate_check",
+      "results/final_dataset_audit"
+    ],
+    "taco_crops": 3652,
+    "taco_pixel_relation": {
+      "unchanged": 3191,
+      "modified": 376,
+      "newly_eligible": 85
+    },
+    "taco_source_photographs_in_crop_manifest": 1483,
+    "taco_sources_root": "data/taco-dataset/data",
+    "exif_policy": "ImageOps.exif_transpose on TACO sources",
+    "methods": {
+      "exact_file_sha256": true,
+      "decoded_pixel_sha256": true,
+      "phash_dhash_8_dihedral": true,
+      "hash_candidate_threshold": 12,
+      "sift_features": 400,
+      "sift_strong": 15,
+      "sift_weak": 8,
+      "exhaustive_sift_vs_taco_crops": true,
+      "exhaustive_sift_vs_exif_sources": true,
+      "class_stratified_sift_vs_other_galleries": true,
+      "hash_gated_retrieval_exclusive": false,
+      "crop_fractions": [
+        0.8,
+        0.6
+      ],
+      "min_crop_claim": 0.55,
+      "low_keypoint_not_unique": 10,
+      "positive_control": "non-held-out synthetic copies for readiness; repeat on held-out images only after authorization",
+      "negative_control": 400,
+      "manual_adjudication": true,
+      "classifier_evaluation": false
+    },
+    "identity_rule": "saved file or pixel SHA-256, never filename",
+    "remediation_policy": {
+      "before_opening_held_out": true,
+      "confirm_only": "same photograph, geometry plus visual identity",
+      "strong_sift_is_not_confirmation": true,
+      "do_not_automatically_remove_test_images": true,
+      "do_not_automatically_retrain": true,
+      "do_not_select_checkpoints_from_held_out": true,
+      "overlap_kinds": {
+        "training_pixels": "Confirmed same photograph as an image whose pixels entered training or checkpoint selection (frozen TrashNet train/val, TACO crops, Household, Garbage v2 proposal, RealWaste EXP-007 membership).",
+        "source_only": "Confirmed same photograph as a TACO source photograph that was not itself a training tensor, while a crop from that source was trained. Requires visual region review: overlap of the trained crop with the test photograph is training-pixel overlap; a disjoint region of the same source is source-only and is not automatic exclusion."
+      },
+      "if_confirmed_in": {
+        "TrashNet": [
+          "EXP-001",
+          "EXP-002",
+          "EXP-003",
+          "EXP-004",
+          "EXP-005",
+          "EXP-007",
+          "EXP-008",
+          "EXP-009",
+          "EXP-010",
+          "EXP-011"
+        ],
+        "TACO": [
+          "EXP-005",
+          "EXP-007",
+          "EXP-008",
+          "EXP-009",
+          "EXP-010",
+          "EXP-011"
+        ],
+        "RealWaste_inherited_checkpoint": [
+          "EXP-007",
+          "EXP-008",
+          "EXP-009",
+          "EXP-010",
+          "EXP-011"
+        ],
+        "Household": [
+          "EXP-008",
+          "EXP-009",
+          "EXP-010",
+          "EXP-011"
+        ],
+        "Garbage_v2": [
+          "EXP-011"
+        ]
+      },
+      "inference_only_also_affected": {
+        "EXP-009": "TTA inference on EXP-008 weights; inherits EXP-008 training exposure",
+        "EXP-010": "ensemble of EXP-005, EXP-007, EXP-008; inherits those three exposures"
+      },
+      "retrain_from": {
+        "TACO": "new EXP-005, then EXP-007, EXP-008, EXP-011; re-evaluate EXP-009/010 after new parents",
+        "Garbage_v2": "new EXP-011 only, after membership repair; EXP-009/010 unchanged unless also hit",
+        "TrashNet": "new EXP-001\u2013004 freeze review, then the chain, then EXP-009/010",
+        "Household": "new EXP-008, then EXP-011; re-evaluate EXP-009/010",
+        "RealWaste_inherited_checkpoint": "new EXP-007, then EXP-008, EXP-011; re-evaluate EXP-009/010",
+        "source_only_TACO": "adjudicate crop-region overlap before any retraining decision"
+      },
+      "do_not": [
+        "use the 600-image set for checkpoint selection",
+        "score classifiers during the integrity audit",
+        "overwrite results/duplicate_check or results/final_dataset_audit",
+        "infer content identity from filenames",
+        "automatically delete or replace held-out images",
+        "automatically drop training files or freeze a new manifest from held-out findings",
+        "treat strong SIFT as confirmation"
+      ]
+    },
+    "held_out_root_name": "data/real_test_dataset"
+  },
+  "universe": {
+    "TrashNet_train": 2016,
+    "TrashNet_val": 492,
+    "TACO_crops": 3652,
+    "TACO_exif_sources": 1483,
+    "TACO_sources_with_included_crop": 1477,
+    "TACO_sources_without_included_crop": 6,
+    "Household": 5657,
+    "Garbage_v2": 5213,
+    "RealWaste_inherited": 3587,
+    "training_pixel_files": 20125,
+    "checkpoint_selection_files": 492,
+    "source_only_files": 1483,
+    "comparison_records": 22100
+  },
+  "taco_pixel_relation": {
+    "unchanged": 3191,
+    "modified": 376,
+    "newly_eligible": 85
+  },
+  "inference_only_exposure": {
+    "EXP-009": [
+      "TrashNet",
+      "TACO",
+      "RealWaste",
+      "Household"
+    ],
+    "EXP-010": [
+      "TrashNet",
+      "TACO",
+      "RealWaste",
+      "Household"
+    ]
+  },
+  "coverage": {
+    "method": "file or decoded-pixel SHA-256 against historical galleries; filenames ignored",
+    "file_or_pixel_bound": 21639,
+    "unbound": 461,
+    "by_dataset": {
+      "TrashNet_train": {
+        "n": 2016,
+        "file_bound": 2016,
+        "unbound": 0
+      },
+      "TrashNet_val": {
+        "n": 492,
+        "file_bound": 492,
+        "unbound": 0
+      },
+      "TACO_crops": {
+        "n": 3652,
+        "file_bound": 3191,
+        "unbound": 461
+      },
+      "Household": {
+        "n": 5657,
+        "file_bound": 5657,
+        "unbound": 0
+      },
+      "Garbage_v2": {
+        "n": 5213,
+        "file_bound": 5213,
+        "unbound": 0
+      },
+      "RealWaste": {
+        "n": 3587,
+        "file_bound": 3587,
+        "unbound": 0
+      },
+      "TACO_exif_sources": {
+        "n": 1483,
+        "file_bound": 1483,
+        "unbound": 0
+      }
+    },
+    "galleries": {
+      "trashnet": {
+        "n": 2527,
+        "historical_exif": false,
+        "historical_sift": "embedding_top5_then_sift"
+      },
+      "garbage_original": {
+        "n": 12259,
+        "historical_exif": false,
+        "historical_sift": "not_directly_sifted_prepared_variant_embedding_top5"
+      },
+      "household_raw": {
+        "n": 7500,
+        "historical_exif": false,
+        "historical_sift": "not_directly_sifted_prepared_variant_embedding_top5"
+      },
+      "realwaste_raw": {
+        "n": 3905,
+        "historical_exif": false,
+        "historical_sift": "not_directly_sifted_prepared_variant_embedding_top5"
+      },
+      "taco_crops": {
+        "n": 3601,
+        "historical_exif": false,
+        "historical_sift": "embedding_top5_then_sift"
+      },
+      "taco_full": {
+        "n": 1500,
+        "historical_exif": false,
+        "historical_sift": "exhaustive_sift_without_exif_transpose"
+      }
+    },
+    "methodological_gap": {
+      "historical_hashing_omitted_exif_transpose": true,
+      "historical_taco_crops_were_data_taco_prepared_not_display_coordinate_crops": true,
+      "historical_sift_vs_non_taco_full_was_embedding_top5_not_exhaustive": true,
+      "historical_hash_gated_retrieval_was_exclusive_for_non_taco_full": true,
+      "content_identity_does_not_equal_methodological_coverage": true,
+      "include_entire_universe_in_new_geometry_audit": true
+    }
+  },
+  "controls": {
+    "positive": {
+      "n_probes": 18,
+      "n_variants": 8,
+      "n_positive_pairs": 144,
+      "found_by_any": 143,
+      "missed": 1,
+      "by_variant": {
+        "identity_jpeg85": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 18,
+          "found_by_crop": 18,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "resize50_jpeg30": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 16,
+          "found_by_crop": 18,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "center_crop80": {
+          "n": 18,
+          "found_by_hash": 4,
+          "found_by_sift": 18,
+          "found_by_crop": 18,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "center_crop60_resized": {
+          "n": 18,
+          "found_by_hash": 0,
+          "found_by_sift": 16,
+          "found_by_crop": 2,
+          "found_without_hash_gate": 17,
+          "found_by_any": 17,
+          "missed": [
+            "data/trashNet-dataset/paper/paper281.jpg"
+          ]
+        },
+        "hflip": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 18,
+          "found_by_crop": 3,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "rotate90": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 18,
+          "found_by_crop": 1,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "brightness_contrast": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 18,
+          "found_by_crop": 18,
+          "found_without_hash_gate": 18,
+          "found_by_any": 18,
+          "missed": []
+        },
+        "squash224_jpeg85": {
+          "n": 18,
+          "found_by_hash": 18,
+          "found_by_sift": 15,
+          "found_by_crop": 17,
+          "found_without_hash_gate": 17,
+          "found_by_any": 18,
+          "missed": []
+        }
+      },
+      "hash_gate_alone_misses_crops": {
+        "center_crop80_hash": 4,
+        "center_crop80_no_hash_gate": 18,
+        "center_crop60_hash": 0,
+        "center_crop60_no_hash_gate": 17
+      }
+    },
+    "crop_source": {
+      "n": 6,
+      "found": 6,
+      "missed": 0
+    },
+    "negative": {
+      "n_pairs_requested": 400,
+      "n_pairs": 400,
+      "sift_mean": 0.3175,
+      "sift_p95": 2,
+      "sift_p99": 2,
+      "sift_max": 3,
+      "n_ge_weak": 0,
+      "n_ge_strong": 0,
+      "hash_confirm_screen_false_positives": 0,
+      "crop_ncc_false_positives_without_sift": 22
+    },
+    "hash_gated_retrieval_exclusive": false
+  },
+  "control_details_positive": [
+    {
+      "probe": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9997812349045702,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 177,
+        "sift_band": "strong",
+        "crop_ncc": 0.981636106967926,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9982519058605565,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 33,
+        "sift_band": "strong",
+        "crop_ncc": 0.9635216593742371,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 14,
+        "zncc": 0.6765979317029168,
+        "hash_band": "below_review",
+        "sift_inliers": 200,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 18,
+        "zncc": 0.5196159829647039,
+        "hash_band": "below_review",
+        "sift_inliers": 100,
+        "sift_band": "strong",
+        "crop_ncc": 0.405414879322052,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 212,
+        "sift_band": "strong",
+        "crop_ncc": 0.32674968242645264,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 202,
+        "sift_band": "strong",
+        "crop_ncc": 0.12412969022989273,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9995806629664605,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 201,
+        "sift_band": "strong",
+        "crop_ncc": 0.9816638231277466,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/cardboard/cardboard185.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.998961546037907,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 11,
+        "sift_band": "weak",
+        "crop_ncc": 0.7614201903343201,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper281.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999025207913256,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 20,
+        "sift_band": "strong",
+        "crop_ncc": 0.9988799095153809,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper281.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9992722298408425,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 5,
+        "sift_band": "below",
+        "crop_ncc": 0.9943193197250366,
+        "found_by_hash": true,
+        "found_by_sift": false,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper281.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 9,
+        "zncc": 0.8314045231890514,
+        "hash_band": "review",
+        "sift_inliers": 29,
+        "sift_band": "strong",
+        "crop_ncc": 0.9999984502792358,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper281.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 20,
+        "zncc": 0.5679239486356156,
+        "hash_band": "below_review",
+        "sift_inliers": 0,
+        "sift_band": "below",
+        "crop_ncc": 0.5352842807769775,
+        "found_by_hash": false,
+        "found_by_sift": false,
+        "found_by_crop": false,
+        "found_without_hash_gate": false,
+        "found_by_any": false,
+        "low_texture": true
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper281.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 38,
+        "sift_band": "strong",
+        "crop_ncc": -0.6319648027420044,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper281.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 36,
+        "sift_band": "strong",
+        "crop_ncc": 0.1739943027496338,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper281.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 3,
+        "zncc": 0.9627857833756497,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 10,
+        "sift_band": "weak",
+        "crop_ncc": 0.9586431384086609,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper281.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9997805999488455,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 0,
+        "sift_band": "below",
+        "crop_ncc": 0.8895550966262817,
+        "found_by_hash": true,
+        "found_by_sift": false,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass339.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999536541772066,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 11,
+        "sift_band": "weak",
+        "crop_ncc": 0.9994468092918396,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass339.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9996496558617666,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 0,
+        "sift_band": "below",
+        "crop_ncc": 0.9974235892295837,
+        "found_by_hash": true,
+        "found_by_sift": false,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass339.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 4,
+        "zncc": 0.8754476990238258,
+        "hash_band": "review",
+        "sift_inliers": 17,
+        "sift_band": "strong",
+        "crop_ncc": 0.999999463558197,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass339.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 14,
+        "zncc": 0.6472975749624522,
+        "hash_band": "below_review",
+        "sift_inliers": 0,
+        "sift_band": "below",
+        "crop_ncc": 0.6437183022499084,
+        "found_by_hash": false,
+        "found_by_sift": false,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass339.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 17,
+        "sift_band": "strong",
+        "crop_ncc": 0.7688050270080566,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass339.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 13,
+        "sift_band": "weak",
+        "crop_ncc": 0.5506166219711304,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass339.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 4,
+        "zncc": 0.9770209002836784,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 13,
+        "sift_band": "weak",
+        "crop_ncc": 0.9772964715957642,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass339.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998863417292077,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 0,
+        "sift_band": "below",
+        "crop_ncc": 0.928071916103363,
+        "found_by_hash": true,
+        "found_by_sift": false,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/plastic/plastic278.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999629380823359,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 188,
+        "sift_band": "strong",
+        "crop_ncc": 0.9989961385726929,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/plastic/plastic278.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 1,
+        "zncc": 0.9996273058924611,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 41,
+        "sift_band": "strong",
+        "crop_ncc": 0.9957110285758972,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/plastic/plastic278.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 9,
+        "zncc": 0.8631162020257399,
+        "hash_band": "review",
+        "sift_inliers": 168,
+        "sift_band": "strong",
+        "crop_ncc": 0.9999999403953552,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/plastic/plastic278.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 17,
+        "zncc": 0.6731416976205592,
+        "hash_band": "below_review",
+        "sift_inliers": 82,
+        "sift_band": "strong",
+        "crop_ncc": 0.6508214473724365,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/plastic/plastic278.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 231,
+        "sift_band": "strong",
+        "crop_ncc": -0.0855993703007698,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/plastic/plastic278.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 225,
+        "sift_band": "strong",
+        "crop_ncc": 0.3217637836933136,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/plastic/plastic278.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 2,
+        "zncc": 0.9934768884215532,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 205,
+        "sift_band": "strong",
+        "crop_ncc": 0.9923314452171326,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/plastic/plastic278.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998593786485063,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 13,
+        "sift_band": "weak",
+        "crop_ncc": 0.9348199367523193,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass435.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999299701891554,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 245,
+        "sift_band": "strong",
+        "crop_ncc": 0.9871464371681213,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass435.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9994162155153701,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 24,
+        "sift_band": "strong",
+        "crop_ncc": 0.9767661690711975,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass435.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 10,
+        "zncc": 0.8041094198225558,
+        "hash_band": "review",
+        "sift_inliers": 240,
+        "sift_band": "strong",
+        "crop_ncc": 0.9999992847442627,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass435.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 22,
+        "zncc": 0.4129747478861158,
+        "hash_band": "below_review",
+        "sift_inliers": 99,
+        "sift_band": "strong",
+        "crop_ncc": 0.35325494408607483,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass435.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 299,
+        "sift_band": "strong",
+        "crop_ncc": -0.4117196798324585,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass435.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 287,
+        "sift_band": "strong",
+        "crop_ncc": 0.17345327138900757,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass435.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 2,
+        "zncc": 0.9841240620664035,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 209,
+        "sift_band": "strong",
+        "crop_ncc": 0.9710226058959961,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/glass/glass435.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9997895798306132,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 10,
+        "sift_band": "weak",
+        "crop_ncc": 0.7539024949073792,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper162.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999747951917174,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 294,
+        "sift_band": "strong",
+        "crop_ncc": 0.9937068819999695,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper162.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998321901440612,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 91,
+        "sift_band": "strong",
+        "crop_ncc": 0.9858630299568176,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper162.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 14,
+        "zncc": 0.6714777280771613,
+        "hash_band": "below_review",
+        "sift_inliers": 285,
+        "sift_band": "strong",
+        "crop_ncc": 0.9999998211860657,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper162.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 23,
+        "zncc": 0.39003072245017717,
+        "hash_band": "below_review",
+        "sift_inliers": 143,
+        "sift_band": "strong",
+        "crop_ncc": 0.23038458824157715,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper162.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 332,
+        "sift_band": "strong",
+        "crop_ncc": 0.25957348942756653,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper162.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 311,
+        "sift_band": "strong",
+        "crop_ncc": 0.2316979616880417,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper162.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 2,
+        "zncc": 0.9829909723455142,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 237,
+        "sift_band": "strong",
+        "crop_ncc": 0.9756888747215271,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/trashNet-dataset/paper/paper162.jpg",
+      "dataset": "TrashNet_train",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998845863599913,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 23,
+        "sift_band": "strong",
+        "crop_ncc": 0.7029954791069031,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/trash/002311__i0732.jpg",
+      "dataset": "TACO_crops",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998977196751462,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 295,
+        "sift_band": "strong",
+        "crop_ncc": 0.9331019520759583,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/trash/002311__i0732.jpg",
+      "dataset": "TACO_crops",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.998304455672445,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 49,
+        "sift_band": "strong",
+        "crop_ncc": 0.8822696805000305,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/trash/002311__i0732.jpg",
+      "dataset": "TACO_crops",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 14,
+        "zncc": 0.2639742189654779,
+        "hash_band": "below_review",
+        "sift_inliers": 185,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/trash/002311__i0732.jpg",
+      "dataset": "TACO_crops",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 20,
+        "zncc": 0.10332933272786562,
+        "hash_band": "below_review",
+        "sift_inliers": 82,
+        "sift_band": "strong",
+        "crop_ncc": -0.07245584577322006,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/trash/002311__i0732.jpg",
+      "dataset": "TACO_crops",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 335,
+        "sift_band": "strong",
+        "crop_ncc": 0.12192996591329575,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/trash/002311__i0732.jpg",
+      "dataset": "TACO_crops",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 307,
+        "sift_band": "strong",
+        "crop_ncc": 0.11716624349355698,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/trash/002311__i0732.jpg",
+      "dataset": "TACO_crops",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9992709919423681,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 317,
+        "sift_band": "strong",
+        "crop_ncc": 0.9335650205612183,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/trash/002311__i0732.jpg",
+      "dataset": "TACO_crops",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9994500451579184,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 3,
+        "sift_band": "below",
+        "crop_ncc": 0.34507524967193604,
+        "found_by_hash": true,
+        "found_by_sift": false,
+        "found_by_crop": false,
+        "found_without_hash_gate": false,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/001634__i0460.jpg",
+      "dataset": "TACO_crops",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.999946301386385,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 286,
+        "sift_band": "strong",
+        "crop_ncc": 0.9804296493530273,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/001634__i0460.jpg",
+      "dataset": "TACO_crops",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998083131960417,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 178,
+        "sift_band": "strong",
+        "crop_ncc": 0.9557777643203735,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/001634__i0460.jpg",
+      "dataset": "TACO_crops",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 16,
+        "zncc": 0.35473450243871324,
+        "hash_band": "below_review",
+        "sift_inliers": 141,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/001634__i0460.jpg",
+      "dataset": "TACO_crops",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 26,
+        "zncc": -0.018899795005530032,
+        "hash_band": "below_review",
+        "sift_inliers": 54,
+        "sift_band": "strong",
+        "crop_ncc": -0.008362642489373684,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/001634__i0460.jpg",
+      "dataset": "TACO_crops",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 298,
+        "sift_band": "strong",
+        "crop_ncc": 0.08192397654056549,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/001634__i0460.jpg",
+      "dataset": "TACO_crops",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 282,
+        "sift_band": "strong",
+        "crop_ncc": 0.11527825891971588,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/001634__i0460.jpg",
+      "dataset": "TACO_crops",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.999154082892317,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 263,
+        "sift_band": "strong",
+        "crop_ncc": 0.9796348214149475,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/001634__i0460.jpg",
+      "dataset": "TACO_crops",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9995060819174421,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 20,
+        "sift_band": "strong",
+        "crop_ncc": 0.6619879603385925,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/002283__i0722.jpg",
+      "dataset": "TACO_crops",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999780557919508,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 285,
+        "sift_band": "strong",
+        "crop_ncc": 0.977272093296051,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/002283__i0722.jpg",
+      "dataset": "TACO_crops",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998110652634312,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 78,
+        "sift_band": "strong",
+        "crop_ncc": 0.9635022282600403,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/002283__i0722.jpg",
+      "dataset": "TACO_crops",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 19,
+        "zncc": 0.6230702070529706,
+        "hash_band": "below_review",
+        "sift_inliers": 161,
+        "sift_band": "strong",
+        "crop_ncc": 0.9999998807907104,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/002283__i0722.jpg",
+      "dataset": "TACO_crops",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 21,
+        "zncc": 0.4620997851334877,
+        "hash_band": "below_review",
+        "sift_inliers": 41,
+        "sift_band": "strong",
+        "crop_ncc": 0.4227953255176544,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/002283__i0722.jpg",
+      "dataset": "TACO_crops",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 335,
+        "sift_band": "strong",
+        "crop_ncc": 0.05664264038205147,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/002283__i0722.jpg",
+      "dataset": "TACO_crops",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 311,
+        "sift_band": "strong",
+        "crop_ncc": 0.26541370153427124,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/002283__i0722.jpg",
+      "dataset": "TACO_crops",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 1,
+        "zncc": 0.9829867885823416,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 235,
+        "sift_band": "strong",
+        "crop_ncc": 0.9557521343231201,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/metal/002283__i0722.jpg",
+      "dataset": "TACO_crops",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9997921481475919,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 22,
+        "sift_band": "strong",
+        "crop_ncc": 0.7485323548316956,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/000172__i0073.jpg",
+      "dataset": "TACO_crops",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999777414981581,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 297,
+        "sift_band": "strong",
+        "crop_ncc": 0.9958928823471069,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/000172__i0073.jpg",
+      "dataset": "TACO_crops",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9996667051402486,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 243,
+        "sift_band": "strong",
+        "crop_ncc": 0.9903675317764282,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/000172__i0073.jpg",
+      "dataset": "TACO_crops",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 13,
+        "zncc": 0.4498777011124206,
+        "hash_band": "below_review",
+        "sift_inliers": 176,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/000172__i0073.jpg",
+      "dataset": "TACO_crops",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 16,
+        "zncc": 0.1595463316046633,
+        "hash_band": "below_review",
+        "sift_inliers": 139,
+        "sift_band": "strong",
+        "crop_ncc": 0.11207862198352814,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/000172__i0073.jpg",
+      "dataset": "TACO_crops",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 313,
+        "sift_band": "strong",
+        "crop_ncc": 0.4658626616001129,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/000172__i0073.jpg",
+      "dataset": "TACO_crops",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 279,
+        "sift_band": "strong",
+        "crop_ncc": 0.2497064620256424,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/000172__i0073.jpg",
+      "dataset": "TACO_crops",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 4,
+        "zncc": 0.9778966334694266,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 216,
+        "sift_band": "strong",
+        "crop_ncc": 0.9712042808532715,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/000172__i0073.jpg",
+      "dataset": "TACO_crops",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9997675842068804,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 17,
+        "sift_band": "strong",
+        "crop_ncc": 0.6815264821052551,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+      "dataset": "Household",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999236430688037,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 70,
+        "sift_band": "strong",
+        "crop_ncc": 0.9908585548400879,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+      "dataset": "Household",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9991848249777463,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 19,
+        "sift_band": "strong",
+        "crop_ncc": 0.9887213706970215,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+      "dataset": "Household",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 12,
+        "zncc": 0.6990360193187031,
+        "hash_band": "below_review",
+        "sift_inliers": 74,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+      "dataset": "Household",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 20,
+        "zncc": 0.3952774846705563,
+        "hash_band": "below_review",
+        "sift_inliers": 32,
+        "sift_band": "strong",
+        "crop_ncc": 0.3873061239719391,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+      "dataset": "Household",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 94,
+        "sift_band": "strong",
+        "crop_ncc": 0.240835040807724,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+      "dataset": "Household",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 91,
+        "sift_band": "strong",
+        "crop_ncc": 0.11740951985120773,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+      "dataset": "Household",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 2,
+        "zncc": 0.9640819636630956,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 22,
+        "sift_band": "strong",
+        "crop_ncc": 0.9567736983299255,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/plastic_cup_lids/real_world/Image_233.png",
+      "dataset": "Household",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998435467610706,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 51,
+        "sift_band": "strong",
+        "crop_ncc": 0.9926846027374268,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+      "dataset": "Household",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999796902164968,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 297,
+        "sift_band": "strong",
+        "crop_ncc": 0.9858682751655579,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+      "dataset": "Household",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9997671566120611,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 93,
+        "sift_band": "strong",
+        "crop_ncc": 0.9771658182144165,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+      "dataset": "Household",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 15,
+        "zncc": 0.5383669965119054,
+        "hash_band": "below_review",
+        "sift_inliers": 286,
+        "sift_band": "strong",
+        "crop_ncc": 0.9999999403953552,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+      "dataset": "Household",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 24,
+        "zncc": 0.12681871174424078,
+        "hash_band": "below_review",
+        "sift_inliers": 149,
+        "sift_band": "strong",
+        "crop_ncc": 0.11084093898534775,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+      "dataset": "Household",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 341,
+        "sift_band": "strong",
+        "crop_ncc": 0.762323796749115,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+      "dataset": "Household",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 319,
+        "sift_band": "strong",
+        "crop_ncc": 0.2306254357099533,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+      "dataset": "Household",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.970238350011826,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 281,
+        "sift_band": "strong",
+        "crop_ncc": 0.9541854858398438,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/glass_food_jars/real_world/Image_155.png",
+      "dataset": "Household",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9997642018936467,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 226,
+        "sift_band": "strong",
+        "crop_ncc": 0.9874895215034485,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/magazines/real_world/Image_172.png",
+      "dataset": "Household",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999426779419849,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 274,
+        "sift_band": "strong",
+        "crop_ncc": 0.9626621007919312,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/magazines/real_world/Image_172.png",
+      "dataset": "Household",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9995316430614025,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 90,
+        "sift_band": "strong",
+        "crop_ncc": 0.956287145614624,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/magazines/real_world/Image_172.png",
+      "dataset": "Household",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 14,
+        "zncc": 0.4321328929207293,
+        "hash_band": "below_review",
+        "sift_inliers": 286,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/magazines/real_world/Image_172.png",
+      "dataset": "Household",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 22,
+        "zncc": 0.2077441222056471,
+        "hash_band": "below_review",
+        "sift_inliers": 114,
+        "sift_band": "strong",
+        "crop_ncc": 0.03842581436038017,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/magazines/real_world/Image_172.png",
+      "dataset": "Household",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 316,
+        "sift_band": "strong",
+        "crop_ncc": 0.37639278173446655,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/magazines/real_world/Image_172.png",
+      "dataset": "Household",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 298,
+        "sift_band": "strong",
+        "crop_ncc": 0.05291499197483063,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/magazines/real_world/Image_172.png",
+      "dataset": "Household",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 2,
+        "zncc": 0.9783672886195787,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 196,
+        "sift_band": "strong",
+        "crop_ncc": 0.9394260048866272,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/household-waste/images/magazines/real_world/Image_172.png",
+      "dataset": "Household",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9994757833905012,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 198,
+        "sift_band": "strong",
+        "crop_ncc": 0.9685702323913574,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999849582705136,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 271,
+        "sift_band": "strong",
+        "crop_ncc": 0.982557475566864,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9995909493323383,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 60,
+        "sift_band": "strong",
+        "crop_ncc": 0.9734345078468323,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 8,
+        "zncc": 0.6371111403851154,
+        "hash_band": "below_review",
+        "sift_inliers": 292,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 21,
+        "zncc": 0.4159703519493785,
+        "hash_band": "below_review",
+        "sift_inliers": 79,
+        "sift_band": "strong",
+        "crop_ncc": 0.3435634672641754,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 307,
+        "sift_band": "strong",
+        "crop_ncc": 0.5857230424880981,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 289,
+        "sift_band": "strong",
+        "crop_ncc": 0.06570716202259064,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 4,
+        "zncc": 0.9881294603478025,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 175,
+        "sift_band": "strong",
+        "crop_ncc": 0.9668465256690979,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/cardboard/cardboard_599.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9995001656203149,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 70,
+        "sift_band": "strong",
+        "crop_ncc": 0.9727055430412292,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/glass/glass_1371.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.999716984125918,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 298,
+        "sift_band": "strong",
+        "crop_ncc": 0.985308051109314,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/glass/glass_1371.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9982552091540801,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 189,
+        "sift_band": "strong",
+        "crop_ncc": 0.956888735294342,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/glass/glass_1371.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 11,
+        "zncc": 0.6206082116724441,
+        "hash_band": "below_review",
+        "sift_inliers": 181,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/glass/glass_1371.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 22,
+        "zncc": 0.171837913346772,
+        "hash_band": "below_review",
+        "sift_inliers": 93,
+        "sift_band": "strong",
+        "crop_ncc": 0.11933698505163193,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/glass/glass_1371.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 317,
+        "sift_band": "strong",
+        "crop_ncc": 0.35906729102134705,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/glass/glass_1371.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 303,
+        "sift_band": "strong",
+        "crop_ncc": 0.21035639941692352,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/glass/glass_1371.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9888667395827588,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 122,
+        "sift_band": "strong",
+        "crop_ncc": 0.9535010457038879,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/glass/glass_1371.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9985816513380559,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 11,
+        "sift_band": "weak",
+        "crop_ncc": 0.6153309345245361,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999826542721926,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 172,
+        "sift_band": "strong",
+        "crop_ncc": 0.9954805970191956,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998735798235807,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 124,
+        "sift_band": "strong",
+        "crop_ncc": 0.9932870268821716,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 16,
+        "zncc": 0.5282092939614039,
+        "hash_band": "below_review",
+        "sift_inliers": 133,
+        "sift_band": "strong",
+        "crop_ncc": 0.9999999403953552,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 20,
+        "zncc": 0.2184544354280891,
+        "hash_band": "below_review",
+        "sift_inliers": 103,
+        "sift_band": "strong",
+        "crop_ncc": 0.18735872209072113,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 184,
+        "sift_band": "strong",
+        "crop_ncc": 0.21113261580467224,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 168,
+        "sift_band": "strong",
+        "crop_ncc": 0.27528059482574463,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9972082537459717,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 126,
+        "sift_band": "strong",
+        "crop_ncc": 0.992367148399353,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/garbage-v2/original/plastic/plastic_1180.jpg",
+      "dataset": "Garbage_v2",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998113688158645,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 13,
+        "sift_band": "weak",
+        "crop_ncc": 0.8100451827049255,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+      "dataset": "RealWaste",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9998724721541586,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 256,
+        "sift_band": "strong",
+        "crop_ncc": 0.9363850951194763,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+      "dataset": "RealWaste",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9993909345512141,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 64,
+        "sift_band": "strong",
+        "crop_ncc": 0.9574069380760193,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+      "dataset": "RealWaste",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 10,
+        "zncc": 0.53636332669136,
+        "hash_band": "below_review",
+        "sift_inliers": 194,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+      "dataset": "RealWaste",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 24,
+        "zncc": 0.2697748387312355,
+        "hash_band": "below_review",
+        "sift_inliers": 35,
+        "sift_band": "strong",
+        "crop_ncc": 0.19906778633594513,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+      "dataset": "RealWaste",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 309,
+        "sift_band": "strong",
+        "crop_ncc": -0.18385551869869232,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+      "dataset": "RealWaste",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 297,
+        "sift_band": "strong",
+        "crop_ncc": -0.010292516089975834,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+      "dataset": "RealWaste",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 1,
+        "zncc": 0.9977459959798235,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 265,
+        "sift_band": "strong",
+        "crop_ncc": 0.9365614056587219,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Cardboard/Cardboard_224.jpg",
+      "dataset": "RealWaste",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9996302786916059,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 55,
+        "sift_band": "strong",
+        "crop_ncc": 0.9586840271949768,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Glass/Glass_288.jpg",
+      "dataset": "RealWaste",
+      "variant": "identity_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9999081373798899,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 261,
+        "sift_band": "strong",
+        "crop_ncc": 0.9688466191291809,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Glass/Glass_288.jpg",
+      "dataset": "RealWaste",
+      "variant": "resize50_jpeg30",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9995487666406266,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 63,
+        "sift_band": "strong",
+        "crop_ncc": 0.9744756817817688,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Glass/Glass_288.jpg",
+      "dataset": "RealWaste",
+      "variant": "center_crop80",
+      "true_pair": {
+        "min_hash": 12,
+        "zncc": 0.6127789863265675,
+        "hash_band": "below_review",
+        "sift_inliers": 186,
+        "sift_band": "strong",
+        "crop_ncc": 1.0,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Glass/Glass_288.jpg",
+      "dataset": "RealWaste",
+      "variant": "center_crop60_resized",
+      "true_pair": {
+        "min_hash": 23,
+        "zncc": 0.261989541843953,
+        "hash_band": "below_review",
+        "sift_inliers": 83,
+        "sift_band": "strong",
+        "crop_ncc": 0.2181747406721115,
+        "found_by_hash": false,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Glass/Glass_288.jpg",
+      "dataset": "RealWaste",
+      "variant": "hflip",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 325,
+        "sift_band": "strong",
+        "crop_ncc": 0.45752453804016113,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Glass/Glass_288.jpg",
+      "dataset": "RealWaste",
+      "variant": "rotate90",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 1.0,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 313,
+        "sift_band": "strong",
+        "crop_ncc": 0.08202443271875381,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": false,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Glass/Glass_288.jpg",
+      "dataset": "RealWaste",
+      "variant": "brightness_contrast",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.9984533970645711,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 274,
+        "sift_band": "strong",
+        "crop_ncc": 0.9686989784240723,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    },
+    {
+      "probe": "data/realwaste-dataset/Glass/Glass_288.jpg",
+      "dataset": "RealWaste",
+      "variant": "squash224_jpeg85",
+      "true_pair": {
+        "min_hash": 0,
+        "zncc": 0.999534403031803,
+        "hash_band": "confirm_screen",
+        "sift_inliers": 62,
+        "sift_band": "strong",
+        "crop_ncc": 0.976154088973999,
+        "found_by_hash": true,
+        "found_by_sift": true,
+        "found_by_crop": true,
+        "found_without_hash_gate": true,
+        "found_by_any": true,
+        "low_texture": false
+      }
+    }
+  ],
+  "control_details_crop_source": [
+    {
+      "crop": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/004505__i1408.jpg",
+      "source": "data/taco-dataset/data/batch_9/000008.jpg",
+      "sift_inliers": 3,
+      "crop_ncc": 0.999265193939209,
+      "found_by_hash": false,
+      "found_without_hash_gate": true,
+      "found": true,
+      "max_unrelated_source_inliers": 0
+    },
+    {
+      "crop": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/002622__i0846.jpg",
+      "source": "data/taco-dataset/data/batch_3/IMG_4924.JPG",
+      "sift_inliers": 0,
+      "crop_ncc": 0.9979376196861267,
+      "found_by_hash": false,
+      "found_without_hash_gate": true,
+      "found": true,
+      "max_unrelated_source_inliers": 0
+    },
+    {
+      "crop": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/paper/000242__i0090.jpg",
+      "source": "data/taco-dataset/data/batch_1/000117.JPG",
+      "sift_inliers": 0,
+      "crop_ncc": 0.9993258118629456,
+      "found_by_hash": false,
+      "found_without_hash_gate": true,
+      "found": true,
+      "max_unrelated_source_inliers": 0
+    },
+    {
+      "crop": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/plastic/002793__i0891.jpg",
+      "source": "data/taco-dataset/data/batch_4/000014.JPG",
+      "sift_inliers": 0,
+      "crop_ncc": 0.9979366660118103,
+      "found_by_hash": false,
+      "found_without_hash_gate": true,
+      "found": true,
+      "max_unrelated_source_inliers": 0
+    },
+    {
+      "crop": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/glass/001859__i0598.jpg",
+      "source": "data/taco-dataset/data/batch_14/000097.jpg",
+      "sift_inliers": 0,
+      "crop_ncc": 0.9996392726898193,
+      "found_by_hash": false,
+      "found_without_hash_gate": true,
+      "found": true,
+      "max_unrelated_source_inliers": 0
+    },
+    {
+      "crop": "results/retraining_2026/candidate_datasets/taco_display_coordinates_2026_11_26/crops/paper/004660__i1467.jpg",
+      "source": "data/taco-dataset/data/batch_9/000067.jpg",
+      "sift_inliers": 0,
+      "crop_ncc": 0.9990679621696472,
+      "found_by_hash": false,
+      "found_without_hash_gate": true,
+      "found": true,
+      "max_unrelated_source_inliers": 0
+    }
+  ],
+  "remediation_policy": {
+    "before_opening_held_out": true,
+    "confirm_only": "same photograph, geometry plus visual identity",
+    "strong_sift_is_not_confirmation": true,
+    "do_not_automatically_remove_test_images": true,
+    "do_not_automatically_retrain": true,
+    "do_not_select_checkpoints_from_held_out": true,
+    "overlap_kinds": {
+      "training_pixels": "Confirmed same photograph as an image whose pixels entered training or checkpoint selection (frozen TrashNet train/val, TACO crops, Household, Garbage v2 proposal, RealWaste EXP-007 membership).",
+      "source_only": "Confirmed same photograph as a TACO source photograph that was not itself a training tensor, while a crop from that source was trained. Requires visual region review: overlap of the trained crop with the test photograph is training-pixel overlap; a disjoint region of the same source is source-only and is not automatic exclusion."
+    },
+    "if_confirmed_in": {
+      "TrashNet": [
+        "EXP-001",
+        "EXP-002",
+        "EXP-003",
+        "EXP-004",
+        "EXP-005",
+        "EXP-007",
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "TACO": [
+        "EXP-005",
+        "EXP-007",
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "RealWaste_inherited_checkpoint": [
+        "EXP-007",
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "Household": [
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011"
+      ],
+      "Garbage_v2": [
+        "EXP-011"
+      ]
+    },
+    "inference_only_also_affected": {
+      "EXP-009": "TTA inference on EXP-008 weights; inherits EXP-008 training exposure",
+      "EXP-010": "ensemble of EXP-005, EXP-007, EXP-008; inherits those three exposures"
+    },
+    "retrain_from": {
+      "TACO": "new EXP-005, then EXP-007, EXP-008, EXP-011; re-evaluate EXP-009/010 after new parents",
+      "Garbage_v2": "new EXP-011 only, after membership repair; EXP-009/010 unchanged unless also hit",
+      "TrashNet": "new EXP-001\u2013004 freeze review, then the chain, then EXP-009/010",
+      "Household": "new EXP-008, then EXP-011; re-evaluate EXP-009/010",
+      "RealWaste_inherited_checkpoint": "new EXP-007, then EXP-008, EXP-011; re-evaluate EXP-009/010",
+      "source_only_TACO": "adjudicate crop-region overlap before any retraining decision"
+    },
+    "do_not": [
+      "use the 600-image set for checkpoint selection",
+      "score classifiers during the integrity audit",
+      "overwrite results/duplicate_check or results/final_dataset_audit",
+      "infer content identity from filenames",
+      "automatically delete or replace held-out images",
+      "automatically drop training files or freeze a new manifest from held-out findings",
+      "treat strong SIFT as confirmation"
+    ]
+  },
+  "future_authorized_command": "./venv/bin/python -m src.data_audit.heldout_600_integrity_audit_2026_11_27.execute",
+  "runtime_estimate": {
+    "control_seconds_per_pair": 0.22364279234907636,
+    "estimated_taco_exhaustive_sift_pairs": 3081000,
+    "estimated_class_stratified_sift_pairs": 2061700,
+    "estimated_hours_wall_single_process": 320.2,
+    "estimated_hours_wall_8_workers": 53.4,
+    "note": "Wall-clock shrinks with multiprocessing but not linearly. Includes hashing, exhaustive TACO crop/source SIFT, and class-stratified SIFT for other galleries. Low-texture NCC is extra."
+  },
+  "elapsed_seconds": 149.6
+}

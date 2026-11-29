@@ -1,0 +1,13 @@
+{
+  "hash_le12": 13,
+  "hash_le16": 54,
+  "zncc_ge_review": 11,
+  "low_texture_zncc": 0,
+  "mean_desc_topk": 608,
+  "union_pairs": 608,
+  "gallery_n": 38,
+  "query_n": 16,
+  "exhaustive_hamming_pairs": 608,
+  "exhaustive_zncc_pairs": 608,
+  "same_class_only": false
+}

@@ -1,0 +1,35 @@
+{
+  "started_at": "2026-11-27T13:58:43.696933+00:00",
+  "environment": {
+    "executable": "/usr/local/opt/python@3.9/bin/python3.9",
+    "version": "3.9.21",
+    "numpy": "1.26.4",
+    "cv2": "4.9.0",
+    "PIL": "11.3.0",
+    "scipy": "1.13.1",
+    "tensorflow_loaded": false,
+    "keras_loaded": false,
+    "workers": 4
+  },
+  "authorization_sha256": "a45de320725e80861cb13fc8bcd81fcb45dd28ddfa5eabce6111686fc5071228",
+  "query_n": 600,
+  "gallery_n": 22100,
+  "universe_counts": {
+    "TrashNet_train": 2016,
+    "TrashNet_val": 492,
+    "TACO_crops": 3652,
+    "TACO_exif_sources": 1483,
+    "TACO_sources_with_included_crop": 1477,
+    "TACO_sources_without_included_crop": 6,
+    "Household": 5657,
+    "Garbage_v2": 5213,
+    "RealWaste_inherited": 3587,
+    "training_pixel_files": 20125,
+    "checkpoint_selection_files": 492,
+    "source_only_files": 1483,
+    "comparison_records": 22100
+  },
+  "classifier_evaluation": false,
+  "manifest_frozen": false,
+  "training": false
+}

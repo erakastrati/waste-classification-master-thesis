@@ -1,0 +1,7 @@
+index,path,true_index,predicted_index,true_class,predicted_class,prob_cardboard,prob_glass,prob_metal,prob_paper,prob_plastic,prob_trash
+0,results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/synthetic_control/cardboard/cardboard_synthetic.png,0,5,cardboard,trash,0.14654797,0.15406164,0.16196055,0.17026444,0.17899409,0.18817131
+1,results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/synthetic_control/glass/glass_synthetic.png,1,5,glass,trash,0.14654797,0.15406164,0.16196055,0.17026444,0.17899409,0.18817131
+2,results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/synthetic_control/metal/metal_synthetic.png,2,5,metal,trash,0.14654797,0.15406164,0.16196055,0.17026444,0.17899409,0.18817131
+3,results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/synthetic_control/paper/paper_synthetic.png,3,5,paper,trash,0.14654797,0.15406164,0.16196055,0.17026444,0.17899409,0.18817131
+4,results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/synthetic_control/plastic/plastic_synthetic.png,4,5,plastic,trash,0.14654797,0.15406164,0.16196055,0.17026444,0.17899409,0.18817131
+5,results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/synthetic_control/trash/trash_synthetic.png,5,5,trash,trash,0.14654797,0.15406164,0.16196055,0.17026444,0.17899409,0.18817131

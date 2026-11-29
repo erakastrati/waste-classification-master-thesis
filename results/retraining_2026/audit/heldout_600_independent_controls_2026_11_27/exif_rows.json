@@ -1,0 +1,1086 @@
+{
+  "taco_rows": [
+    {
+      "path": "data/taco-dataset/data/batch_4/000085.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_11/000035.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_10/000096.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3000,
+        4000
+      ],
+      "display_size": [
+        3000,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_1/000027.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1537,
+        2049
+      ],
+      "display_size": [
+        1537,
+        2049
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_8/000025.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_3/IMG_4856.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_3/IMG_5056.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_2/000065.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_6/000046.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_9/000044.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_10/000015.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1824,
+        4000
+      ],
+      "display_size": [
+        1824,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000078.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3120,
+        4160
+      ],
+      "display_size": [
+        3120,
+        4160
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_2/000062.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_10/000097.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1824,
+        4000
+      ],
+      "display_size": [
+        1824,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_8/000034.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_5/000004.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_12/000089.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3120,
+        4160
+      ],
+      "display_size": [
+        3120,
+        4160
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_5/000067.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_14/000051.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        4032,
+        3024
+      ],
+      "display_size": [
+        4032,
+        3024
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_9/000085.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        4000,
+        1824
+      ],
+      "display_size": [
+        4000,
+        1824
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_7/000079.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_1/000121.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_6/000093.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_11/000053.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        4032,
+        3024
+      ],
+      "display_size": [
+        4032,
+        3024
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000066.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        4160,
+        3120
+      ],
+      "display_size": [
+        4160,
+        3120
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_8/000058.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1200,
+        1600
+      ],
+      "display_size": [
+        1200,
+        1600
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_3/IMG_4932.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_3/IMG_4857.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2290
+      ],
+      "display_size": [
+        3264,
+        2290
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_3/IMG_5037.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        2858
+      ],
+      "display_size": [
+        2448,
+        2858
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_7/000110.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_2/000017.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_12/000039.jpg",
+      "exif_orientation": 6,
+      "raw_size": [
+        5312,
+        2988
+      ],
+      "display_size": [
+        2988,
+        5312
+      ],
+      "pixel_sha_differs": true
+    },
+    {
+      "path": "data/taco-dataset/data/batch_10/000077.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1824,
+        4000
+      ],
+      "display_size": [
+        1824,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_8/000073.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_15/000084.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_7/000129.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000059.jpg",
+      "exif_orientation": 6,
+      "raw_size": [
+        4032,
+        3024
+      ],
+      "display_size": [
+        3024,
+        4032
+      ],
+      "pixel_sha_differs": true
+    },
+    {
+      "path": "data/taco-dataset/data/batch_12/000097.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3120,
+        4160
+      ],
+      "display_size": [
+        3120,
+        4160
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_4/000066.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_1/000081.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_11/000096.jpg",
+      "exif_orientation": 6,
+      "raw_size": [
+        5312,
+        2988
+      ],
+      "display_size": [
+        2988,
+        5312
+      ],
+      "pixel_sha_differs": true
+    },
+    {
+      "path": "data/taco-dataset/data/batch_12/000074.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3120,
+        4160
+      ],
+      "display_size": [
+        3120,
+        4160
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_2/000099.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_3/IMG_4977.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_14/000031.jpg",
+      "exif_orientation": 6,
+      "raw_size": [
+        4032,
+        3024
+      ],
+      "display_size": [
+        3024,
+        4032
+      ],
+      "pixel_sha_differs": true
+    },
+    {
+      "path": "data/taco-dataset/data/batch_15/000038.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3024,
+        4032
+      ],
+      "display_size": [
+        3024,
+        4032
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_7/000142.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000057.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3120,
+        4160
+      ],
+      "display_size": [
+        3120,
+        4160
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_9/000055.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000064.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        4160,
+        3120
+      ],
+      "display_size": [
+        4160,
+        3120
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_6/000047.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_5/000027.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_14/000050.jpg",
+      "exif_orientation": 6,
+      "raw_size": [
+        4032,
+        3024
+      ],
+      "display_size": [
+        3024,
+        4032
+      ],
+      "pixel_sha_differs": true
+    },
+    {
+      "path": "data/taco-dataset/data/batch_5/000084.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_2/000093.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000030.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3120,
+        4160
+      ],
+      "display_size": [
+        3120,
+        4160
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_10/000025.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1824,
+        4000
+      ],
+      "display_size": [
+        1824,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_12/000090.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        4160,
+        3120
+      ],
+      "display_size": [
+        4160,
+        3120
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000071.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3120,
+        4160
+      ],
+      "display_size": [
+        3120,
+        4160
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_10/000075.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1824,
+        4000
+      ],
+      "display_size": [
+        1824,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_10/000044.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1824,
+        4000
+      ],
+      "display_size": [
+        1824,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_10/000095.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1824,
+        4000
+      ],
+      "display_size": [
+        1824,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_7/000066.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_2/000072.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_11/000036.jpg",
+      "exif_orientation": 6,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": true
+    },
+    {
+      "path": "data/taco-dataset/data/batch_1/000056.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1537,
+        2049
+      ],
+      "display_size": [
+        1537,
+        2049
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_15/000007.jpg",
+      "exif_orientation": 6,
+      "raw_size": [
+        4032,
+        3024
+      ],
+      "display_size": [
+        3024,
+        4032
+      ],
+      "pixel_sha_differs": true
+    },
+    {
+      "path": "data/taco-dataset/data/batch_7/000091.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_3/IMG_4898.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_7/000093.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_6/000026.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_2/000030.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2214,
+        3264
+      ],
+      "display_size": [
+        2214,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_15/000066.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        4032,
+        3024
+      ],
+      "display_size": [
+        4032,
+        3024
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_12/000038.jpg",
+      "exif_orientation": 6,
+      "raw_size": [
+        4128,
+        3096
+      ],
+      "display_size": [
+        3096,
+        4128
+      ],
+      "pixel_sha_differs": true
+    },
+    {
+      "path": "data/taco-dataset/data/batch_1/000118.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        2448,
+        3264
+      ],
+      "display_size": [
+        2448,
+        3264
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_8/000070.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000052.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        4160,
+        3120
+      ],
+      "display_size": [
+        4160,
+        3120
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_11/000012.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        1824,
+        4000
+      ],
+      "display_size": [
+        1824,
+        4000
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_6/000054.JPG",
+      "exif_orientation": 1,
+      "raw_size": [
+        3264,
+        2448
+      ],
+      "display_size": [
+        3264,
+        2448
+      ],
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/taco-dataset/data/batch_13/000029.jpg",
+      "exif_orientation": 1,
+      "raw_size": [
+        3120,
+        4160
+      ],
+      "display_size": [
+        3120,
+        4160
+      ],
+      "pixel_sha_differs": false
+    }
+  ],
+  "training_rows": [
+    {
+      "path": "data/garbage-v2/original/glass/glass_1509.jpg",
+      "dataset": "Garbage_v2",
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/garbage-v2/original/glass/glass_863.jpg",
+      "dataset": "Garbage_v2",
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/household-waste/images/glass_beverage_bottles/real_world/Image_242.png",
+      "dataset": "Household",
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/household-waste/images/plastic_soda_bottles/real_world/Image_216.png",
+      "dataset": "Household",
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/garbage-v2/original/glass/glass_1150.jpg",
+      "dataset": "Garbage_v2",
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/garbage-v2/original/glass/glass_378.jpg",
+      "dataset": "Garbage_v2",
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/household-waste/images/plastic_water_bottles/real_world/Image_148.png",
+      "dataset": "Household",
+      "pixel_sha_differs": false
+    },
+    {
+      "path": "data/garbage-v2/original/glass/glass_902.jpg",
+      "dataset": "Garbage_v2",
+      "pixel_sha_differs": false
+    }
+  ]
+}

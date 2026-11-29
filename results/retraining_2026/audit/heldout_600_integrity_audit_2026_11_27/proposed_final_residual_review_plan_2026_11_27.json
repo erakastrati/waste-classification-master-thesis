@@ -1,0 +1,104 @@
+{
+  "created_at": "2026-11-27T18:10:00+00:00",
+  "status": "proposed_awaiting_author_approval",
+  "implemented": false,
+  "held_out_gate_closed": true,
+  "original_600_accessed": false,
+  "audit_rerun": false,
+  "new_contact_sheets": false,
+  "auto_adjudication": false,
+  "seed_for_optional_probability_sample_only": 20261127,
+  "required_path_selection": "deterministic_not_random",
+  "required_selection_key": "max_zncc then min_hamming then max_crop_ncc then pair_id",
+  "intersections": {
+    "G126_same_class_training_hash12_zncc75_not_low_texture": 126,
+    "G238_same_class_hash12_zncc75": 238,
+    "G541_crop_ncc_ge_0.85_not_low_texture": 541,
+    "G126_subset_of_G238": true,
+    "G126_intersect_G541": 0,
+    "G238_intersect_G541": 17,
+    "unique_union_G126_G238_G541": 762,
+    "naive_sum_126_238_541": 905,
+    "redundant_reviews_without_dedup": 143,
+    "G238_minus_G126": 112,
+    "G541_minus_G238": 524
+  },
+  "cross_class": {
+    "labels_do_not_establish_independence": true,
+    "author_priority_false_positives_that_were_cross_class": 7,
+    "remaining_confirm_screen": 0,
+    "hash12_zncc75_not_low_texture": 687,
+    "hash12_zncc85_not_low_texture_T2": 46,
+    "T2_pairs_already_in_762": 1,
+    "T2_new_pairs": 45,
+    "T2_queries": 16,
+    "T2_queries_already_in_T1_query_set": 16,
+    "do_not_census_687": "687 is dominated by ZNCC 0.75-0.80 and by a few queries (top 5 queries hold 318 of 687 pairs)"
+  },
+  "strata": [
+    {
+      "id": "T1",
+      "type": "targeted_not_statistical",
+      "definition": "Unique union of G126, G238 and G541",
+      "population_pairs": 762,
+      "population_queries": 108,
+      "required_sample_pairs": 108,
+      "method": "census of queries in the union; one strongest pair per query",
+      "generalize_to_45974": false
+    },
+    {
+      "id": "T2",
+      "type": "targeted_not_statistical",
+      "definition": "Cross-class hash<=12 and ZNCC>=0.85 and not low-texture",
+      "population_pairs": 46,
+      "population_queries": 16,
+      "required_sample_pairs": 15,
+      "method": "one strongest T2 pair per T2 query, minus the 1 pair already selected in T1",
+      "generalize_to_45974": false
+    },
+    {
+      "id": "T1_union_T2_escalation_cap",
+      "type": "targeted_escalation_only",
+      "definition": "Full unique pair census of T1 union T2 if UNCERTAIN on a query",
+      "population_pairs": 807,
+      "required_sample_pairs": 0,
+      "method": "not reviewed unless a required pair is UNCERTAIN; then remaining T1/T2 pairs of that query only",
+      "generalize_to_45974": false
+    },
+    {
+      "id": "L_leftover",
+      "type": "unreviewed_residual",
+      "population_pairs": 45167,
+      "required_sample_pairs": 0,
+      "method": "not sampled for closure",
+      "generalize_to_45974": false
+    },
+    {
+      "id": "P_optional_leftover",
+      "type": "probability_optional_not_for_closure",
+      "population_pairs": 45167,
+      "population_queries_outside_T1": 492,
+      "required_sample_pairs": 0,
+      "optional_sample_if_author_insists": 30,
+      "optional_method": "sample 30 queries without replacement from the 492 queries outside T1 using seed 20261127; one pending pair per sampled query (first by pair_id). Descriptive only. Not a confidence interval. Not photograph-level independence.",
+      "generalize_to_45974": false
+    }
+  ],
+  "required_unique_pairs": 123,
+  "maximum_manual_reviews_if_no_uncertain": 123,
+  "maximum_manual_reviews_hard_cap": 807,
+  "existing_index_sheets_covering_T1_union": 6,
+  "implementation_after_approval_would_need": "one bounded contact-sheet export of at most 123 pairs, or at most 807 on escalation; not a full 600 glob rerun and not gate reopening for scoring",
+  "completion_criteria": {
+    "close_if": "required 123 have 0 CONFIRMED_SAME_PHOTOGRAPH",
+    "uncertain": "review remaining T1/T2 pairs of that query only; still 0 confirmed after that query's cap closes the audit with those UNCERTAIN listed",
+    "confirmed": "stop all further residual review; apply overlap-kind remediation; do not freeze or train",
+    "max_cycles": 1,
+    "probability_sample_not_required": true,
+    "do_not_mark_unreviewed_as_different": true
+  },
+  "qualified_independence_without_full_census": {
+    "supported": true,
+    "not_supported": "photograph-level independence of all 600 versus all 22100 at transformed-copy level"
+  }
+}

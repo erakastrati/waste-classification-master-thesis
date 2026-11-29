@@ -1,0 +1,352 @@
+{
+  "record_type": "final_evaluation_protocol_draft",
+  "created_at": "2026-11-27T22:42:10.541686+00:00",
+  "status": "LOCKED_DESIGN_SCORING_NOT_AUTHORIZED",
+  "held_out_600_authorized": false,
+  "execute_held_out_glob": false,
+  "held_out_images_opened": false,
+  "table19_edited": false,
+  "retraining_initiated": false,
+  "exp012_started": false,
+  "scientific_validity": "LOCKED_EVALUATION_DESIGN_NOT_A_SCORING_AUTHORIZATION",
+  "official_trained_final_model": {
+    "experiment_id": "EXP-011",
+    "path": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras",
+    "sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+    "selected_on": "frozen_492_val_accuracy",
+    "selected_using_held_out_600": false,
+    "claim_highest_performing": false,
+    "rationale": "sequential chain endpoint on frozen 16538 membership; pre-registered before Real World Dataset scoring"
+  },
+  "required_600_evaluations": [
+    {
+      "id": "EXP-001",
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "reason": [
+        "comment_18",
+        "comment_28"
+      ]
+    },
+    {
+      "id": "EXP-002",
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "reason": [
+        "comment_25",
+        "comment_28"
+      ]
+    },
+    {
+      "id": "EXP-003",
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "reason": [
+        "comment_19",
+        "comment_22",
+        "comment_25"
+      ]
+    },
+    {
+      "id": "EXP-004",
+      "seeds": [
+        42,
+        123,
+        456
+      ],
+      "reason": [
+        "comment_22",
+        "comment_25"
+      ]
+    },
+    {
+      "id": "EXP-005-weighted",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_21",
+        "comment_28"
+      ]
+    },
+    {
+      "id": "EXP-006-rembg",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_24",
+        "comment_28"
+      ]
+    },
+    {
+      "id": "EXP-007",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_21",
+        "comment_28"
+      ]
+    },
+    {
+      "id": "EXP-008",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_22"
+      ]
+    },
+    {
+      "id": "EXP-009-exp008-tta",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_23"
+      ]
+    },
+    {
+      "id": "EXP-010-ensemble_original",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_24",
+        "comment_28"
+      ]
+    },
+    {
+      "id": "EXP-010-ensemble_tta",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_24",
+        "comment_28"
+      ]
+    },
+    {
+      "id": "EXP-011",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_22",
+        "comment_35"
+      ]
+    },
+    {
+      "id": "EXP-011-tta",
+      "seeds": [
+        42
+      ],
+      "reason": [
+        "comment_19",
+        "comment_22",
+        "comment_35"
+      ]
+    }
+  ],
+  "forbidden_600_evaluations": [
+    "EXP-005-unweighted",
+    "EXP-012",
+    "EXP-011-contaminated-655af589",
+    "historical_501_nonfreeze_checkpoints",
+    "historical_78_v1"
+  ],
+  "freeze_checkpoints": [
+    {
+      "experiment_id": "EXP-001",
+      "seed": 42,
+      "path": "experiments/EXP-001/runs/seed_42_freeze_2026_11_21/model.keras",
+      "sha256": "18b9b0a0141fc8ae9b347f245be1c6ba5d995cf71b7700b16e6c592e8d0fd55c"
+    },
+    {
+      "experiment_id": "EXP-001",
+      "seed": 123,
+      "path": "experiments/EXP-001/runs/seed_123_freeze_2026_11_21/model.keras",
+      "sha256": "568d865e29110128ca3b0e41a243f0c01e3df227c2b6b22bce6d83108110e61a"
+    },
+    {
+      "experiment_id": "EXP-001",
+      "seed": 456,
+      "path": "experiments/EXP-001/runs/seed_456_freeze_2026_11_21/model.keras",
+      "sha256": "62972effb4288f2a9861d64f1aeb70b0da59d52f2d88e57492271a736569487a"
+    },
+    {
+      "experiment_id": "EXP-002",
+      "seed": 42,
+      "path": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/best.keras",
+      "sha256": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032"
+    },
+    {
+      "experiment_id": "EXP-002",
+      "seed": 123,
+      "path": "experiments/EXP-002/runs/seed_123_freeze_2026_11_21/best.keras",
+      "sha256": "d843524d2e98ce8cfea4cf42819ba43cf527b4520e478e673500cbe627cf979c"
+    },
+    {
+      "experiment_id": "EXP-002",
+      "seed": 456,
+      "path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/best.keras",
+      "sha256": "346253a3cd540e79096f4277b64616e8de34c3ddb404a1bced1c6c14adde7360"
+    },
+    {
+      "experiment_id": "EXP-003",
+      "seed": 42,
+      "path": "experiments/EXP-003/runs/seed_42_freeze_2026_11_21/published.keras",
+      "sha256": "94336e6f1d5f4b7347a8dffcfa05d68579b8f531e5f3474df7d917444d9df3e7"
+    },
+    {
+      "experiment_id": "EXP-003",
+      "seed": 123,
+      "path": "experiments/EXP-003/runs/seed_123_freeze_2026_11_21/published.keras",
+      "sha256": "f88bf1070441a0b1242e0699f658d3a40a9e26ab89d59b0872a49822d5be0367"
+    },
+    {
+      "experiment_id": "EXP-003",
+      "seed": 456,
+      "path": "experiments/EXP-003/runs/seed_456_freeze_2026_11_21/published.keras",
+      "sha256": "a47f8e63d9d89737df72097c8d8aa0b403a1ac2bd104a0689f82365409bef67e"
+    },
+    {
+      "experiment_id": "EXP-004",
+      "seed": 42,
+      "path": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/published.keras",
+      "sha256": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926"
+    },
+    {
+      "experiment_id": "EXP-004",
+      "seed": 123,
+      "path": "experiments/EXP-004/runs/seed_123_freeze_2026_11_21/published.keras",
+      "sha256": "79a63b8fa317530998d0e7e01e4806fcf0d48fcc73f6c010ecdda468417d98d2"
+    },
+    {
+      "experiment_id": "EXP-004",
+      "seed": 456,
+      "path": "experiments/EXP-004/runs/seed_456_freeze_2026_11_21/published.keras",
+      "sha256": "8a9e7390eaabb5d36fce321bc534d4242069df03d4da839895915b4dd67a388b"
+    }
+  ],
+  "chain_checkpoints": {
+    "EXP-005-weighted": {
+      "path": "experiments/EXP-005-proposed-2026_11_26/weighted/seed_42/best.keras",
+      "sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534"
+    },
+    "EXP-007": {
+      "path": "experiments/EXP-007-proposed-2026_11_26/weighted/seed_42/best.keras",
+      "sha256": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513"
+    },
+    "EXP-008": {
+      "path": "experiments/EXP-008-proposed-2026_11_26/weighted/seed_42/best.keras",
+      "sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4"
+    },
+    "EXP-011": {
+      "path": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras",
+      "sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2"
+    }
+  },
+  "tta": {
+    "views": [
+      "original",
+      "horizontal_flip",
+      "center_crop_0.85",
+      "center_crop_0.70",
+      "horizontal_flip_of_center_crop_0.85"
+    ],
+    "aggregation": "equal_arithmetic_mean_of_softmax",
+    "source_config": "experiments/EXP-009-proposed-2026_11_27/validation_exp008_seed42/config.json",
+    "selected_using_held_out_600": false
+  },
+  "rembg": {
+    "parent_sha256": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+    "model": "u2net",
+    "u2net_sha256": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491",
+    "alpha_matting": false,
+    "background_rgb": [
+      255,
+      255,
+      255
+    ],
+    "selected_using_held_out_600": false
+  },
+  "ensemble": {
+    "members": [
+      "EXP-005-weighted",
+      "EXP-007",
+      "EXP-008"
+    ],
+    "model_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "variants": [
+      "ensemble_original",
+      "ensemble_tta"
+    ],
+    "includes_exp011": false,
+    "selected_using_held_out_600": false
+  },
+  "mcnemar_family_600": [
+    "EXP-003 vs EXP-004 seed 42",
+    "EXP-003 vs EXP-004 seed 123",
+    "EXP-003 vs EXP-004 seed 456",
+    "EXP-008 vs EXP-011",
+    "EXP-011 vs EXP-011+TTA"
+  ],
+  "mcnemar_method": "exact two-sided McNemar; Holm-Bonferroni alpha 0.05 on this family",
+  "confidence_intervals": {
+    "single_seed_accuracy": "Wilson 95 percent, n=600",
+    "per_class_recall": "Wilson 95 percent, n=100",
+    "three_seed_primary": "mean plus or minus sample SD ddof=1; do not pick a seed"
+  },
+  "exp012": {
+    "rerun_on_492": false,
+    "score_on_600": false,
+    "recommendation": "report historical 505-image six-config study with limitations",
+    "comment_15b": "satisfied by same-LR 1e-3 batch-size arm",
+    "comment_15c": "satisfied by EarlyStopping plus COMPLETE.json and history.json"
+  },
+  "v1_78_policy": "retired from final experimental results; committee clarification required for Comments 19 and 28",
+  "residual_uncertainty": {
+    "adjudication_sha256": "366e2aadaf15deb62ef697ebdde0b8c64c4193826963a25adf687e743a62fb0b",
+    "pending_pairs": 45851,
+    "confirmed_same_photograph": 0,
+    "qualified_close_out": true
+  },
+  "author_approved_at": "2026-11-27T22:47:35.084747+00:00",
+  "held_out_scoring_authorized": false,
+  "historical_78_reopened": false,
+  "dataset_name": "Real World Dataset",
+  "n_inference_configurations": 21,
+  "locked_manifest": "results/retraining_2026/audit/final_evaluation_protocol_2026_11_27/locked_real_world_dataset_manifest.csv",
+  "locked_manifest_sha256": "e2a74475fa5b9fedd1e0e1ae497b693badec977122608f60be9fbe61bd7bc856",
+  "queries_meta_sha256": "81dbd4e814bfa7c3f219364052e024751685b95ee55285c4f6f5b7fcb48f64f3",
+  "path_order_sha256": "d8052fd56a245ace89aa16edb9a47b313f4edc05978b1b3dd4cb60c0abd32013",
+  "committee_response_register": "results/retraining_2026/audit/committee_response_register_2026_11_27/historical_dataset_replacement.md",
+  "scorer_package": "src/final_evaluation_real_world_2026_11_27",
+  "scorer_code_hashes": {
+    "__init__.py": "04687afacdcd4211d5e89ceb49d762516b998bf3b238c37272d716e1a179684c",
+    "catalog.py": "e4ca9aefcc7b758a56e2016f41df63daf6c8060e3cfb431597393711808dae0e",
+    "preprocess.py": "2b59d60fbd4969379a3b03baafb3471c901c676027a2cbd8e9edef264b54dba5",
+    "protocol.py": "6628678a27f772202afa2d1b835ddde9fc2cf8280f9fd4933e513e0b5c5a88f8",
+    "safeguards.py": "37ae6ecc5df3585e36553259417ae32b10d6a06b136e8731f8d48d8d96f3bbe0",
+    "scorer.py": "601e547fd1992a6c4dbf7ed0676e1f041f65a3ff63a5cf73d3146a13f081a4b3",
+    "stats.py": "b0126bb4b5a00db6ae0974c7cf676d46ebf757ed9ea87682f62568cb9e18b238",
+    "test_safeguards.py": "15dbc1fabbfc18ae5a92c8f5ada95a5214b2b89cdfd413d7757f5961e646b3b5"
+  },
+  "safeguard_tests": "9/9 PASS",
+  "independence_disclosure": true
+}

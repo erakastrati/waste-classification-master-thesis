@@ -1,0 +1,4802 @@
+[
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard100_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard10_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard11_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard12_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard13_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard14_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard15_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard16_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard17_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard18_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard19_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard1_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard20_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard21_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard22_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard23_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard24_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard25_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard26_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard27_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard28_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard29_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard2_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard30_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard31_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard32_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard33_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard34_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard35_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard36_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard37_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard38_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard39_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard3_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard40_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard41_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard42_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard43_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard44_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard45_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard46_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard47_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard48_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard49_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard4_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard50_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard51_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard52_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard53_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard54_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard55_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard56_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard57_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard58_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard59_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard5_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard60_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard61_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard62_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard63_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard64_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard65_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard66_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard67_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard68_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard69_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard6_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard70_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard71_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard72_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard73_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard74_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard75_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard76_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard77_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard78_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard79_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard7_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard80_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard81_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard82_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard83_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard84_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard85_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard86_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard87_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard88_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard89_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard8_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard90_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard91_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard92_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard93_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard94_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard95_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard96_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard97_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard98_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard99_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/cardboard/cardboard9_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "cardboard",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass100_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass10_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass11_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass12_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass13_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass14_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass15_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass16_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass17_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass18_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass19_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass1_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass20_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass21_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass22_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass23_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass24_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass25_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass26_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass27_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass28_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass29_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass2_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass30_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass31_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass32_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass33_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass34_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass35_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass36_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass37_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass38_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass39_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass3_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass40_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass41_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass42_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass43_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass44_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass45_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass46_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass47_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass48_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass49_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass4_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass50_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass51_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass52_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass53_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass54_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass55_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass56_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass57_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass58_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass59_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass5_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass60_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass61_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass62_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass63_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass64_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass65_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass66_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass67_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass68_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass69_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass6_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass70_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass71_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass72_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass73_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass74_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass75_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass76_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass77_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass78_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass79_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass7_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass80_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass81_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass82_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass83_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass84_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass85_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass86_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass87_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass88_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass89_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass8_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass90_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass91_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass92_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass93_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass94_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass95_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass96_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass97_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass98_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass99_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/glass/glass9_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "glass",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal100_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal10_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal11_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal12_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal13_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal14_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal15_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal16_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal17_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal18_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal19_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal1_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal20_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal21_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal22_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal23_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal24_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal25_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal26_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal27_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal28_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal29_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal2_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal30_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal31_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal32_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal33_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal34_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal35_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal36_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal37_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal38_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal39_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal3_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal40_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal41_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal42_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal43_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal44_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal45_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal46_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal47_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal48_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal49_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal4_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal50_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal51_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal52_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal53_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal54_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal55_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal56_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal57_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal58_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal59_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal5_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal60_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal61_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal62_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal63_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal64_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal65_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal66_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal67_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal68_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal69_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal6_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal70_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal71_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal72_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal73_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal74_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal75_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal76_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal77_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal78_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal79_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal7_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal80_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal81_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal82_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal83_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal84_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal85_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal86_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal87_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal88_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal89_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal8_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal90_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal91_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal92_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal93_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal94_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal95_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal96_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal97_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal98_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal99_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/metal/metal9_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "metal",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper100_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper10_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper11_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper12_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper13_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper14_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper15_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper16_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper17_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper18_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper19_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper1_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper20_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper21_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper22_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper23_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper24_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper25_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper26_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper27_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper28_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper29_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper2_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper30_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper31_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper32_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper33_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper34_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper35_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper36_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper37_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper38_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper39_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper3_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper40_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper41_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper42_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper43_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper44_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper45_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper46_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper47_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper48_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper49_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper4_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper50_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper51_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper52_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper53_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper54_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper55_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper56_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper57_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper58_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper59_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper5_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper60_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper61_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper62_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper63_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper64_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper65_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper66_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper67_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper68_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper69_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper6_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper70_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper71_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper72_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper73_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper74_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper75_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper76_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper77_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper78_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper79_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper7_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper80_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper81_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper82_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper83_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper84_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper85_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper86_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper87_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper88_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper89_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper8_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper90_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper91_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper92_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper93_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper94_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper95_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper96_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper97_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper98_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper99_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/paper/paper9_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "paper",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic100_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic10_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic11_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic12_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic13_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic14_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic15_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic16_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic17_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic18_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic19_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic1_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic20_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic21_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic22_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic23_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic24_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic25_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic26_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic27_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic28_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic29_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic2_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic30_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic31_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic32_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic33_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic34_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic35_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic36_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic37_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic38_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic39_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic3_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic40_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic41_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic42_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic43_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic44_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic45_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic46_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic47_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic48_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic49_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic4_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic50_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic51_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic52_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic53_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic54_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic55_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic56_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic57_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic58_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic59_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic5_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic60_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic61_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic62_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic63_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic64_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic65_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic66_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic67_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic68_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic69_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic6_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic70_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic71_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic72_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic73_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic74_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic75_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic76_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic77_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic78_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic79_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic7_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic80_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic81_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic82_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic83_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic84_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic85_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic86_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic87_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic88_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic89_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic8_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic90_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic91_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic92_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic93_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic94_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic95_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic96_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic97_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic98_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic99_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/plastic/plastic9_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "plastic",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash100_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash10_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash11_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash12_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash13_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash14_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash15_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash16_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash17_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash18_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash19_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash1_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash20_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash21_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash22_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash23_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash24_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash25_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash26_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash27_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash28_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash29_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash2_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash30_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash31_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash32_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash33_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash34_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash35_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash36_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash37_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash38_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash39_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash3_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash40_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash41_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash42_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash43_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash44_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash45_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash46_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash47_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash48_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash49_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash4_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash50_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash51_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash52_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash53_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash54_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash55_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash56_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash57_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash58_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash59_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash5_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash60_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash61_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash62_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash63_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash64_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash65_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash66_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash67_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash68_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash69_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash6_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash70_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash71_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash72_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash73_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash74_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash75_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash76_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash77_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash78_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash79_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash7_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash80_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash81_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash82_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash83_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash84_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash85_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash86_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash87_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash88_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash89_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash8_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash90_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash91_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash92_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash93_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash94_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash95_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash96_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash97_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash98_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash99_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  },
+  {
+    "path": "data/real_test_dataset/trash/trash9_realworld.jpg",
+    "dataset": "held_out_600",
+    "class_name": "trash",
+    "apply_exif": false,
+    "layer": "held_out_query",
+    "file_sha256": null
+  }
+]

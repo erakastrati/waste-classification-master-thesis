@@ -1,0 +1,232 @@
+{
+  "created_at": "2026-11-27T18:00:46.867908+00:00",
+  "held_out_gate_closed": true,
+  "held_out_600_authorized": false,
+  "original_600_photographs_accessed": false,
+  "audit_rerun": false,
+  "manifests_modified": false,
+  "exp011_frozen": false,
+  "training": false,
+  "classifier_evaluation": false,
+  "auto_adjudicated_remaining": false,
+  "pair_id_verification": {
+    "expected_n": 10,
+    "priority_visual_review_csv_ids": [
+      "Q122_G16903",
+      "Q205_G3404",
+      "Q205_G14445",
+      "Q212_G14224",
+      "Q106_G16609",
+      "Q184_G309",
+      "Q184_G1377",
+      "Q184_G16161",
+      "Q184_G16609",
+      "Q184_G21746"
+    ],
+    "priority_visual_review_json_ids": [
+      "Q122_G16903",
+      "Q205_G3404",
+      "Q205_G14445",
+      "Q212_G14224",
+      "Q106_G16609",
+      "Q184_G309",
+      "Q184_G1377",
+      "Q184_G16161",
+      "Q184_G16609",
+      "Q184_G21746"
+    ],
+    "match": true
+  },
+  "author_verdicts": {
+    "verdict": "DIFFERENT_PHOTOGRAPHS",
+    "n": 10,
+    "sift_strong_rejected": 2,
+    "sift_weak_rejected": 2,
+    "confirm_screen_rejected": 6,
+    "reviewed_false_positives": 10,
+    "confirmed_same_photograph": 0,
+    "uncertain": 0,
+    "reviewer": "thesis author",
+    "adjudicated_at": "2026-11-27T18:00:46.867908+00:00",
+    "provenance": "thesis author; manual inspection of exported priority_review_sheets only; held-out gate closed; original 600 photographs not reopened; detector scores unchanged; not auto-confirmed by SIFT/NCC/hash",
+    "pairs": [
+      {
+        "pair_id": "Q106_G16609",
+        "priority_reason": "confirm_screen",
+        "author_rationale": "glass jar versus plastic water bottle.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q106_G16609.jpg"
+      },
+      {
+        "pair_id": "Q122_G16903",
+        "priority_reason": "sift_strong_or_weak",
+        "author_rationale": "Nescaf\u00e9 glass jar versus Nescaf\u00e9 sachet. Shared branding, different objects and photographs.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q122_G16903.jpg"
+      },
+      {
+        "pair_id": "Q184_G309",
+        "priority_reason": "confirm_screen",
+        "author_rationale": "drinking glass versus cardboard.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G309.jpg"
+      },
+      {
+        "pair_id": "Q184_G1377",
+        "priority_reason": "confirm_screen",
+        "author_rationale": "drinking glass versus paper.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G1377.jpg"
+      },
+      {
+        "pair_id": "Q184_G16161",
+        "priority_reason": "confirm_screen",
+        "author_rationale": "drinking glass versus plastic bottle.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G16161.jpg"
+      },
+      {
+        "pair_id": "Q184_G16609",
+        "priority_reason": "confirm_screen",
+        "author_rationale": "drinking glass versus plastic water bottle.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G16609.jpg"
+      },
+      {
+        "pair_id": "Q184_G21746",
+        "priority_reason": "confirm_screen",
+        "author_rationale": "drinking glass versus outdoor water and litter scene.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G21746.jpg"
+      },
+      {
+        "pair_id": "Q205_G3404",
+        "priority_reason": "sift_strong_or_weak",
+        "author_rationale": "intact Coca-Cola can versus crushed Coca-Cola can.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q205_G3404.jpg"
+      },
+      {
+        "pair_id": "Q205_G14445",
+        "priority_reason": "sift_strong_or_weak",
+        "author_rationale": "different Coca-Cola cans, packaging details, positioning and backgrounds.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q205_G14445.jpg"
+      },
+      {
+        "pair_id": "Q212_G14224",
+        "priority_reason": "sift_strong_or_weak",
+        "author_rationale": "Coca-Cola cans with different packaging designs and photographic environments.",
+        "sheet": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q212_G14224.jpg"
+      }
+    ]
+  },
+  "exact_duplicates": 0,
+  "remaining_pending_candidates": 45974,
+  "remaining_sift_strong_or_weak": 0,
+  "remaining_confirm_screen_hash_le10_and_zncc_ge_0.90": 0,
+  "remaining_pending_by_overlap_kind": {
+    "training_pixels": 37623,
+    "validation_pixels": 1397,
+    "inherited_training_pixels": 5212,
+    "source_only": 1742
+  },
+  "remaining_pending_by_gallery_dataset": {
+    "TrashNet_train": 6089,
+    "TrashNet_val": 1397,
+    "TACO_crops": 13873,
+    "Household": 7992,
+    "Garbage_v2": 9669,
+    "RealWaste": 5212,
+    "TACO_exif_sources": 1742
+  },
+  "unique_query_paths_still_in_pending": 600,
+  "query_paths_in_reviewed_pairs_only_as_listed_in_csv": [
+    "data/real_test_dataset/glass/glass15_realworld.jpg",
+    "data/real_test_dataset/glass/glass2_realworld.jpg",
+    "data/real_test_dataset/glass/glass86_realworld.jpg",
+    "data/real_test_dataset/glass/glass86_realworld.jpg",
+    "data/real_test_dataset/glass/glass86_realworld.jpg",
+    "data/real_test_dataset/glass/glass86_realworld.jpg",
+    "data/real_test_dataset/glass/glass86_realworld.jpg",
+    "data/real_test_dataset/metal/metal14_realworld.jpg",
+    "data/real_test_dataset/metal/metal14_realworld.jpg",
+    "data/real_test_dataset/metal/metal20_realworld.jpg"
+  ],
+  "proposed_policy_strata_counts_not_adjudicated": {
+    "training_pixels": 37623,
+    "hash_le12_without_zncc_review": 26154,
+    "same_class_hash_le12": 5826,
+    "validation_pixels": 1397,
+    "exhaustive_taco_listed": 15615,
+    "crop_ncc_ge_0.85_low_texture": 1628,
+    "inherited_training_pixels": 5212,
+    "crop_ncc_ge_0.72_not_low_texture": 2089,
+    "source_only": 1742,
+    "zncc_ge_0.75_without_hash_le12": 7469,
+    "crop_ncc_ge_0.85_not_low_texture": 541,
+    "hash_le12_and_zncc_ge_0.75": 992,
+    "same_class_hash_le12_and_zncc_ge_0.75": 238,
+    "highest_remaining_agreement_same_class_training_hash_zncc_not_lowtex": 126
+  },
+  "false_positive_mechanisms": {
+    "do_not_claim_keypoint_locations_verified": true,
+    "sift_inliers_are_ransac_counts_without_exported_correspondences": true,
+    "shared_commercial_branding_and_typography": [
+      "Q122_G16903",
+      "Q205_G3404",
+      "Q205_G14445",
+      "Q212_G14224"
+    ],
+    "low_texture_or_smooth_glass_hash_zncc": [
+      "Q106_G16609",
+      "Q184_G309",
+      "Q184_G1377",
+      "Q184_G16161",
+      "Q184_G16609",
+      "Q184_G21746"
+    ],
+    "independent_controls": {
+      "path": "results/retraining_2026/audit/heldout_600_independent_controls_2026_11_27/independent_controls.json",
+      "unrelated_sift_weak_or_strong": 0,
+      "unrelated_hash_confirm_screen": 0,
+      "unrelated_low_texture_ncc_cues": {
+        "crop60": 33,
+        "identity": 23
+      }
+    }
+  },
+  "coverage_provenance": {
+    "historically_unbound_taco_crops": 461,
+    "those_crops_included_in_this_audit_exhaustive_taco_sift": true,
+    "taco_source_pyramid_ncc_pairs": 0,
+    "pyramid_ncc_is_small_query_rescue_not_taco_source_skip": true,
+    "exhaustive_taco_sift_pairs": 3081000
+  },
+  "proposed_review_policy_not_implemented": {
+    "status": "proposed_awaiting_author_approval",
+    "do_not_mark_unreviewed_as_different": true,
+    "do_not_rerun_held_out_audit": true,
+    "do_not_reopen_gate": true,
+    "proposed_seed_if_sampling_authorized": 20261127,
+    "census_first": [
+      "126 same-class training-pixel pairs with hash<=12 and ZNCC>=0.75 and not low-texture",
+      "remainder of 238 same-class hash<=12 and ZNCC>=0.75 (112 more)",
+      "541 crop-NCC>=0.85 pairs that are not low-texture"
+    ],
+    "then_stratified_sample": [
+      "validation_pixels pending 1397",
+      "inherited_training_pixels pending 5212"
+    ],
+    "sample_not_census_unless_higher_stratum_confirms": [
+      "hash_le12_without_zncc_review 26154",
+      "exhaustive_taco_listed 15615"
+    ],
+    "escalate_if": "any later CONFIRMED_SAME_PHOTOGRAPH"
+  },
+  "updated_paths": {
+    "priority_visual_review_csv": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_visual_review.csv",
+    "adjudication_csv": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/adjudication.csv",
+    "candidates_csv_unchanged_detector_snapshot": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/candidates.csv",
+    "execution_report_json_preserved": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/report.json",
+    "this_summary_json": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/author_adjudication_2026_11_27.json",
+    "this_summary_md": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/author_adjudication_2026_11_27.md"
+  },
+  "file_sha256_after_write": {
+    "priority_visual_review.csv": "42e12b00c390dd16bdb60eadf6922bacf34bea647c657265421229c3106ddcc0",
+    "adjudication.csv": "24198b157713fa766a4f5e6ae9af896f2e2527330d63facaa263f7c29c787433",
+    "priority_visual_review.json": "90327d8384e86ca604b2ef9d8ec49e047c3ac3d924214a78344d74d8a73d23b1",
+    "report.json_unchanged": "99f3e3335906a64f3b164cabd543ab2f515fd2f4eed2a9015c4431cd66f6ee50"
+  }
+}

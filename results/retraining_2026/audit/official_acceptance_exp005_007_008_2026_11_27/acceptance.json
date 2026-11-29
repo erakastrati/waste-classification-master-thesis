@@ -1,0 +1,23 @@
+{
+  "acceptance_status": "ACCEPTED_WITH_DISCLOSURES",
+  "date": "2026-11-27",
+  "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+  "historical_directories_overwritten": false,
+  "reconstructed_exp005_copied_into_run_directory": false,
+  "held_out_600_opened": false,
+  "table19_edited": false,
+  "disclosures": [
+    "single_seed_42",
+    "exp005_selected_epoch_1_reconstructed",
+    "exp008_selected_epoch_1",
+    "shared_492_validation_for_selection_and_reporting",
+    "exp005_run_envelope_reconstructed_not_original"
+  ],
+  "checkpoints": {
+    "EXP-004-freeze": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926",
+    "EXP-005-weighted": "0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534",
+    "EXP-005-unweighted": "53805cd79c3f2622e02d508214ef332374504fdd8e43b844fd728afacaff6836",
+    "EXP-007": "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513",
+    "EXP-008": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4"
+  }
+}

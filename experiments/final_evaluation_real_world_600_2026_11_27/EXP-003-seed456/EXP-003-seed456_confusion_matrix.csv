@@ -1,0 +1,7 @@
+true_class,cardboard,glass,metal,paper,plastic,trash
+cardboard,88,0,0,9,0,3
+glass,5,66,8,5,16,0
+metal,8,17,58,10,5,2
+paper,14,0,0,85,1,0
+plastic,2,12,6,8,71,1
+trash,19,0,6,36,1,38

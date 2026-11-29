@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-11-27T17:51:19.003658+00:00",
+  "purpose": "Visual evidence for priority non-exact candidates. Not confirmation.",
+  "auto_confirmed": 0,
+  "sift_strong_weak_pair_ids": [
+    "Q122_G16903",
+    "Q205_G3404",
+    "Q205_G14445",
+    "Q212_G14224"
+  ],
+  "confirm_screen_pair_ids": [
+    "Q106_G16609",
+    "Q184_G309",
+    "Q184_G1377",
+    "Q184_G16161",
+    "Q184_G16609",
+    "Q184_G21746"
+  ],
+  "priority_pair_ids": [
+    "Q122_G16903",
+    "Q205_G3404",
+    "Q205_G14445",
+    "Q212_G14224",
+    "Q106_G16609",
+    "Q184_G309",
+    "Q184_G1377",
+    "Q184_G16161",
+    "Q184_G16609",
+    "Q184_G21746"
+  ],
+  "sheets": [
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q122_G16903.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q205_G3404.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q205_G14445.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q212_G14224.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q106_G16609.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G309.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G1377.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G16161.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G16609.jpg",
+    "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_review_sheets/Q184_G21746.jpg"
+  ],
+  "csv": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/priority_visual_review.csv",
+  "tensorflow_loaded": false,
+  "held_out_images_modified": false,
+  "author_adjudication": {
+    "adjudicated_at": "2026-11-27T18:00:46.867908+00:00",
+    "verdict": "DIFFERENT_PHOTOGRAPHS",
+    "n": 10,
+    "reviewer": "thesis author",
+    "remaining_pending_candidates": 45974,
+    "summary": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/author_adjudication_2026_11_27.json"
+  }
+}

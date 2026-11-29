@@ -1,0 +1,20 @@
+{
+  "started_at": "2026-11-25T18:05:19.255735Z",
+  "clock": "time.monotonic",
+  "phases": [
+    {
+      "phase": 1,
+      "started_at": "2026-11-25T18:05:19.258260Z",
+      "ended_at": "2026-11-25T18:22:14.869556Z",
+      "duration_seconds": 1015.5871258179995
+    },
+    {
+      "phase": 2,
+      "started_at": "2026-11-25T18:22:14.871151Z",
+      "ended_at": "2026-11-25T18:37:03.372421Z",
+      "duration_seconds": 888.5402879640005
+    }
+  ],
+  "ended_at": "2026-11-25T18:38:13.236722Z",
+  "duration_seconds": 1973.996334208001
+}

@@ -1,0 +1,40 @@
+{
+  "checkpoints": [
+    {
+      "role": "phase1_best",
+      "file": "phase1_best.keras",
+      "phase": 1,
+      "epoch_in_phase": 5,
+      "global_epoch": 5,
+      "monitor": "val_accuracy",
+      "monitored_value": 0.8617886304855347,
+      "relative_path": "experiments/EXP-002/runs/seed_123_freeze_2026_11_21/phase1_best.keras",
+      "sha256": "de10d9a8194f628ceb40bcce721fee0935603a2ee3047bb3a747621c401a32cf",
+      "selects_model": false
+    },
+    {
+      "role": "phase2_best",
+      "file": "phase2_best.keras",
+      "phase": 2,
+      "epoch_in_phase": 8,
+      "global_epoch": 18,
+      "monitor": "val_accuracy",
+      "monitored_value": 0.8678861856460571,
+      "relative_path": "experiments/EXP-002/runs/seed_123_freeze_2026_11_21/phase2_best.keras",
+      "sha256": "295eec0b5b19d97dc5927da55d48edd35c807874740e1e603a1831fc70e30060",
+      "selects_model": false
+    },
+    {
+      "role": "global_best",
+      "file": "best.keras",
+      "phase": 2,
+      "epoch_in_phase": 8,
+      "global_epoch": 18,
+      "monitor": "val_accuracy",
+      "monitored_value": 0.8678861856460571,
+      "relative_path": "experiments/EXP-002/runs/seed_123_freeze_2026_11_21/best.keras",
+      "sha256": "d843524d2e98ce8cfea4cf42819ba43cf527b4520e478e673500cbe627cf979c",
+      "selects_model": true
+    }
+  ]
+}

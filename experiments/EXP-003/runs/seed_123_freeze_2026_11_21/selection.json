@@ -1,0 +1,14 @@
+{
+  "file": "phase1_best.keras",
+  "published_file": "published.keras",
+  "phase": 1,
+  "epoch_in_phase": 4,
+  "global_epoch": 4,
+  "val_accuracy": 0.9044715166091919,
+  "tie_rule": "equal val_accuracy keeps phase 1",
+  "evaluated_file": "published.keras",
+  "relative_path": "experiments/EXP-003/runs/seed_123_freeze_2026_11_21/published.keras",
+  "sha256": "f88bf1070441a0b1242e0699f658d3a40a9e26ab89d59b0872a49822d5be0367",
+  "source_file": "phase1_best.keras",
+  "source_sha256": "f88bf1070441a0b1242e0699f658d3a40a9e26ab89d59b0872a49822d5be0367"
+}

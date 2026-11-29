@@ -1,0 +1,169 @@
+{
+  "metric_set": "VALIDATION",
+  "independent_test_set": false,
+  "note": "VALIDATION accuracy on the frozen 492-image TrashNet split TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21. The historical 501-image manifest is rejected. This split selects the clean EXP-002, EXP-003, and EXP-004 checkpoints, and it is the only score available for the EXP-001 weights after epoch 10. It is not independent test accuracy. The historical 78-image set is excluded. The 600-image real-world set stays held out and is not scored here.",
+  "accuracy": 0.8658536585365854,
+  "macro_f1": 0.8584768623797308,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.8974358974358975,
+      "recall": 0.875,
+      "f1": 0.8860759493670886,
+      "support": 80
+    },
+    "glass": {
+      "precision": 0.8712871287128713,
+      "recall": 0.88,
+      "f1": 0.8756218905472637,
+      "support": 100
+    },
+    "metal": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8974358974358975,
+      "f1": 0.8641975308641975,
+      "support": 78
+    },
+    "paper": {
+      "precision": 0.8636363636363636,
+      "recall": 0.8482142857142857,
+      "f1": 0.8558558558558559,
+      "support": 112
+    },
+    "plastic": {
+      "precision": 0.8736842105263158,
+      "recall": 0.8645833333333334,
+      "f1": 0.8691099476439791,
+      "support": 96
+    },
+    "trash": {
+      "precision": 0.8333333333333334,
+      "recall": 0.7692307692307693,
+      "f1": 0.8,
+      "support": 26
+    }
+  },
+  "confusion_matrix": [
+    [
+      70,
+      0,
+      0,
+      8,
+      1,
+      1
+    ],
+    [
+      0,
+      88,
+      8,
+      0,
+      4,
+      0
+    ],
+    [
+      1,
+      2,
+      70,
+      1,
+      3,
+      1
+    ],
+    [
+      7,
+      3,
+      3,
+      95,
+      2,
+      2
+    ],
+    [
+      0,
+      7,
+      3,
+      3,
+      83,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      3,
+      2,
+      20
+    ]
+  ],
+  "class_names": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "n_validation": 492,
+  "comparison": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+  "experiment": "EXP-002",
+  "training_seed": 456,
+  "val_loss": 0.4201975464820862,
+  "val_accuracy": 0.8658536585365854,
+  "held_out_600_used": false,
+  "historical_78_used": false,
+  "historical_seed_study_included": false,
+  "evaluated_file": "best.keras",
+  "selection_rule": "one ModelCheckpoint across both phases, monitor=val_accuracy, mode=max; an equal val_accuracy does not replace the file; evaluation loads best.keras",
+  "selection": {
+    "phase": 1,
+    "epoch_in_phase": 6,
+    "global_epoch": 6,
+    "val_accuracy": 0.8658536672592163,
+    "file": "best.keras",
+    "rule": "one ModelCheckpoint across both phases, monitor=val_accuracy, mode=max; an equal val_accuracy does not replace the file; evaluation loads best.keras",
+    "evaluated_file": "best.keras",
+    "relative_path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/best.keras",
+    "sha256": "346253a3cd540e79096f4277b64616e8de34c3ddb404a1bced1c6c14adde7360",
+    "preserved_checkpoints": [
+      {
+        "role": "phase1_best",
+        "file": "phase1_best.keras",
+        "phase": 1,
+        "epoch_in_phase": 6,
+        "global_epoch": 6,
+        "monitor": "val_accuracy",
+        "monitored_value": 0.8658536672592163,
+        "relative_path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/phase1_best.keras",
+        "sha256": "346253a3cd540e79096f4277b64616e8de34c3ddb404a1bced1c6c14adde7360",
+        "selects_model": false
+      },
+      {
+        "role": "phase2_best",
+        "file": "phase2_best.keras",
+        "phase": 2,
+        "epoch_in_phase": 2,
+        "global_epoch": 12,
+        "monitor": "val_accuracy",
+        "monitored_value": 0.8516260385513306,
+        "relative_path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/phase2_best.keras",
+        "sha256": "cd26c7a3d01250fd4cc03d59ee29e4da4edfb72f3ca0b225dbbf049f3c4fefca",
+        "selects_model": false
+      },
+      {
+        "role": "global_best",
+        "file": "best.keras",
+        "phase": 1,
+        "epoch_in_phase": 6,
+        "global_epoch": 6,
+        "monitor": "val_accuracy",
+        "monitored_value": 0.8658536672592163,
+        "relative_path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/best.keras",
+        "sha256": "346253a3cd540e79096f4277b64616e8de34c3ddb404a1bced1c6c14adde7360",
+        "selects_model": true
+      }
+    ]
+  },
+  "checkpoint_file": "best.keras",
+  "checkpoint_relative_path": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/best.keras",
+  "checkpoint_sha256": "346253a3cd540e79096f4277b64616e8de34c3ddb404a1bced1c6c14adde7360",
+  "prediction_file": "val_predictions.csv",
+  "prediction_order": "val.txt",
+  "class_weight": null
+}

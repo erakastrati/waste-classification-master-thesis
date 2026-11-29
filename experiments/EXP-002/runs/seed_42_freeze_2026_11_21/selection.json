@@ -1,0 +1,49 @@
+{
+  "phase": 1,
+  "epoch_in_phase": 5,
+  "global_epoch": 5,
+  "val_accuracy": 0.8638211488723755,
+  "file": "best.keras",
+  "rule": "one ModelCheckpoint across both phases, monitor=val_accuracy, mode=max; an equal val_accuracy does not replace the file; evaluation loads best.keras",
+  "evaluated_file": "best.keras",
+  "relative_path": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/best.keras",
+  "sha256": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032",
+  "preserved_checkpoints": [
+    {
+      "role": "phase1_best",
+      "file": "phase1_best.keras",
+      "phase": 1,
+      "epoch_in_phase": 5,
+      "global_epoch": 5,
+      "monitor": "val_accuracy",
+      "monitored_value": 0.8638211488723755,
+      "relative_path": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/phase1_best.keras",
+      "sha256": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032",
+      "selects_model": false
+    },
+    {
+      "role": "phase2_best",
+      "file": "phase2_best.keras",
+      "phase": 2,
+      "epoch_in_phase": 4,
+      "global_epoch": 14,
+      "monitor": "val_accuracy",
+      "monitored_value": 0.8617886304855347,
+      "relative_path": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/phase2_best.keras",
+      "sha256": "daa25f61a9cd12cae492a5ad5bc862a63a1cb7afade5469010c39ca64b55205d",
+      "selects_model": false
+    },
+    {
+      "role": "global_best",
+      "file": "best.keras",
+      "phase": 1,
+      "epoch_in_phase": 5,
+      "global_epoch": 5,
+      "monitor": "val_accuracy",
+      "monitored_value": 0.8638211488723755,
+      "relative_path": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/best.keras",
+      "sha256": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032",
+      "selects_model": true
+    }
+  ]
+}

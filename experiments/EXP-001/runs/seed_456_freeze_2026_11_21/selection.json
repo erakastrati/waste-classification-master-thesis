@@ -1,0 +1,11 @@
+{
+  "file": "model.keras",
+  "phase": 1,
+  "epoch": 10,
+  "epoch_in_phase": 10,
+  "global_epoch": 10,
+  "rule": "weights after epoch 10; no ModelCheckpoint and no EarlyStopping",
+  "evaluated_file": "model.keras",
+  "relative_path": "experiments/EXP-001/runs/seed_456_freeze_2026_11_21/model.keras",
+  "sha256": "62972effb4288f2a9861d64f1aeb70b0da59d52f2d88e57492271a736569487a"
+}

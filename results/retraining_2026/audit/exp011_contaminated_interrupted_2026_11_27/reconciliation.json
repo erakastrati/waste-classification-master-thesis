@@ -1,0 +1,98 @@
+{
+  "comment10_501_val_garbage_policy": {
+    "exact_validation_copies": 438,
+    "confirmed_same_source": 11,
+    "exact_training_copies": 1776,
+    "kept": 5238,
+    "registers": [
+      "results/retraining_2026/audit/comment10_implementation/garbage_validation_same_source.json",
+      "results/retraining_2026/audit/comment10_implementation/garbage_sha256_duplicates.json",
+      "src/data/prepare_comment10.py CONFIRMED_VALIDATION_SAME_SOURCE",
+      "results/retraining_2026/audit/comment10_implementation/validation_near_copies/verification_report.md"
+    ]
+  },
+  "frozen_492_rebuild_that_lost_the_11": {
+    "current_exclusion_list": "results/retraining_2026/candidate_datasets/garbage_v2_no_trashnet_copies_proposal_2026_11_26/excluded_validation_copies.csv",
+    "counts": {
+      "byte_identical_to_frozen_validation": 432,
+      "near_copy_of_frozen_validation": 2,
+      "total": 434
+    },
+    "path_identity_with_proposed_validation_exclusions_csv": true,
+    "hardcoded_assert": "src/exp005_proposed_2026_11_26/data.py assert_confirmed_leaks_absent requires 434, 432, and exactly 2 near copies",
+    "exp011_binding": "perceptual_audit_binding.json confirmed_validation_exclusions_checked == 434",
+    "root_cause": "The 26 Nov leakage audit vs frozen 492 enumerated 432 exact SHA matches. proposed_validation_exclusions.csv was then written as those 432 plus only paper_518.jpg and paper_706.jpg (byte-identical to excluded TrashNet siblings paper284/paper390). The script src/data_audit/leakage_audit_comment10_2026_11_26.py does not write that CSV. The historical 11-pair confirmed register was not ingested. Strong SIFT was explicitly not auto-confirmed. The 8 glass + paper_583 resized 640x640 copies therefore remained in the 5,253-image Garbage candidate and in EXP-011."
+  },
+  "fifteen_files_in_5253_not_in_comment10_5238": {
+    "nine_current_val_leaks": [
+      "data/garbage-v2/original/glass/glass_1516.jpg",
+      "data/garbage-v2/original/glass/glass_1658.jpg",
+      "data/garbage-v2/original/glass/glass_456.jpg",
+      "data/garbage-v2/original/glass/glass_203.jpg",
+      "data/garbage-v2/original/glass/glass_1657.jpg",
+      "data/garbage-v2/original/glass/glass_1334.jpg",
+      "data/garbage-v2/original/glass/glass_1180.jpg",
+      "data/garbage-v2/original/glass/glass_1372.jpg",
+      "data/garbage-v2/original/paper/paper_583.jpg"
+    ],
+    "six_byte_identical_to_omitted_501_val_not_in_492": [
+      {
+        "garbage_path": "data/garbage-v2/original/metal/metal_116.jpg",
+        "omitted_val": "data/trashNet-dataset/metal/metal394.jpg",
+        "train_partner": "data/trashNet-dataset/metal/metal76.jpg"
+      },
+      {
+        "garbage_path": "data/garbage-v2/original/metal/metal_154.jpg",
+        "omitted_val": "data/trashNet-dataset/metal/metal11.jpg",
+        "train_partner": "data/trashNet-dataset/metal/metal221.jpg"
+      },
+      {
+        "garbage_path": "data/garbage-v2/original/metal/metal_531.jpg",
+        "omitted_val": "data/trashNet-dataset/metal/metal141.jpg",
+        "train_partner": "data/trashNet-dataset/metal/metal390.jpg"
+      },
+      {
+        "garbage_path": "data/garbage-v2/original/paper/paper_1200.jpg",
+        "omitted_val": "data/trashNet-dataset/paper/paper349.jpg",
+        "train_partner": "data/trashNet-dataset/paper/paper246.jpg"
+      },
+      {
+        "garbage_path": "data/garbage-v2/original/paper/paper_444.jpg",
+        "omitted_val": "data/trashNet-dataset/paper/paper306.jpg",
+        "train_partner": "data/trashNet-dataset/paper/paper240.jpg"
+      },
+      {
+        "garbage_path": "data/garbage-v2/original/paper/paper_658.jpg",
+        "omitted_val": "data/trashNet-dataset/paper/paper53.jpg",
+        "train_partner": "data/trashNet-dataset/paper/paper314.jpg"
+      }
+    ],
+    "six_are_current_val_leaks": false,
+    "six_are_same_photograph_as_frozen_training": true,
+    "six_policy": "Current EXP-011 training-redundancy policy removed exact SHA training copies only. These six are perceptual/training-side copies via omitted val files. They are not required exclusions for protocol 2.B against the 492-image val list. They are recorded, not dropped in the 16,569 proposal."
+  },
+  "registers_checked_and_not_lost_as_val_leaks": {
+    "household_17_label_conflicts_in_exp008_or_exp011": 0,
+    "taco_3652_strong_sift_vs_val": 0,
+    "realwaste_strong_sift_vs_val": 0,
+    "household_strong_sift_vs_val": 0,
+    "frozen_split_train_val_strong_sift_pairs_previously_rejected_as_different_photographs": [
+      [
+        "plastic420.jpg",
+        "plastic411.jpg"
+      ],
+      [
+        "plastic83.jpg",
+        "plastic90.jpg"
+      ]
+    ],
+    "paper_244_and_paper_1128_confirmed_copies_of_omitted_val_and_exact_training_copies": "already in 1,776; not in EXP-011 train",
+    "trash_397_unresolved_same_object_different_distance_vs_omitted_trash130": "already in 1,776; not in EXP-011 train"
+  },
+  "exp001_through_exp010": {
+    "garbage_nine_leaks_in_those_training_lists": false,
+    "defect_is_garbage_exclusion_list_completeness": true,
+    "shared_assert_hardcodes_434_and_2": true,
+    "shared_assert_does_not_put_garbage_into_exp005_007_008": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "experiment": "EXP-011",
+  "authorized": true,
+  "authorized_at": "2026-11-27T09:54:44.261180+00:00",
+  "scope": "EXP-011 weighted seed 42 training only",
+  "preflight_sha256": "1189bbc0fc8f2b065b9a3662f71731b489b304b71e958bb9e61c37db780af4bb",
+  "manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "training_seed": 42,
+  "training_images": 16578,
+  "validation_images": 492,
+  "code_hashes": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data.py": "5753725ac31964b58cc1b8ae1549c0668fe7181e9b9567396125a3f8c7001b77",
+    "decoder.py": "19df092b56c79d1d54cf54f30c063a25cb86030014d1f75ad67aa3b7aa707279",
+    "model.py": "c7dfab9d03a2bba9191d102ee9b100274656b64f756d245730b53329dc43c6b4",
+    "protocol.py": "5e718b5c42d0a769cc5d0bb509d2faa43653cfa8fb4775028f9f2ca9845af119",
+    "train.py": "862bd01d4d5ca6c86bf72631d1cdadf0247eb3ec4f20aabeef1a8846c6d21419"
+  },
+  "preflight_code_hashes": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protocol.py": "37f05b18e05059858d6d630b6e422d742b8db1bd50a026496addbdb27880a699",
+    "data.py": "0b648ea1e9d4377186f4f141803fab3404414e0571f0fd9d33a814d50115e802",
+    "model.py": "c7dfab9d03a2bba9191d102ee9b100274656b64f756d245730b53329dc43c6b4",
+    "train.py": "862bd01d4d5ca6c86bf72631d1cdadf0247eb3ec4f20aabeef1a8846c6d21419"
+  },
+  "shared_code_hashes": {
+    "src/exp005_proposed_2026_11_26/protocol.py": "52272414d0448791aa786c63b9439b48f87346029f4b054dc65655fc93eb8595",
+    "src/exp005_proposed_2026_11_26/data.py": "5b5885bf486b7a4e267d4559cf26f7fa99b713ac0478e299420897b1e79329d2",
+    "src/retraining/data.py": "65bb89c84820b9e1fe8c24a56011a40c6d80c72939c584d349496fb9822ba2eb",
+    "src/corrected_baselines/evidence.py": "95110a3e1d0b835014e72468ffcc5efa9481573e2e99110a5850bf87d3f6200a",
+    "src/corrected_baselines/metrics.py": "8ea9a1f6fe669c362287941b6b54f3ba57e589b1396545305aa1cbd40739d1dc"
+  },
+  "first_epoch_order_sha256": "fe883556e405da7e1f3a0820c224280db1ce6d02026e76b7ec6adc6b5b3f7e89",
+  "protocol_change": "EXECUTION_AUTHORIZED False -> True only",
+  "held_out_600_authorized": false,
+  "downstream_activated": false,
+  "post_training_tta_authorized": false,
+  "decoder_repair_preflight_sha256": "d8d3869050ff86d914272e23c6c0b7a158c2f95978ef755baf47a33b163e6464",
+  "decoder_audit_sha256": "a910861623d2867607f739e394fe826b58a7478efe53e23c6101de65a4811582",
+  "decoder_failures_sha256": "73dcb7f2fdc936e633d1bd9abbee9e6ff8a90e6ff6afe271558998bfa9718acc",
+  "original_authorization_sha256": "ade79fce42bef454a1454998f5fd49b632a3c950dd2a1bedb0150165db54ceac",
+  "restart_authorized": true,
+  "restart_from_original_parent": true,
+  "resume_failed_training": false,
+  "failed_run_archive": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42_failed_decoder_20261127",
+  "failed_run_artifact_hashes": {
+    "run_config.json": "e96b6a064bdf3a764da942aac4cc0b30ac8e55a7a4a72925ae5b792c57d5164f",
+    "class_weight.json": "93ce8889404d990d2e608be9836063dfd8099f93b8274ebfc77d51deb4bf8610",
+    "status.json": "99e82b91ac48460b2441b6b5897ab17e3e022de6617bd4def0262fa7944b2aff"
+  },
+  "decoder_policy": "Pillow RGB for two pinned WebP paths only"
+}

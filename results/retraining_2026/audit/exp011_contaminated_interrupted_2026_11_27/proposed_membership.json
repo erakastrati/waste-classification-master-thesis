@@ -1,0 +1,83 @@
+{
+  "status": "proposed_not_frozen",
+  "training_authorized": false,
+  "held_out_600_authorized": false,
+  "parent_leaky_manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "method": "Remove the 9 Garbage paths in proposed_drop_list.csv from the current 16,578-row EXP-011 training_manifest.csv. Do not rewrite that CSV in place.",
+  "proposed_training_images": 16569,
+  "proposed_validation_images": 492,
+  "proposed_source_counts": {
+    "TrashNet": 2016,
+    "TACO": 3652,
+    "Household": 5657,
+    "Garbage v2": 5244
+  },
+  "proposed_class_counts": {
+    "cardboard": 2061,
+    "glass": 2638,
+    "metal": 2223,
+    "paper": 2420,
+    "plastic": 6189,
+    "trash": 1038
+  },
+  "proposed_garbage_class_counts": {
+    "cardboard": 1024,
+    "glass": 1367,
+    "metal": 535,
+    "paper": 770,
+    "plastic": 1146,
+    "trash": 402
+  },
+  "proposed_validation_exclusions": {
+    "exact_byte_identical_to_frozen_492": 432,
+    "confirmed_perceptual_same_photograph": 11,
+    "total": 443,
+    "note": "432 + 11 = 443. The current 434 list is 432 + 2. Adding the 9 leaked files yields 443."
+  },
+  "class_weight_formula": "N / (6 * n_c)",
+  "proposed_class_weights": {
+    "cardboard": 1.3398835516739447,
+    "glass": 1.0468157695223654,
+    "metal": 1.2422402159244263,
+    "paper": 1.1411157024793388,
+    "plastic": 0.44619486185167234,
+    "trash": 2.6604046242774566
+  },
+  "six_omitted_501_val_exact_copies_retained_under_current_training_redundancy_policy": [
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_116.jpg",
+      "byte_identical_omitted_val": "data/trashNet-dataset/metal/metal394.jpg",
+      "freeze_train_partner": "data/trashNet-dataset/metal/metal76.jpg"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_154.jpg",
+      "byte_identical_omitted_val": "data/trashNet-dataset/metal/metal11.jpg",
+      "freeze_train_partner": "data/trashNet-dataset/metal/metal221.jpg"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/metal/metal_531.jpg",
+      "byte_identical_omitted_val": "data/trashNet-dataset/metal/metal141.jpg",
+      "freeze_train_partner": "data/trashNet-dataset/metal/metal390.jpg"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_1200.jpg",
+      "byte_identical_omitted_val": "data/trashNet-dataset/paper/paper349.jpg",
+      "freeze_train_partner": "data/trashNet-dataset/paper/paper246.jpg"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_444.jpg",
+      "byte_identical_omitted_val": "data/trashNet-dataset/paper/paper306.jpg",
+      "freeze_train_partner": "data/trashNet-dataset/paper/paper240.jpg"
+    },
+    {
+      "garbage_path": "data/garbage-v2/original/paper/paper_658.jpg",
+      "byte_identical_omitted_val": "data/trashNet-dataset/paper/paper53.jpg",
+      "freeze_train_partner": "data/trashNet-dataset/paper/paper314.jpg"
+    }
+  ],
+  "webp_decoder_paths_still_included": [
+    "data/garbage-v2/original/paper/paper_1227.jpg",
+    "data/garbage-v2/original/paper/paper_1272.jpg"
+  ],
+  "frozen": false
+}

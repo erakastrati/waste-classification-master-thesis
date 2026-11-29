@@ -1,0 +1,8 @@
+{
+  "action": "Set EXECUTION_AUTHORIZED False after snapshotting the authorized True protocol.py",
+  "snapshot_sha256": "5e718b5c42d0a769cc5d0bb509d2faa43653cfa8fb4775028f9f2ca9845af119",
+  "locked_protocol_sha256": "37f05b18e05059858d6d630b6e422d742b8db1bd50a026496addbdb27880a699",
+  "training_authorized": false,
+  "held_out_600_authorized": false,
+  "reason": "Prevent accidental restart of the leaky 16,578-image EXP-011 job. Does not authorize a corrected retrain."
+}

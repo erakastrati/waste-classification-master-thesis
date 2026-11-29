@@ -1,0 +1,36 @@
+{
+  "experiment": "EXP-011",
+  "status": "PASS",
+  "created_at": "2026-11-27T09:53:55.820936+00:00",
+  "decoder_policy": "Pillow RGB for two pinned WebP paths only",
+  "webp_paths": [
+    "data/garbage-v2/original/paper/paper_1227.jpg",
+    "data/garbage-v2/original/paper/paper_1272.jpg"
+  ],
+  "full_decoder_audit_images": 17070,
+  "remaining_known_decoder_failures": 0,
+  "training_generator_passed": true,
+  "training_entry_point_verified": true,
+  "full_training_epoch_pipeline_passed": true,
+  "training_images_verified": 16578,
+  "training_batches_verified": 519,
+  "manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "parent_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "first_epoch_order_sha256": "fe883556e405da7e1f3a0820c224280db1ce6d02026e76b7ec6adc6b5b3f7e89",
+  "decoder_audit_sha256": "a910861623d2867607f739e394fe826b58a7478efe53e23c6101de65a4811582",
+  "decoder_failures_sha256": "73dcb7f2fdc936e633d1bd9abbee9e6ff8a90e6ff6afe271558998bfa9718acc",
+  "code_hashes": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data.py": "5753725ac31964b58cc1b8ae1549c0668fe7181e9b9567396125a3f8c7001b77",
+    "decoder.py": "19df092b56c79d1d54cf54f30c063a25cb86030014d1f75ad67aa3b7aa707279",
+    "model.py": "c7dfab9d03a2bba9191d102ee9b100274656b64f756d245730b53329dc43c6b4",
+    "protocol.py": "5e718b5c42d0a769cc5d0bb509d2faa43653cfa8fb4775028f9f2ca9845af119",
+    "train.py": "862bd01d4d5ca6c86bf72631d1cdadf0247eb3ec4f20aabeef1a8846c6d21419"
+  },
+  "shared_code_unchanged": true,
+  "source_images_modified": false,
+  "failed_run_preserved": true,
+  "restart_authorized": false,
+  "held_out_600_accessed": false
+}

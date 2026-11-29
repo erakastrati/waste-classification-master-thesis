@@ -1,0 +1,81 @@
+{
+  "experiment": "EXP-011",
+  "scientific_validity": "INVALID_FOR_OFFICIAL_RESULTS",
+  "checkpoint_reuse": "PROHIBITED",
+  "training_authorized_going_forward": false,
+  "held_out_600_accessed": false,
+  "process": {
+    "stopped_by": "manual Ctrl+C",
+    "observed_exit_code": 130,
+    "exception": "KeyboardInterrupt during model.fit",
+    "status_json_error_field": "",
+    "status_json_note": "train.py stores str(exc); KeyboardInterrupt stringifies to empty."
+  },
+  "schedule": {
+    "training_started_local": "2026-11-27 10:55:12 CET",
+    "epoch_1_completed": true,
+    "epoch_1_val_accuracy": 0.89431,
+    "epoch_1_logged_metrics": {
+      "accuracy": 0.5575,
+      "loss": 1.3177,
+      "val_accuracy": 0.8943,
+      "val_loss": 0.3547,
+      "duration_s": 822
+    },
+    "epoch_1_checkpoint": "best.keras written; first improvement from -inf",
+    "epoch_2_completed": true,
+    "epoch_2_val_accuracy_did_not_improve": true,
+    "epoch_2_logged_metrics": {
+      "accuracy": 0.5722,
+      "loss": 1.1829,
+      "val_accuracy": 0.8882,
+      "val_loss": 0.3652,
+      "duration_s": 804
+    },
+    "epoch_3_started": true,
+    "epoch_3_completed": false,
+    "interrupted_during_epoch": 3,
+    "interrupt_local": "2026-11-27 11:27:10 CET",
+    "epochs_completed": 2,
+    "best_checkpoint_epoch": 1,
+    "best_val_accuracy": 0.89431,
+    "history_json_written": false,
+    "selection_json_written": false,
+    "val_predictions_written": false,
+    "evaluation_json_written": false
+  },
+  "reason_for_interruption": "Nine confirmed same-photograph Garbage v2 training-validation leaks (resized copies of frozen 492-image validation photographs) were present in the 16,578-row training list. ModelCheckpoint already used that validation set at epoch 1.",
+  "leaked_garbage_paths": [
+    "data/garbage-v2/original/glass/glass_1516.jpg",
+    "data/garbage-v2/original/glass/glass_1658.jpg",
+    "data/garbage-v2/original/glass/glass_456.jpg",
+    "data/garbage-v2/original/glass/glass_203.jpg",
+    "data/garbage-v2/original/glass/glass_1657.jpg",
+    "data/garbage-v2/original/glass/glass_1334.jpg",
+    "data/garbage-v2/original/glass/glass_1180.jpg",
+    "data/garbage-v2/original/glass/glass_1372.jpg",
+    "data/garbage-v2/original/paper/paper_583.jpg"
+  ],
+  "leaked_validation_partners": [
+    "data/trashNet-dataset/glass/glass130.jpg",
+    "data/trashNet-dataset/glass/glass146.jpg",
+    "data/trashNet-dataset/glass/glass172.jpg",
+    "data/trashNet-dataset/glass/glass359.jpg",
+    "data/trashNet-dataset/glass/glass490.jpg",
+    "data/trashNet-dataset/glass/glass50.jpg",
+    "data/trashNet-dataset/glass/glass500.jpg",
+    "data/trashNet-dataset/glass/glass87.jpg",
+    "data/trashNet-dataset/paper/paper214.jpg"
+  ],
+  "already_excluded_of_the_historical_11": [
+    "data/garbage-v2/original/paper/paper_518.jpg",
+    "data/garbage-v2/original/paper/paper_706.jpg"
+  ],
+  "leaky_training_manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "parent_exp008_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "best_keras_sha256": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+  "original_run_dir_after_archive": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42_CONTAMINATED_INTERRUPTED_epoch3_2026_11_27",
+  "durable_archive": "results/retraining_2026/audit/exp011_contaminated_interrupted_2026_11_27",
+  "prior_failed_decoder_archive": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42_failed_decoder_20261127"
+}

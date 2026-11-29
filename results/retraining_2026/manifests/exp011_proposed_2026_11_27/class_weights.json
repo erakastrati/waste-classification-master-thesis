@@ -1,0 +1,22 @@
+{
+  "formula": "N/(6*n_c)",
+  "training_images": 16578,
+  "training_manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "class_counts": {
+    "cardboard": 2061,
+    "glass": 2646,
+    "metal": 2223,
+    "paper": 2421,
+    "plastic": 6189,
+    "trash": 1038
+  },
+  "class_weights": {
+    "cardboard": 1.3406113537117903,
+    "glass": 1.0442176870748299,
+    "metal": 1.242914979757085,
+    "paper": 1.141263940520446,
+    "plastic": 0.44643722733882696,
+    "trash": 2.661849710982659
+  },
+  "validation_weighted": false
+}

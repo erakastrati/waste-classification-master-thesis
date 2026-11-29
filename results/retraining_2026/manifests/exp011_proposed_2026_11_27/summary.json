@@ -1,0 +1,48 @@
+{
+  "experiment": "EXP-011",
+  "status": "candidate_not_frozen",
+  "parent_experiment": "EXP-008",
+  "parent_training_manifest_sha256": "4c45ad1a434eca0e4d7f68d8b2a0e22fd2ced29dd9d63c5e0787a68176c2826a",
+  "garbage_manifest_sha256": "98e1111d1cd21b5255acdd7a6dcab42de8d94dcb7af059661de4ca24eee44bc2",
+  "training_manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "training_before_combined_deduplication": 16578,
+  "training_images": 16578,
+  "validation_images": 492,
+  "exact_duplicates_excluded": 0,
+  "exact_train_validation_overlap": 0,
+  "cross_class_conflicts": 0,
+  "source_counts": {
+    "TrashNet": 2016,
+    "TACO": 3652,
+    "Household": 5657,
+    "Garbage v2": 5253
+  },
+  "source_ratios": {
+    "TrashNet": 0.12160694896851248,
+    "TACO": 0.220291953190976,
+    "Household": 0.3412353721799976,
+    "Garbage v2": 0.3168657256605139
+  },
+  "class_counts": {
+    "cardboard": 2061,
+    "glass": 2646,
+    "metal": 2223,
+    "paper": 2421,
+    "plastic": 6189,
+    "trash": 1038
+  },
+  "class_weights": {
+    "cardboard": 1.3406113537117903,
+    "glass": 1.0442176870748299,
+    "metal": 1.242914979757085,
+    "paper": 1.141263940520446,
+    "plastic": 0.44643722733882696,
+    "trash": 2.661849710982659
+  },
+  "steps_per_epoch": 519,
+  "validation_steps": 16,
+  "training_authorized": false,
+  "held_out_600_accessed": false,
+  "held_out_600_authorized": false
+}

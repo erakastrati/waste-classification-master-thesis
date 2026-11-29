@@ -1,0 +1,32 @@
+[
+  {
+    "path": "data/garbage-v2/original/paper/paper_1227.jpg",
+    "source": "Garbage v2",
+    "split": "train",
+    "extension": ".jpg",
+    "actual_format": "WEBP",
+    "size": [
+      600,
+      407
+    ],
+    "pillow_ok": true,
+    "pillow_error": null,
+    "tensorflow_ok": false,
+    "tensorflow_error": "{{function_node __wrapped__DecodeImage_device_/job:localhost/replica:0/task:0/device:CPU:0}} Unknown image file format. One of JPEG, PNG, GIF, BMP required. [Op:DecodeImage] name: "
+  },
+  {
+    "path": "data/garbage-v2/original/paper/paper_1272.jpg",
+    "source": "Garbage v2",
+    "split": "train",
+    "extension": ".jpg",
+    "actual_format": "WEBP",
+    "size": [
+      600,
+      600
+    ],
+    "pillow_ok": true,
+    "pillow_error": null,
+    "tensorflow_ok": false,
+    "tensorflow_error": "{{function_node __wrapped__DecodeImage_device_/job:localhost/replica:0/task:0/device:CPU:0}} Unknown image file format. One of JPEG, PNG, GIF, BMP required. [Op:DecodeImage] name: "
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "experiment": "EXP-011",
+  "revoked": true,
+  "revoked_at": "2026-11-27T10:51:28.057712+00:00",
+  "reason": "Nine confirmed same-photograph Garbage v2 copies of frozen validation images were present in the 16,578-image training list. The interrupted run is INVALID_FOR_OFFICIAL_RESULTS. Checkpoint reuse is prohibited.",
+  "original_authorization_path": "results/retraining_2026/audit/exp011_preflight_2026_11_27/authorization_contaminated_16578_preserved.json",
+  "original_authorization_sha256": "d5a8f272fb3ff25d14c315d020df8d8e0f7f5190797a79877219166caa7338d7",
+  "contaminated_manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "contaminated_checkpoint_path": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42_CONTAMINATED_INTERRUPTED_epoch3_2026_11_27/best.keras",
+  "contaminated_checkpoint_sha256": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+  "parent_exp008_sha256": "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4",
+  "training_authorized": false,
+  "restart_authorized": false,
+  "held_out_600_authorized": false,
+  "checkpoint_reuse": "PROHIBITED",
+  "scientific_validity": "INVALID_FOR_OFFICIAL_RESULTS"
+}

@@ -1,0 +1,10 @@
+{
+  "started_at": "2026-11-25T15:06:18.518638Z",
+  "clock": "time.monotonic",
+  "phases": [
+    {
+      "phase": 1,
+      "started_at": "2026-11-25T15:06:20.357264Z"
+    }
+  ]
+}

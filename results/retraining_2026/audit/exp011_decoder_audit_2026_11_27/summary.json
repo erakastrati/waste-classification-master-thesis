@@ -1,0 +1,61 @@
+{
+  "experiment": "EXP-011",
+  "total_checked": 17070,
+  "training_checked": 16578,
+  "validation_checked": 492,
+  "tensorflow_failures": 2,
+  "pillow_failures": 0,
+  "failures_by_source": {
+    "Garbage v2": 2
+  },
+  "failures_by_format": {
+    "WEBP": 2
+  },
+  "formats": [
+    {
+      "source": "Garbage v2",
+      "split": "train",
+      "format": "JPEG",
+      "count": 5246
+    },
+    {
+      "source": "Garbage v2",
+      "split": "train",
+      "format": "MPO",
+      "count": 5
+    },
+    {
+      "source": "Garbage v2",
+      "split": "train",
+      "format": "WEBP",
+      "count": 2
+    },
+    {
+      "source": "Household",
+      "split": "train",
+      "format": "PNG",
+      "count": 5657
+    },
+    {
+      "source": "TACO",
+      "split": "train",
+      "format": "JPEG",
+      "count": 3652
+    },
+    {
+      "source": "TrashNet",
+      "split": "train",
+      "format": "JPEG",
+      "count": 2016
+    },
+    {
+      "source": "TrashNet",
+      "split": "validation",
+      "format": "JPEG",
+      "count": 492
+    }
+  ],
+  "held_out_600_accessed": false,
+  "training_started": false,
+  "source_files_modified": false
+}

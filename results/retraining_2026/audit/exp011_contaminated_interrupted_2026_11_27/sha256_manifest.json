@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-11-27T10:36:21.464138+00:00",
+  "original_run_dir_before_rename": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42",
+  "original_run_dir_after_rename": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42_CONTAMINATED_INTERRUPTED_epoch3_2026_11_27",
+  "archive_dir": "results/retraining_2026/audit/exp011_contaminated_interrupted_2026_11_27",
+  "original_run_artifact_sha256": {
+    "best.keras": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+    "class_weight.json": "93ce8889404d990d2e608be9836063dfd8099f93b8274ebfc77d51deb4bf8610",
+    "run_config.json": "e96b6a064bdf3a764da942aac4cc0b30ac8e55a7a4a72925ae5b792c57d5164f",
+    "status.json": "54bbf71754fc09bdd703feb393c8f487ac02dc7ba05e0ebead5e237bfaa28ae5"
+  },
+  "archive_relative_sha256": {
+    "run_artifacts/best.keras": "655af589cd76c89165184a8a01b44f30ffc46d8ad1409a505769af4990a2399c",
+    "run_artifacts/class_weight.json": "93ce8889404d990d2e608be9836063dfd8099f93b8274ebfc77d51deb4bf8610",
+    "run_artifacts/run_config.json": "e96b6a064bdf3a764da942aac4cc0b30ac8e55a7a4a72925ae5b792c57d5164f",
+    "run_artifacts/status.json": "54bbf71754fc09bdd703feb393c8f487ac02dc7ba05e0ebead5e237bfaa28ae5",
+    "prior_failed_decoder_run/class_weight.json": "93ce8889404d990d2e608be9836063dfd8099f93b8274ebfc77d51deb4bf8610",
+    "prior_failed_decoder_run/run_config.json": "e96b6a064bdf3a764da942aac4cc0b30ac8e55a7a4a72925ae5b792c57d5164f",
+    "prior_failed_decoder_run/status.json": "99e82b91ac48460b2441b6b5897ab17e3e022de6617bd4def0262fa7944b2aff",
+    "source_snapshot/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_snapshot/protocol.py": "5e718b5c42d0a769cc5d0bb509d2faa43653cfa8fb4775028f9f2ca9845af119",
+    "source_snapshot/data.py": "5753725ac31964b58cc1b8ae1549c0668fe7181e9b9567396125a3f8c7001b77",
+    "source_snapshot/decoder.py": "19df092b56c79d1d54cf54f30c063a25cb86030014d1f75ad67aa3b7aa707279",
+    "source_snapshot/model.py": "c7dfab9d03a2bba9191d102ee9b100274656b64f756d245730b53329dc43c6b4",
+    "source_snapshot/train.py": "862bd01d4d5ca6c86bf72631d1cdadf0247eb3ec4f20aabeef1a8846c6d21419",
+    "preflight/authorization.json": "d5a8f272fb3ff25d14c315d020df8d8e0f7f5190797a79877219166caa7338d7",
+    "preflight/authorization_original_failed_decoder.json": "ade79fce42bef454a1454998f5fd49b632a3c950dd2a1bedb0150165db54ceac",
+    "preflight/preflight.json": "1189bbc0fc8f2b065b9a3662f71731b489b304b71e958bb9e61c37db780af4bb",
+    "decoder_audit/decoder_failures.json": "73dcb7f2fdc936e633d1bd9abbee9e6ff8a90e6ff6afe271558998bfa9718acc",
+    "decoder_audit/decoder_repair_preflight.json": "d8d3869050ff86d914272e23c6c0b7a158c2f95978ef755baf47a33b163e6464",
+    "decoder_audit/summary.json": "a910861623d2867607f739e394fe826b58a7478efe53e23c6101de65a4811582",
+    "leaky_frozen_manifest/training_manifest.csv": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+    "leaky_frozen_manifest/class_weights.json": "6978ac7ac3fd493658534766ba85806dd6b054691058a869118e0ba4712d496d",
+    "leaky_frozen_manifest/frozen_summary.json": "08e8e56d23b638052698214a9fda9b288c03f6ac1c939cdac9ab4482be549940",
+    "leaky_frozen_manifest/perceptual_audit_binding.json": "b7e017af7a3026a336b8091a8f46e0bac883d499d6a2d05835f9ec2cd68ad09f",
+    "leaky_frozen_manifest/summary.json": "cc77b8f4ea769e4013510346bcd6c48e8b2994ca0766242c79ea9caa68848da1",
+    "leaky_frozen_manifest/excluded_exact_duplicates.csv": "9f46e245f3344dec4a047901a84e6e2e5b5700f919e2033afbc2de1bd21ec439",
+    "proposed_drop_list.csv": "83673b84536d1bf13b16aecd2ab867e293c69def60b508cf0a1b022df142e8cb",
+    "proposed_membership.json": "aa77adbfc614bf34e23ab20ee31258de58bc018c760733688834187d9d4d4abc",
+    "interruption_record.json": "d179cf7ba21a2c32ce932155dd4e676f47d238885e0c98938c26e0918a06dc72",
+    "reconciliation.json": "1e241833f00e0723e47d5bedf3c0be99ffb37752be5610bca55fc6868fc5821e"
+  },
+  "source_snapshot_matches_authorization_code_hashes": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data.py": "5753725ac31964b58cc1b8ae1549c0668fe7181e9b9567396125a3f8c7001b77",
+    "decoder.py": "19df092b56c79d1d54cf54f30c063a25cb86030014d1f75ad67aa3b7aa707279",
+    "model.py": "c7dfab9d03a2bba9191d102ee9b100274656b64f756d245730b53329dc43c6b4",
+    "protocol.py": "5e718b5c42d0a769cc5d0bb509d2faa43653cfa8fb4775028f9f2ca9845af119",
+    "train.py": "862bd01d4d5ca6c86bf72631d1cdadf0247eb3ec4f20aabeef1a8846c6d21419"
+  },
+  "leaky_training_manifest_sha256": "d855879f97a82181fb9dda00390884345bc045fbf05d0fa9a534b27740b900ce",
+  "historical_originals_not_moved": [
+    "results/retraining_2026/manifests/exp011_proposed_2026_11_27",
+    "results/retraining_2026/audit/exp011_preflight_2026_11_27",
+    "results/retraining_2026/audit/exp011_decoder_audit_2026_11_27",
+    "src/exp011_proposed_2026_11_27/ (protocol.py EXECUTION_AUTHORIZED will be set False after snapshot)"
+  ]
+}

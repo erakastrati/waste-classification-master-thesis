@@ -1,0 +1,11 @@
+{
+  "provisional_train": 2016,
+  "provisional_validation": 492,
+  "unscored_hash_7_or_8_zncc_below_0.60": 443,
+  "sifted_high_risk": 319,
+  "sift_ge_8": [],
+  "crop_pairs_sifted": 31,
+  "crop_sift_ge_8": [],
+  "max_sift_band": 3,
+  "max_sift_crop": 0
+}

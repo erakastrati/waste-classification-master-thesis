@@ -1,0 +1,1282 @@
+[
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_tr",
+    "box": [
+      154,
+      0,
+      512,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9736719131469727,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard371.jpg",
+    "crop": "s55_tr",
+    "box": [
+      231,
+      0,
+      512,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9701642394065857,
+    "sift_crop_region": 0,
+    "keypoints_crop": 6
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard377.jpg",
+    "crop": "s55_tl",
+    "box": [
+      0,
+      0,
+      281,
+      211
+    ],
+    "orientation_index": 1,
+    "min_hash": 3,
+    "crop_zncc": 0.966938316822052,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s55_tl",
+    "box": [
+      0,
+      0,
+      281,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9665620923042297,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s55_tr",
+    "box": [
+      231,
+      0,
+      512,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9663482308387756,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/glass/glass233.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9652783870697021,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.965047299861908,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.964516282081604,
+    "sift_crop_region": 0,
+    "keypoints_crop": 64
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_br",
+    "box": [
+      154,
+      116,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9643499851226807,
+    "sift_crop_region": 0,
+    "keypoints_crop": 15
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s55_tl",
+    "box": [
+      0,
+      0,
+      281,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9632868766784668,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s70_tr",
+    "box": [
+      154,
+      0,
+      512,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9624858498573303,
+    "sift_crop_region": 0,
+    "keypoints_crop": 220
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9624043703079224,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9615546464920044,
+    "sift_crop_region": 0,
+    "keypoints_crop": 64
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper204.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard377.jpg",
+    "crop": "s55_tl",
+    "box": [
+      0,
+      0,
+      281,
+      211
+    ],
+    "orientation_index": 1,
+    "min_hash": 3,
+    "crop_zncc": 0.9611114263534546,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9606320858001709,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9590687155723572,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper552.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9586897492408752,
+    "sift_crop_region": 0,
+    "keypoints_crop": 64
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s55_tr",
+    "box": [
+      231,
+      0,
+      512,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.958159327507019,
+    "sift_crop_region": 0,
+    "keypoints_crop": 41
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9581437110900879,
+    "sift_crop_region": 0,
+    "keypoints_crop": 3
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9575520753860474,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9575233459472656,
+    "sift_crop_region": 0,
+    "keypoints_crop": 3
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9569951295852661,
+    "sift_crop_region": 0,
+    "keypoints_crop": 354
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9567736983299255,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/plastic/plastic372.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9560595750808716,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper552.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s55_c",
+    "box": [
+      115,
+      86,
+      396,
+      297
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9551399946212769,
+    "sift_crop_region": 0,
+    "keypoints_crop": 51
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s55_c",
+    "box": [
+      115,
+      86,
+      396,
+      297
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9543530941009521,
+    "sift_crop_region": 0,
+    "keypoints_crop": 51
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_br",
+    "box": [
+      154,
+      116,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9528921842575073,
+    "sift_crop_region": 0,
+    "keypoints_crop": 15
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s70_tr",
+    "box": [
+      154,
+      0,
+      512,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9526721239089966,
+    "sift_crop_region": 0,
+    "keypoints_crop": 220
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9503244161605835,
+    "sift_crop_region": 0,
+    "keypoints_crop": 51
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s55_tl",
+    "box": [
+      0,
+      0,
+      281,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9502297639846802,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s55_c",
+    "box": [
+      115,
+      86,
+      396,
+      297
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9488022327423096,
+    "sift_crop_region": 0,
+    "keypoints_crop": 51
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9484187364578247,
+    "sift_crop_region": 0,
+    "keypoints_crop": 354
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/plastic/plastic196.jpg",
+    "crop": "s55_tr",
+    "box": [
+      231,
+      0,
+      512,
+      211
+    ],
+    "orientation_index": 1,
+    "min_hash": 4,
+    "crop_zncc": 0.947096586227417,
+    "sift_crop_region": 0,
+    "keypoints_crop": 2
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper294.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9447673559188843,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper204.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s55_tl",
+    "box": [
+      0,
+      0,
+      281,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9438036680221558,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+    "validation_image": "data/trashNet-dataset/plastic/plastic372.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9434875249862671,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper317.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9432883262634277,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard371.jpg",
+    "crop": "s55_tr",
+    "box": [
+      231,
+      0,
+      512,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9427273273468018,
+    "sift_crop_region": 0,
+    "keypoints_crop": 6
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9422497749328613,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard371.jpg",
+    "crop": "s55_tr",
+    "box": [
+      231,
+      0,
+      512,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9421662092208862,
+    "sift_crop_region": 0,
+    "keypoints_crop": 6
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9420417547225952,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper220.jpg",
+    "crop": "s70_br",
+    "box": [
+      154,
+      116,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9419572949409485,
+    "sift_crop_region": 0,
+    "keypoints_crop": 347
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s55_c",
+    "box": [
+      115,
+      86,
+      396,
+      297
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9404689073562622,
+    "sift_crop_region": 0,
+    "keypoints_crop": 5
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_tr",
+    "box": [
+      154,
+      0,
+      512,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9402486681938171,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/glass/glass3.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper368.jpg",
+    "crop": "s70_tr",
+    "box": [
+      154,
+      0,
+      512,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9390613436698914,
+    "sift_crop_region": 0,
+    "keypoints_crop": 38
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard305.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 1,
+    "min_hash": 4,
+    "crop_zncc": 0.9388012886047363,
+    "sift_crop_region": 0,
+    "keypoints_crop": 29
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper220.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9378557801246643,
+    "sift_crop_region": 0,
+    "keypoints_crop": 105
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9377888441085815,
+    "sift_crop_region": 0,
+    "keypoints_crop": 94
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s70_br",
+    "box": [
+      154,
+      116,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9367165565490723,
+    "sift_crop_region": 0,
+    "keypoints_crop": 256
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper54.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper277.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9365885853767395,
+    "sift_crop_region": 0,
+    "keypoints_crop": 12
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper317.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9362001419067383,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9355863332748413,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/glass/glass14.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard110.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 3,
+    "min_hash": 4,
+    "crop_zncc": 0.935356855392456,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard113.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9349273443222046,
+    "sift_crop_region": 0,
+    "keypoints_crop": 62
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s55_tl",
+    "box": [
+      0,
+      0,
+      281,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9347022771835327,
+    "sift_crop_region": 0,
+    "keypoints_crop": 251
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper582.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9346835613250732,
+    "sift_crop_region": 0,
+    "keypoints_crop": 64
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9346335530281067,
+    "sift_crop_region": 0,
+    "keypoints_crop": 400
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s70_bl",
+    "box": [
+      0,
+      116,
+      358,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9337966442108154,
+    "sift_crop_region": 0,
+    "keypoints_crop": 37
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper373.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 4,
+    "crop_zncc": 0.9335461258888245,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper552.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_br",
+    "box": [
+      154,
+      116,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9331670999526978,
+    "sift_crop_region": 0,
+    "keypoints_crop": 15
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9331400394439697,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard110.jpg",
+    "crop": "s55_tl",
+    "box": [
+      0,
+      0,
+      281,
+      211
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9329310655593872,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/glass/glass14.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard110.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 3,
+    "min_hash": 3,
+    "crop_zncc": 0.9327054023742676,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9323413372039795,
+    "sift_crop_region": 0,
+    "keypoints_crop": 94
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9321373701095581,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper557.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9320305585861206,
+    "sift_crop_region": 0,
+    "keypoints_crop": 64
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_bl",
+    "box": [
+      0,
+      116,
+      358,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.931814968585968,
+    "sift_crop_region": 0,
+    "keypoints_crop": 35
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9316018223762512,
+    "sift_crop_region": 0,
+    "keypoints_crop": 354
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_br",
+    "box": [
+      154,
+      116,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9315128922462463,
+    "sift_crop_region": 0,
+    "keypoints_crop": 15
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/cardboard/cardboard78.jpg",
+    "crop": "s70_tl",
+    "box": [
+      0,
+      0,
+      358,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9310040473937988,
+    "sift_crop_region": 0,
+    "keypoints_crop": 3
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_c",
+    "box": [
+      77,
+      58,
+      435,
+      326
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9306550621986389,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper228.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 3,
+    "crop_zncc": 0.9306271076202393,
+    "sift_crop_region": 0,
+    "keypoints_crop": 9
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper228.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9302522540092468,
+    "sift_crop_region": 0,
+    "keypoints_crop": 9
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+    "validation_image": "data/trashNet-dataset/plastic/plastic372.jpg",
+    "crop": "s55_bl",
+    "box": [
+      0,
+      173,
+      281,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9302433729171753,
+    "sift_crop_region": 0,
+    "keypoints_crop": 4
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_bl",
+    "box": [
+      0,
+      116,
+      358,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.930220365524292,
+    "sift_crop_region": 0,
+    "keypoints_crop": 35
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+    "crop": "s70_tr",
+    "box": [
+      154,
+      0,
+      512,
+      268
+    ],
+    "orientation_index": 0,
+    "min_hash": 0,
+    "crop_zncc": 0.9301694631576538,
+    "sift_crop_region": 0,
+    "keypoints_crop": 0
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper361.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper36.jpg",
+    "crop": "s55_tr",
+    "box": [
+      231,
+      0,
+      512,
+      211
+    ],
+    "orientation_index": 3,
+    "min_hash": 3,
+    "crop_zncc": 0.9301007986068726,
+    "sift_crop_region": 0,
+    "keypoints_crop": 36
+  },
+  {
+    "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+    "crop": "s70_bl",
+    "box": [
+      0,
+      116,
+      358,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 1,
+    "crop_zncc": 0.9298346042633057,
+    "sift_crop_region": 0,
+    "keypoints_crop": 37
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper220.jpg",
+    "crop": "s55_br",
+    "box": [
+      231,
+      173,
+      512,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9290614724159241,
+    "sift_crop_region": 0,
+    "keypoints_crop": 105
+  },
+  {
+    "training_image": "data/trashNet-dataset/paper/paper557.jpg",
+    "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+    "crop": "s70_bl",
+    "box": [
+      0,
+      116,
+      358,
+      384
+    ],
+    "orientation_index": 0,
+    "min_hash": 2,
+    "crop_zncc": 0.9290193319320679,
+    "sift_crop_region": 0,
+    "keypoints_crop": 35
+  }
+]

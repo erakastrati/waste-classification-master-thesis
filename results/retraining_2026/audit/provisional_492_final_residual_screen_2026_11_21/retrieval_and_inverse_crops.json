@@ -1,0 +1,2111 @@
+{
+  "method": "SIFT descriptor voting against training identity and horizontal flip, then published RANSAC inliers",
+  "vote_minimum": 6,
+  "top_per_validation_image": 5,
+  "index_descriptors": 1115912,
+  "validation_queries": 483,
+  "validation_below_10_keypoints": [
+    {
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard110.jpg",
+      "keypoints": 0
+    },
+    {
+      "validation_image": "data/trashNet-dataset/glass/glass212.jpg",
+      "keypoints": 9
+    },
+    {
+      "validation_image": "data/trashNet-dataset/metal/metal12.jpg",
+      "keypoints": 7
+    },
+    {
+      "validation_image": "data/trashNet-dataset/paper/paper294.jpg",
+      "keypoints": 1
+    },
+    {
+      "validation_image": "data/trashNet-dataset/paper/paper95.jpg",
+      "keypoints": 7
+    },
+    {
+      "validation_image": "data/trashNet-dataset/plastic/plastic12.jpg",
+      "keypoints": 6
+    },
+    {
+      "validation_image": "data/trashNet-dataset/plastic/plastic150.jpg",
+      "keypoints": 4
+    },
+    {
+      "validation_image": "data/trashNet-dataset/plastic/plastic2.jpg",
+      "keypoints": 0
+    },
+    {
+      "validation_image": "data/trashNet-dataset/plastic/plastic59.jpg",
+      "keypoints": 3
+    }
+  ],
+  "pairs_geometrically_checked": 160,
+  "sift_ge_8": [
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard79.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard12.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 37,
+      "sift": 43,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard79.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard12.jpg",
+      "retrieval": "training_flip_left_right",
+      "ratio_votes": 7,
+      "sift": 8,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard131.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard130.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 50,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 314
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard132.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard130.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 12,
+      "sift": 46,
+      "keypoints_validation": 400,
+      "keypoints_training": 297
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard291.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard139.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 9,
+      "sift": 45,
+      "keypoints_validation": 400,
+      "keypoints_training": 392
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard396.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard139.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 18,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard345.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard139.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 22,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard3.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard139.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard105.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard139.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard321.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard141.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 13,
+      "sift": 15,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard24.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard141.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 9,
+      "sift": 21,
+      "keypoints_validation": 400,
+      "keypoints_training": 382
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard396.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard141.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 44,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard261.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard141.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 38,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard144.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard143.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 23,
+      "sift": 27,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard153.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard143.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 10,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard153.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard150.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 20,
+      "keypoints_validation": 305,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard162.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard163.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 9,
+      "keypoints_validation": 400,
+      "keypoints_training": 402
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard195.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard190.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 17,
+      "sift": 10,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard59.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard232.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 14,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic375.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard254.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 12,
+      "sift": 12,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic186.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard254.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 9,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard311.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard258.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 13,
+      "sift": 33,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard321.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard258.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 11,
+      "sift": 35,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard396.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 17,
+      "sift": 58,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard255.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 11,
+      "sift": 58,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard10.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 9,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard393.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 32,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard318.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 35,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard373.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard308.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 22,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic375.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard331.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 17,
+      "sift": 21,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard118.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 21,
+      "sift": 16,
+      "keypoints_validation": 99,
+      "keypoints_training": 225
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard260.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard365.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 42,
+      "sift": 67,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard317.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard48.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 10,
+      "sift": 20,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard33.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard48.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 8,
+      "keypoints_validation": 400,
+      "keypoints_training": 261
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard97.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard57.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 17,
+      "sift": 20,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard303.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard62.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 9,
+      "keypoints_validation": 204,
+      "keypoints_training": 339
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard192.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard66.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 27,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard252.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard66.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 54,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard246.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard78.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 49,
+      "sift": 69,
+      "keypoints_validation": 400,
+      "keypoints_training": 349
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard400.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard78.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 19,
+      "sift": 32,
+      "keypoints_validation": 400,
+      "keypoints_training": 272
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard344.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard80.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 14,
+      "sift": 28,
+      "keypoints_validation": 225,
+      "keypoints_training": 161
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard108.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard82.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 46,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard24.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard82.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 40,
+      "keypoints_validation": 400,
+      "keypoints_training": 382
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard35.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard82.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 39,
+      "keypoints_validation": 400,
+      "keypoints_training": 379
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard363.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard88.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 15,
+      "sift": 8,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard261.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard90.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 18,
+      "sift": 36,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard373.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard90.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 13,
+      "sift": 27,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard24.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard90.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 25,
+      "keypoints_validation": 400,
+      "keypoints_training": 382
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard265.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard96.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 27,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 174
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard311.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard96.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 43,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass427.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass110.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 28,
+      "sift": 37,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass377.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass131.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 30,
+      "sift": 43,
+      "keypoints_validation": 251,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass448.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass135.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 10,
+      "sift": 10,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass154.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass145.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 16,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass432.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass197.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 28,
+      "sift": 35,
+      "keypoints_validation": 320,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass68.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass197.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 10,
+      "keypoints_validation": 320,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass438.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass255.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 106,
+      "sift": 101,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass491.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass366.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 13,
+      "sift": 27,
+      "keypoints_validation": 248,
+      "keypoints_training": 226
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass408.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass385.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 15,
+      "sift": 21,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass487.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass423.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 24,
+      "sift": 31,
+      "keypoints_validation": 372,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass465.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass423.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 16,
+      "keypoints_validation": 372,
+      "keypoints_training": 235
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass375.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass482.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 36,
+      "sift": 37,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass116.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass50.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 15,
+      "sift": 18,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass367.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass72.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 15,
+      "sift": 30,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass382.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass87.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 17,
+      "sift": 19,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal376.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal113.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 17,
+      "sift": 20,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal186.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal139.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 15,
+      "sift": 25,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal71.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal139.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 9,
+      "sift": 18,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal68.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal143.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 15,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal153.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal150.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 13,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal339.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal163.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 13,
+      "sift": 27,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal75.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal262.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 9,
+      "sift": 12,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal400.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal310.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 19,
+      "sift": 36,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal106.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal350.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 29,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal33.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal350.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 13,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal43.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal403.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 17,
+      "sift": 22,
+      "keypoints_validation": 401,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper308.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper104.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 31,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper305.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper104.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 12,
+      "sift": 23,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper541.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper121.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 20,
+      "sift": 18,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper184.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper121.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 10,
+      "sift": 22,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper49.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper129.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 78,
+      "sift": 30,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper217.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper129.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 13,
+      "sift": 14,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper49.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper129.jpg",
+      "retrieval": "training_flip_left_right",
+      "ratio_votes": 7,
+      "sift": 8,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper217.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper163.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 54,
+      "sift": 66,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper49.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper163.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 32,
+      "sift": 40,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper246.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper164.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 11,
+      "keypoints_validation": 296,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper128.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper185.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 16,
+      "sift": 13,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper462.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper193.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 26,
+      "sift": 19,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper420.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper198.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 38,
+      "sift": 23,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper487.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper247.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 76,
+      "sift": 42,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper337.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper299.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 85,
+      "sift": 82,
+      "keypoints_validation": 194,
+      "keypoints_training": 290
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper106.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper302.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 16,
+      "sift": 10,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper489.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper303.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 9,
+      "sift": 9,
+      "keypoints_validation": 249,
+      "keypoints_training": 186
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper103.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper328.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 13,
+      "sift": 8,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper161.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper35.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 12,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper483.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper36.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 22,
+      "sift": 30,
+      "keypoints_validation": 180,
+      "keypoints_training": 124
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper482.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper362.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 51,
+      "sift": 51,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard161.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper371.jpg",
+      "retrieval": "training_flip_left_right",
+      "ratio_votes": 7,
+      "sift": 8,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard161.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper371.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 11,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper187.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper393.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 12,
+      "keypoints_validation": 400,
+      "keypoints_training": 248
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper101.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper42.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 152,
+      "sift": 53,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper82.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper42.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 11,
+      "sift": 15,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper18.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper42.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 11,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper100.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper439.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 23,
+      "sift": 26,
+      "keypoints_validation": 401,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper23.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper450.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 40,
+      "sift": 22,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper465.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper452.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 48,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper465.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper452.jpg",
+      "retrieval": "training_flip_left_right",
+      "ratio_votes": 8,
+      "sift": 9,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper210.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper473.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 30,
+      "sift": 21,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper165.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper490.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 34,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper435.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper490.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 20,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper12.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper524.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 38,
+      "sift": 56,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper12.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper524.jpg",
+      "retrieval": "training_flip_left_right",
+      "ratio_votes": 8,
+      "sift": 11,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper112.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper527.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 101,
+      "sift": 87,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper356.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper527.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 13,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper184.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper73.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 15,
+      "sift": 10,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper24.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper79.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 21,
+      "sift": 21,
+      "keypoints_validation": 401,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass128.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic110.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 18,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal402.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic110.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 17,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic187.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic188.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 11,
+      "keypoints_validation": 259,
+      "keypoints_training": 171
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic443.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic190.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 12,
+      "sift": 18,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic356.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic221.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 14,
+      "sift": 14,
+      "keypoints_validation": 400,
+      "keypoints_training": 385
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic302.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic221.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 14,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic62.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic234.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 37,
+      "sift": 83,
+      "keypoints_validation": 338,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic394.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic234.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 27,
+      "keypoints_validation": 338,
+      "keypoints_training": 253
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic437.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic258.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 20,
+      "sift": 52,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic314.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic258.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 14,
+      "sift": 35,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic326.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic258.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 10,
+      "sift": 30,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic315.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic258.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 36,
+      "keypoints_validation": 400,
+      "keypoints_training": 297
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic263.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 65,
+      "sift": 60,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic402.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 41,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic106.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic274.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 11,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic350.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic274.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 15,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic105.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic274.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 8,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic422.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic347.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 24,
+      "sift": 40,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic238.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic347.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 15,
+      "sift": 26,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic246.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic347.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 15,
+      "sift": 32,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic286.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic351.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 11,
+      "keypoints_validation": 402,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic432.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic371.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 15,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic325.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic409.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 14,
+      "sift": 24,
+      "keypoints_validation": 401,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic420.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic411.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 15,
+      "keypoints_validation": 400,
+      "keypoints_training": 361
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic236.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic421.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 11,
+      "sift": 20,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic313.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic421.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 20,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic360.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic421.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 22,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic325.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic44.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 18,
+      "sift": 22,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic400.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic72.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 13,
+      "sift": 22,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic390.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 10,
+      "sift": 23,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic83.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic90.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 21,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/trash/trash113.jpg",
+      "validation_image": "data/trashNet-dataset/trash/trash109.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 12,
+      "sift": 27,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/trash/trash111.jpg",
+      "validation_image": "data/trashNet-dataset/trash/trash109.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 11,
+      "sift": 21,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/trash/trash60.jpg",
+      "validation_image": "data/trashNet-dataset/trash/trash50.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 10,
+      "sift": 13,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    }
+  ],
+  "sift_1_to_7": [
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard147.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard146.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 6,
+      "keypoints_validation": 231,
+      "keypoints_training": 205
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard13.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard232.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 11,
+      "sift": 7,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard37.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard88.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 7,
+      "sift": 2,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal349.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal89.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 7,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper133.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper186.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 9,
+      "sift": 6,
+      "keypoints_validation": 400,
+      "keypoints_training": 310
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper41.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper267.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 14,
+      "sift": 3,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper581.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper335.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 11,
+      "sift": 5,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper199.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 7,
+      "keypoints_validation": 192,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper353.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper73.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 6,
+      "sift": 5,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper215.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper92.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 8,
+      "sift": 4,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    }
+  ],
+  "max_sift": 101,
+  "inverse_crop_unique": 3515,
+  "inverse_sift_ge_8": [],
+  "inverse_sift_1_to_7": [
+    {
+      "training_image": "data/trashNet-dataset/paper/paper383.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+      "crop": "s70_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 4,
+      "crop_zncc": 0.8921945095062256,
+      "sift_crop_region": 2,
+      "keypoints_crop": 115,
+      "keypoints_validation": 192
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard311.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s70_bl",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.8457368612289429,
+      "sift_crop_region": 2,
+      "keypoints_crop": 182,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard37.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+      "crop": "s70_c",
+      "side": "training_crop_vs_validation",
+      "min_hash": 4,
+      "crop_zncc": 0.7859304547309875,
+      "sift_crop_region": 2,
+      "keypoints_crop": 140,
+      "keypoints_validation": 192
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard311.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s55_bl",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.7776707410812378,
+      "sift_crop_region": 2,
+      "keypoints_crop": 50,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic430.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard256.jpg",
+      "crop": "s70_bl",
+      "side": "training_crop_vs_validation",
+      "min_hash": 4,
+      "crop_zncc": 0.654778242111206,
+      "sift_crop_region": 2,
+      "keypoints_crop": 150,
+      "keypoints_validation": 148
+    },
+    {
+      "training_image": "data/trashNet-dataset/trash/trash51.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard234.jpg",
+      "crop": "s70_c",
+      "side": "training_crop_vs_validation",
+      "min_hash": 3,
+      "crop_zncc": 0.572966456413269,
+      "sift_crop_region": 2,
+      "keypoints_crop": 322,
+      "keypoints_validation": 158
+    }
+  ],
+  "inverse_max_sift": 2,
+  "inverse_top_zncc": [
+    {
+      "training_image": "data/trashNet-dataset/paper/paper261.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s55_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.978173017501831,
+      "sift_crop_region": 0,
+      "keypoints_crop": 6,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s70_c",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.9780086278915405,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s70_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.9776338338851929,
+      "sift_crop_region": 0,
+      "keypoints_crop": 10,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper203.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s55_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 1,
+      "crop_zncc": 0.9773812294006348,
+      "sift_crop_region": 0,
+      "keypoints_crop": 112,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard383.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s55_tr",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.975919783115387,
+      "sift_crop_region": 0,
+      "keypoints_crop": 2,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s55_c",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.9758836627006531,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard314.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper277.jpg",
+      "crop": "s55_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 1,
+      "crop_zncc": 0.9749861359596252,
+      "sift_crop_region": 0,
+      "keypoints_crop": 3,
+      "keypoints_validation": 32
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper456.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s55_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.9722063541412354,
+      "sift_crop_region": 0,
+      "keypoints_crop": 14,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper539.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s55_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 1,
+      "crop_zncc": 0.9719583988189697,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper539.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s55_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 3,
+      "crop_zncc": 0.9718092679977417,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard383.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s55_tr",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.9708656072616577,
+      "sift_crop_region": 0,
+      "keypoints_crop": 2,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s70_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.9677503108978271,
+      "sift_crop_region": 0,
+      "keypoints_crop": 56,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s70_tl",
+      "side": "training_crop_vs_validation",
+      "min_hash": 6,
+      "crop_zncc": 0.9674085378646851,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s55_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.9672183990478516,
+      "sift_crop_region": 0,
+      "keypoints_crop": 4,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s70_bl",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.9672166705131531,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard386.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s70_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.9665488600730896,
+      "sift_crop_region": 0,
+      "keypoints_crop": 1,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+      "crop": "s70_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.9661858081817627,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 192
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper317.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s55_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.9648591876029968,
+      "sift_crop_region": 0,
+      "keypoints_crop": 16,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s70_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.9639875888824463,
+      "sift_crop_region": 0,
+      "keypoints_crop": 10,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s70_c",
+      "side": "training_crop_vs_validation",
+      "min_hash": 5,
+      "crop_zncc": 0.9620212316513062,
+      "sift_crop_region": 0,
+      "keypoints_crop": 10,
+      "keypoints_validation": 15
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+      "crop": "s70_tr",
+      "side": "training_crop_vs_validation",
+      "min_hash": 2,
+      "crop_zncc": 0.9618325233459473,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 192
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s70_c",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.9617060422897339,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "crop": "s70_br",
+      "side": "training_crop_vs_validation",
+      "min_hash": 0,
+      "crop_zncc": 0.9608014822006226,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper230.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper277.jpg",
+      "crop": "s55_bl",
+      "side": "training_crop_vs_validation",
+      "min_hash": 3,
+      "crop_zncc": 0.9603813886642456,
+      "sift_crop_region": 0,
+      "keypoints_crop": 0,
+      "keypoints_validation": 32
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper204.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "crop": "s70_tr",
+      "side": "training_crop_vs_validation",
+      "min_hash": 4,
+      "crop_zncc": 0.9579397439956665,
+      "sift_crop_region": 0,
+      "keypoints_crop": 400,
+      "keypoints_validation": 15
+    }
+  ],
+  "retrieval_top_votes": [
+    {
+      "training_image": "data/trashNet-dataset/paper/paper101.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper42.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 152,
+      "sift": 53,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass438.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass255.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 106,
+      "sift": 101,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper112.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper527.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 101,
+      "sift": 87,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper337.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper299.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 85,
+      "sift": 82,
+      "keypoints_validation": 194,
+      "keypoints_training": 290
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper49.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper129.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 78,
+      "sift": 30,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper487.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper247.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 76,
+      "sift": 42,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic263.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 65,
+      "sift": 60,
+      "keypoints_validation": 400,
+      "keypoints_training": 401
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper217.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper163.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 54,
+      "sift": 66,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper482.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper362.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 51,
+      "sift": 51,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard131.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard130.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 50,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 314
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard246.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard78.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 49,
+      "sift": 69,
+      "keypoints_validation": 400,
+      "keypoints_training": 349
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper465.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper452.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 48,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard260.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard365.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 42,
+      "sift": 67,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic402.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic27.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 41,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper23.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper450.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 40,
+      "sift": 22,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper12.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper524.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 38,
+      "sift": 56,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper420.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper198.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 38,
+      "sift": 23,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic62.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic234.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 37,
+      "sift": 83,
+      "keypoints_validation": 338,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard79.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard12.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 37,
+      "sift": 43,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass375.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass482.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 36,
+      "sift": 37,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper165.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper490.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 34,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper49.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper163.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 32,
+      "sift": 40,
+      "keypoints_validation": 401,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper308.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper104.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 31,
+      "sift": 29,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass377.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass131.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 30,
+      "sift": 43,
+      "keypoints_validation": 251,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper210.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper473.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 30,
+      "sift": 21,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal106.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal350.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 29,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass427.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass110.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 28,
+      "sift": 37,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass432.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass197.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 28,
+      "sift": 35,
+      "keypoints_validation": 320,
+      "keypoints_training": 400
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard265.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard96.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 27,
+      "sift": 31,
+      "keypoints_validation": 400,
+      "keypoints_training": 174
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper462.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper193.jpg",
+      "retrieval": "training_identity",
+      "ratio_votes": 26,
+      "sift": 19,
+      "keypoints_validation": 400,
+      "keypoints_training": 400
+    }
+  ]
+}

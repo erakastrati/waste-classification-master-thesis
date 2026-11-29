@@ -1,0 +1,220 @@
+{
+  "sift_ge_8_count": 13,
+  "glass_close_count": 20,
+  "glass_close_pairs": [
+    {
+      "training": "glass3.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 16,
+      "dhash": 4,
+      "zncc": 0.9615,
+      "sift": 0
+    },
+    {
+      "training": "glass15.jpg",
+      "validation": "glass12.jpg",
+      "orientation": "identity",
+      "phash": 16,
+      "dhash": 8,
+      "zncc": 0.9395,
+      "sift": 0
+    },
+    {
+      "training": "glass187.jpg",
+      "validation": "glass191.jpg",
+      "orientation": "identity",
+      "phash": 10,
+      "dhash": 10,
+      "zncc": 0.9334,
+      "sift": 0
+    },
+    {
+      "training": "glass15.jpg",
+      "validation": "glass191.jpg",
+      "orientation": "identity",
+      "phash": 24,
+      "dhash": 9,
+      "zncc": 0.933,
+      "sift": 0
+    },
+    {
+      "training": "glass15.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 20,
+      "dhash": 6,
+      "zncc": 0.9316,
+      "sift": 0
+    },
+    {
+      "training": "glass14.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 24,
+      "dhash": 8,
+      "zncc": 0.9277,
+      "sift": 0
+    },
+    {
+      "training": "glass183.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 32,
+      "dhash": 6,
+      "zncc": 0.9267,
+      "sift": 0
+    },
+    {
+      "training": "glass187.jpg",
+      "validation": "glass12.jpg",
+      "orientation": "identity",
+      "phash": 18,
+      "dhash": 7,
+      "zncc": 0.925,
+      "sift": 0
+    },
+    {
+      "training": "glass3.jpg",
+      "validation": "glass12.jpg",
+      "orientation": "identity",
+      "phash": 28,
+      "dhash": 8,
+      "zncc": 0.9136,
+      "sift": 0
+    },
+    {
+      "training": "glass180.jpg",
+      "validation": "glass191.jpg",
+      "orientation": "identity",
+      "phash": 22,
+      "dhash": 8,
+      "zncc": 0.9131,
+      "sift": 0
+    },
+    {
+      "training": "glass187.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 24,
+      "dhash": 9,
+      "zncc": 0.9091,
+      "sift": 0
+    },
+    {
+      "training": "glass183.jpg",
+      "validation": "glass2.jpg",
+      "orientation": "identity",
+      "phash": 22,
+      "dhash": 5,
+      "zncc": 0.9085,
+      "sift": 0
+    },
+    {
+      "training": "glass188.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 20,
+      "dhash": 9,
+      "zncc": 0.9078,
+      "sift": 0
+    },
+    {
+      "training": "glass196.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 24,
+      "dhash": 10,
+      "zncc": 0.906,
+      "sift": 0
+    },
+    {
+      "training": "glass13.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 14,
+      "dhash": 7,
+      "zncc": 0.9048,
+      "sift": 0
+    },
+    {
+      "training": "glass5.jpg",
+      "validation": "glass4.jpg",
+      "orientation": "identity",
+      "phash": 28,
+      "dhash": 7,
+      "zncc": 0.9031,
+      "sift": 0
+    },
+    {
+      "training": "glass5.jpg",
+      "validation": "glass2.jpg",
+      "orientation": "identity",
+      "phash": 24,
+      "dhash": 4,
+      "zncc": 0.8895,
+      "sift": 0
+    },
+    {
+      "training": "glass196.jpg",
+      "validation": "glass12.jpg",
+      "orientation": "identity",
+      "phash": 26,
+      "dhash": 8,
+      "zncc": 0.8894,
+      "sift": 0
+    },
+    {
+      "training": "glass5.jpg",
+      "validation": "glass12.jpg",
+      "orientation": "identity",
+      "phash": 26,
+      "dhash": 9,
+      "zncc": 0.8885,
+      "sift": 0
+    },
+    {
+      "training": "glass183.jpg",
+      "validation": "glass12.jpg",
+      "orientation": "identity",
+      "phash": 30,
+      "dhash": 8,
+      "zncc": 0.8865,
+      "sift": 0
+    }
+  ],
+  "trash130_vs_trash131_best_orientation": {
+    "orientation_index": 0,
+    "orientation": "identity",
+    "sift_inliers": 10,
+    "keypoints_validation": 111,
+    "keypoints_training": 42,
+    "validation_size": [
+      512,
+      384
+    ],
+    "training_size": [
+      512,
+      384
+    ]
+  },
+  "pages": {
+    "sift_ge_8": [
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/sift_ge8_01.png",
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/sift_ge8_02.png",
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/sift_ge8_03.png",
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/sift_ge8_04.png"
+    ],
+    "glass_close": [
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/glass_close_01.png",
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/glass_close_02.png",
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/glass_close_03.png",
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/glass_close_04.png",
+      "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/glass_close_05.png"
+    ],
+    "glass_grid": "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/glass_cluster_grid.png"
+  },
+  "trash_sheet": [
+    "results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/trash130_trash131_01.png"
+  ]
+}

@@ -53,3 +53,9 @@ The synthetic test confirmed val.txt order, the twelve prediction columns, a per
 ## Recommendation
 
 **GO.** The evidence gap that blocked the 12 runs is closed. Training is still waiting for explicit authorization.
+
+## Supersession, 25 November 2026
+
+The status line at the top of this file and the recommendation above describe the earlier 501-image authorization, before the frozen 492-image rerun. They are retained as the record of that authorization.
+
+The 12 frozen-split runs have since completed. Each has 492 prediction rows, a confusion matrix, per-class metrics, a selected checkpoint hash, and `status.json` state `completed`. The current validation record is `results/retraining_2026/audit/exp001_004_frozen_split_results_2026_11_25/report.md`. The 501-image runs remain historical. This checklist was not rewritten into that record.

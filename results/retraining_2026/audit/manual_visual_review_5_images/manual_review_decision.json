@@ -1,0 +1,19 @@
+{
+  "reviewed_at": "2026-11-26T16:09:04.817174+01:00",
+  "reviewer": "Thesis author",
+  "validation_dataset": "TrashNet",
+  "validation_count": 492,
+  "review_method": "Manual visual comparison of top 30 TACO source candidates per image",
+  "total_candidates_reviewed": 150,
+  "results": {
+    "cardboard110.jpg": "NO_DUPLICATE_IDENTIFIED",
+    "paper294.jpg": "NO_DUPLICATE_IDENTIFIED",
+    "plastic2.jpg": "NO_DUPLICATE_IDENTIFIED",
+    "plastic59.jpg": "NO_DUPLICATE_IDENTIFIED",
+    "plastic150.jpg": "NO_DUPLICATE_IDENTIFIED"
+  },
+  "decision": "RETAIN_ALL_492_VALIDATION_IMAGES",
+  "author_approved": true,
+  "limitation": "Candidate-based visual review does not guarantee exhaustive detection of transformed duplicates.",
+  "training_authorized": false
+}

@@ -1,0 +1,3751 @@
+{
+  "inputs": {
+    "train_manifest_sha256": "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549",
+    "validation_manifest_sha256": "b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5",
+    "candidate_table_sha256": "ae3db88602d596138940d49d15ffaa46a7ab0c184a2f559bc501d92c2c9ccf1e",
+    "train_files": 2016,
+    "validation_files": 501,
+    "thresholds": {
+      "HASH_T": 12,
+      "CONFIRM_HASH_T": 10,
+      "CONFIRM_ZNCC": 0.9,
+      "REVIEW_ZNCC": 0.75,
+      "SIFT_STRONG": 15,
+      "SIFT_WEAK": 8
+    }
+  },
+  "pairs": [
+    {
+      "training_image": "data/trashNet-dataset/glass/glass187.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "training_class": "glass",
+      "validation_class": "cardboard",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 20,
+      "historical_dhash_distance": 9,
+      "historical_zncc": 0.9084,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 20,
+      "identity_dhash_distance": 9,
+      "identity_zncc_32": 0.9084224104881287,
+      "best_orientation": "identity",
+      "best_phash_distance": 20,
+      "best_dhash_distance": 9,
+      "best_zncc_32": 0.9084224104881287,
+      "sift_identity": {
+        "keypoints_validation": 38,
+        "keypoints_training": 24,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 38,
+        "keypoints_training": 24,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "11d2459e02f00f7dddad98494065c8268f184c81ec84666e8529945cb67afd2f",
+      "validation_sha256": "c368bda01fcf3d9cb13cb16062bbbf5c96843ceb905e730fa9d69f533b318d7e",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass188.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "training_class": "glass",
+      "validation_class": "cardboard",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 28,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.9143,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 28,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.9143249988555908,
+      "best_orientation": "identity",
+      "best_phash_distance": 28,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.9143249988555908,
+      "sift_identity": {
+        "keypoints_validation": 38,
+        "keypoints_training": 20,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 38,
+        "keypoints_training": 20,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "4064fb3f30d5fc4ab56449d58f0981239b0cc67ee5d5c267726b8ab9ad4cc6d3",
+      "validation_sha256": "c368bda01fcf3d9cb13cb16062bbbf5c96843ceb905e730fa9d69f533b318d7e",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/trash/trash3.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+      "training_class": "trash",
+      "validation_class": "cardboard",
+      "historical_split_a": "train",
+      "historical_split_b": "train+ftval",
+      "historical_phash_distance": 36,
+      "historical_dhash_distance": 10,
+      "historical_zncc": 0.907,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 36,
+      "identity_dhash_distance": 10,
+      "identity_zncc_32": 0.9070101976394653,
+      "best_orientation": "identity",
+      "best_phash_distance": 36,
+      "best_dhash_distance": 10,
+      "best_zncc_32": 0.9070101976394653,
+      "sift_identity": {
+        "keypoints_validation": 38,
+        "keypoints_training": 17,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 38,
+        "keypoints_training": 17,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "d61760bc3764e4da7bb229fb76a8e16f39ebeaf5a4e04ad18b06446c506695c8",
+      "validation_sha256": "c368bda01fcf3d9cb13cb16062bbbf5c96843ceb905e730fa9d69f533b318d7e",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard235.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "cardboard",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 32,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.9034,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 32,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9034125804901123,
+      "best_orientation": "FLIP_TOP_BOTTOM",
+      "best_phash_distance": 28,
+      "best_dhash_distance": 8,
+      "best_zncc_32": 0.9432507157325745,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 49,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 50,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "d550d9d6c2b831d3dee5bb985a259a4f872df22baaf2a1e04113350e54a2e264",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "cardboard",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 26,
+      "historical_dhash_distance": 2,
+      "historical_zncc": 0.9519,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 26,
+      "identity_dhash_distance": 2,
+      "identity_zncc_32": 0.9519069790840149,
+      "best_orientation": "identity",
+      "best_phash_distance": 26,
+      "best_dhash_distance": 2,
+      "best_zncc_32": 0.9519069790840149,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 10,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 10,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "8d072e685d5097dcdf845c3a22e7464934634f9c359d33520812426acaa74790",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass187.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass12.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 18,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.925,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 18,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.9249974489212036,
+      "best_orientation": "identity",
+      "best_phash_distance": 18,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.9249974489212036,
+      "sift_identity": {
+        "keypoints_validation": 19,
+        "keypoints_training": 24,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 19,
+        "keypoints_training": 24,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "11d2459e02f00f7dddad98494065c8268f184c81ec84666e8529945cb67afd2f",
+      "validation_sha256": "ba156b04601294102bfbdfd577561e093d31450ba73e52cacfc9a73c7772ea7f",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "rationale": "Similar clear glassware from different viewpoints. SIFT inliers are 0, so geometry does not confirm one photograph, and the images are not distinct enough to reject a second capture of the same object.",
+      "relation": "possible_same_object_different_photograph",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass13.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 14,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.9048,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 14,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.9048471450805664,
+      "best_orientation": "identity",
+      "best_phash_distance": 14,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.9048471450805664,
+      "sift_identity": {
+        "keypoints_validation": 43,
+        "keypoints_training": 18,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 43,
+        "keypoints_training": 18,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "766244c3fe106d582e31f8ab9a38ed37b7c41248b4bc8963a06185c4a4dffe8e",
+      "validation_sha256": "b8a2a77180d65ecb054431b2febdb5c20e5fcf5a823418c1835f2c2fc34974d7",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "rationale": "Similar clear glassware from different viewpoints. SIFT inliers are 0, so geometry does not confirm one photograph, and the images are not distinct enough to reject a second capture of the same object.",
+      "relation": "possible_same_object_different_photograph",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass14.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 24,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.9277,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 24,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9276540279388428,
+      "best_orientation": "identity",
+      "best_phash_distance": 24,
+      "best_dhash_distance": 8,
+      "best_zncc_32": 0.9276540279388428,
+      "sift_identity": {
+        "keypoints_validation": 43,
+        "keypoints_training": 32,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 43,
+        "keypoints_training": 32,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "8bf2937d21fe919fd3e32f72b60e93d1068ef5f88c122280b2097d0b69d91332",
+      "validation_sha256": "b8a2a77180d65ecb054431b2febdb5c20e5fcf5a823418c1835f2c2fc34974d7",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "rationale": "Similar clear glassware from different viewpoints. SIFT inliers are 0, so geometry does not confirm one photograph, and the images are not distinct enough to reject a second capture of the same object.",
+      "relation": "possible_same_object_different_photograph",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass180.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass191.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 22,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.9131,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 22,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9131346940994263,
+      "best_orientation": "identity",
+      "best_phash_distance": 22,
+      "best_dhash_distance": 8,
+      "best_zncc_32": 0.9131346940994263,
+      "sift_identity": {
+        "keypoints_validation": 18,
+        "keypoints_training": 26,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 18,
+        "keypoints_training": 26,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "bec56112aed5d71705dcdb36599254e6b4a8463c633dfba7b105a9547e2ed084",
+      "validation_sha256": "db48a5adf6045033eee5eca0bc6459367d106f18d15f7b9778655ed93a204d97",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "rationale": "Similar clear glassware from different viewpoints. SIFT inliers are 0, so geometry does not confirm one photograph, and the images are not distinct enough to reject a second capture of the same object.",
+      "relation": "possible_same_object_different_photograph",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass187.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass191.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 10,
+      "historical_dhash_distance": 10,
+      "historical_zncc": 0.9334,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 10,
+      "identity_dhash_distance": 10,
+      "identity_zncc_32": 0.9333721399307251,
+      "best_orientation": "identity",
+      "best_phash_distance": 10,
+      "best_dhash_distance": 10,
+      "best_zncc_32": 0.9333721399307251,
+      "sift_identity": {
+        "keypoints_validation": 18,
+        "keypoints_training": 24,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 18,
+        "keypoints_training": 24,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "11d2459e02f00f7dddad98494065c8268f184c81ec84666e8529945cb67afd2f",
+      "validation_sha256": "db48a5adf6045033eee5eca0bc6459367d106f18d15f7b9778655ed93a204d97",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "rationale": "Similar clear glassware from different viewpoints. SIFT inliers are 0, so geometry does not confirm one photograph, and the images are not distinct enough to reject a second capture of the same object.",
+      "relation": "possible_same_object_different_photograph",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass187.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 24,
+      "historical_dhash_distance": 9,
+      "historical_zncc": 0.9091,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 24,
+      "identity_dhash_distance": 9,
+      "identity_zncc_32": 0.9091212153434753,
+      "best_orientation": "identity",
+      "best_phash_distance": 24,
+      "best_dhash_distance": 9,
+      "best_zncc_32": 0.9091212153434753,
+      "sift_identity": {
+        "keypoints_validation": 43,
+        "keypoints_training": 24,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 43,
+        "keypoints_training": 24,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "11d2459e02f00f7dddad98494065c8268f184c81ec84666e8529945cb67afd2f",
+      "validation_sha256": "b8a2a77180d65ecb054431b2febdb5c20e5fcf5a823418c1835f2c2fc34974d7",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "rationale": "Similar clear glassware from different viewpoints. SIFT inliers are 0, so geometry does not confirm one photograph, and the images are not distinct enough to reject a second capture of the same object.",
+      "relation": "possible_same_object_different_photograph",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass188.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 20,
+      "historical_dhash_distance": 9,
+      "historical_zncc": 0.9078,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 20,
+      "identity_dhash_distance": 9,
+      "identity_zncc_32": 0.9078288078308105,
+      "best_orientation": "identity",
+      "best_phash_distance": 20,
+      "best_dhash_distance": 9,
+      "best_zncc_32": 0.9078288078308105,
+      "sift_identity": {
+        "keypoints_validation": 43,
+        "keypoints_training": 20,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 43,
+        "keypoints_training": 20,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "4064fb3f30d5fc4ab56449d58f0981239b0cc67ee5d5c267726b8ab9ad4cc6d3",
+      "validation_sha256": "b8a2a77180d65ecb054431b2febdb5c20e5fcf5a823418c1835f2c2fc34974d7",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "rationale": "Similar clear glassware from different viewpoints. SIFT inliers are 0, so geometry does not confirm one photograph, and the images are not distinct enough to reject a second capture of the same object.",
+      "relation": "possible_same_object_different_photograph",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass304.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass404.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 22,
+      "historical_dhash_distance": 4,
+      "historical_zncc": 0.9208,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 22,
+      "identity_dhash_distance": 4,
+      "identity_zncc_32": 0.9208332300186157,
+      "best_orientation": "identity",
+      "best_phash_distance": 22,
+      "best_dhash_distance": 4,
+      "best_zncc_32": 0.9208332300186157,
+      "sift_identity": {
+        "keypoints_validation": 88,
+        "keypoints_training": 47,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 88,
+        "keypoints_training": 47,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "3662f40f19482d7d470ccf97b095297251d584e6d395fcbef4822c63e58ebf93",
+      "validation_sha256": "02a46a9c5478fbcd6c96d8d10229ac80ddf002dc839efe95be2d9eba97bacd0a",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/glass/glass5.jpg",
+      "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+      "training_class": "glass",
+      "validation_class": "glass",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 28,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.9031,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 28,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.9030733704566956,
+      "best_orientation": "identity",
+      "best_phash_distance": 28,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.9030733704566956,
+      "sift_identity": {
+        "keypoints_validation": 43,
+        "keypoints_training": 44,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 43,
+        "keypoints_training": 44,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "7190667dcf9367717c8197ae8defb1614bdaf2fa2ce61b6c2333b8b7322a53a6",
+      "validation_sha256": "b8a2a77180d65ecb054431b2febdb5c20e5fcf5a823418c1835f2c2fc34974d7",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "rationale": "Similar clear glassware from different viewpoints. SIFT inliers are 0, so geometry does not confirm one photograph, and the images are not distinct enough to reject a second capture of the same object.",
+      "relation": "possible_same_object_different_photograph",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal221.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal11.jpg",
+      "training_class": "metal",
+      "validation_class": "metal",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 6,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.9436,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 6,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.9436179399490356,
+      "best_orientation": "identity",
+      "best_phash_distance": 6,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.9436179399490356,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 401,
+        "ransac_inliers": 202,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 401,
+        "ransac_inliers": 202,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "76bdacd674abfe0819c0a1d1a173bfc99e1642aab0338ee612e021eb06d2fea3",
+      "validation_sha256": "947288224d612f8c7dced73d0ac17ab9608caa6627ef8d5da5628fce3a7a3579",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "CONFIRMED_SAME_PHOTOGRAPH",
+      "rationale": "Same Chipotle lid, same scratches and framing. Published confirm rule and 202 SIFT inliers.",
+      "relation": "transformed_or_recompressed_copy",
+      "sift_inliers_used": 202
+    },
+    {
+      "training_image": "data/trashNet-dataset/metal/metal76.jpg",
+      "validation_image": "data/trashNet-dataset/metal/metal394.jpg",
+      "training_class": "metal",
+      "validation_class": "metal",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 6,
+      "historical_dhash_distance": 0,
+      "historical_zncc": 0.9929,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 6,
+      "identity_dhash_distance": 0,
+      "identity_zncc_32": 0.9929324388504028,
+      "best_orientation": "identity",
+      "best_phash_distance": 6,
+      "best_dhash_distance": 0,
+      "best_zncc_32": 0.9929324388504028,
+      "sift_identity": {
+        "keypoints_validation": 373,
+        "keypoints_training": 346,
+        "ransac_inliers": 87,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 373,
+        "keypoints_training": 346,
+        "ransac_inliers": 87,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "a5837271a1ad74b66d6bb9ff679491efd25a4edc497ddbc8474f2f1e90ad8237",
+      "validation_sha256": "faa78494494831097ab686e7de6e1db569390fb1d5976a5f12cc3fa9bcd5cf56",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_NEAR_IDENTICAL",
+      "previously_confirmed_same_photograph": false,
+      "decision": "CONFIRMED_SAME_PHOTOGRAPH",
+      "rationale": "Same can interior, same seam and rings. 32x32 ZNCC 0.9929 and 87 SIFT inliers.",
+      "relation": "transformed_or_recompressed_copy",
+      "sift_inliers_used": 87
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "val",
+      "historical_split_b": "val",
+      "historical_phash_distance": 30,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.9526,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 30,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.9525583386421204,
+      "best_orientation": "identity",
+      "best_phash_distance": 30,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.9525583386421204,
+      "sift_identity": {
+        "keypoints_validation": 107,
+        "keypoints_training": 11,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 107,
+        "keypoints_training": 11,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "85aaff6366c591fd1293f0b1a6a78bdbe010c2f78418bb3269fde864a968153a",
+      "validation_sha256": "106f0183419c48fb9812cffed986f8acdcbd46e30f1074479b11f36af44775e0",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "val",
+      "historical_split_b": "val",
+      "historical_phash_distance": 26,
+      "historical_dhash_distance": 0,
+      "historical_zncc": 0.9295,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 26,
+      "identity_dhash_distance": 0,
+      "identity_zncc_32": 0.9295320510864258,
+      "best_orientation": "identity",
+      "best_phash_distance": 26,
+      "best_dhash_distance": 0,
+      "best_zncc_32": 0.9295320510864258,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 11,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 11,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "85aaff6366c591fd1293f0b1a6a78bdbe010c2f78418bb3269fde864a968153a",
+      "validation_sha256": "a21129d3f691b233235260d9c0de2f0f55f87f29d8f12a8a7e68690787a42e9a",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper116.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper220.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 22,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.953,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 22,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9529500007629395,
+      "best_orientation": "identity",
+      "best_phash_distance": 22,
+      "best_dhash_distance": 8,
+      "best_zncc_32": 0.9529500007629395,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 58,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 58,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "031dd1191a2dbacb3366708667ea6ba4fe68d87619ba9366e36d7a68bc8f7e9b",
+      "validation_sha256": "4a270d6f2722cf14405c49a1747ed23e81c9104119836c49de66c62b65773504",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper118.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 30,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.9104,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 30,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.9103680849075317,
+      "best_orientation": "identity",
+      "best_phash_distance": 30,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.9103680849075317,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 401,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 401,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "5b87770c7eaa97ead3a7d15e11ce333082f234da99b463f595eec5d84c399527",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper203.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper71.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 18,
+      "historical_dhash_distance": 10,
+      "historical_zncc": 0.9037,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 18,
+      "identity_dhash_distance": 10,
+      "identity_zncc_32": 0.9037112593650818,
+      "best_orientation": "identity",
+      "best_phash_distance": 18,
+      "best_dhash_distance": 10,
+      "best_zncc_32": 0.9037112593650818,
+      "sift_identity": {
+        "keypoints_validation": 146,
+        "keypoints_training": 272,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 146,
+        "keypoints_training": 272,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "a9f5691e645a1d36673c7b390557f391c7ea4ddda2a12ed6932974fd205327ea",
+      "validation_sha256": "bbee1c3572ce9aabba96dc406c0b5bb709dbaabf8c95005eb26e4d4b96c92353",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper204.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 24,
+      "historical_dhash_distance": 4,
+      "historical_zncc": 0.9658,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 24,
+      "identity_dhash_distance": 4,
+      "identity_zncc_32": 0.9658417701721191,
+      "best_orientation": "identity",
+      "best_phash_distance": 24,
+      "best_dhash_distance": 4,
+      "best_zncc_32": 0.9658417701721191,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 400,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 400,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "7d19f0d696ecbfb6e53877c9d0fe4e84405fb22a05bdf72bbf2db286533d4282",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper438.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper220.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 24,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.9374,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 24,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9374282360076904,
+      "best_orientation": "identity",
+      "best_phash_distance": 24,
+      "best_dhash_distance": 8,
+      "best_zncc_32": 0.9374282360076904,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 342,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 342,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "242a6ec8181c6d33f83822c9ddcd4287c8a0f9e927ec8695794777182d0890d7",
+      "validation_sha256": "4a270d6f2722cf14405c49a1747ed23e81c9104119836c49de66c62b65773504",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper228.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 28,
+      "historical_dhash_distance": 10,
+      "historical_zncc": 0.9421,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 28,
+      "identity_dhash_distance": 10,
+      "identity_zncc_32": 0.9421359300613403,
+      "best_orientation": "identity",
+      "best_phash_distance": 28,
+      "best_dhash_distance": 10,
+      "best_zncc_32": 0.9421359300613403,
+      "sift_identity": {
+        "keypoints_validation": 148,
+        "keypoints_training": 10,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 148,
+        "keypoints_training": 10,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "5787607d53f73f8823a54e906c0205f7f871d3267d5689a5d903d9676e8d2a3b",
+      "validation_sha256": "47f1f7a13f9b323aad2ef7f11c2833d30e46a1ea40d51eedda64a91bd5c94201",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 20,
+      "historical_dhash_distance": 4,
+      "historical_zncc": 0.9711,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 20,
+      "identity_dhash_distance": 4,
+      "identity_zncc_32": 0.9710893630981445,
+      "best_orientation": "identity",
+      "best_phash_distance": 20,
+      "best_dhash_distance": 4,
+      "best_zncc_32": 0.9710893630981445,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 139,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 139,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "1cd940e2f515d0ad6e37fdd86cac3fe27605f7b1ef4b5157aec2fa38f1d6ef41",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic2.jpg",
+      "training_class": "paper",
+      "validation_class": "plastic",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 28,
+      "historical_dhash_distance": 6,
+      "historical_zncc": 0.92,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 28,
+      "identity_dhash_distance": 6,
+      "identity_zncc_32": 0.9200199842453003,
+      "best_orientation": "identity",
+      "best_phash_distance": 28,
+      "best_dhash_distance": 6,
+      "best_zncc_32": 0.9200199842453003,
+      "sift_identity": {
+        "keypoints_validation": 0,
+        "keypoints_training": 139,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 0,
+        "keypoints_training": 139,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "1cd940e2f515d0ad6e37fdd86cac3fe27605f7b1ef4b5157aec2fa38f1d6ef41",
+      "validation_sha256": "86c49ad6ad1213ca8e78308201430378e8fb87b3ffe624993773e6828bf7e30a",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper246.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper349.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 2,
+      "historical_dhash_distance": 2,
+      "historical_zncc": 0.9939,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 2,
+      "identity_dhash_distance": 2,
+      "identity_zncc_32": 0.9938686490058899,
+      "best_orientation": "identity",
+      "best_phash_distance": 2,
+      "best_dhash_distance": 2,
+      "best_zncc_32": 0.9938686490058899,
+      "sift_identity": {
+        "keypoints_validation": 401,
+        "keypoints_training": 400,
+        "ransac_inliers": 193,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 401,
+        "keypoints_training": 400,
+        "ransac_inliers": 193,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "6bd5a5ce18fa7899712edc9303e7995ff2163c4e9bda9f1570fa398856f70b2d",
+      "validation_sha256": "adca32db9071efb83f74dc67072f3177ffcf098ddc8785c6ccb37ae226ceb287",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_NEAR_IDENTICAL",
+      "previously_confirmed_same_photograph": false,
+      "decision": "CONFIRMED_SAME_PHOTOGRAPH",
+      "rationale": "Same DIRECTV flyer, same crease and phone number. 32x32 ZNCC 0.9939 and 193 SIFT inliers.",
+      "relation": "transformed_or_recompressed_copy",
+      "sift_inliers_used": 193
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper54.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper277.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 28,
+      "historical_dhash_distance": 0,
+      "historical_zncc": 0.9484,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 28,
+      "identity_dhash_distance": 0,
+      "identity_zncc_32": 0.9484156370162964,
+      "best_orientation": "identity",
+      "best_phash_distance": 28,
+      "best_dhash_distance": 0,
+      "best_zncc_32": 0.9484156370162964,
+      "sift_identity": {
+        "keypoints_validation": 32,
+        "keypoints_training": 6,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 32,
+        "keypoints_training": 6,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "b186bdf63509f0e177ad7b9412666a8422b0c968b00e0e7f28e46ef493e4c8b7",
+      "validation_sha256": "dfaae0e9d165ae8ae4f0c3d033dddf8fecd070d377c21e590be8b1d33d7cf04d",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper557.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper277.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 22,
+      "historical_dhash_distance": 1,
+      "historical_zncc": 0.914,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 22,
+      "identity_dhash_distance": 1,
+      "identity_zncc_32": 0.9139975905418396,
+      "best_orientation": "identity",
+      "best_phash_distance": 22,
+      "best_dhash_distance": 1,
+      "best_zncc_32": 0.9139975905418396,
+      "sift_identity": {
+        "keypoints_validation": 32,
+        "keypoints_training": 76,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 32,
+        "keypoints_training": 76,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "7d248992b164c7d3536b3c8b1d0062157e92b2851ccb876ed2da497b745c78fc",
+      "validation_sha256": "dfaae0e9d165ae8ae4f0c3d033dddf8fecd070d377c21e590be8b1d33d7cf04d",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper87.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper277.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 28,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.9192,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 28,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9192076325416565,
+      "best_orientation": "TRANSVERSE",
+      "best_phash_distance": 24,
+      "best_dhash_distance": 10,
+      "best_zncc_32": 0.9217577576637268,
+      "sift_identity": {
+        "keypoints_validation": 32,
+        "keypoints_training": 65,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 32,
+        "keypoints_training": 62,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "424e4b99c87b9a0bcde31b5835fb39f6428223508d1b3ed971d4d688b2d6aceb",
+      "validation_sha256": "dfaae0e9d165ae8ae4f0c3d033dddf8fecd070d377c21e590be8b1d33d7cf04d",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper314.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper53.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 2,
+      "historical_dhash_distance": 4,
+      "historical_zncc": 0.9738,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 2,
+      "identity_dhash_distance": 4,
+      "identity_zncc_32": 0.9737884998321533,
+      "best_orientation": "identity",
+      "best_phash_distance": 2,
+      "best_dhash_distance": 4,
+      "best_zncc_32": 0.9737884998321533,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 400,
+        "ransac_inliers": 164,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 400,
+        "ransac_inliers": 164,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "50159a96a425c7a70f3c81b1b1f8af5ed55ca967fab1774b487be5a28d1f12ef",
+      "validation_sha256": "660cb3a69fb9662a5d5d7b5270290e542a5dfc225e520d24cd9e85181e9be01f",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "CONFIRMED_SAME_PHOTOGRAPH",
+      "rationale": "Same open book page, same hand graphic and page number 87. 32x32 ZNCC 0.9738 and 164 SIFT inliers.",
+      "relation": "transformed_or_recompressed_copy",
+      "sift_inliers_used": 164
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper317.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 30,
+      "historical_dhash_distance": 6,
+      "historical_zncc": 0.9563,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 30,
+      "identity_dhash_distance": 6,
+      "identity_zncc_32": 0.9563133716583252,
+      "best_orientation": "identity",
+      "best_phash_distance": 30,
+      "best_dhash_distance": 6,
+      "best_zncc_32": 0.9563133716583252,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 93,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 93,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "8ba7484ab655c91f2a6786c03ffdc7b9f0c1a10c343ec2355a92f355a42ad251",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper373.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 34,
+      "historical_dhash_distance": 4,
+      "historical_zncc": 0.9523,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 34,
+      "identity_dhash_distance": 4,
+      "identity_zncc_32": 0.9523209929466248,
+      "best_orientation": "identity",
+      "best_phash_distance": 34,
+      "best_dhash_distance": 4,
+      "best_zncc_32": 0.9523209929466248,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 54,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 54,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "aaa74f86e55a07aa644fba3d3693d525099444d717e0ad735aad08f354320ddc",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "val",
+      "historical_split_b": "val",
+      "historical_phash_distance": 34,
+      "historical_dhash_distance": 2,
+      "historical_zncc": 0.9504,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 34,
+      "identity_dhash_distance": 2,
+      "identity_zncc_32": 0.9503780007362366,
+      "best_orientation": "FLIP_TOP_BOTTOM",
+      "best_phash_distance": 32,
+      "best_dhash_distance": 2,
+      "best_zncc_32": 0.9566903114318848,
+      "sift_identity": {
+        "keypoints_validation": 192,
+        "keypoints_training": 0,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 192,
+        "keypoints_training": 0,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "b5156dee24cf3c9401b7b45bf9f523145d8b30ac5dc9cf688ca5dd2360bc9c31",
+      "validation_sha256": "c0e2a3a37b098b4b4923dc3bb67a30ed502867535d837d0bc8063b1322fd0885",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "val",
+      "historical_split_b": "val",
+      "historical_phash_distance": 30,
+      "historical_dhash_distance": 0,
+      "historical_zncc": 0.9018,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 30,
+      "identity_dhash_distance": 0,
+      "identity_zncc_32": 0.9017984867095947,
+      "best_orientation": "FLIP_TOP_BOTTOM",
+      "best_phash_distance": 28,
+      "best_dhash_distance": 0,
+      "best_zncc_32": 0.9448806047439575,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 0,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 0,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "b5156dee24cf3c9401b7b45bf9f523145d8b30ac5dc9cf688ca5dd2360bc9c31",
+      "validation_sha256": "a21129d3f691b233235260d9c0de2f0f55f87f29d8f12a8a7e68690787a42e9a",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 20,
+      "historical_dhash_distance": 4,
+      "historical_zncc": 0.9611,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 20,
+      "identity_dhash_distance": 4,
+      "identity_zncc_32": 0.9610733985900879,
+      "best_orientation": "identity",
+      "best_phash_distance": 20,
+      "best_dhash_distance": 4,
+      "best_zncc_32": 0.9610733985900879,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 10,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 10,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "5787607d53f73f8823a54e906c0205f7f871d3267d5689a5d903d9676e8d2a3b",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper500.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 30,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.9129,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 30,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.912899374961853,
+      "best_orientation": "identity",
+      "best_phash_distance": 30,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.912899374961853,
+      "sift_identity": {
+        "keypoints_validation": 15,
+        "keypoints_training": 401,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 15,
+        "keypoints_training": 401,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "97cd5afbed0a12646203faf02ee292f53ea517306d2953c1de86a77208d6bd01",
+      "validation_sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper456.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper71.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 22,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.9037,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 22,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9037185907363892,
+      "best_orientation": "identity",
+      "best_phash_distance": 22,
+      "best_dhash_distance": 8,
+      "best_zncc_32": 0.9037185907363892,
+      "sift_identity": {
+        "keypoints_validation": 146,
+        "keypoints_training": 138,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 146,
+        "keypoints_training": 138,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "ad46e70091c6eb11b49e3f288de4ea4a8ef2e6d8fef7c5944b96a358486c1cf8",
+      "validation_sha256": "bbee1c3572ce9aabba96dc406c0b5bb709dbaabf8c95005eb26e4d4b96c92353",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper474.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper89.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 2,
+      "historical_dhash_distance": 6,
+      "historical_zncc": 0.9537,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 2,
+      "identity_dhash_distance": 6,
+      "identity_zncc_32": 0.9536536931991577,
+      "best_orientation": "identity",
+      "best_phash_distance": 2,
+      "best_dhash_distance": 6,
+      "best_zncc_32": 0.9536536931991577,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 400,
+        "ransac_inliers": 239,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 400,
+        "ransac_inliers": 239,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "b25471c824a5539c5168ea97eb25bf652ab63e9bc1a930c96670c20a4d68fc70",
+      "validation_sha256": "04ae1ef1fa24fe00ce75eb46612e3858b38992218613a17e1fdb42072ffd227d",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": true,
+      "decision": "CONFIRMED_SAME_PHOTOGRAPH",
+      "rationale": "Previously confirmed same menu page. 239 SIFT inliers.",
+      "relation": "transformed_or_recompressed_copy",
+      "sift_inliers_used": 239
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "val",
+      "historical_split_b": "val",
+      "historical_phash_distance": 34,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.9292,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 34,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9291723966598511,
+      "best_orientation": "identity",
+      "best_phash_distance": 34,
+      "best_dhash_distance": 8,
+      "best_zncc_32": 0.9291723966598511,
+      "sift_identity": {
+        "keypoints_validation": 192,
+        "keypoints_training": 1,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 192,
+        "keypoints_training": 1,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "75bf7bb9a46b9a7555d98127c5bedd0402bedab7d13f5f10f80512f6ee34a618",
+      "validation_sha256": "c0e2a3a37b098b4b4923dc3bb67a30ed502867535d837d0bc8063b1322fd0885",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "val",
+      "historical_split_b": "val",
+      "historical_phash_distance": 32,
+      "historical_dhash_distance": 6,
+      "historical_zncc": 0.9486,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 32,
+      "identity_dhash_distance": 6,
+      "identity_zncc_32": 0.9486169815063477,
+      "best_orientation": "identity",
+      "best_phash_distance": 32,
+      "best_dhash_distance": 6,
+      "best_zncc_32": 0.9486169815063477,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 1,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 1,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "75bf7bb9a46b9a7555d98127c5bedd0402bedab7d13f5f10f80512f6ee34a618",
+      "validation_sha256": "a21129d3f691b233235260d9c0de2f0f55f87f29d8f12a8a7e68690787a42e9a",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic367.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+      "training_class": "plastic",
+      "validation_class": "paper",
+      "historical_split_a": "val",
+      "historical_split_b": "val+ftval",
+      "historical_phash_distance": 28,
+      "historical_dhash_distance": 6,
+      "historical_zncc": 0.9104,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 28,
+      "identity_dhash_distance": 6,
+      "identity_zncc_32": 0.9104176759719849,
+      "best_orientation": "identity",
+      "best_phash_distance": 28,
+      "best_dhash_distance": 6,
+      "best_zncc_32": 0.9104176759719849,
+      "sift_identity": {
+        "keypoints_validation": 192,
+        "keypoints_training": 210,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 192,
+        "keypoints_training": 210,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "50d02a73cce4116b4c1853a25ac9b1dc913d41c37e219ead22b58d25e32b7157",
+      "validation_sha256": "c0e2a3a37b098b4b4923dc3bb67a30ed502867535d837d0bc8063b1322fd0885",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic438.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+      "training_class": "plastic",
+      "validation_class": "paper",
+      "historical_split_a": "val",
+      "historical_split_b": "val+ftval",
+      "historical_phash_distance": 30,
+      "historical_dhash_distance": 8,
+      "historical_zncc": 0.9106,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 30,
+      "identity_dhash_distance": 8,
+      "identity_zncc_32": 0.9106000065803528,
+      "best_orientation": "identity",
+      "best_phash_distance": 30,
+      "best_dhash_distance": 8,
+      "best_zncc_32": 0.9106000065803528,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 32,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 32,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "eae8dcca1e55ceb89f478cb8a82cd496fe4175031410cf17b4e1c8eb31b68095",
+      "validation_sha256": "a21129d3f691b233235260d9c0de2f0f55f87f29d8f12a8a7e68690787a42e9a",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper74.jpg",
+      "validation_image": "data/trashNet-dataset/paper/paper68.jpg",
+      "training_class": "paper",
+      "validation_class": "paper",
+      "historical_split_a": "train",
+      "historical_split_b": "train",
+      "historical_phash_distance": 4,
+      "historical_dhash_distance": 6,
+      "historical_zncc": 0.9749,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 4,
+      "identity_dhash_distance": 6,
+      "identity_zncc_32": 0.9748874306678772,
+      "best_orientation": "identity",
+      "best_phash_distance": 4,
+      "best_dhash_distance": 6,
+      "best_zncc_32": 0.9748874306678772,
+      "sift_identity": {
+        "keypoints_validation": 400,
+        "keypoints_training": 400,
+        "ransac_inliers": 201,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 400,
+        "keypoints_training": 400,
+        "ransac_inliers": 201,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "c09f59b8068c9177a2b014d946b326f4d28855c6b93276078d4cb9d7593910ac",
+      "validation_sha256": "6fc4f8109ca48036e6bca958b629c3e35c6484e3403b0b6410be3814d0b13395",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": true,
+      "decision": "CONFIRMED_SAME_PHOTOGRAPH",
+      "rationale": "Previously confirmed same flyer. 201 SIFT inliers.",
+      "relation": "transformed_or_recompressed_copy",
+      "sift_inliers_used": 201
+    },
+    {
+      "training_image": "data/trashNet-dataset/plastic/plastic102.jpg",
+      "validation_image": "data/trashNet-dataset/plastic/plastic52.jpg",
+      "training_class": "plastic",
+      "validation_class": "plastic",
+      "historical_split_a": "train",
+      "historical_split_b": "train+ftval",
+      "historical_phash_distance": 24,
+      "historical_dhash_distance": 7,
+      "historical_zncc": 0.9148,
+      "historical_verdict": "confirmed",
+      "identity_phash_distance": 24,
+      "identity_dhash_distance": 7,
+      "identity_zncc_32": 0.9148154258728027,
+      "best_orientation": "identity",
+      "best_phash_distance": 24,
+      "best_dhash_distance": 7,
+      "best_zncc_32": 0.9148154258728027,
+      "sift_identity": {
+        "keypoints_validation": 22,
+        "keypoints_training": 42,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "sift_best_orientation": {
+        "keypoints_validation": 22,
+        "keypoints_training": 42,
+        "ransac_inliers": 0,
+        "strong_threshold": 15,
+        "weak_threshold": 8
+      },
+      "train_size": [
+        512,
+        384
+      ],
+      "validation_size": [
+        512,
+        384
+      ],
+      "training_sha256": "f35be988683274741b7a26d147953d4fcf63b6dfebb6fe72601c6a56e3c9eda2",
+      "validation_sha256": "bb53a10a93857884e8b6edcdd9d1e74976779ef35d9ac74c0b9983c7121af9dc",
+      "same_sha256": false,
+      "automatic_rule": "NUMERIC_UNRESOLVED",
+      "previously_confirmed_same_photograph": false,
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "rationale": "Visual review shows different objects or different documents. Thumbnail correlation comes from a shared blank background, paper texture, or layout. SIFT inliers are 0.",
+      "relation": "unrelated",
+      "sift_inliers_used": 0
+    }
+  ],
+  "coverage": {
+    "identity_candidate_or_review_pairs": 4058,
+    "identity_automatic_confirmed_pairs": 93,
+    "identity_confirmed_outside_the_45": 48,
+    "identity_confirmed_outside_the_45_pairs": [
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+        "phash_distance": 26,
+        "dhash_distance": 4,
+        "zncc_32": 0.9152874946594238,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass12.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass15.jpg",
+        "phash_distance": 16,
+        "dhash_distance": 8,
+        "zncc_32": 0.9395372867584229,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass12.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass3.jpg",
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.9135584235191345,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass191.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass15.jpg",
+        "phash_distance": 24,
+        "dhash_distance": 9,
+        "zncc_32": 0.9330488443374634,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass2.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass183.jpg",
+        "phash_distance": 22,
+        "dhash_distance": 5,
+        "zncc_32": 0.9084638357162476,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass257.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+        "phash_distance": 28,
+        "dhash_distance": 4,
+        "zncc_32": 0.9174016714096069,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass15.jpg",
+        "phash_distance": 20,
+        "dhash_distance": 6,
+        "zncc_32": 0.9316213130950928,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass183.jpg",
+        "phash_distance": 32,
+        "dhash_distance": 6,
+        "zncc_32": 0.9267082214355469,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass196.jpg",
+        "phash_distance": 24,
+        "dhash_distance": 10,
+        "zncc_32": 0.906002402305603,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass3.jpg",
+        "phash_distance": 16,
+        "dhash_distance": 4,
+        "zncc_32": 0.9615249633789062,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal146.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass64.jpg",
+        "phash_distance": 10,
+        "dhash_distance": 11,
+        "zncc_32": 0.9086966514587402,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper220.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper52.jpg",
+        "phash_distance": 18,
+        "dhash_distance": 9,
+        "zncc_32": 0.9505084753036499,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper220.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper539.jpg",
+        "phash_distance": 12,
+        "dhash_distance": 10,
+        "zncc_32": 0.9305512309074402,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper228.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+        "phash_distance": 28,
+        "dhash_distance": 10,
+        "zncc_32": 0.9140380024909973,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper228.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+        "phash_distance": 26,
+        "dhash_distance": 10,
+        "zncc_32": 0.9107849597930908,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+        "phash_distance": 34,
+        "dhash_distance": 7,
+        "zncc_32": 0.9428324699401855,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper119.jpg",
+        "phash_distance": 22,
+        "dhash_distance": 8,
+        "zncc_32": 0.9485148191452026,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper132.jpg",
+        "phash_distance": 30,
+        "dhash_distance": 10,
+        "zncc_32": 0.9143034219741821,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper497.jpg",
+        "phash_distance": 30,
+        "dhash_distance": 5,
+        "zncc_32": 0.9233484268188477,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper54.jpg",
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.9317094087600708,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper552.jpg",
+        "phash_distance": 30,
+        "dhash_distance": 6,
+        "zncc_32": 0.9521000981330872,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper557.jpg",
+        "phash_distance": 32,
+        "dhash_distance": 9,
+        "zncc_32": 0.9326778650283813,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper582.jpg",
+        "phash_distance": 26,
+        "dhash_distance": 6,
+        "zncc_32": 0.935486912727356,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper110.jpg",
+        "phash_distance": 26,
+        "dhash_distance": 2,
+        "zncc_32": 0.9273749589920044,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper385.jpg",
+        "phash_distance": 22,
+        "dhash_distance": 2,
+        "zncc_32": 0.9531624913215637,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+        "phash_distance": 20,
+        "dhash_distance": 6,
+        "zncc_32": 0.9763351678848267,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic367.jpg",
+        "phash_distance": 30,
+        "dhash_distance": 8,
+        "zncc_32": 0.9005997776985168,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic438.jpg",
+        "phash_distance": 30,
+        "dhash_distance": 6,
+        "zncc_32": 0.9105064868927002,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard235.jpg",
+        "phash_distance": 36,
+        "dhash_distance": 8,
+        "zncc_32": 0.9064168930053711,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard387.jpg",
+        "phash_distance": 32,
+        "dhash_distance": 5,
+        "zncc_32": 0.9185634851455688,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper204.jpg",
+        "phash_distance": 30,
+        "dhash_distance": 8,
+        "zncc_32": 0.9066393971443176,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+        "phash_distance": 32,
+        "dhash_distance": 4,
+        "zncc_32": 0.916008710861206,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper317.jpg",
+        "phash_distance": 36,
+        "dhash_distance": 6,
+        "zncc_32": 0.9046139717102051,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard296.jpg",
+        "phash_distance": 28,
+        "dhash_distance": 9,
+        "zncc_32": 0.9097179174423218,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard387.jpg",
+        "phash_distance": 24,
+        "dhash_distance": 5,
+        "zncc_32": 0.9164614677429199,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+        "phash_distance": 32,
+        "dhash_distance": 0,
+        "zncc_32": 0.9171823859214783,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper204.jpg",
+        "phash_distance": 24,
+        "dhash_distance": 6,
+        "zncc_32": 0.9466006755828857,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper239.jpg",
+        "phash_distance": 32,
+        "dhash_distance": 2,
+        "zncc_32": 0.9647977352142334,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper317.jpg",
+        "phash_distance": 18,
+        "dhash_distance": 4,
+        "zncc_32": 0.9287701845169067,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper475.jpg",
+        "phash_distance": 28,
+        "dhash_distance": 7,
+        "zncc_32": 0.9074242115020752,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper498.jpg",
+        "phash_distance": 30,
+        "dhash_distance": 2,
+        "zncc_32": 0.9217478036880493,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper78.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper203.jpg",
+        "phash_distance": 24,
+        "dhash_distance": 8,
+        "zncc_32": 0.9466195106506348,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper78.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper431.jpg",
+        "phash_distance": 22,
+        "dhash_distance": 9,
+        "zncc_32": 0.9194390773773193,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper78.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper456.jpg",
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.9517238140106201,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic2.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper477.jpg",
+        "phash_distance": 28,
+        "dhash_distance": 8,
+        "zncc_32": 0.9093545079231262,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic232.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper567.jpg",
+        "phash_distance": 22,
+        "dhash_distance": 10,
+        "zncc_32": 0.9025661945343018,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic411.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic191.jpg",
+        "phash_distance": 14,
+        "dhash_distance": 5,
+        "zncc_32": 0.9185221791267395,
+        "verdict": "confirmed"
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash38.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash68.jpg",
+        "phash_distance": 16,
+        "dhash_distance": 7,
+        "zncc_32": 0.9017825126647949,
+        "verdict": "confirmed"
+      }
+    ],
+    "validation_images_with_dihedral_dhash_at_most_8": 176,
+    "dihedral_nearest": [
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard110.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard230.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 2
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard119.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard367.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard130.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard325.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard139.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic83.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard145.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal315.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard150.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard387.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard2.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper132.jpg",
+        "orientation": "identity",
+        "dhash_distance": 2
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard20.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic413.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard220.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic461.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard225.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal10.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard256.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard354.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard262.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass154.jpg",
+        "orientation": "FLIP_LEFT_RIGHT",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard264.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard30.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard267.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper152.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard27.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard278.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard305.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper204.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 1
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard346.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper475.jpg",
+        "orientation": "identity",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard353.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic420.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard358.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic355.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard389.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard295.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard392.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper76.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard394.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard99.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard58.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper249.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard6.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper406.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard62.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper146.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/cardboard/cardboard78.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal297.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass112.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper406.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass113.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass154.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass12.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass281.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass135.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard301.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass143.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic13.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass170.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass193.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass191.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass197.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic415.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass2.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass5.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass202.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper96.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass204.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass5.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass207.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic370.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass212.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic217.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass226.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal136.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass233.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard276.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass235.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass155.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass257.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass270.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic167.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass275.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard221.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass306.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper321.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass354.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper383.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass378.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass276.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass385.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass361.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass393.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass276.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass4.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic482.jpg",
+        "orientation": "identity",
+        "dhash_distance": 2
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass404.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard402.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass411.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass68.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass424.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper571.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass45.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic277.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass456.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper582.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass471.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic435.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass472.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic34.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass500.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass437.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass51.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic275.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass6.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass193.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass81.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash48.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass87.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal10.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/glass/glass90.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic361.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal11.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal221.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal119.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal360.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal141.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal390.jpg",
+        "orientation": "identity",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal150.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal21.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal201.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal204.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal203.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic26.jpg",
+        "orientation": "identity",
+        "dhash_distance": 2
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal206.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal207.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal211.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic180.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal262.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper241.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal294.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal181.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal331.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal337.jpg",
+        "orientation": "identity",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal371.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash74.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal378.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal131.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal394.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal76.jpg",
+        "orientation": "identity",
+        "dhash_distance": 0
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal403.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard280.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal51.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic100.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal66.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass155.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal73.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard387.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/metal/metal96.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper102.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper13.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass240.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper150.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper373.jpg",
+        "orientation": "identity",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper151.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard208.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper19.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass16.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper200.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper317.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper202.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper366.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper213.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass418.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper220.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard402.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper228.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard341.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper277.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper54.jpg",
+        "orientation": "identity",
+        "dhash_distance": 0
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper282.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass466.jpg",
+        "orientation": "identity",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper294.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard127.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper299.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash51.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper306.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass183.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper315.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard367.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper347.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard354.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper348.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal272.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper349.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper246.jpg",
+        "orientation": "identity",
+        "dhash_distance": 2
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper368.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper116.jpg",
+        "orientation": "identity",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper444.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper54.jpg",
+        "orientation": "identity",
+        "dhash_distance": 1
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper454.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal339.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper473.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash51.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper493.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+        "orientation": "identity",
+        "dhash_distance": 2
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper50.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard83.jpg",
+        "orientation": "identity",
+        "dhash_distance": 0
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper507.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard316.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper517.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass183.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper53.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper314.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper577.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper2.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper68.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper74.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper71.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper503.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper78.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper203.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper79.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper586.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper89.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper474.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper91.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard311.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/paper/paper95.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper582.jpg",
+        "orientation": "identity",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic101.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic426.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic11.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash129.jpg",
+        "orientation": "FLIP_LEFT_RIGHT",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic12.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic26.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic135.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard276.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic150.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic3.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic163.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic420.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic170.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic363.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic196.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic420.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic2.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper555.jpg",
+        "orientation": "identity",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic221.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic22.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic225.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic309.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic227.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic64.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic232.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard249.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic256.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic180.jpg",
+        "orientation": "identity",
+        "dhash_distance": 2
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic262.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic440.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic266.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic17.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic27.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper2.jpg",
+        "orientation": "ROTATE_180",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic274.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass82.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic294.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal204.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic331.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass155.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic351.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass336.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic359.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic100.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic372.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass91.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic378.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass262.jpg",
+        "orientation": "identity",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic379.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic202.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic385.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic277.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic393.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass154.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic395.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash42.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic399.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic275.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic4.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard387.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic409.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic431.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic411.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard276.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic421.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass476.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic423.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic100.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic43.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic296.jpg",
+        "orientation": "identity",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic441.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal281.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic45.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash81.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic473.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper2.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic475.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper552.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic52.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal69.jpg",
+        "orientation": "identity",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic67.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic440.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic77.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic406.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic8.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard240.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic90.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash48.jpg",
+        "orientation": "identity",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/plastic/plastic96.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard173.jpg",
+        "orientation": "ROTATE_270",
+        "dhash_distance": 5
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash101.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal131.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash106.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard253.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash123.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass408.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash130.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash131.jpg",
+        "orientation": "FLIP_LEFT_RIGHT",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash27.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass286.jpg",
+        "orientation": "TRANSPOSE",
+        "dhash_distance": 6
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash38.jpg",
+        "training_image": "data/trashNet-dataset/trash/trash48.jpg",
+        "orientation": "identity",
+        "dhash_distance": 3
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash39.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal10.jpg",
+        "orientation": "TRANSVERSE",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash4.jpg",
+        "training_image": "data/trashNet-dataset/paper/paper406.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash43.jpg",
+        "training_image": "data/trashNet-dataset/cardboard/cardboard151.jpg",
+        "orientation": "ROTATE_90",
+        "dhash_distance": 4
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash56.jpg",
+        "training_image": "data/trashNet-dataset/plastic/plastic413.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash9.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal41.jpg",
+        "orientation": "FLIP_TOP_BOTTOM",
+        "dhash_distance": 8
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash95.jpg",
+        "training_image": "data/trashNet-dataset/metal/metal166.jpg",
+        "orientation": "identity",
+        "dhash_distance": 7
+      },
+      {
+        "validation_image": "data/trashNet-dataset/trash/trash99.jpg",
+        "training_image": "data/trashNet-dataset/glass/glass82.jpg",
+        "orientation": "identity",
+        "dhash_distance": 8
+      }
+    ]
+  },
+  "additional_plausible_pairs": [
+    {
+      "training_image": "data/trashNet-dataset/trash/trash131.jpg",
+      "validation_image": "data/trashNet-dataset/trash/trash130.jpg",
+      "source": "dihedral dHash 3 under horizontal flip; also the unresolved Garbage pair trash130/trash_397, and trash_397 is byte-identical to trash131",
+      "decision": "UNRESOLVED_REQUIRES_MANUAL_REVIEW",
+      "relation": "same_object_different_photograph"
+    },
+    {
+      "training_image": "data/trashNet-dataset/paper/paper204.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard305.jpg",
+      "source": "rotated dHash 1; visual review",
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "relation": "unrelated",
+      "rationale": "Cardboard box interior versus a handwritten sheet."
+    },
+    {
+      "training_image": "data/trashNet-dataset/cardboard/cardboard230.jpg",
+      "validation_image": "data/trashNet-dataset/cardboard/cardboard110.jpg",
+      "source": "rotated dHash 2; visual review",
+      "decision": "REJECTED_DIFFERENT_PHOTOGRAPH",
+      "relation": "unrelated",
+      "rationale": "A flat cardboard texture and a different cardboard corner. Not the same frame."
+    }
+  ],
+  "coverage_conclusion": {
+    "identity_automatic_confirmed_outside_45": 48,
+    "those_48_human_review": "all 48 are in the 139-pair register as unrelated",
+    "dihedral_nearest_dhash_le_8": 176,
+    "non_identity_dhash_le_4": 13,
+    "exhaustive_sift_of_rotated_band_completed": false
+  }
+}

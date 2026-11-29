@@ -1,5 +1,11 @@
 # Dataset Analysis
 
+Status added 25 November 2026. Three result layers are distinct:
+
+- The EXP-001–EXP-004 percentages in this notebook, including 56.44%, 87.13%, and 89.90%, are the original single-run notes. The detailed evaluation later in this file uses a 505-image validation count.
+- The historical corrected reruns on 501 validation images remain in `experiments/EXP-001` through `experiments/EXP-004` under `runs/seed_42`, `runs/seed_123`, and `runs/seed_456`, and in the `experiments` array of `results/retraining_2026/audit/experiment_registry/registry.json`.
+- The current validation results are the 12 completed runs on the frozen 2,016/492 split. Their record is `results/retraining_2026/audit/exp001_004_frozen_split_results_2026_11_25/report.md`. Those runs are also the `frozen_split_exp001_004_2026_11_25` registry key. They do not replace either historical layer.
+
 ## Dataset
 
 Source:
@@ -372,6 +378,8 @@ Artifacts:
 ---
 
 ## Final Model Comparison Summary
+
+This table is the original single-run comparison. It is not the 501-image rerun and it is not the current 492-image frozen-split result.
 
 | Model           | Val Accuracy | Val Loss | Parameters  | Training Strategy            |
 |-----------------|-------------|----------|-------------|------------------------------|

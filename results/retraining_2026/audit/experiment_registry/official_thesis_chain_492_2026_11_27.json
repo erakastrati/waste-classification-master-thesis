@@ -136,5 +136,19 @@
     "held_out_600_authorized": false,
     "n_inference_configurations": 21,
     "official_trained_final_model_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2"
+  },
+  "exp012_official_frozen_492_2026_12_11": {
+    "study_id": "EXP-012-FROZEN-492-2026-12-03",
+    "acceptance_status": "ACCEPTED_WITH_DISCLOSURES",
+    "accepted_on": "2026-12-11",
+    "acceptance_record": "results/retraining_2026/audit/official_acceptance_exp012_frozen_492_2026_12_11/acceptance.json",
+    "split_id": "TRASHNET_SEED42_2016_492_PHOTOLEVEL_FREEZE_2026_11_21",
+    "independent_from_chain": true,
+    "does_not_modify_exp001_011": true,
+    "does_not_replace_exp011_final_model": true,
+    "held_out_600_evaluated": false,
+    "reference_configuration": "lr1e-3_bs32 (val_acc=0.8861788617886179, 436/492)",
+    "highest_observed_configuration": "lr1e-3_bs64 (val_acc=0.8943089430894309, 440/492)",
+    "historical_505_status": "SUPERSEDED_FOR_OFFICIAL_REPORTING_RETAINED_FOR_AUDIT"
   }
 }

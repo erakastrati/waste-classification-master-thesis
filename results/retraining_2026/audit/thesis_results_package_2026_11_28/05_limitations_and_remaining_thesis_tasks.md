@@ -14,7 +14,7 @@
 
 6. **Statistical independence.** Wilson 95% intervals and exact McNemar + Holm assume independent observations. Pending pairs can make nominal coverage and p-values optimistic. Confirmatory claims are not authorized.
 
-7. **Historical EXP-012 split.** 2,022 / 505, not 2,016 / 492. Not scored on the Real World Dataset. Not a parent of EXP-005–011.
+7. **EXP-012 independent sensitivity study (`EXP-012-FROZEN-492-2026-12-03`, accepted 11 December 2026).** Uses the frozen 2,016/492 split (seed 42, frozen EfficientNetB0 backbone + fresh 164,742-parameter head, 15-epoch budget with censoring on four arms). Reference `lr=0.001, bs=32` = 88.62% (436/492); highest observed `lr=0.001, bs=64` = 89.43% (440/492). Not scored on the Real World Dataset. Not a parent of EXP-005–011 and does not authorize retraining EXP-001–011 or changing EXP-011 selection. The historical 2,022/505 study is superseded for official reporting and retained in `results/exp012_comment15/` for audit traceability.
 
 8. **Retirement of the historical 78-image dataset.** Not restored to Table 19. Comments 19 and 28 remain partially unresolved.
 
@@ -44,7 +44,7 @@ Await a separate authorization before touching the `.docx`. Suggested order:
 8. Insert EXP-011 492 and 600 confusion matrices; align error-pair sentences (Comments 26, 31).
 9. EXP-009 naming as EXP-008+TTA; state TTA was not selected on 600 (Comments 23, 35).
 10. McNemar/Holm/Wilson with independence disclosure; no unconditional significance language (Comment 22).
-11. EXP-012 as historical 505, not comparable to freeze EXP-003 (Comments 15, 25).
+11. EXP-012 as accepted `EXP-012-FROZEN-492-2026-12-03` (frozen 2,016/492 split; ref `lr=0.001, bs=32` 88.62%; max `lr=0.001, bs=64` 89.43%; independent sensitivity study; historical 505 superseded and retained for audit) (Comments 15, 25).
 12. CNN discussion: freeze 0.5467479674796748 ± 0.003520428470668453; trash F1 0; replace 56.44% (Comment 18).
 13. Domain-shift interval as 492 vs 600, with Comment 19 remaining partially unresolved.
 14. Correct F1 definition (Comment 3); English terms in parentheses (Comment 4); strip Introduction parameter dump (Comment 5).
@@ -58,6 +58,6 @@ Await a separate authorization before touching the `.docx`. Suggested order:
 - Retraining
 - Rescoring the 600 photographs
 - Restoring the 78-image set
-- Running EXP-012 on 492 or 600
+- Scoring EXP-012 on the Real World Dataset (600) or using it to retune EXP-001–011
 - Selecting a new final model from 600 rank
 - Editing Word before approval

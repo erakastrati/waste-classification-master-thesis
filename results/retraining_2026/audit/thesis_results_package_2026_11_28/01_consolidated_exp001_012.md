@@ -2,7 +2,7 @@
 
 Exact values from saved evaluation files. The 492-image column is **frozen TrashNet validation** (`val` SHA-256 `4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc`, n = 492). It is the same split used for EarlyStopping / ModelCheckpoint (except EXP-001, which reports epoch-10 weights). It is **not** an independent test.
 
-The Real World Dataset column is the locked 600-image evaluation (100 images per class). Historical 78-image cells are omitted. EXP-012 uses a **different** split (2,022 train / 505 validation) and has **no** Real World Dataset score.
+The Real World Dataset column is the locked 600-image evaluation (100 images per class). Historical 78-image cells are omitted. EXP-012 (`EXP-012-FROZEN-492-2026-12-03`, accepted 11 December 2026) uses the same frozen **2,016 / 492** split as EXP-001–011 and has **no** Real World Dataset score; the earlier historical 2,022/505 EXP-012 study is retained below as a superseded historical audit record.
 
 Machine-readable companion: `tables/val_vs_real_world_exact.csv`.
 
@@ -18,8 +18,8 @@ Machine-readable companion: `tables/val_vs_real_world_exact.csv`.
 | EXP-008 | TrashNet 2016 + TACO 3652 + Household 5657 | 11325 | 492 | same frozen 492 |
 | EXP-009 | inference: EXP-008 + five-view TTA | — | 492 and 600 | no new training |
 | EXP-010 | inference: equal mean of EXP-005, 007, 008 softmax (original and TTA) | — | 492 and 600 | no new training |
-| EXP-011 | TrashNet 2016 + TACO 3652 + Household 5657 + Garbage v2 5213 | 16538 | 492 | same frozen 492 |
-| EXP-012 | historical EfficientNetB0 LR/batch study | 2022 | **505** | **historical 2022/505, not the freeze** |
+| EXP-011 | TrashNet 2016 + TACO 3652 + Household 5657 + Garbage v2 5213 (`realwaste_replay: false`) | 16538 | 492 | same frozen 492 |
+| EXP-012 (accepted, `EXP-012-FROZEN-492-2026-12-03`) | TrashNet freeze only (6 independent LR × batch-size configs; frozen backbone + fresh head) | 2016 | 492 | same frozen 492 |
 
 Mapping policy for EXP-005/007/008/011: `comment10_category_policy_2026_11_26`. See `appendix_comment10_tables.md`.
 
@@ -31,14 +31,14 @@ Mapping policy for EXP-005/007/008/011: `comment10_category_policy_2026_11_26`. 
 | 002 | MobileNetV2 ImageNet + new head | ImageNet | 42, 123, 456 | null |
 | 003 | EfficientNetB0 ImageNet + new head; no aug | ImageNet | 42, 123, 456 | null |
 | 004 | EfficientNetB0 + training-only augmentation | ImageNet; freeze seed-42 parent of EXP-005 is `1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926` | 42, 123, 456 | null |
-| 005 | EfficientNetB0 continue from EXP-004; Adam 1e-5 | `1520ad90…` | 42 only | official: `N/(6 n_c)` on training loss; val unweighted. Ablation unweighted exists |
-| 006 | rembg u2net, white background, then EXP-005 | `0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534` | 42 | n/a (inference) |
-| 007 | continue from EXP-005 weighted | `0e12dcaa…` | 42 only | weighted training, val unweighted |
-| 008 | continue from EXP-007 | `e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513` | 42 only | weighted training, val unweighted |
-| 009 | EXP-008 + five-view TTA | `93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4` | 42 | n/a |
-| 010 | equal 1/3 ensemble | members `0e12dcaa…`, `e2bdff0b…`, `93d33179…` | 42 | n/a |
-| 011 | continue from EXP-008; official final trained model | `93d33179…` → `cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2` | 42 only | weighted training, val unweighted |
-| 012 | EfficientNetB0 frozen backbone, new head; LR × batch grid | not a parent of 005–011 | config IDs, not freeze seeds | not the freeze protocol |
+| 005 | EfficientNetB0 head-only fine-tune (164,742 params; backbone + 49 BN frozen) from EXP-004; Adam 1e-5 | `1520ad90…` | 42 only | official: `N/(6 n_c)` on training loss; val unweighted. Ablation unweighted exists |
+| 006 | rembg u2net, white background, then EXP-005 (inference only) | `0e12dcaa42d55ade0314a332703c69a0a03118388ee9c5c5ba74bbca20ae3534` | 42 | n/a (inference) |
+| 007 | EfficientNetB0 head-only fine-tune (164,742 params; backbone + 49 BN frozen) from EXP-005 weighted | `0e12dcaa…` | 42 only | weighted training, val unweighted |
+| 008 | EfficientNetB0 head-only fine-tune (164,742 params; backbone + 49 BN frozen) from EXP-007 | `e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513` | 42 only | weighted training, val unweighted |
+| 009 | EXP-008 + five-view TTA (inference only) | `93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4` | 42 | n/a |
+| 010 | equal 1/3 softmax ensemble of EXP-005, 007, 008 (inference only; excludes EXP-011) | members `0e12dcaa…`, `e2bdff0b…`, `93d33179…` | 42 | n/a |
+| 011 | EfficientNetB0 head-only fine-tune (164,742 params; backbone + 49 BN frozen) from EXP-008; official final trained model | `93d33179…` → `cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2` | 42 only | weighted training, val unweighted |
+| 012 | EfficientNetB0 frozen ImageNet backbone + freshly initialized head (164,742 params); 6-config LR × batch grid; independent study | none (ImageNet init; not a parent of 005–011) | 42 (6 config IDs) | null (no aug, no class weights) |
 
 Official EXP-005 weights: cardboard 1.5876750700280111, glass 1.6690223792697292, metal 1.1972961554710604, paper 1.395371738060069, plastic 0.3927927927927928, trash 1.4853249475890986.
 
@@ -119,7 +119,23 @@ EXP-005–011 are single-seed (42) on both columns.
 
 EXP-005 duration is not in an original `status.json` (reconstructed envelope). EXP-007 and EXP-008 `status.json` files record completion but not `duration_seconds`. Do not invent those values.
 
-## EXP-012 historical 505-image study (not comparable to 492)
+## EXP-012 official frozen 492-image hyperparameter sensitivity study (`EXP-012-FROZEN-492-2026-12-03`, accepted 11 December 2026)
+
+Accepted via `results/retraining_2026/audit/official_acceptance_exp012_frozen_492_2026_12_11/acceptance.json`. Independent sensitivity study on the frozen 2,016/492 TrashNet split (seed 42, ImageNet EfficientNetB0 with frozen backbone and freshly initialized 164,742-parameter classification head, no augmentation, no class weights, 15-epoch budget). Not a parent of EXP-005–011, not evaluated on the Real World Dataset (n = 600), and does not alter EXP-001–011 or the selection of EXP-011.
+
+- **Reference configuration:** `lr1e-3_bs32` (LR = 0.001, batch size = 32), validation accuracy = **88.62%** (436/492; macro-F1 = 88.13%).
+- **Highest observed validation accuracy:** `lr1e-3_bs64` (LR = 0.001, batch size = 64), validation accuracy = **89.43%** (440/492; macro-F1 = 88.30%).
+
+| ID | Role | LR | Batch | Best epoch | Epochs run | Stopping reason | Correct / 492 | Accuracy (492) | Macro F1 (492) |
+| --- | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
+| `lr1e-3_bs16` | Batch-size arm | 1e-3 | 16 | 15 | 15 | epoch_budget | 421 | 0.8556910569105691 | 0.8533900847443281 |
+| **`lr1e-3_bs32`** | **Reference configuration** | **1e-3** | **32** | **14** | **15** | epoch_budget | **436** | **0.8861788617886179** | **0.8813323288434152** |
+| **`lr1e-3_bs64`** | **Highest observed val acc** | **1e-3** | **64** | **14** | **15** | epoch_budget | **440** | **0.8943089430894309** | **0.8829577495468572** |
+| `lr1e-4_bs32` | Learning-rate arm | 1e-4 | 32 | 15 | 15 | epoch_budget | 426 | 0.8658536585365854 | 0.8476410261148052 |
+| `lr1e-5_bs32` | Learning-rate arm | 1e-5 | 32 | 15 | 15 | epoch_budget | 342 | 0.6951219512195121 | 0.6233369672739658 |
+| `lr1e-6_bs32` | Learning-rate arm | 1e-6 | 32 | 15 | 15 | epoch_budget | 145 | 0.29471544715447157 | 0.2540204126136323 |
+
+### Superseded historical EXP-012 505-image study (retained for audit traceability only; do not report as current)
 
 | ID | LR | Batch | Best epoch | Correct / 505 | Accuracy (505) |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -130,7 +146,7 @@ EXP-005 duration is not in an original `status.json` (reconstructed envelope). E
 | lr1e-5_bs32 | 1e-5 | 32 | 15 | 353 | 0.699009900990099 |
 | lr1e-6_bs32 | 1e-6 | 32 | 15 | 139 | 0.27524752475247525 |
 
-No `val_predictions.csv`. No 492-image evaluation. No Real World Dataset evaluation. Not a parent of EXP-005–011. No single selected checkpoint for Table 19.
+Superseded on 11 December 2026 by `EXP-012-FROZEN-492-2026-12-03`. Preserved in `results/exp012_comment15/` for audit traceability. No `val_predictions.csv`, no Real World Dataset evaluation, not comparable to 492-image cells.
 
 ## Methodological limitations that attach to the table
 

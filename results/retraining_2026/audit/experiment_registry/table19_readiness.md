@@ -35,3 +35,13 @@ The machine-readable copies of the 12 current runs are the `frozen_split_exp001_
 Clean EXP-011 training is complete. Checkpoint SHA-256 `cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2`. 492-image validation accuracy 0.8943089430894309; macro-F1 0.8895657138223894. The 600-image column remains **Not evaluated**. This section does not edit the Word Table 19 file.
 
 The contaminated 16,578-image checkpoint `655af589…` remains invalid historical evidence.
+
+## Official EXP-012 acceptance (frozen 492 split), 11 December 2026
+
+`EXP-012-FROZEN-492-2026-12-03` is formally accepted as the official hyperparameter sensitivity study on the frozen 2,016/492 TrashNet split (`results/retraining_2026/audit/official_acceptance_exp012_frozen_492_2026_12_11/acceptance.json`). Six frozen-backbone EfficientNetB0 configurations (seed 42, 164,742 trainable head parameters, no augmentation, no class weights, 15 epochs) were completed:
+
+- **Reference configuration:** `lr1e-3_bs32` (LR = 0.001, batch size = 32), validation accuracy **88.62%** (436/492, macro-F1 = 88.13%).
+- **Highest observed validation accuracy:** `lr1e-3_bs64` (LR = 0.001, batch size = 64), validation accuracy **89.43%** (440/492, macro-F1 = 88.30%).
+- **Real World Dataset (n = 600):** Not evaluated (independent sensitivity study).
+
+The historical 2,022/505 EXP-012 study (`results/exp012_comment15/`, max 457/505 = 90.50%) is retained for audit traceability and superseded for official thesis reporting. EXP-012 does not alter EXP-001–EXP-011 or the official final trained model (`EXP-011`). This update does not edit the Word thesis file.

@@ -37,5 +37,5 @@ Interactive companion: open the canvas beside chat after it is created in this s
 - Official trained final model: **EXP-011**, SHA-256 `cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2`
 - EXP-011-tta is a locked inference variant, not a replacement
 - Historical 78-image results are retired from final tables
-- EXP-012 remains a historical 2,022/505 study and was not scored on the Real World Dataset
+- EXP-012 (`EXP-012-FROZEN-492-2026-12-03`, formally accepted 11 December 2026) is an independent frozen-backbone sensitivity study on the frozen 2,016/492 split (not scored on the Real World Dataset; does not alter EXP-001–011 or EXP-011 selection); the historical 2,022/505 study is superseded for official reporting and retained for audit traceability
 - 45,851 pending detector pairs remain; Wilson/McNemar are not confirmatory claims

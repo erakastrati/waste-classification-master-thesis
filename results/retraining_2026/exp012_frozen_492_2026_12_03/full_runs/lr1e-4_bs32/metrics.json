@@ -1,0 +1,108 @@
+{
+  "accuracy": 0.8658536585365854,
+  "correct": 426,
+  "total": 492,
+  "macro_precision": 0.8698106596741813,
+  "macro_recall": 0.8351625457875457,
+  "macro_f1": 0.8476410261148052,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.9722222222222222,
+      "recall": 0.875,
+      "f1": 0.9210526315789473,
+      "support": 80
+    },
+    "glass": {
+      "precision": 0.9431818181818182,
+      "recall": 0.83,
+      "f1": 0.8829787234042553,
+      "support": 100
+    },
+    "metal": {
+      "precision": 0.8235294117647058,
+      "recall": 0.8974358974358975,
+      "f1": 0.8588957055214724,
+      "support": 78
+    },
+    "paper": {
+      "precision": 0.832,
+      "recall": 0.9285714285714286,
+      "f1": 0.8776371308016877,
+      "support": 112
+    },
+    "plastic": {
+      "precision": 0.8058252427184466,
+      "recall": 0.8645833333333334,
+      "f1": 0.8341708542713568,
+      "support": 96
+    },
+    "trash": {
+      "precision": 0.8421052631578947,
+      "recall": 0.6153846153846154,
+      "f1": 0.7111111111111111,
+      "support": 26
+    }
+  },
+  "confusion_matrix": [
+    [
+      70,
+      0,
+      0,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      83,
+      5,
+      0,
+      12,
+      0
+    ],
+    [
+      1,
+      1,
+      70,
+      3,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      104,
+      3,
+      3
+    ],
+    [
+      0,
+      4,
+      6,
+      3,
+      83,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      5,
+      2,
+      16
+    ]
+  ],
+  "class_names": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "confusion_matrix_rows_are_true_class": true,
+  "best_epoch": 15,
+  "checkpoint_sha256": "0f2c906b8bd819aeb7ffb38cd6c336bb3fb4cbcc44e00916d111d7cec3d2a6e0",
+  "predictions_match_metrics": true
+}

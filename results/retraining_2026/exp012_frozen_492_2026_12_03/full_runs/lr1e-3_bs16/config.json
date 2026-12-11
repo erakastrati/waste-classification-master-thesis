@@ -1,0 +1,91 @@
+{
+  "study_id": "EXP-012-FROZEN-492-2026-12-03",
+  "separate_versioned_study": true,
+  "replaces_historical_exp012": false,
+  "authorizes_retraining_exp001_through_exp011": false,
+  "initialized_independently": true,
+  "loaded_checkpoint": null,
+  "configuration_id": "lr1e-3_bs16",
+  "architecture": "EfficientNetB0",
+  "weights": "imagenet",
+  "backbone_frozen": true,
+  "fine_tuning": false,
+  "augmentation": false,
+  "class_weight": null,
+  "preprocessing": "tensorflow.keras.applications.efficientnet.preprocess_input",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "trainable_head_params": 164742,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "loss": "sparse_categorical_crossentropy",
+  "metrics": [
+    "accuracy"
+  ],
+  "batch_size": 16,
+  "epochs": 15,
+  "training_seed": 42,
+  "split_seed": 42,
+  "training_seed_reset_before_model_build": true,
+  "classification_head": "freshly initialized after the training seed reset",
+  "shuffle_buffer_size": 256,
+  "validation_shuffle": false,
+  "drop_remainder": false,
+  "early_stopping": {
+    "monitor": "val_accuracy",
+    "mode": "max",
+    "patience": 5,
+    "min_delta": 0,
+    "restore_best_weights": true,
+    "verbose": 1
+  },
+  "checkpoint": {
+    "monitor": "val_accuracy",
+    "mode": "max",
+    "save_best_only": true,
+    "verbose": 1
+  },
+  "selection_rule": "First epoch whose val_accuracy is strictly greater than every earlier epoch. Equal values do not replace the checkpoint or the best epoch.",
+  "n_train": 2016,
+  "n_validation": 492,
+  "train_validation_overlap": 0,
+  "train_manifest_sha256": "bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549",
+  "validation_manifest_sha256": "4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc",
+  "freeze_record_sha256": "ae852345cc23f70013328c033733f916dc88ef60e8fb63f47c9396563eab5c85",
+  "preflight_report_sha256": "debc69a5b8040429e506301a5495c907f22f16cdef399847cb27131d4052fa7f",
+  "accepted_limitations": [
+    "The frozen split claims photograph-level independence only for the copies it removed. It does not claim exhaustive photograph-level search or object-level independence.",
+    "One training seed, 42, is used for every configuration.",
+    "The epoch budget is 15. Learning-rate rows can be censored by that budget.",
+    "Batch size changes the number of optimizer steps per epoch.",
+    "The same 492 validation images select the checkpoint and supply the reported metrics.",
+    "Historical versus updated differences combine duplicate removal with a changed train and validation membership.",
+    "The original trainer that produced the 86.08% table is not in the repository. This study is not a reconstruction of that result.",
+    "A different winning configuration does not authorize retraining EXP-001 through EXP-011."
+  ],
+  "environment": {
+    "python": "3.9.21 (main, Dec  3 2024, 17:50:13) \n[Clang 16.0.0 (clang-1600.0.26.4)]",
+    "python_version": "3.9.21",
+    "tensorflow": "2.16.2",
+    "keras": "3.10.0",
+    "platform": "macOS-15.7.9-x86_64-i386-64bit",
+    "processor": "i386",
+    "machine": "x86_64",
+    "system": "Darwin",
+    "devices": [
+      {
+        "type": "CPU",
+        "name": "/physical_device:CPU:0"
+      }
+    ],
+    "TF_DETERMINISTIC_OPS": null,
+    "TF_CUDNN_DETERMINISTIC": null,
+    "op_determinism_enabled": false,
+    "tf_data_pipeline_deterministic": true,
+    "bit_for_bit_guarantee": false,
+    "bit_for_bit_note": "keras.utils.set_random_seed controls Python, NumPy, and TensorFlow RNGs, and the training shuffle uses the training seed. This does not guarantee bit-for-bit reproducibility across hardware, TensorFlow builds, or non-deterministic ops. Operation determinism is left off, as in the original experiments."
+  }
+}

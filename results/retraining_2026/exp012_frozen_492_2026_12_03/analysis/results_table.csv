@@ -1,0 +1,7 @@
+Configuration,Learning rate,Batch size,Best epoch,Epochs run,Stopping reason,Frozen correct,Frozen accuracy,Frozen macro-F1,Historical correct,Historical stop,Historical best epoch
+lr1e-3_bs16,0.001,16,15,15,epoch_budget,421/492,0.855691,0.853390,455/505,early_stopping,8
+lr1e-3_bs32,0.001,32,14,15,epoch_budget,436/492,0.886179,0.881332,457/505,early_stopping,6
+lr1e-3_bs64,0.001,64,14,15,epoch_budget,440/492,0.894309,0.882958,456/505,epoch_budget,15
+lr1e-4_bs32,0.0001,32,15,15,epoch_budget,426/492,0.865854,0.847641,445/505,epoch_budget,12
+lr1e-5_bs32,1e-05,32,15,15,epoch_budget,342/492,0.695122,0.623337,353/505,epoch_budget,15
+lr1e-6_bs32,1e-06,32,15,15,epoch_budget,145/492,0.294715,0.254020,139/505,epoch_budget,15

@@ -1,0 +1,90 @@
+{
+  "study_id": "EXP-012-FROZEN-492-2026-12-03",
+  "status": "separate_proposed_study_pending_author_review",
+  "runs": [
+    {
+      "id": "lr1e-3_bs16",
+      "correct": 421,
+      "accuracy": 0.8556910569105691,
+      "macro_f1": 0.8533900847443281,
+      "best_epoch": 15,
+      "completed_epochs": 15,
+      "termination_reason": "epoch_budget",
+      "checkpoint_sha256": "47b8acf892232c34042f968b5b33f337383106895ac58dafa5c18cbecc032338"
+    },
+    {
+      "id": "lr1e-3_bs32",
+      "correct": 436,
+      "accuracy": 0.8861788617886179,
+      "macro_f1": 0.8813323288434152,
+      "best_epoch": 14,
+      "completed_epochs": 15,
+      "termination_reason": "epoch_budget",
+      "checkpoint_sha256": "9782fc50980ee7e29c52b9cf29a8eddc9e1df1eb4f22283fffbcb2423fe3838f"
+    },
+    {
+      "id": "lr1e-3_bs64",
+      "correct": 440,
+      "accuracy": 0.8943089430894309,
+      "macro_f1": 0.8829577495468572,
+      "best_epoch": 14,
+      "completed_epochs": 15,
+      "termination_reason": "epoch_budget",
+      "checkpoint_sha256": "3bc8cb614138292c66bc89fdb5a7e7598cf01b89e1f4ee3e7d5a3ffef457a57b"
+    },
+    {
+      "id": "lr1e-4_bs32",
+      "correct": 426,
+      "accuracy": 0.8658536585365854,
+      "macro_f1": 0.8476410261148052,
+      "best_epoch": 15,
+      "completed_epochs": 15,
+      "termination_reason": "epoch_budget",
+      "checkpoint_sha256": "0f2c906b8bd819aeb7ffb38cd6c336bb3fb4cbcc44e00916d111d7cec3d2a6e0"
+    },
+    {
+      "id": "lr1e-5_bs32",
+      "correct": 342,
+      "accuracy": 0.6951219512195121,
+      "macro_f1": 0.6233369672739658,
+      "best_epoch": 15,
+      "completed_epochs": 15,
+      "termination_reason": "epoch_budget",
+      "checkpoint_sha256": "c48fcf3450a1ab1cf3057c93150ff9d1688e723fede61f49cf33ef177a6f09cc"
+    },
+    {
+      "id": "lr1e-6_bs32",
+      "correct": 145,
+      "accuracy": 0.29471544715447157,
+      "macro_f1": 0.2540204126136323,
+      "best_epoch": 15,
+      "completed_epochs": 15,
+      "termination_reason": "epoch_budget",
+      "checkpoint_sha256": "3e40f3082597384b4144f5e60dffebe91eb1f73082923b8899ad7ec085ba3393"
+    }
+  ],
+  "membership_transition": {
+    "stay_train": 1625,
+    "stay_validation": 107,
+    "validation_to_train": 391,
+    "train_to_validation": 385,
+    "removed": 19,
+    "added": 0
+  },
+  "class_support": {
+    "cardboard": 80,
+    "glass": 100,
+    "metal": 78,
+    "paper": 112,
+    "plastic": 96,
+    "trash": 26
+  },
+  "val_support_check": {
+    "cardboard": 80,
+    "glass": 100,
+    "metal": 78,
+    "paper": 112,
+    "plastic": 96,
+    "trash": 26
+  }
+}

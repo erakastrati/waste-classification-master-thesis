@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "study_id": "EXP-012-FROZEN-492-2026-12-03",
+  "configuration_id": "lr1e-3_bs32",
+  "completed_epochs": 15,
+  "best_epoch": 14,
+  "termination_reason": "epoch_budget",
+  "early_stopping_flag_on_final_epoch": false,
+  "validation_correct": 436,
+  "validation_total": 492,
+  "accuracy": 0.8861788617886179,
+  "macro_f1": 0.8813323288434152,
+  "checkpoint_sha256": "9782fc50980ee7e29c52b9cf29a8eddc9e1df1eb4f22283fffbcb2423fe3838f",
+  "fit_seconds": 2341.463,
+  "total_seconds": 2429.53,
+  "predictions_match_metrics": true
+}

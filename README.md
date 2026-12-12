@@ -5,7 +5,8 @@ Web app and ML pipeline for classifying household waste into 6 categories:
 
 The WasteAI application uses the accepted EXP-011 checkpoint with the five-view TTA inference configuration.
 EXP-011 is sequential classifier adaptation with a frozen backbone.
-The application does not display a held-out accuracy. Historical figures such as 92.2% and 80.33% are not the performance of this checkpoint.
+The interface shows the recorded Real World Dataset results for that checkpoint: 73.17% (439/600) without TTA and 74.83% (449/600) with five-view TTA. Those figures are closed experimental results. They are not the score of an individual prediction, and the application does not recompute them. Historical figures such as 92.2% and 80.33% are not the performance of this checkpoint and are not shown.
+The count 16,538 is the number of images in the EXP-011 training configuration. It is not the cumulative number of unique images across the sequential training process.
 
 ---
 
@@ -75,14 +76,14 @@ Or without activating venv:
 You should see:
 
 ```
-Loading model...
-Model loaded.
+Loading accepted EXP-011 checkpoint...
+Accepted EXP-011 checkpoint loaded.
  * Running on http://127.0.0.1:5000
 ```
 
 Open in your browser: **http://127.0.0.1:5000**
 
-Upload a photo of waste → the app returns the predicted class, confidence score, and a recycling tip.
+Upload a photo of waste. The app returns the predicted class, the model's output score, the six category scores, and a recycling tip. The score is the largest averaged class output after five-view TTA. It is not a calibrated probability of being correct. JPEG, PNG, GIF (first frame), and BMP are accepted, up to 10 MB. HEIC and WebP are not accepted by the locked decoder.
 
 Press `Ctrl + C` in the terminal to stop the server.
 
@@ -97,7 +98,21 @@ Press `Ctrl + C` in the terminal to stop the server.
 | `src/inference/wasteai_exp011.py` | Accepted EXP-011 five-view TTA inference |
 | `experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras` | Accepted weights, excluded from Git |
 
-On startup the application verifies the checkpoint checksum and loads the model once (~10–20 s on first run). Each prediction runs the five locked views in one forward pass with training mode disabled. Decoding uses TensorFlow RGB conversion and does not apply EXIF orientation, matching the locked evaluation decoder.
+On startup the application verifies the checkpoint checksum and loads the model once (~10–20 s on first run). Each prediction runs the five locked views in one forward pass with training mode disabled. Decoding uses TensorFlow RGB conversion and does not apply EXIF orientation, matching the locked evaluation decoder. After classification, the preview is replaced by that decoded image.
+
+---
+
+## Screenshots for Appendix A
+
+Use new photographs taken for the demonstration. Do not use images from `data/real_test_dataset/` or any other copy of the 600-image Real World Dataset.
+
+1. Start the application with the command above and open http://127.0.0.1:5000.
+2. Export each demonstration photo so the stored pixels already have the intended orientation. The accepted decoder does not apply an EXIF orientation tag. A phone JPEG can otherwise be shown upright by the browser and sideways to the model.
+3. Capture the home page, including the recorded results 73.17% (439/600) and 74.83% (449/600), the six categories, 16,538 EXP-011 training images, and 600 Real World Dataset evaluation images.
+4. Upload one demonstration photo, then capture the preview.
+5. Choose **Klasifiko imazhin**. Capture the predicted category, the model score, the six-category distribution, the recycling tip, and any heuristic warning.
+6. For the warning states, the application shows a stronger warning when the displayed score is below 50, and a milder warning when it is from 50 up to but not including 70. Do not choose or crop photographs in order to tune these cuts. They are application heuristics, not a result measured on the Real World Dataset.
+7. Keep the captured files outside the Real World Dataset directory and outside the experimental artifact directories.
 
 ---
 

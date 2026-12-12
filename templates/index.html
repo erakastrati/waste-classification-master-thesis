@@ -159,6 +159,24 @@
       line-height: 1.35;
     }
 
+    .stats-grid.recorded-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .recorded-lead,
+    .recorded-note,
+    .score-note,
+    .preview-note {
+      color: var(--muted);
+      font-size: 0.8rem;
+      line-height: 1.45;
+    }
+
+    .recorded-lead { margin-bottom: 16px; }
+    .recorded-note { margin-top: 14px; }
+    .score-note { margin-top: 8px; max-width: 46rem; }
+    .preview-note { margin-top: 12px; }
+
     .card,
     .how-section {
       background: var(--surface);
@@ -500,6 +518,7 @@
 
     @media (max-width: 960px) {
       .stats-grid,
+      .stats-grid.recorded-grid,
       .steps-grid {
         grid-template-columns: 1fr;
       }
@@ -546,17 +565,33 @@
       <div class="lbl">Modeli i pranuar, pese pamje TTA</div>
     </div>
     <div class="stat-card">
-      <div class="val">6</div>
-      <div class="lbl">Waste Categories</div>
+      <div class="val">{{ n_categories }}</div>
+      <div class="lbl">Kategori te mbeturinave</div>
     </div>
     <div class="stat-card">
-      <div class="val">16,538</div>
-      <div class="lbl">Imazhe trajnimi te modelit te pranuar</div>
+      <div class="val">{{ training_images_display }}</div>
+      <div class="lbl">Imazhe ne konfigurimin e trajnimit EXP-011</div>
     </div>
     <div class="stat-card">
-      <div class="val">600</div>
-      <div class="lbl">Real Test Images</div>
+      <div class="val">{{ evaluation_images }}</div>
+      <div class="lbl">Imazhe te vleresimit Real World Dataset</div>
     </div>
+  </section>
+
+  <section class="how-section">
+    <h2>Rezultate te regjistruara te eksperimentit</h2>
+    <p class="recorded-lead">Keto perqindje jane saktesia e regjistruar e EXP-011 ne Real World Dataset. Ato nuk jane rezultati i nje parashikimi individual.</p>
+    <div class="stats-grid recorded-grid">
+      <div class="stat-card">
+        <div class="val">{{ recorded_without_tta_percent }}</div>
+        <div class="lbl">Pa TTA · {{ recorded_without_tta_count }}</div>
+      </div>
+      <div class="stat-card">
+        <div class="val">{{ recorded_with_tta_percent }}</div>
+        <div class="lbl">Me pese pamje TTA · {{ recorded_with_tta_count }} · konfigurimi i aplikacionit</div>
+      </div>
+    </div>
+    <p class="recorded-note">{{ training_images_display }} eshte numri i imazheve te perdorura ne konfigurimin e trajnimit te EXP-011 (TrashNet 2,016, TACO 3,652, Household 5,657 dhe Garbage v2 5,213). Nuk eshte numri kumulativ i imazheve unike gjate gjithe procesit te trajnimit sekuencial. RealWaste nuk eshte ne kete liste.</p>
   </section>
 
   <section class="how-section">
@@ -575,7 +610,7 @@
       <div class="step-card">
         <div class="num">3</div>
         <h3>Rezultati</h3>
-        <p>Merr klasen e parashikuar, perqindjen e besueshmerise dhe nje keshille riciklimi</p>
+        <p>Merr kategorine e parashikuar, rezultatin e modelit dhe nje keshille riciklimi</p>
       </div>
     </div>
   </section>
@@ -585,10 +620,10 @@
       <p class="subtitle">Drag & Drop nje foto ose kliko per ta zgjedhur. Sistemi do ta klasifikoje automatikisht ne njeren nga gjashte kategorite e mbeturinave </p>
 
       <div class="drop-zone" id="drop-zone">
-        <input type="file" id="file-input" accept="image/*" />
+        <input type="file" id="file-input" accept="image/jpeg,image/png,image/gif,image/bmp,.jpg,.jpeg,.png,.gif,.bmp" />
         <div class="upload-icon">📂</div>
         <p>Drag & drop nje imazh ose <strong>kliko per ta zgjedhur</strong></p>
-        <p style="margin-top:6px;font-size:0.8rem;">Formatet e mbeshtetura: JPG, PNG, HEIC • Max 10 MB</p>
+        <p style="margin-top:6px;font-size:0.8rem;">Formatet e mbeshtetura: JPEG, PNG, GIF (korniza e pare), BMP • Maksimumi 10 MB</p>
       </div>
 
       <div class="category-pills">
@@ -608,13 +643,14 @@
             <div class="spinner"></div>
             <span class="btn-text">Klasifiko imazhin</span>
           </button>
+          <p id="preview-note" class="preview-note" hidden>Pamja eshte imazhi i dekoduar qe perdor modeli. Orientimi EXIF nuk aplikohet.</p>
         </div>
       </div>
   </section>
 
   <section class="card" id="result-card">
-      <h2>Besueshmeria sipas kategorive</h2>
-      <p class="subtitle">Kategoria e parashikuar, niveli i besueshmerise dhe rekomandimi per riciklim</p>
+      <h2>Rezultati sipas kategorive</h2>
+      <p class="subtitle">Kategoria e parashikuar, rezultati i modelit dhe rekomandimi per riciklim. Perqindja e parashikimit nuk eshte saktesia e regjistruar dhe nuk eshte nje probabilitet i kalibruar.</p>
 
       <div class="result-placeholder">
         <div>
@@ -630,6 +666,7 @@
             <h3>Kategoria e identifikuar</h3>
             <div class="class-name" id="class-name"></div>
             <div class="confidence-badge" id="confidence-badge"></div>
+            <p class="score-note" id="score-note"></p>
           </div>
         </div>
 
@@ -639,7 +676,7 @@
           <strong>Keshilla per riciklim:</strong> <span id="tip-text"></span>
         </div>
 
-        <div class="bars-title">Besueshmeria sipas kategorive</div>
+        <div class="bars-title">Rezultati i modelit sipas kategorive</div>
         <div id="bars-container"></div>
       </div>
   </section>
@@ -683,6 +720,8 @@
     return CLASS_LABELS[cls] || cls;
   }
 
+  const MAX_UPLOAD_BYTES = {{ max_upload_bytes }};
+  const previewNote = document.getElementById("preview-note");
   let selectedFile = null;
 
   dropZone.addEventListener("dragover", e => { e.preventDefault(); dropZone.classList.add("dragover"); });
@@ -698,8 +737,19 @@
   });
 
   function handleFile(file) {
+    if (file.size > MAX_UPLOAD_BYTES) {
+      selectedFile = null;
+      classifyBtn.disabled = true;
+      previewWrap.classList.remove("visible");
+      previewNote.hidden = true;
+      resultCard.classList.remove("visible");
+      fileInput.value = "";
+      alert("Imazhi kalon kufirin prej 10 MB");
+      return;
+    }
     selectedFile = file;
     filenameEl.textContent = file.name + "  ·  " + (file.size / 1024).toFixed(1) + " KB";
+    previewNote.hidden = true;
     const reader = new FileReader();
     reader.onload = e => { previewImg.src = e.target.result; };
     reader.readAsDataURL(file);
@@ -738,10 +788,15 @@
       nameEl.style.color = color;
 
       const badge = document.getElementById("confidence-badge");
-      badge.textContent = "Besueshmeria: " + data.confidence + "%";
+      badge.textContent = "Rezultati i modelit: " + data.confidence + "%";
       badge.style.color = color;
+      document.getElementById("score-note").textContent = data.score_meaning || "";
 
       document.getElementById("tip-text").textContent = data.tip;
+      if (data.image_b64) {
+        previewImg.src = "data:image/png;base64," + data.image_b64;
+        previewNote.hidden = false;
+      }
 
       const container = document.getElementById("bars-container");
       container.innerHTML = "";
@@ -763,14 +818,20 @@
       });
 
       const warningEl = document.getElementById("confidence-warning");
-      if (data.confidence < 50) {
-        warningEl.innerHTML = `<strong>Besueshmeri shume e ulet (${data.confidence}%)</strong> - modeli nuk eshte i sigurt. Provoni ta prisni imazhin ne menyre qe te shfaqet vetem objekti.`;        warningEl.style.display = "block";
-        warningEl.style.borderColor = "#ef4444";
-        warningEl.style.color = "#fca5a5";
-      } else if (data.confidence < 70) {
-        warningEl.innerHTML = `<strong>Besueshmeri e ulet (${data.confidence}%)</strong> - rezultati mund te mos jete i sakte. Provoni ta fotografoni objektin mbi nje sfond te thjeshte.`;        warningEl.style.display = "block";
-        warningEl.style.borderColor = "#f59e0b";
-        warningEl.style.color = "#fcd34d";
+      const warning = data.heuristic_warning || { level: "none", message: "" };
+      warningEl.replaceChildren();
+      if (warning.level === "very_low" || warning.level === "low") {
+        const strong = document.createElement("strong");
+        strong.textContent = warning.message;
+        warningEl.appendChild(strong);
+        warningEl.style.display = "block";
+        if (warning.level === "very_low") {
+          warningEl.style.borderColor = "#ef4444";
+          warningEl.style.color = "#fca5a5";
+        } else {
+          warningEl.style.borderColor = "#f59e0b";
+          warningEl.style.color = "#fcd34d";
+        }
       } else {
         warningEl.style.display = "none";
       }

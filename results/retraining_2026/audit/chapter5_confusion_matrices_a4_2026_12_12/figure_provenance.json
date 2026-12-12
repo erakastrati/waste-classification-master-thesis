@@ -1,0 +1,810 @@
+{
+  "description": "A4 redraw of accepted EXP-001\u2013EXP-004 validation confusion matrices. Counts come from the frozen 492-image prediction files.",
+  "validation_manifest": "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/val.txt",
+  "class_order_rows_actual_columns_predicted": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "shared_color_scale": {
+    "vmin": 0,
+    "vmax": 105
+  },
+  "layout": "seeds 42 and 123 on the first row, seed 456 centered below",
+  "dpi": 300,
+  "figures": [
+    {
+      "path": "results/retraining_2026/audit/chapter5_confusion_matrices_a4_2026_12_12/EXP-001_confusion_a4.png",
+      "bytes": 447911,
+      "sha256": "8c9270849a57fa2148da6d00da41e9f6f5bb63b79b13c7fadda335fc7a5affad"
+    },
+    {
+      "path": "results/retraining_2026/audit/chapter5_confusion_matrices_a4_2026_12_12/EXP-002_confusion_a4.png",
+      "bytes": 410878,
+      "sha256": "13eb4827e9ac7261f48cbc2359b98242b177c10677f7f1faebc20ec87f91c1db"
+    },
+    {
+      "path": "results/retraining_2026/audit/chapter5_confusion_matrices_a4_2026_12_12/EXP-003_confusion_a4.png",
+      "bytes": 397448,
+      "sha256": "ec58ae389ba0f6978ca5b33f478e52deab331480ac3f45989a426ba0dfe3660c"
+    },
+    {
+      "path": "results/retraining_2026/audit/chapter5_confusion_matrices_a4_2026_12_12/EXP-004_confusion_a4.png",
+      "bytes": 416721,
+      "sha256": "b2409dd3dbcc8d776824884903336fb4dffae9fb87c3f30ff9414072287059cc"
+    }
+  ],
+  "counts": [
+    {
+      "experiment": "EXP-001",
+      "seed": 42,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 271,
+      "matrix": [
+        [
+          64,
+          3,
+          4,
+          6,
+          3,
+          0
+        ],
+        [
+          13,
+          48,
+          9,
+          13,
+          17,
+          0
+        ],
+        [
+          12,
+          10,
+          46,
+          9,
+          1,
+          0
+        ],
+        [
+          6,
+          19,
+          13,
+          71,
+          3,
+          0
+        ],
+        [
+          10,
+          10,
+          13,
+          21,
+          42,
+          0
+        ],
+        [
+          8,
+          14,
+          3,
+          1,
+          0,
+          0
+        ]
+      ],
+      "predictions": "experiments/EXP-001/runs/seed_42_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-001",
+      "seed": 123,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 268,
+      "matrix": [
+        [
+          58,
+          9,
+          3,
+          6,
+          4,
+          0
+        ],
+        [
+          8,
+          54,
+          4,
+          19,
+          15,
+          0
+        ],
+        [
+          10,
+          20,
+          33,
+          14,
+          1,
+          0
+        ],
+        [
+          2,
+          20,
+          8,
+          82,
+          0,
+          0
+        ],
+        [
+          8,
+          19,
+          5,
+          23,
+          41,
+          0
+        ],
+        [
+          4,
+          20,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "predictions": "experiments/EXP-001/runs/seed_123_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-001",
+      "seed": 456,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 268,
+      "matrix": [
+        [
+          58,
+          8,
+          4,
+          7,
+          3,
+          0
+        ],
+        [
+          10,
+          53,
+          6,
+          15,
+          16,
+          0
+        ],
+        [
+          7,
+          17,
+          33,
+          20,
+          1,
+          0
+        ],
+        [
+          2,
+          18,
+          6,
+          81,
+          5,
+          0
+        ],
+        [
+          8,
+          16,
+          6,
+          23,
+          43,
+          0
+        ],
+        [
+          3,
+          17,
+          0,
+          6,
+          0,
+          0
+        ]
+      ],
+      "predictions": "experiments/EXP-001/runs/seed_456_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-002",
+      "seed": 42,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 425,
+      "matrix": [
+        [
+          70,
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          90,
+          4,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          5,
+          65,
+          4,
+          4,
+          0
+        ],
+        [
+          4,
+          1,
+          2,
+          101,
+          2,
+          2
+        ],
+        [
+          0,
+          7,
+          2,
+          5,
+          81,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          3,
+          18
+        ]
+      ],
+      "predictions": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-002",
+      "seed": 123,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 427,
+      "matrix": [
+        [
+          71,
+          0,
+          0,
+          8,
+          0,
+          1
+        ],
+        [
+          0,
+          93,
+          4,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          8,
+          64,
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          2,
+          99,
+          2,
+          3
+        ],
+        [
+          0,
+          11,
+          3,
+          3,
+          79,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          1,
+          21
+        ]
+      ],
+      "predictions": "experiments/EXP-002/runs/seed_123_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-002",
+      "seed": 456,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 426,
+      "matrix": [
+        [
+          70,
+          0,
+          0,
+          8,
+          1,
+          1
+        ],
+        [
+          0,
+          88,
+          8,
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          70,
+          1,
+          3,
+          1
+        ],
+        [
+          7,
+          3,
+          3,
+          95,
+          2,
+          2
+        ],
+        [
+          0,
+          7,
+          3,
+          3,
+          83,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          2,
+          20
+        ]
+      ],
+      "predictions": "experiments/EXP-002/runs/seed_456_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-003",
+      "seed": 42,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 443,
+      "matrix": [
+        [
+          76,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          91,
+          3,
+          0,
+          6,
+          0
+        ],
+        [
+          1,
+          2,
+          70,
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          102,
+          1,
+          2
+        ],
+        [
+          0,
+          7,
+          2,
+          4,
+          83,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          2,
+          21
+        ]
+      ],
+      "predictions": "experiments/EXP-003/runs/seed_42_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-003",
+      "seed": 123,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 445,
+      "matrix": [
+        [
+          76,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          91,
+          4,
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          4,
+          70,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          104,
+          2,
+          2
+        ],
+        [
+          0,
+          6,
+          6,
+          2,
+          82,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          3,
+          22
+        ]
+      ],
+      "predictions": "experiments/EXP-003/runs/seed_123_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-003",
+      "seed": 456,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 449,
+      "matrix": [
+        [
+          74,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          93,
+          3,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          69,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          105,
+          0,
+          3
+        ],
+        [
+          0,
+          8,
+          2,
+          2,
+          84,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          24
+        ]
+      ],
+      "predictions": "experiments/EXP-003/runs/seed_456_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-004",
+      "seed": 42,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 446,
+      "matrix": [
+        [
+          74,
+          0,
+          0,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          94,
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          70,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          103,
+          0,
+          4
+        ],
+        [
+          0,
+          7,
+          4,
+          3,
+          82,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          23
+        ]
+      ],
+      "predictions": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-004",
+      "seed": 123,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 447,
+      "matrix": [
+        [
+          74,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          92,
+          5,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          72,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          105,
+          0,
+          3
+        ],
+        [
+          0,
+          5,
+          6,
+          2,
+          83,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          1,
+          21
+        ]
+      ],
+      "predictions": "experiments/EXP-004/runs/seed_123_freeze_2026_11_21/val_predictions.csv"
+    },
+    {
+      "experiment": "EXP-004",
+      "seed": 456,
+      "row_totals": [
+        80,
+        100,
+        78,
+        112,
+        96,
+        26
+      ],
+      "diagonal_sum": 446,
+      "matrix": [
+        [
+          74,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          89,
+          4,
+          0,
+          7,
+          0
+        ],
+        [
+          1,
+          3,
+          71,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          105,
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          6,
+          2,
+          84,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          23
+        ]
+      ],
+      "predictions": "experiments/EXP-004/runs/seed_456_freeze_2026_11_21/val_predictions.csv"
+    }
+  ]
+}

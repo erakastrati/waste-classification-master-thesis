@@ -16,6 +16,13 @@ results/retraining_2026/**
 !results/retraining_2026/**/*.txt
 results/retraining_2026/experiments/**/runs/
 results/retraining_2026/comparison/curves/
+# Raw perceptual-search dumps. These rules follow the CSV allow-list and
+# therefore take precedence. Filtered audit tables remain tracked.
+# The files stay on disk; sizes and SHA-256 are in
+# results/retraining_2026/audit/raw_perceptual_search_dump_inventory_2026_12_16.json
+results/retraining_2026/audit/leakage_audit_comment10_candidates_2026_11_26/perceptual_candidates.csv
+results/retraining_2026/audit/leakage_audit_comment10_candidates_2026_11_26/perceptual_scored.csv
+results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/perceptual_candidates.csv
 *.h5
 *.keras
 .vscode/

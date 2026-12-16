@@ -1,0 +1,37 @@
+{
+  "record_type": "raw_perceptual_search_dump_inventory",
+  "recorded_on": "2026-12-16",
+  "purpose": "Sizes and SHA-256 of raw perceptual-search tables kept outside Git. Filtered audit outputs remain tracked.",
+  "files": [
+    {
+      "path": "results/retraining_2026/audit/leakage_audit_comment10_candidates_2026_11_26/perceptual_candidates.csv",
+      "bytes": 490850806,
+      "lines_including_header": 2587767,
+      "sha256": "ff267a6ea6df18ce902607ccdbc4fd0c5e6d7262bc846f9d7d4a3bc6de89b38b",
+      "tracked_filtered_outputs": [
+        "results/retraining_2026/audit/leakage_audit_comment10_candidates_2026_11_26/summary.json",
+        "results/retraining_2026/audit/leakage_audit_comment10_candidates_2026_11_26/sift_results.csv",
+        "results/retraining_2026/audit/leakage_audit_comment10_candidates_2026_11_26/proposed_validation_exclusions.csv"
+      ]
+    },
+    {
+      "path": "results/retraining_2026/audit/leakage_audit_comment10_candidates_2026_11_26/perceptual_scored.csv",
+      "bytes": 551607339,
+      "lines_including_header": 2587767,
+      "sha256": "8b9a840ad8c833c3ab3a4784afcec6aa6fe1b62f1eceae11e2875db3d3dd3859",
+      "tracked_filtered_outputs": [
+        "results/retraining_2026/audit/leakage_audit_comment10_candidates_2026_11_26/summary.json"
+      ]
+    },
+    {
+      "path": "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/perceptual_candidates.csv",
+      "bytes": 97606206,
+      "lines_including_header": 424152,
+      "sha256": "8cda4b490ca878733c29babbef029a6b97c4a6e116c5e92a21758b7a4dbc1e7e",
+      "tracked_filtered_outputs": [
+        "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/candidates.csv",
+        "results/retraining_2026/audit/heldout_600_integrity_audit_2026_11_27/adjudication.csv"
+      ]
+    }
+  ]
+}

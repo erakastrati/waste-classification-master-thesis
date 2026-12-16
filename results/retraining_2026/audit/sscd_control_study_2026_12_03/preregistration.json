@@ -1,0 +1,189 @@
+{
+  "written_at_utc": "2026-12-03T21:34:12.695425+00:00",
+  "scores_computed": false,
+  "model": {
+    "name": "sscd_disc_mixup",
+    "file": "sscd_disc_mixup.torchscript.pt",
+    "url": "https://dl.fbaipublicfiles.com/sscd-copy-detection/sscd_disc_mixup.torchscript.pt",
+    "expected_bytes": 98791638,
+    "trunk": "ResNet50",
+    "dimensions": 512,
+    "fine_tuning": false,
+    "score_normalization": false,
+    "whitening": false
+  },
+  "preprocessing": {
+    "exif_transpose": false,
+    "color": "RGB",
+    "resize": "torchvision.transforms.Resize(288), shorter edge, bilinear",
+    "normalization": "ImageNet mean [0.485, 0.456, 0.406], std [0.229, 0.224, 0.225]",
+    "similarity": "dot product of the model vectors; L2-normalize only if the median vector norm is outside 0.99-1.01"
+  },
+  "targets_locked_before_scores": {
+    "justification": "A copy detector used for leakage evidence must recover transformed copies and must not call a visually similar but different photograph a copy. The false-positive limit is set on the hard-negative class, not on random images. The threshold is the highest cosine that still meets the calibration floors, so the cutoff is not lowered to flag more pairs.",
+    "calibration_recall_min": 0.95,
+    "calibration_hard_negative_fpr_max": 0.1,
+    "confirmation_recall_min": 0.9,
+    "confirmation_hard_negative_fpr_max": 0.1,
+    "threshold_rule": "On calibration scores only, test every observed cosine as a threshold t. Predict copy when cosine >= t. Among thresholds with recall >= 0.95 and hard-negative FPR <= 0.10, keep the highest t. If none exist, do not search the confirmation scores and do not relax either limit.",
+    "small_negative_sample": "Nine author-confirmed hard-negative pairs are available. At that size, FPR <= 0.10 allows no confirmation false positive, and zero observed errors still cannot statistically confirm a 10% ceiling. A pass therefore supports only a candidate-generating audit, not automatic clearance.",
+    "material_improvement": "On confirmation positives, the existing review band is min(pHash, dHash) Hamming <= 12 and 32x32 ZNCC >= 0.75, using the repository's eight dihedral orientations. SSCD materially improves detection if its confirmation recall is at least 0.10 above that review-band recall, or if it recovers at least 80% of the confirmation copies the review band misses when there are five or more such misses. Existing SIFT is reported and is not the comparison gate.",
+    "go_rule": "GO for a later supplementary candidate audit only if calibration finds a threshold, confirmation recall is at least 0.90, confirmation hard-negative false positives are zero, and the material-improvement test passes. Otherwise NO-GO. Neither result authorizes embedding the 600."
+  },
+  "splits": {
+    "positive_records": 201,
+    "hard_negative_records": 9,
+    "by_split": {
+      "calibration": {
+        "positives": 101,
+        "hard_negatives": 5,
+        "real_copies": 17,
+        "synthetic_copies": 84
+      },
+      "confirmation": {
+        "positives": 100,
+        "hard_negatives": 4,
+        "real_copies": 16,
+        "synthetic_copies": 84
+      }
+    },
+    "hard_components": 7,
+    "copy_components": 33,
+    "synthetic_sources": 24,
+    "descriptive_unrelated_pairs_not_used_for_threshold": 31
+  },
+  "synthetic_sources": [
+    {
+      "path": "data/trashNet-dataset/cardboard/cardboard213.jpg",
+      "class_name": "cardboard",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/cardboard/cardboard321.jpg",
+      "class_name": "cardboard",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/cardboard/cardboard38.jpg",
+      "class_name": "cardboard",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/cardboard/cardboard269.jpg",
+      "class_name": "cardboard",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/glass/glass296.jpg",
+      "class_name": "glass",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/glass/glass477.jpg",
+      "class_name": "glass",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/glass/glass340.jpg",
+      "class_name": "glass",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/glass/glass254.jpg",
+      "class_name": "glass",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/metal/metal216.jpg",
+      "class_name": "metal",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/metal/metal9.jpg",
+      "class_name": "metal",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/metal/metal367.jpg",
+      "class_name": "metal",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/metal/metal341.jpg",
+      "class_name": "metal",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/paper/paper378.jpg",
+      "class_name": "paper",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/paper/paper576.jpg",
+      "class_name": "paper",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/paper/paper94.jpg",
+      "class_name": "paper",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/paper/paper351.jpg",
+      "class_name": "paper",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/plastic/plastic323.jpg",
+      "class_name": "plastic",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/plastic/plastic118.jpg",
+      "class_name": "plastic",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/plastic/plastic453.jpg",
+      "class_name": "plastic",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/plastic/plastic198.jpg",
+      "class_name": "plastic",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/trash/trash32.jpg",
+      "class_name": "trash",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/trash/trash82.jpg",
+      "class_name": "trash",
+      "split": "calibration"
+    },
+    {
+      "path": "data/trashNet-dataset/trash/trash57.jpg",
+      "class_name": "trash",
+      "split": "confirmation"
+    },
+    {
+      "path": "data/trashNet-dataset/trash/trash84.jpg",
+      "class_name": "trash",
+      "split": "confirmation"
+    }
+  ],
+  "transforms": [
+    "resize_short_128",
+    "rotate_90",
+    "rotate_15",
+    "mirror_h",
+    "mirror_v",
+    "crop_center_50",
+    "jpeg_q20"
+  ],
+  "source_seed": 20261203,
+  "split_seed": 20261204,
+  "held_out_600_accessed": false
+}

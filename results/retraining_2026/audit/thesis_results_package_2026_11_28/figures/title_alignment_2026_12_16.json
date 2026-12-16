@@ -1,0 +1,130 @@
+{
+  "record_type": "learning_curve_title_alignment",
+  "date": "2026-12-16",
+  "change": "suptitle text only",
+  "titles": {
+    "fig11_exp008_learning_curves": "EXP-008 training curves (seed 42, Household \u2013 Frozen-Backbone Classifier Training)",
+    "fig12_exp011_learning_curves": "EXP-011 training curves (seed 42, Garbage v2 \u2013 Frozen-Backbone Classifier Training)"
+  },
+  "previous_titles": {
+    "fig11_exp008_learning_curves": "EXP-008 training curves (seed 42, official Household fine-tune)",
+    "fig12_exp011_learning_curves": "EXP-011 training curves (seed 42, official Garbage v2 fine-tune)"
+  },
+  "sources": {
+    "exp008_history": "experiments/EXP-008-proposed-2026_11_26/weighted/seed_42/history.json",
+    "exp011_history": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/history.json",
+    "exp008_selection": "experiments/EXP-008-proposed-2026_11_26/weighted/seed_42/selection.json",
+    "exp011_selection": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/selection.json",
+    "selected_epoch": 1,
+    "selection_matches_first_maximum_val_accuracy": true
+  },
+  "history_series": {
+    "exp008": {
+      "sha256": "fe12ab3b83e8e9a6c1d77372a0283c9ea9236d29902066dbe7d4399f072cbe2f",
+      "epochs": 6,
+      "accuracy": [
+        0.5137307047843933,
+        0.5375717282295227,
+        0.5554966926574707,
+        0.5678586959838867,
+        0.5755408406257629,
+        0.5841942429542542
+      ],
+      "val_accuracy": [
+        0.892276406288147,
+        0.8882113695144653,
+        0.8861788511276245,
+        0.8882113695144653,
+        0.8841463327407837,
+        0.8841463327407837
+      ],
+      "loss": [
+        1.4221619367599487,
+        1.2590959072113037,
+        1.1480433940887451,
+        1.0953670740127563,
+        1.0473484992980957,
+        1.0069007873535156
+      ],
+      "val_loss": [
+        0.3411973714828491,
+        0.3519880473613739,
+        0.35842686891555786,
+        0.3626842796802521,
+        0.3659873306751251,
+        0.3676561117172241
+      ]
+    },
+    "exp011": {
+      "sha256": "1c5118a545b29c87130a146cf13ca65ca332d68086b415474f0b3a5859c9745f",
+      "epochs": 6,
+      "accuracy": [
+        0.5494014024734497,
+        0.5683274865150452,
+        0.5855000615119934,
+        0.5951747298240662,
+        0.6091426014900208,
+        0.6223243474960327
+      ],
+      "val_accuracy": [
+        0.8943089246749878,
+        0.8861788511276245,
+        0.8861788511276245,
+        0.8902438879013062,
+        0.8821138143539429,
+        0.880081295967102
+      ],
+      "loss": [
+        1.3338208198547363,
+        1.1904700994491577,
+        1.095616340637207,
+        1.0289254188537598,
+        0.9812804460525513,
+        0.93544602394104
+      ],
+      "val_loss": [
+        0.3549439013004303,
+        0.3651954233646393,
+        0.37334567308425903,
+        0.3799476623535156,
+        0.3849259912967682,
+        0.39012834429740906
+      ]
+    }
+  },
+  "package_files": {
+    "fig11_exp008_learning_curves.png": {
+      "bytes": 104745,
+      "sha256": "dc250457829f3611d508e2ff6fa96260c05af6d4ca01fb5e896a019b09839e89"
+    },
+    "previous_fig11_exp008_learning_curves.png": {
+      "bytes": 100956,
+      "sha256": "ab8d72905bb5627efacba30ee815591fb2ad60a55f441cb2a2e6fbb618138da6"
+    },
+    "fig11_exp008_learning_curves.pdf": {
+      "bytes": 16016,
+      "sha256": "9e7b6a38121ec0bc0f93c81039330ad56e0e9973ea3e70e79608b36093f4fbe0"
+    },
+    "previous_fig11_exp008_learning_curves.pdf": {
+      "bytes": 15048,
+      "sha256": "3ab0152f8985e571397c64593dcb1deda643ae514da162f9cf21a5cd8e7a3947"
+    },
+    "fig12_exp011_learning_curves.png": {
+      "bytes": 104889,
+      "sha256": "6d1f0d9f1de46f373a63761fc476e6cad0a5a59ee26188ae361d2cc9a28e1c5a"
+    },
+    "previous_fig12_exp011_learning_curves.png": {
+      "bytes": 100471,
+      "sha256": "a2a19a1bc4c80789cd6b4aff480cb8f561a90c24a76492e42573bb985c6c0bf5"
+    },
+    "fig12_exp011_learning_curves.pdf": {
+      "bytes": 15997,
+      "sha256": "fab845d63f3ef29801a2a61b5b29b61bfe4dc20c2cf712f7c4680443223797de"
+    },
+    "previous_fig12_exp011_learning_curves.pdf": {
+      "bytes": 15122,
+      "sha256": "0787d11b34c224701340ae804581d91da72d17ea63981bacb434a679e6ae0ad4"
+    }
+  },
+  "local_previous_package_files": "results/retraining_2026/audit/thesis_results_package_2026_11_28/figures/superseded_titles_2026_11_28/"
+}

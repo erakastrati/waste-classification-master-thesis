@@ -590,13 +590,13 @@ def main():
 
     learning_curve(
         hist008,
-        "EXP-008 training curves (seed 42, official Household fine-tune)",
+        "EXP-008 training curves (seed 42, Household – Frozen-Backbone Classifier Training)",
         "fig11_exp008_learning_curves",
         1,
     )
     learning_curve(
         hist011,
-        "EXP-011 training curves (seed 42, official Garbage v2 fine-tune)",
+        "EXP-011 training curves (seed 42, Garbage v2 – Frozen-Backbone Classifier Training)",
         "fig12_exp011_learning_curves",
         1,
     )

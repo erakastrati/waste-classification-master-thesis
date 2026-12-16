@@ -1,0 +1,6 @@
+{
+  "state": "failed",
+  "exception_type": "RuntimeError",
+  "exception": "RuntimeError: EXP-010 evidence is missing ['warnings.txt']",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/src/exp010/compute.py\", line 74, in _execute\n    raise RuntimeError(f\"EXP-010 evidence is missing {missing}\")\nRuntimeError: EXP-010 evidence is missing ['warnings.txt']\n"
+}

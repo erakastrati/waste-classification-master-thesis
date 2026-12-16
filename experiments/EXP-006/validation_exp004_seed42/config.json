@@ -1,0 +1,50 @@
+{
+  "study": "EXP-006",
+  "experiment": "EXP-006",
+  "mode": "inference_only",
+  "training_performed": false,
+  "training_seed": 42,
+  "metric_set": "VALIDATION",
+  "independent_test_set": false,
+  "held_out_600_used": false,
+  "historical_78_used": false,
+  "historical_taco_checkpoint_used": false,
+  "model": {
+    "experiment": "EXP-004",
+    "file": "experiments/EXP-004/runs/seed_42/published.keras",
+    "sha256": "112501f2a549b2699e754a46677cee2fed67d304cbdd4da0a93e8ce71da32aa2",
+    "loaded_with_compile": false
+  },
+  "dataset": {
+    "manifest": "results/retraining_2026/manifests/trashnet_seed42_dedup/val.txt",
+    "sha256": "b4b344db8ac6e2cc99199ac12754b8fe951ff8c2cf0d36e14e88bb567a022cb5",
+    "n_images": 501,
+    "order": "val.txt"
+  },
+  "preprocessing": {
+    "original": "tf decode, bilinear resize 224, EfficientNet preprocess_input no-op",
+    "rembg": "PIL RGB, rembg remove defaults, alpha composited onto white, then bilinear resize 224 and the same preprocess_input",
+    "resize": "bilinear",
+    "background": [
+      255,
+      255,
+      255
+    ]
+  },
+  "rembg": {
+    "version": "2.0.59",
+    "model": "u2net",
+    "weights": "/Users/erakastrati/.u2net/u2net.onnx",
+    "sha256": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491",
+    "alpha_matting": false,
+    "post_process_mask": false,
+    "bgcolor": null,
+    "settings_tuned_on_results": false
+  },
+  "git": {
+    "commit": "55e47441ed290e996d0c444463b91435748396c8",
+    "dirty": true,
+    "matches_committed_revision": false,
+    "status": "?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/config.json\n?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/environment.json\n?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/history.json\n?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/status.json\n?? experiments/EXP-004/archive/seed_42_failed_no_space_2026-11-19/warnings.txt\n?? experiments/EXP-005-control/runs/seed_42/config.json\n?? experiments/EXP-005-control/runs/seed_42/environment.json\n?? experiments/EXP-005-control/runs/seed_42/evaluation.json\n?? experiments/EXP-005-control/runs/seed_42/history.json\n?? experiments/EXP-005-control/runs/seed_42/selection.json\n?? experiments/EXP-005-control/runs/seed_42/status.json\n?? experiments/EXP-005-control/runs/seed_42/val_predictions.csv\n?? experiments/EXP-005-control/runs/seed_42/warnings.txt\n?? experiments/EXP-005/runs/seed_42/config.json\n?? experiments/EXP-005/runs/seed_42/environment.json\n?? experiments/EXP-005/runs/seed_42/evaluation.json\n?? experiments/EXP-005/runs/seed_42/history.json\n?? experiments/EXP-005/runs/seed_42/selection.json\n?? experiments/EXP-005/runs/seed_42/status.json\n?? experiments/EXP-005/runs/seed_42/val_predictions.csv\n?? experiments/EXP-005/runs/seed_42/warnings.txt\n?? experiments/EXP-006/validation_exp004_seed42/original_predictions.csv\n?? experiments/EXP-006/validation_exp004_seed42/rembg_predictions.csv\n?? results/retraining_2026/audit/EXP-005_preflight.json\n?? src/exp005/__init__.py\n?? src/exp005/data.py\n?? src/exp005/evidence.py\n?? src/exp005/model.py\n?? src/exp005/preflight.py\n?? src/exp005/protocol.py\n?? src/exp005/train.py\n?? src/exp006/__init__.py\n?? src/exp006/evaluate.py\n"
+  }
+}

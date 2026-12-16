@@ -1,0 +1,6 @@
+{
+  "state": "failed",
+  "exception_type": "NameError",
+  "exception": "NameError: name 'PROJECT_ROOT' is not defined",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/src/exp009/infer.py\", line 103, in _execute\n    write_run_header(output, config)\n  File \"/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/src/exp009/evidence.py\", line 168, in write_run_header\n    relative = destination.resolve().relative_to(PROJECT_ROOT.resolve()).as_posix()\nNameError: name 'PROJECT_ROOT' is not defined\n"
+}

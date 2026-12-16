@@ -1,0 +1,6 @@
+{
+  "state": "failed",
+  "exception_type": "OSError",
+  "exception": "OSError: [Errno 28] No space left on device",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/src/retraining/train.py\", line 173, in run\n    model.fit(\n  File \"/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/venv/lib/python3.9/site-packages/keras/src/utils/traceback_utils.py\", line 122, in error_handler\n    raise e.with_traceback(filtered_tb) from None\n  File \"/usr/local/Cellar/python@3.9/3.9.21/Frameworks/Python.framework/Versions/3.9/lib/python3.9/zipfile.py\", line 1824, in writestr\n    dest.write(data)\n  File \"/usr/local/Cellar/python@3.9/3.9.21/Frameworks/Python.framework/Versions/3.9/lib/python3.9/zipfile.py\", line 1140, in write\n    self._fileobj.write(data)\nOSError: [Errno 28] No space left on device\n"
+}

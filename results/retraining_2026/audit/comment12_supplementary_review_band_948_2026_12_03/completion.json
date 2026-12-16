@@ -1,0 +1,37 @@
+{
+  "started_at": "2026-12-03T19:36:53.247533+00:00",
+  "completed_at": "2026-12-03T19:37:42.902333+00:00",
+  "decision": "GO",
+  "pairs": 948,
+  "query_photographs": 65,
+  "unique_gallery_files_opened": 581,
+  "priority_counts": {
+    "P1_G126": 111,
+    "P2_same_class_remainder": 43,
+    "P3_T2": 30,
+    "P4_remaining_review_band": 764
+  },
+  "sheets": 948,
+  "sheet_size": "992x760",
+  "display": "ImageOps.exif_transpose for viewing only",
+  "detector_thresholds_changed": false,
+  "auto_adjudication": false,
+  "verdicts_prefilled": 0,
+  "original_audit_hashes_before": {
+    "adjudication.csv": "366e2aadaf15deb62ef697ebdde0b8c64c4193826963a25adf687e743a62fb0b",
+    "candidates.csv": "9bcf0a36ec4fcea2276c998e2dbfcb64f22121c4ce17b940d31dd2fb4dc8495e",
+    "report.json": "99f3e3335906a64f3b164cabd543ab2f515fd2f4eed2a9015c4431cd66f6ee50"
+  },
+  "original_audit_hashes_after": {
+    "adjudication.csv": "366e2aadaf15deb62ef697ebdde0b8c64c4193826963a25adf687e743a62fb0b",
+    "candidates.csv": "9bcf0a36ec4fcea2276c998e2dbfcb64f22121c4ce17b940d31dd2fb4dc8495e",
+    "report.json": "99f3e3335906a64f3b164cabd543ab2f515fd2f4eed2a9015c4431cd66f6ee50"
+  },
+  "original_photographs_modified": false,
+  "datasets_manifests_checkpoints_modified": false,
+  "training": false,
+  "rescoring": false,
+  "classifier_loaded": false,
+  "full_audit_gate_reopened": false,
+  "output": "results/retraining_2026/audit/comment12_supplementary_review_band_948_2026_12_03"
+}

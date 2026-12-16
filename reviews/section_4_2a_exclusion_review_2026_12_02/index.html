@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Section 4.2(a) — visual review of 19 TrashNet exclusions</title>
+<style>
+  :root { --ink:#1c1917; --muted:#57534e; --line:#e7e5e4; --paper:#fafaf9; --card:#fff; --flag:#9a3412; --ok:#14532d; --note:#1e3a8a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 "Iowan Old Style", Palatino, Georgia, serif; color:var(--ink); background:var(--paper); }
+  header, main { max-width:1100px; margin:0 auto; padding:24px 20px 8px; }
+  h1 { font-size:1.7rem; line-height:1.2; margin:0 0 8px; }
+  h2 { font-size:1.35rem; margin:36px 0 8px; border-top:1px solid var(--line); padding-top:24px; }
+  h3 { font-size:1.05rem; margin:0 0 8px; }
+  p, li { max-width:78ch; }
+  .meta { color:var(--muted); font-size:0.95rem; }
+  .banner { background:#fff7ed; border:1px solid #fed7aa; padding:12px 14px; border-radius:8px; }
+  table { width:100%; border-collapse:collapse; font-size:0.82rem; background:var(--card); margin:12px 0 20px; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:#f5f5f4; }
+  code { font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:0.86em; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin:16px 0 22px; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  figure { margin:0; }
+  figcaption { font-size:0.9rem; margin-bottom:6px; }
+  .tag { display:inline-block; font:600 0.72rem/1 ui-sans-serif, system-ui, sans-serif; letter-spacing:.02em; padding:2px 6px; border-radius:999px; }
+  .kept { background:#dcfce7; color:var(--ok); }
+  .drop { background:#ffedd5; color:var(--flag); }
+  img.thumb { width:100%; height:auto; background:#fff; border:1px solid var(--line); cursor:zoom-in; }
+  .reason { margin-top:10px; }
+  .assess { margin-top:8px; padding:8px 10px; background:#f8fafc; border-left:3px solid var(--note); }
+  .flag { border-left-color:var(--flag); background:#fff7ed; }
+  dl { display:grid; grid-template-columns:220px 1fr; gap:2px 10px; margin:8px 0; font-size:0.92rem; }
+  dt { color:var(--muted); }
+  dd { margin:0; }
+  #lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,.88); z-index:20; overflow:auto; }
+  #lightbox.open { display:block; }
+  #lightbox img { display:block; margin:24px auto; max-width:none; background:#fff; }
+  #lightbox .cap { color:#fff; text-align:center; padding:12px; font-family:ui-sans-serif, system-ui, sans-serif; }
+  button.linkish { font:inherit; background:none; border:0; color:#1d4ed8; cursor:pointer; padding:0; }
+  @media (max-width:800px) { .pair, dl { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Visual review of the 19 TrashNet images omitted from the frozen split</h1>
+  <p class="meta">Read-only review for Section 4.2(a). Generated 2 December 2026. This page does not change images, manifests, exclusion decisions, or thesis text. Images are the original files under <code>data/trashNet-dataset/</code>. Click an image to open it at its stored resolution.</p>
+  <div class="banner">
+    <p><strong>Decision of this review: GO</strong> for describing these 19 omissions in Section 4.2(a), if the text keeps the four categories separate and states that the frozen claim is photograph-level independence, with one extra confirmed-object omission.</p>
+    <p>The different photograph is <code>trash130.jpg</code>. It was not excluded because it is a copy of <code>trash131.jpg</code>. The audit rejected that description. It was omitted so a confirmed toothpaste tube would not sit on both sides of the split, the same non-crossing rule already used for P038.</p>
+  </div>
+</header>
+<main>
+  <h2>How the 19 were removed</h2>
+  <table>
+    <thead><tr><th>Stage</th><th>Inventory</th><th>Train / val</th><th>What left</th></tr></thead>
+    <tbody>
+      <tr><td>Original TrashNet folders</td><td>2,527</td><td>historical shuffled lists, not this freeze</td><td>—</td></tr>
+      <tr><td>After 3 conflicting-label exact exclusions (<code>trashnet_seed42</code>)</td><td>2,524</td><td>2,021 / 503</td><td>glass176, plastic332, metal91</td></tr>
+      <tr><td>After 7 visual-copy omissions (<code>trashnet_seed42_dedup</code>)</td><td>2,517</td><td>2,016 / 501</td><td>paper390, paper108, paper284, paper451, paper99, paper40, metal57</td></tr>
+      <tr><td>Frozen split</td><td>2,508</td><td>2,016 / 492</td><td>eight validation copies plus trash130</td></tr>
+    </tbody>
+  </table>
+  <p>Recounted from the folders and the three manifest pairs on 2 December 2026. Frozen train SHA-256 <code>bc768a67584e2be3b758a3390de3d90ffb3c4bb90b27e158e422dcf1d468e549</code> (2,016). Frozen validation SHA-256 <code>4b82f0a68cbe0e30b67c8316fd8230e340e5cdf956f7d8a387a47c258ac111cc</code> (492). All 19 paths are absent from the frozen lists. No other on-disk TrashNet JPEG is absent. Frozen training is byte-identical to the 2,016-line deduplicated training list.</p>
+
+  <h2>1. Exact duplicates with conflicting class labels</h2>
+  <p>Three SHA-256 groups. Each pair is the same decoded image, 512×384, pixel difference 0. The 18 November 2026 review kept the file whose folder already matched the depicted material and omitted the other file from the inventory. The files remain on disk. SIFT was not used; byte identity, pixel identity, pHash 0, dHash 0, and ZNCC 1.0000 were sufficient, and a person named the object.</p>
+
+  <article class="card" id="p001">
+    <h3>P001 — plastic bottle stored once as plastic and once as glass</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>plastic152.jpg</code> · plastic · training</figcaption>
+        <img class="thumb" alt="plastic152.jpg" src="../../data/trashNet-dataset/plastic/plastic152.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>glass176.jpg</code> · glass folder · historical validation</figcaption>
+        <img class="thumb" alt="glass176.jpg" src="../../data/trashNet-dataset/glass/glass176.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Locations</dt><dd><code>data/trashNet-dataset/plastic/plastic152.jpg</code> and <code>data/trashNet-dataset/glass/glass176.jpg</code></dd>
+      <dt>Assignment before exclusion</dt><dd>Retained file in historical training. Excluded file in historical validation. Neither path is in <code>trashnet_seed42</code> as a pair: only plastic152 remains, in training, and it stays in the frozen training list.</dd>
+      <dt>Detection</dt><dd>SHA-256 and pixel SHA-256 identity. pHash 0, dHash 0, ZNCC 1.0000. Register <code>exact_duplicate=yes</code>.</dd>
+      <dt>File evidence</dt><dd>Both 16,192 bytes, 512×384, SHA-256 <code>c41b99aec8a3257c8668a2144ebbaf8042018f0a85d88e22bf4e413b43693dd8</code>. Recomputed pixel mean absolute difference 0.</dd>
+      <dt>Visible difference</dt><dd>None. Same close-up of a clear bottle. The only conflict is the folder name.</dd>
+      <dt>Documented reason</dt><dd>Reviewer: both images depict plastic. Keep plastic152.jpg with its existing label. Exclude glass176.jpg. Supersedes the proposal to drop all six exact files.</dd>
+      <dt>Manual confirmation</dt><dd>Yes. <code>HUMAN_CONFIRMED</code>, <code>keep_one_exclude_other</code>, source <code>human_review_2026-11-18</code>.</dd>
+      <dt>Why this file was kept</dt><dd>The reviewer named the material as plastic, and plastic152.jpg was already in the plastic folder. The rule was not file size or image quality.</dd>
+      <dt>Audit record</dt><dd><code>results/retraining_2026/audit/EXP-004/visual_review_register.csv</code> row P001; <code>human_review_decision_summary.md</code>; <code>audit/dataset_mapping_audit.md</code> Pair A; <code>manifests/trashnet_seed42/exclusions.csv</code>.</dd>
+    </dl>
+    <p class="assess">Supported. This is an exact duplicate, not a near copy.</p>
+  </article>
+
+  <article class="card" id="p002">
+    <h3>P002 — glass bottle stored once as glass and once as plastic</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>glass389.jpg</code> · glass · training</figcaption>
+        <img class="thumb" alt="glass389.jpg" src="../../data/trashNet-dataset/glass/glass389.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>plastic332.jpg</code> · plastic folder · historical validation and unshuffled fine-tune validation</figcaption>
+        <img class="thumb" alt="plastic332.jpg" src="../../data/trashNet-dataset/plastic/plastic332.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Locations</dt><dd><code>data/trashNet-dataset/glass/glass389.jpg</code> and <code>data/trashNet-dataset/plastic/plastic332.jpg</code></dd>
+      <dt>Assignment before exclusion</dt><dd>glass389.jpg historical training. plastic332.jpg historical validation, also on the unshuffled fine-tune validation list. After exclusion, glass389.jpg is training in the corrected lists and in the freeze.</dd>
+      <dt>Detection</dt><dd>SHA-256 and pixel SHA-256 identity. pHash 0, dHash 0, ZNCC 1.0000.</dd>
+      <dt>File evidence</dt><dd>Both 15,420 bytes, 512×384, SHA-256 <code>e971f4f8f50e960e454ea724cec922fc2988bbf4027aa48b553e139bb5890968</code>. Recomputed pixel difference 0.</dd>
+      <dt>Visible difference</dt><dd>None. Same glass bottle, pink label, barcode, and shadow.</dd>
+      <dt>Documented reason</dt><dd>Reviewer: both images depict glass. Keep glass389.jpg. Exclude plastic332.jpg.</dd>
+      <dt>Manual confirmation</dt><dd>Yes. <code>HUMAN_CONFIRMED</code>, 18 November 2026.</dd>
+      <dt>Why this file was kept</dt><dd>The reviewer named the material as glass, and glass389.jpg was already in the glass folder.</dd>
+      <dt>Audit record</dt><dd>Register row P002; <code>human_review_decision_summary.md</code>; <code>dataset_mapping_audit.md</code> Pair B.</dd>
+    </dl>
+    <p class="assess">Supported. Exact duplicate with a folder-label conflict.</p>
+  </article>
+
+  <article class="card" id="p139">
+    <h3>P139 — glass bottle mouth stored once as glass and once as metal</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>glass115.jpg</code> · glass · training</figcaption>
+        <img class="thumb" alt="glass115.jpg" src="../../data/trashNet-dataset/glass/glass115.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>metal91.jpg</code> · metal folder · historical training</figcaption>
+        <img class="thumb" alt="metal91.jpg" src="../../data/trashNet-dataset/metal/metal91.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Locations</dt><dd><code>data/trashNet-dataset/glass/glass115.jpg</code> and <code>data/trashNet-dataset/metal/metal91.jpg</code></dd>
+      <dt>Assignment before exclusion</dt><dd>Both historical training. This pair did not cross train and validation. It gave one image two training labels. After exclusion, glass115.jpg remains training.</dd>
+      <dt>Detection</dt><dd>SHA-256 and pixel SHA-256 identity. pHash 0, dHash 0, ZNCC 1.0000. Within-training band, not one of the 138 cross-split pairs.</dd>
+      <dt>File evidence</dt><dd>Both 8,672 bytes, 512×384, SHA-256 <code>81546d1362d75fc60718e5852593c58f66f813e8c1e9d1eae6871fedb02e2868</code>. Recomputed pixel difference 0.</dd>
+      <dt>Visible difference</dt><dd>None. Same top-down view of a glass mouth.</dd>
+      <dt>Documented reason</dt><dd>Reviewer: both images depict glass. Keep glass115.jpg. Exclude metal91.jpg.</dd>
+      <dt>Manual confirmation</dt><dd>Yes. <code>HUMAN_CONFIRMED</code>, 18 November 2026.</dd>
+      <dt>Why this file was kept</dt><dd>The reviewer named the material as glass, and glass115.jpg was already in the glass folder. An earlier proposal to drop all six files was rejected.</dd>
+      <dt>Audit record</dt><dd>Register row P139; <code>human_review_decision_summary.md</code>; <code>dataset_mapping_audit.md</code> Pair C.</dd>
+    </dl>
+    <p class="assess">Supported. Exact duplicate. It is a label conflict inside training, not a train/validation copy.</p>
+  </article>
+
+  <h2>2. Visual duplicates removed in the first deduplication</h2>
+  <p>Seven pairs. On 18 November 2026 the reviewer called each pair visually identical and not SHA-256-identical, and the decision was to keep both files in the same split. On 19 November 2026 an approved second step omitted the lexicographically larger path. That rule compares the whole path string. It is not a judgment of sharpness, file size, or which side the pair was on. SIFT was not recorded for these seven pairs. The scores below are the register’s pHash, dHash, and  thumbnail ZNCC.</p>
+  <p>Historical assignment is the shuffled split at review time. “Side immediately before omission” is the grouped side in <code>trashnet_seed42</code>, which is the inventory the seven files were removed from.</p>
+
+  <article class="card" id="p003">
+    <h3>P003 — same Avvo flyer</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>paper185.jpg</code> · paper · validation</figcaption>
+        <img class="thumb" alt="paper185.jpg" src="../../data/trashNet-dataset/paper/paper185.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>paper390.jpg</code> · paper</figcaption>
+        <img class="thumb" alt="paper390.jpg" src="../../data/trashNet-dataset/paper/paper390.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Historical assignment</dt><dd>paper185.jpg validation, paper390.jpg training.</dd>
+      <dt>Immediately before omission</dt><dd>Both validation (GRP-P003). paper185.jpg remains frozen validation. paper390.jpg is in neither frozen list.</dd>
+      <dt>Scores</dt><dd>pHash 2, dHash 1, minimum hash 1, ZNCC 0.9953, exact duplicate no. SIFT not recorded.</dd>
+      <dt>File evidence recomputed here</dt><dd>Both 512×384. paper185.jpg 19,411 bytes, paper390.jpg 18,315 bytes. SHA-256 differs. Decoded pixels are not identical.</dd>
+      <dt>Visible difference</dt><dd>Same flyer, same crop, same fold. No second pose. The byte difference is a second JPEG of the same frame.</dd>
+      <dt>Documented reason</dt><dd>First: visually identical, keep both, same split. Then: omit the lexicographically larger path, <code>paper/paper390.jpg</code>.</dd>
+      <dt>Manual confirmation</dt><dd>Yes for visual identity, 18 November 2026, <code>HUMAN_CONFIRMED</code> / <code>visual_duplicate</code>. The choice of which file to drop is the later path rule, not a second look at image quality.</dd>
+      <dt>Why retained</dt><dd><code>paper185</code> sorts before <code>paper390</code>. Also the unit key, so the validation assignment did not move.</dd>
+      <dt>Audit record</dt><dd>Register P003; <code>visual_dedup_proposal.md</code>; <code>manifests/trashnet_seed42_dedup/exclusions.csv</code>.</dd>
+    </dl>
+    <p class="assess">Supported as a transformed copy of one photograph. The thesis should not say the 18 November review itself chose paper185.jpg. That choice is the 19 November path rule.</p>
+  </article>
+
+  <article class="card" id="p004">
+    <h3>P004 — same mattress advertisement</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>paper101.jpg</code> · paper · training</figcaption>
+        <img class="thumb" alt="paper101.jpg" src="../../data/trashNet-dataset/paper/paper101.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>paper108.jpg</code> · paper</figcaption>
+        <img class="thumb" alt="paper108.jpg" src="../../data/trashNet-dataset/paper/paper108.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Historical assignment</dt><dd>paper101.jpg training, paper108.jpg validation.</dd>
+      <dt>Immediately before omission</dt><dd>Both training (GRP-P004). paper101.jpg remains frozen training.</dd>
+      <dt>Scores</dt><dd>pHash 2, dHash 2, minimum 2, ZNCC 0.9921. SIFT not recorded.</dd>
+      <dt>File evidence recomputed here</dt><dd>512×384. 39,500 vs 42,462 bytes. Different SHA-256. Pixels not identical.</dd>
+      <dt>Visible difference</dt><dd>Same advertisement and same crop. No change of page or pose.</dd>
+      <dt>Documented reason</dt><dd>Visually identical, then omit the larger path <code>paper/paper108.jpg</code>.</dd>
+      <dt>Manual confirmation</dt><dd>Yes for identity, 18 November 2026. File choice is lexicographic.</dd>
+      <dt>Why retained</dt><dd><code>paper101</code> &lt; <code>paper108</code>.</dd>
+      <dt>Audit record</dt><dd>Register P004; <code>visual_dedup_proposal.md</code>; dedup <code>exclusions.csv</code>.</dd>
+    </dl>
+    <p class="assess">Supported as one recompressed photograph.</p>
+  </article>
+
+  <article class="card" id="p005">
+    <h3>P005 — same rewards-card flyer</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>paper180.jpg</code> · paper · validation</figcaption>
+        <img class="thumb" alt="paper180.jpg" src="../../data/trashNet-dataset/paper/paper180.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>paper284.jpg</code> · paper</figcaption>
+        <img class="thumb" alt="paper284.jpg" src="../../data/trashNet-dataset/paper/paper284.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Historical assignment</dt><dd>paper180.jpg training, paper284.jpg validation.</dd>
+      <dt>Immediately before omission</dt><dd>Both validation (GRP-P005). paper180.jpg remains frozen validation.</dd>
+      <dt>Scores</dt><dd>pHash 2, dHash 4, minimum 2, ZNCC 0.9915. SIFT not recorded.</dd>
+      <dt>File evidence recomputed here</dt><dd>512×384. 14,610 vs 14,859 bytes. Different SHA-256.</dd>
+      <dt>Visible difference</dt><dd>Same card, same angle, same background marks. Not a second photograph.</dd>
+      <dt>Documented reason</dt><dd>Visually identical, then omit <code>paper/paper284.jpg</code>.</dd>
+      <dt>Manual confirmation</dt><dd>Yes for identity, 18 November 2026.</dd>
+      <dt>Why retained</dt><dd><code>paper180</code> &lt; <code>paper284</code>.</dd>
+      <dt>Audit record</dt><dd>Register P005; <code>visual_dedup_proposal.md</code>; dedup <code>exclusions.csv</code>.</dd>
+    </dl>
+    <p class="assess">Supported as one recompressed photograph. This is one of the two validation copies whose removal changed paper validation from 119 files to 117.</p>
+  </article>
+
+  <article class="card" id="p006">
+    <h3>P006 — same catalogue page</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>paper345.jpg</code> · paper · training</figcaption>
+        <img class="thumb" alt="paper345.jpg" src="../../data/trashNet-dataset/paper/paper345.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>paper451.jpg</code> · paper</figcaption>
+        <img class="thumb" alt="paper451.jpg" src="../../data/trashNet-dataset/paper/paper451.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Historical assignment</dt><dd>paper345.jpg training, paper451.jpg validation.</dd>
+      <dt>Immediately before omission</dt><dd>Both training (GRP-P006). paper345.jpg remains frozen training.</dd>
+      <dt>Scores</dt><dd>pHash 4, dHash 1, minimum 1, ZNCC 0.9913. SIFT not recorded.</dd>
+      <dt>File evidence recomputed here</dt><dd>512×384. 31,081 vs 33,792 bytes. Different SHA-256.</dd>
+      <dt>Visible difference</dt><dd>Same catalogue crop, including the knife block and the coupon. No change of page.</dd>
+      <dt>Documented reason</dt><dd>Visually identical, then omit <code>paper/paper451.jpg</code>.</dd>
+      <dt>Manual confirmation</dt><dd>Yes for identity, 18 November 2026.</dd>
+      <dt>Why retained</dt><dd><code>paper345</code> &lt; <code>paper451</code>.</dd>
+      <dt>Audit record</dt><dd>Register P006; <code>visual_dedup_proposal.md</code>; dedup <code>exclusions.csv</code>.</dd>
+    </dl>
+    <p class="assess">Supported as one recompressed photograph.</p>
+  </article>
+
+  <article class="card" id="p007">
+    <h3>P007 — same folded mailer</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>paper147.jpg</code> · paper · training</figcaption>
+        <img class="thumb" alt="paper147.jpg" src="../../data/trashNet-dataset/paper/paper147.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>paper99.jpg</code> · paper</figcaption>
+        <img class="thumb" alt="paper99.jpg" src="../../data/trashNet-dataset/paper/paper99.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Historical assignment</dt><dd>paper147.jpg validation, paper99.jpg training.</dd>
+      <dt>Immediately before omission</dt><dd>Both training (GRP-P007). paper147.jpg remains frozen training.</dd>
+      <dt>Scores</dt><dd>pHash 2, dHash 2, minimum 2, ZNCC 0.9886. SIFT not recorded.</dd>
+      <dt>File evidence recomputed here</dt><dd>512×384. paper147.jpg 31,699 bytes, paper99.jpg 29,616 bytes. Different SHA-256.</dd>
+      <dt>Visible difference</dt><dd>Same folded mailer and same creases. Not a second shot.</dd>
+      <dt>Documented reason</dt><dd>Visually identical, then omit <code>paper/paper99.jpg</code> because the character “1” precedes “9”. Numeric order 99 &lt; 147 was explicitly rejected as the rule.</dd>
+      <dt>Manual confirmation</dt><dd>Yes for identity, 18 November 2026. The file choice is the path rule, and the proposal warns that keeping paper99.jpg instead would have reshuffled paper.</dd>
+      <dt>Why retained</dt><dd>String order <code>paper147</code> &lt; <code>paper99</code>, not image quality and not the smaller file.</dd>
+      <dt>Audit record</dt><dd>Register P007; <code>visual_dedup_proposal.md</code> selection table; dedup <code>exclusions.csv</code>.</dd>
+    </dl>
+    <p class="assess flag">Supported as one photograph. The retained-file rule is easy to misstate: paper99.jpg is the smaller filename number and was still the file removed.</p>
+  </article>
+
+  <article class="card" id="p037">
+    <h3>P037 — same grocery circular</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>paper2.jpg</code> · paper · training</figcaption>
+        <img class="thumb" alt="paper2.jpg" src="../../data/trashNet-dataset/paper/paper2.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>paper40.jpg</code> · paper</figcaption>
+        <img class="thumb" alt="paper40.jpg" src="../../data/trashNet-dataset/paper/paper40.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Historical assignment</dt><dd>paper2.jpg training, paper40.jpg validation.</dd>
+      <dt>Immediately before omission</dt><dd>Both training (GRP-P037). paper2.jpg remains frozen training.</dd>
+      <dt>Scores</dt><dd>pHash 2, dHash 7, minimum 2, ZNCC 0.9725. SIFT not recorded. This is the lowest ZNCC among the six paper visual pairs.</dd>
+      <dt>File evidence recomputed here</dt><dd>512×384. 27,354 vs 32,749 bytes. Different SHA-256.</dd>
+      <dt>Visible difference</dt><dd>Same circular, same items, same crop. The lower ZNCC is consistent with a heavier JPEG difference, not with a different page.</dd>
+      <dt>Documented reason</dt><dd>Visually identical, then omit <code>paper/paper40.jpg</code>.</dd>
+      <dt>Manual confirmation</dt><dd>Yes for identity, 18 November 2026.</dd>
+      <dt>Why retained</dt><dd><code>paper2</code> &lt; <code>paper40</code>.</dd>
+      <dt>Audit record</dt><dd>Register P037; <code>visual_dedup_proposal.md</code>; dedup <code>exclusions.csv</code>.</dd>
+    </dl>
+    <p class="assess">Supported by the human review plus the high thumbnail score. No SIFT measurement is on record for this pair. Similarity alone was not the recorded decision.</p>
+  </article>
+
+  <article class="card" id="p039">
+    <h3>P039 — same crumpled foil</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained</span> <code>metal122.jpg</code> · metal · training</figcaption>
+        <img class="thumb" alt="metal122.jpg" src="../../data/trashNet-dataset/metal/metal122.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded</span> <code>metal57.jpg</code> · metal</figcaption>
+        <img class="thumb" alt="metal57.jpg" src="../../data/trashNet-dataset/metal/metal57.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Historical assignment</dt><dd>metal122.jpg training, metal57.jpg validation.</dd>
+      <dt>Immediately before omission</dt><dd>Both training (GRP-P039). metal122.jpg remains frozen training.</dd>
+      <dt>Scores</dt><dd>pHash 6, dHash 8, minimum 6, ZNCC 0.9458. Lowest ZNCC of the seven. SIFT not recorded. exact duplicate no.</dd>
+      <dt>File evidence recomputed here</dt><dd>512×384. 17,261 vs 17,414 bytes. Different SHA-256. Unaligned pixels differ; that is expected for a second JPEG and is not, by itself, evidence of a second photograph.</dd>
+      <dt>Visible difference</dt><dd>Same foil lump, same position, same shadow. This is not the later foil pair metal390/metal141, which is a tighter crop of a different foil.</dd>
+      <dt>Documented reason</dt><dd>Visually identical, then omit <code>metal/metal57.jpg</code> because “1” precedes “5”.</dd>
+      <dt>Manual confirmation</dt><dd>Yes for identity, 18 November 2026. File choice is lexicographic. The proposal states that keeping metal57.jpg instead would change the metal shuffle.</dd>
+      <dt>Why retained</dt><dd>String order <code>metal122</code> &lt; <code>metal57</code>, not the smaller file and not numeric filename order.</dd>
+      <dt>Audit record</dt><dd>Register P039; <code>visual_dedup_proposal.md</code>; dedup <code>exclusions.csv</code>.</dd>
+    </dl>
+    <p class="assess flag">Supported as a human-confirmed visual copy. It is the weakest numeric case in this group because ZNCC is 0.9458 and SIFT was never stored. The recorded decision is the reviewer’s “visually identical,” not the hash score alone.</p>
+  </article>
+
+  <h2>3. Photographic duplicates found in the later cross-split check</h2>
+  <p>Eight groups. All eight were on opposite sides of the 2,016/501 deduplicated split: the retained file in training, the omitted file in validation. The freeze keeps the training file and deletes the validation line. The split was not redrawn. None of the eight is byte-identical or decoded-pixel-identical. Best orientation is identity for every pair, so these are not rotations or mirrors. SIFT settings recorded for this screen: 400 features, Lowe ratio 0.75, one match per target keypoint, RANSAC similarity, 3-pixel threshold, scale range 0.15–6. A same-photograph call required the same frame on inspection together with geometric support. User acceptance of the eight groups is recorded on 21 November 2026 in the decision gate. That acceptance is one review decision for the set, not eight separate rows in <code>visual_review_register.csv</code>.</p>
+
+  <article class="card" id="flyer">
+    <h3>Flyer — paper74 kept, paper68 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>paper74.jpg</code></figcaption>
+        <img class="thumb" alt="paper74.jpg" src="../../data/trashNet-dataset/paper/paper74.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>paper68.jpg</code></figcaption>
+        <img class="thumb" alt="paper68.jpg" src="../../data/trashNet-dataset/paper/paper68.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Scores</dt><dd>pHash 4, dHash 6, 32×32 ZNCC 0.9748874306678772, SIFT inliers 201, keypoints 400 and 400. File SHA-256 differs. Pixel SHA-256 differs.</dd>
+      <dt>Visible difference</dt><dd>Same flyer and same crop. Difference is recompression, not a new pose. Both 512×384; 34,662 vs 32,173 bytes.</dd>
+      <dt>Reason and confirmation</dt><dd><code>CONFIRMED_SAME_PHOTOGRAPH</code>, group “flyer”, recovered from the earlier 45-pair review (6 confirmed). User accepted the eight groups on 21 November 2026. Training copy kept so the 2,016 training list would not change.</dd>
+      <dt>Audit record</dt><dd><code>audit/corrected_split_eight_orientation_2026_11_21/decision_register.json</code> prior_confirmed_recovered; <code>audit/corrected_split_cross_split_review_2026_11_21/verification_report.md</code>; <code>freeze_record.json</code> separation list.</dd>
+    </dl>
+    <p class="assess">Supported. Transformed copy of one frame. Not an exact duplicate.</p>
+  </article>
+
+  <article class="card" id="menu">
+    <h3>Menu — paper474 kept, paper89 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>paper474.jpg</code></figcaption>
+        <img class="thumb" alt="paper474.jpg" src="../../data/trashNet-dataset/paper/paper474.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>paper89.jpg</code></figcaption>
+        <img class="thumb" alt="paper89.jpg" src="../../data/trashNet-dataset/paper/paper89.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Scores</dt><dd>pHash 2, dHash 6, ZNCC 0.9536536931991577, SIFT 239, keypoints 400 and 400.</dd>
+      <dt>Visible difference</dt><dd>Same menu page and same crop. 25,071 vs 27,076 bytes. Not a second dish arrangement.</dd>
+      <dt>Reason and confirmation</dt><dd><code>CONFIRMED_SAME_PHOTOGRAPH</code>, group “menu”. Same acceptance and keep-training rule as the flyer.</dd>
+      <dt>Audit record</dt><dd><code>decision_register.json</code>; cross-split review; <code>freeze_record.json</code>.</dd>
+    </dl>
+    <p class="assess">Supported. Transformed copy.</p>
+  </article>
+
+  <article class="card" id="directv">
+    <h3>DIRECTV flyer — paper246 kept, paper349 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>paper246.jpg</code></figcaption>
+        <img class="thumb" alt="paper246.jpg" src="../../data/trashNet-dataset/paper/paper246.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>paper349.jpg</code></figcaption>
+        <img class="thumb" alt="paper349.jpg" src="../../data/trashNet-dataset/paper/paper349.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Scores</dt><dd>pHash 2, dHash 2, ZNCC 0.9938686490058899, SIFT 193, keypoints 400 and 401.</dd>
+      <dt>Visible difference</dt><dd>Same DIRECTV page, same television crop, same phone number. 22,258 vs 23,388 bytes.</dd>
+      <dt>Reason and confirmation</dt><dd><code>CONFIRMED_SAME_PHOTOGRAPH</code>, group “DIRECTV_flyer”.</dd>
+      <dt>Audit record</dt><dd><code>decision_register.json</code>; cross-split review; <code>freeze_record.json</code>.</dd>
+    </dl>
+    <p class="assess">Supported. Transformed copy. Highest thumbnail correlation of the eight.</p>
+  </article>
+
+  <article class="card" id="book">
+    <h3>Book page — paper314 kept, paper53 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>paper314.jpg</code></figcaption>
+        <img class="thumb" alt="paper314.jpg" src="../../data/trashNet-dataset/paper/paper314.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>paper53.jpg</code></figcaption>
+        <img class="thumb" alt="paper53.jpg" src="../../data/trashNet-dataset/paper/paper53.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Scores</dt><dd>pHash 2, dHash 4, ZNCC 0.9737884998321533, SIFT 164, keypoints 400 and 400.</dd>
+      <dt>Visible difference</dt><dd>Same open page, same hand-and-bulb graphic, same gutter. 20,218 vs 22,112 bytes.</dd>
+      <dt>Reason and confirmation</dt><dd><code>CONFIRMED_SAME_PHOTOGRAPH</code>, group “book_page”.</dd>
+      <dt>Audit record</dt><dd><code>decision_register.json</code>; cross-split review; <code>freeze_record.json</code>.</dd>
+    </dl>
+    <p class="assess">Supported. Transformed copy.</p>
+  </article>
+
+  <article class="card" id="can">
+    <h3>Can interior — metal76 kept, metal394 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>metal76.jpg</code></figcaption>
+        <img class="thumb" alt="metal76.jpg" src="../../data/trashNet-dataset/metal/metal76.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>metal394.jpg</code></figcaption>
+        <img class="thumb" alt="metal394.jpg" src="../../data/trashNet-dataset/metal/metal394.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Scores</dt><dd>pHash 6, dHash 0, ZNCC 0.9929324388504028, SIFT 87, keypoints 346 and 373.</dd>
+      <dt>Visible difference</dt><dd>Same can interior, same concentric rings and seam. 22,172 vs 22,842 bytes. Not a second can.</dd>
+      <dt>Reason and confirmation</dt><dd><code>CONFIRMED_SAME_PHOTOGRAPH</code>, group “can_interior”.</dd>
+      <dt>Audit record</dt><dd><code>decision_register.json</code>; cross-split review; <code>freeze_record.json</code>.</dd>
+    </dl>
+    <p class="assess">Supported. Transformed copy. Fewer SIFT inliers than the paper pairs, still far above the strong threshold of 15, with dHash 0.</p>
+  </article>
+
+  <article class="card" id="lid">
+    <h3>Chipotle lid — metal221 kept, metal11 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>metal221.jpg</code></figcaption>
+        <img class="thumb" alt="metal221.jpg" src="../../data/trashNet-dataset/metal/metal221.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>metal11.jpg</code></figcaption>
+        <img class="thumb" alt="metal11.jpg" src="../../data/trashNet-dataset/metal/metal11.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Scores</dt><dd>pHash 6, dHash 7, ZNCC 0.9436179399490356, SIFT 202, keypoints 401 and 400.</dd>
+      <dt>Visible difference</dt><dd>Same lid, same embossed mark, same creases. 19,860 vs 21,433 bytes. The cross-split review notes that this pair misses a strict 0.98 thumbnail bar and was confirmed with the hash-and-ZNCC rule plus 202 inliers and the same frame.</dd>
+      <dt>Reason and confirmation</dt><dd><code>CONFIRMED_SAME_PHOTOGRAPH</code>, group “chipotle_lid”.</dd>
+      <dt>Audit record</dt><dd><code>decision_register.json</code>; cross-split review paragraph on metal221; <code>freeze_record.json</code>.</dd>
+    </dl>
+    <p class="assess">Supported. Transformed copy. Thumbnail correlation is lower than the paper pairs; the geometric match is strong.</p>
+  </article>
+
+  <article class="card" id="foil">
+    <h3>Foil — metal390 kept, metal141 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>metal390.jpg</code></figcaption>
+        <img class="thumb" alt="metal390.jpg" src="../../data/trashNet-dataset/metal/metal390.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>metal141.jpg</code></figcaption>
+        <img class="thumb" alt="metal141.jpg" src="../../data/trashNet-dataset/metal/metal141.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Scores</dt><dd>pHash 8, dHash 3, ZNCC 0.8748607039451599, SIFT 189, keypoints 400 and 400. Below the 0.90 automatic thumbnail confirm screen. The verification report adds a similarity fit of scale 1.024, shift about 19 px, and aligned correlation 0.937. Those three fit numbers are in the report prose only. They are not fields in <code>decision_register.json</code>.</dd>
+      <dt>Visible difference</dt><dd>Same crumpled foil and the same rust spots. metal141.jpg is a tighter crop: less white margin, foil larger in the frame. It is not a second crumpling. 30,853 vs 30,472 bytes. The stored alignment sheet is <code>audit/corrected_split_complete_leakage_audit_2026_11_21/contact_sheets/align_metal141_metal390.png</code>.</dd>
+      <dt>Reason and confirmation</dt><dd>Register rationale: same foil, matching rust and creases; metal141.jpg is a tighter crop; SIFT 189; thumbnail ZNCC below 0.90 because of the crop. Decision <code>CONFIRMED_SAME_PHOTOGRAPH</code>, new in the eight-orientation audit. Included in the 21 November user acceptance of the eight groups.</dd>
+      <dt>Why retained</dt><dd>metal390.jpg was already in training. The validation crop was omitted. Not a quality choice.</dd>
+      <dt>Audit record</dt><dd><code>decision_register.json</code> newly_confirmed_same_photograph; complete-leakage verification report foil row; <code>freeze_record.json</code>.</dd>
+    </dl>
+    <p class="assess flag">Supported as one frame with a crop and recompression, not as an exact duplicate. The automatic 0.90 ZNCC screen would not have confirmed it alone. The decision rests on inspection plus SIFT. The scale, shift, and aligned-correlation figures should be cited to the verification-report sentence, because no structured fit file was found.</p>
+  </article>
+
+  <article class="card" id="envelope">
+    <h3>Envelope — paper240 kept, paper306 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>paper240.jpg</code></figcaption>
+        <img class="thumb" alt="paper240.jpg" src="../../data/trashNet-dataset/paper/paper240.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>paper306.jpg</code></figcaption>
+        <img class="thumb" alt="paper306.jpg" src="../../data/trashNet-dataset/paper/paper306.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Scores</dt><dd>pHash 6, dHash 12, ZNCC 0.8453779220581055, SIFT 29, keypoints 157 and 106. dHash sits on the candidate boundary of 12. ZNCC is below 0.90. The verification report says scale 0.999 and shift under 1 px. No aligned-correlation number is stored for this pair. SIFT 29 is above the strong threshold of 15 and well below the other seven groups.</dd>
+      <dt>Visible difference</dt><dd>Same white envelope, same torn flap, same “PRESORTED FIRST-CLASS PAID” stamp, same window. paper306.jpg is the smaller file, 9,482 bytes against 12,429. The alignment sheet shows a near overlay with residual noise rather than a second envelope: <code>contact_sheets/align_paper306_paper240.png</code>.</dd>
+      <dt>Reason and confirmation</dt><dd>Register rationale: same envelope, matching tear and table marks, SIFT 29, thumbnail ZNCC below 0.90. <code>CONFIRMED_SAME_PHOTOGRAPH</code>, new in the eight-orientation audit, included in the 21 November acceptance.</dd>
+      <dt>Why retained</dt><dd>paper240.jpg was already in training.</dd>
+      <dt>Audit record</dt><dd><code>decision_register.json</code>; complete-leakage verification report envelope row; alignment sheet; <code>freeze_record.json</code>.</dd>
+    </dl>
+    <p class="assess flag">Supported, and it is the weakest numeric case of the eight. Hash and thumbnail scores alone do not meet the automatic confirm screen. The same-frame call is the visual match plus 29 inliers. Do not describe it as an exact or pixel-identical duplicate.</p>
+  </article>
+
+  <h2>4. Different photograph of the same physical object</h2>
+  <p>One pair. The audit’s own words reject it as a copied frame and confirm it as one toothpaste tube at two camera distances. It was still omitted. That is a different rule from the eight groups above.</p>
+
+  <article class="card" id="toothpaste">
+    <h3>Toothpaste — trash131 kept, trash130 omitted</h3>
+    <div class="pair">
+      <figure>
+        <figcaption><span class="tag kept">Retained, training</span> <code>trash131.jpg</code></figcaption>
+        <img class="thumb" alt="trash131.jpg" src="../../data/trashNet-dataset/trash/trash131.jpg">
+      </figure>
+      <figure>
+        <figcaption><span class="tag drop">Excluded, was validation</span> <code>trash130.jpg</code></figcaption>
+        <img class="thumb" alt="trash130.jpg" src="../../data/trashNet-dataset/trash/trash130.jpg">
+      </figure>
+    </div>
+    <dl>
+      <dt>Assignment before exclusion</dt><dd>trash131.jpg training in the 2,016/501 split and still training in the freeze. trash130.jpg validation in the 501-image list, then removed. Both 512×384. 7,924 vs 9,318 bytes. Different file and pixel hashes.</dd>
+      <dt>Scores</dt><dd>Best orientation identity: pHash 22, dHash 10, ZNCC 0.6840645670890808, SIFT inliers 10, keypoints 42 (training) and 111 (validation). Outside the 3,001-pair ZNCC ≥ 0.75 band. A flipped orientation has dHash 4 and ZNCC 0.6023, which is why a hash screen can see the pair, and it is not a mirror copy. The verification report says a similarity fit stays near scale 1.04 and does not overlay the tube.</dd>
+      <dt>Visible difference</dt><dd>trash130.jpg is a closer photograph. The tube is larger, more of the back label is legible, and the cap and crimped end take a different fraction of the frame. The background specks do not line up with trash131.jpg. This is a second exposure, not a resized copy.</dd>
+      <dt>Documented decision</dt><dd><code>SAME_OBJECT_DIFFERENT_PHOTOGRAPH</code>. Rationale in the register: same toothpaste tube at two distances; best eight-orientation match is not a same-frame copy; do not label the pair as identical images. The complete-leakage report says REJECTED as the same photograph and CONFIRMED as the same tube.</dd>
+      <dt>Why it was excluded anyway</dt><dd>The recommended policy was photograph-level independence, plus the existing confirmed-object rule: a group already identified as one physical object must not cross the split. P038 (<code>metal149.jpg</code> and <code>metal9.jpg</code>) is the earlier example and stays as two training photographs. The 501-image list failed that check because trash130.jpg was opposite trash131.jpg. Omitting trash130.jpg, and not moving it into training, leaves training at 2,016. The decision gate says this omission is consistent with P038 and is not required in order to remove a copied frame. The user was not asked to call the pair a copied photograph.</dd>
+      <dt>Manual confirmation</dt><dd>The same-object, different-photograph call is written in <code>decision_register.json</code> and the complete-leakage report. The nine-file list that includes trash130.jpg was then authorized and frozen on 21 November 2026 (<code>FREEZE.md</code>). There is no <code>HUMAN_CONFIRMED</code> row for this pair in the 18 November register of 139 pairs.</dd>
+      <dt>Why the training file was kept</dt><dd>The training list was held fixed. The validation photograph was dropped. This is not the P038 implementation, which kept both photographs once they were on the same side.</dd>
+      <dt>Audit record</dt><dd><code>decision_register.json</code> key <code>trash130_trash131_targeted</code>; <code>below_zncc_recovery.json</code>; complete-leakage verification report section 3; <code>audit/split_remediation_decision_gate_2026_11_21/decision_report.md</code> sections 1 and 2; <code>FREEZE.md</code> policy; alignment sheet <code>contact_sheets/align_trash130_trash131.png</code>.</dd>
+    </dl>
+    <p class="assess flag">The evidence supports omitting trash130.jpg only under the confirmed-object rule. It does not support calling trash130.jpg a duplicate photograph. The frozen split states photograph-level independence and explicitly says object-level independence is not claimed. Other similar objects were left on opposite sides because their identity was not confirmed, including the green-bottle frames plastic360.jpg, plastic313.jpg, and plastic421.jpg, and the unresolved glass pairs. An eight-orientation report had used broader “same object” labels for several of those pairs; the later audit withdrew those labels. The freeze follows the later audit.</p>
+  </article>
+
+  <h2>What this page does not show</h2>
+  <ul>
+    <li>P038, metal149.jpg and metal9.jpg, is not one of the 19. Both photographs remain in training.</li>
+    <li>The search that found the eight copies was not an all-pairs SIFT search. FREEZE.md lists the residual limits: top-5 local-feature votes, crops below 55% of the frame not searched, and non-similarity warps not exhaustively searched. Those limits are about images that might still have been missed. They do not weaken the pairs shown here.</li>
+    <li>Unaligned pixel error is a poor test for these JPEGs. A second save of the same frame changes most pixels by a modest amount. The closer toothpaste photograph can have a smaller average error than a recompressed flyer because the white background dominates. The audit did not use that average as a decision rule.</li>
+  </ul>
+  <h2>Primary sources</h2>
+  <ul>
+    <li><code>results/retraining_2026/audit/EXP-004/visual_review_register.csv</code></li>
+    <li><code>results/retraining_2026/audit/EXP-004/human_review_decision_summary.md</code></li>
+    <li><code>results/retraining_2026/audit/EXP-004/visual_dedup_proposal.md</code></li>
+    <li><code>results/retraining_2026/audit/dataset_mapping_audit.md</code></li>
+    <li><code>results/retraining_2026/manifests/trashnet_seed42/</code> and <code>trashnet_seed42_dedup/</code></li>
+    <li><code>results/retraining_2026/audit/corrected_split_cross_split_review_2026_11_21/verification_report.md</code></li>
+    <li><code>results/retraining_2026/audit/corrected_split_eight_orientation_2026_11_21/decision_register.json</code></li>
+    <li><code>results/retraining_2026/audit/corrected_split_complete_leakage_audit_2026_11_21/verification_report.md</code></li>
+    <li><code>results/retraining_2026/audit/split_remediation_decision_gate_2026_11_21/decision_report.md</code></li>
+    <li><code>results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/FREEZE.md</code> and <code>freeze_record.json</code></li>
+  </ul>
+</main>
+<div id="lightbox" role="dialog" aria-modal="true">
+  <div class="cap" id="lbcap"></div>
+  <img id="lbimg" alt="">
+</div>
+<script>
+const box = document.getElementById('lightbox');
+const lbimg = document.getElementById('lbimg');
+const lbcap = document.getElementById('lbcap');
+document.querySelectorAll('img.thumb').forEach(img => {
+  img.addEventListener('click', () => {
+    lbimg.src = img.src;
+    lbcap.textContent = img.alt + ' — original file, scroll to inspect. Click the background or press Escape to close.';
+    box.classList.add('open');
+    box.scrollTop = 0;
+  });
+});
+box.addEventListener('click', (e) => { if (e.target === box || e.target === lbcap) box.classList.remove('open'); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') box.classList.remove('open'); });
+</script>
+</body>
+</html>

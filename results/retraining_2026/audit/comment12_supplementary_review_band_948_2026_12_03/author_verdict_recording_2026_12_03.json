@@ -1,0 +1,44 @@
+{
+  "recorded_at_utc": "2026-12-03T20:13:33.101085+00:00",
+  "author_confirmation_at": "2026-12-03T21:11:00+01:00",
+  "reviewer": "thesis author",
+  "verdict_recorded": "DIFFERENT_PHOTOGRAPHS",
+  "pairs": 948,
+  "unique_pair_ids": 948,
+  "pair_specific_written_rationales": false,
+  "priority_counts": {
+    "P1_G126": 111,
+    "P2_same_class_remainder": 43,
+    "P3_T2": 30,
+    "P4_remaining_review_band": 764
+  },
+  "overlap_kind_counts": {
+    "training_pixels": 641,
+    "inherited_training_pixels": 171,
+    "validation_pixels": 80,
+    "source_only": 56
+  },
+  "cross_class_counts": {
+    "False": 210,
+    "True": 738
+  },
+  "query_groups": 65,
+  "register_sha256_before_blank_verdicts": "269c470b085b858da28d075cbe5002757e039ccba9cc5a4a7122b6ca56acbd2e",
+  "register_sha256_after": "a9f6a304e50c5dbd875854bbcf7d30718ab93b2c43a65ca90a64be476854c14b",
+  "sheet_folder_names_after_author_rename": {
+    "P1_G126": "\u2705P1_G126",
+    "P2_same_class_remainder": "\u2705P2_same_class_remainder",
+    "P3_T2": "\u2705P3_T2",
+    "P4_remaining_review_band": "\u2705P4_remaining_review_band"
+  },
+  "original_audit_sha256": {
+    "adjudication.csv": "366e2aadaf15deb62ef697ebdde0b8c64c4193826963a25adf687e743a62fb0b",
+    "candidates.csv": "9bcf0a36ec4fcea2276c998e2dbfcb64f22121c4ce17b940d31dd2fb4dc8495e",
+    "report.json": "99f3e3335906a64f3b164cabd543ab2f515fd2f4eed2a9015c4431cd66f6ee50"
+  },
+  "original_audit_hashes_unchanged": true,
+  "original_audit_files_modified": false,
+  "datasets_thresholds_manifests_checkpoints_evaluation_modified": false,
+  "training": false,
+  "rescoring": false
+}

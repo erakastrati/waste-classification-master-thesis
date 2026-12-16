@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-11T14:19:44Z",
+  "python": "3.9.21 (main, Dec  3 2024, 17:50:13) \n[Clang 16.0.0 (clang-1600.0.26.4)]",
+  "executable": "/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/venv/bin/python",
+  "platform": "macOS-15.7.9-x86_64-i386-64bit",
+  "machine": "x86_64",
+  "processor": "i386",
+  "cpu_brand_string": "Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz",
+  "physical_cores": "6",
+  "logical_cores": "12",
+  "ram_bytes": "17179869184",
+  "numpy": "1.26.4",
+  "tensorflow": "2.16.2",
+  "keras": "3.10.0",
+  "h5py": "3.14.0",
+  "cuda_visible_devices": "",
+  "tensorflow_visible_devices": [
+    "CPU:/physical_device:CPU:0"
+  ],
+  "tf_intra_op_parallelism_threads": 0,
+  "tf_inter_op_parallelism_threads": 0
+}

@@ -1,0 +1,378 @@
+{
+  "protocol": {
+    "section": "5.10",
+    "train_manifest": "results/retraining_2026/manifests/trashnet_seed42_2016_492_photolevel_freeze_2026_11_21/train.txt",
+    "held_out_600_accessed": false,
+    "image_size": [
+      224,
+      224
+    ],
+    "n_images": 5,
+    "n_warmup": 20,
+    "n_runs": 100,
+    "sd_ddof": 1,
+    "timer": "time.perf_counter",
+    "materialization": "output.numpy() inside timed region",
+    "mode_a_definition": "Forward pass only: model(preprocessed_batch, training=False).numpy()",
+    "mode_b_definition": "Preprocessing + inference from in-memory decoded RGB uint8 array: bilinear resize + family preprocess_input (or locked 5-view TTA) + model(..., training=False).numpy() + probability normalization / 5-view averaging"
+  },
+  "environment": {
+    "timestamp_utc": "2026-12-11T14:19:44Z",
+    "python": "3.9.21 (main, Dec  3 2024, 17:50:13) \n[Clang 16.0.0 (clang-1600.0.26.4)]",
+    "executable": "/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/venv/bin/python",
+    "platform": "macOS-15.7.9-x86_64-i386-64bit",
+    "machine": "x86_64",
+    "processor": "i386",
+    "cpu_brand_string": "Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz",
+    "physical_cores": "6",
+    "logical_cores": "12",
+    "ram_bytes": "17179869184",
+    "numpy": "1.26.4",
+    "tensorflow": "2.16.2",
+    "keras": "3.10.0",
+    "h5py": "3.14.0",
+    "cuda_visible_devices": "",
+    "tensorflow_visible_devices": [
+      "CPU:/physical_device:CPU:0"
+    ],
+    "tf_intra_op_parallelism_threads": 0,
+    "tf_inter_op_parallelism_threads": 0
+  },
+  "fixed_images": [
+    {
+      "class_name": "cardboard",
+      "relative_path": "data/trashNet-dataset/cardboard/cardboard1.jpg",
+      "file_sha256": "9573fd98a5aca2ab9a4c5b9ebcdfa4dcf9719b216c2025ee4305c4df611c885f",
+      "file_bytes": 17333,
+      "decoded_shape": [
+        384,
+        512,
+        3
+      ]
+    },
+    {
+      "class_name": "glass",
+      "relative_path": "data/trashNet-dataset/glass/glass1.jpg",
+      "file_sha256": "084511aff76ddb2668538ed7a25fe803d53e625cd3734f5a5656e00a76fb7a92",
+      "file_bytes": 8296,
+      "decoded_shape": [
+        384,
+        512,
+        3
+      ]
+    },
+    {
+      "class_name": "metal",
+      "relative_path": "data/trashNet-dataset/metal/metal1.jpg",
+      "file_sha256": "c9e3856e65f887bd3b04edf686e6e1d265a67306a0b3a3c7a05edb83af2447b3",
+      "file_bytes": 17249,
+      "decoded_shape": [
+        384,
+        512,
+        3
+      ]
+    },
+    {
+      "class_name": "paper",
+      "relative_path": "data/trashNet-dataset/paper/paper1.jpg",
+      "file_sha256": "25063c2320fd0fff4dc04317a7627418695c9970618a48073bb79cb3e542859c",
+      "file_bytes": 17487,
+      "decoded_shape": [
+        384,
+        512,
+        3
+      ]
+    },
+    {
+      "class_name": "plastic",
+      "relative_path": "data/trashNet-dataset/plastic/plastic1.jpg",
+      "file_sha256": "5a81a13c442580a6839e0d350f98d6a6712f6dff47afbc5b436945327ca9ad37",
+      "file_bytes": 9713,
+      "decoded_shape": [
+        384,
+        512,
+        3
+      ]
+    }
+  ],
+  "checkpoint_sha256_before": {
+    "experiments/EXP-001/runs/seed_42_freeze_2026_11_21/model.keras": "18b9b0a0141fc8ae9b347f245be1c6ba5d995cf71b7700b16e6c592e8d0fd55c",
+    "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/best.keras": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032",
+    "experiments/EXP-003/runs/seed_42_freeze_2026_11_21/published.keras": "94336e6f1d5f4b7347a8dffcfa05d68579b8f531e5f3474df7d917444d9df3e7",
+    "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2"
+  },
+  "checkpoint_sha256_after": {
+    "experiments/EXP-001/runs/seed_42_freeze_2026_11_21/model.keras": "18b9b0a0141fc8ae9b347f245be1c6ba5d995cf71b7700b16e6c592e8d0fd55c",
+    "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/best.keras": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032",
+    "experiments/EXP-003/runs/seed_42_freeze_2026_11_21/published.keras": "94336e6f1d5f4b7347a8dffcfa05d68579b8f531e5f3474df7d917444d9df3e7",
+    "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2"
+  },
+  "checkpoint_sha256_verified_unchanged": true,
+  "results": [
+    {
+      "config_id": "EXP-001-seed42",
+      "display_name": "EXP-001 (Baseline CNN, seed 42)",
+      "family": "cnn",
+      "mode_type": "single_view",
+      "batch_size": 1,
+      "checkpoint_rel": "experiments/EXP-001/runs/seed_42_freeze_2026_11_21/model.keras",
+      "checkpoint_sha256": "18b9b0a0141fc8ae9b347f245be1c6ba5d995cf71b7700b16e6c592e8d0fd55c",
+      "params": {
+        "total": 110534,
+        "trainable": 110534,
+        "non_trainable": 0,
+        "raw_fp32_weights_mb_decimal": 0.442136
+      },
+      "checkpoint_file": {
+        "size_bytes": 1373840,
+        "size_mb_decimal": 1.37384,
+        "size_mib_binary": 1.3101959228515625,
+        "keras_metadata": {
+          "keras_version": "3.10.0",
+          "date_saved": "2026-11-25@15:39:10"
+        },
+        "optimizer_included": true,
+        "optimizer_class": "Adam",
+        "optimizer_h5_datasets": 22,
+        "optimizer_h5_elements": 221070,
+        "optimizer_h5_raw_bytes": 884284
+      },
+      "mode_a_forward_only": {
+        "n_runs": 100,
+        "mean_ms": 23.80568303999977,
+        "sample_sd_ms": 1.4122167593636452,
+        "median_ms": 23.43294349999958,
+        "q25_ms": 22.775267749999717,
+        "q75_ms": 24.57720824999976,
+        "iqr_ms": 1.8019405000000432,
+        "p95_ms": 26.83194829999982,
+        "min_ms": 21.73281299999985,
+        "max_ms": 28.756823000000153
+      },
+      "mode_b_preprocess_and_inference": {
+        "n_runs": 100,
+        "mean_ms": 30.12948371999976,
+        "sample_sd_ms": 12.996917642251839,
+        "median_ms": 27.547347499998764,
+        "q25_ms": 26.939428500000417,
+        "q75_ms": 28.5142314999991,
+        "iqr_ms": 1.5748029999986812,
+        "p95_ms": 43.96119329999805,
+        "min_ms": 25.65290100000084,
+        "max_ms": 150.44308499999914
+      }
+    },
+    {
+      "config_id": "EXP-002-seed42",
+      "display_name": "EXP-002 (MobileNetV2, seed 42)",
+      "family": "mobilenet",
+      "mode_type": "single_view",
+      "batch_size": 1,
+      "checkpoint_rel": "experiments/EXP-002/runs/seed_42_freeze_2026_11_21/best.keras",
+      "checkpoint_sha256": "0110b66184eca1c3098d96d86ed01b015b3b98431acb6fc3863b96cb2e407032",
+      "params": {
+        "total": 2422726,
+        "trainable": 164742,
+        "non_trainable": 2257984,
+        "raw_fp32_weights_mb_decimal": 9.690904
+      },
+      "checkpoint_file": {
+        "size_bytes": 11601904,
+        "size_mb_decimal": 11.601904,
+        "size_mib_binary": 11.064437866210938,
+        "keras_metadata": {
+          "keras_version": "3.10.0",
+          "date_saved": "2026-11-25@16:46:35"
+        },
+        "optimizer_included": true,
+        "optimizer_class": "Adam",
+        "optimizer_h5_datasets": 10,
+        "optimizer_h5_elements": 329486,
+        "optimizer_h5_raw_bytes": 1317948
+      },
+      "mode_a_forward_only": {
+        "n_runs": 100,
+        "mean_ms": 244.07542024999995,
+        "sample_sd_ms": 67.31426888526758,
+        "median_ms": 224.17710599999907,
+        "q25_ms": 201.92091199999675,
+        "q75_ms": 257.4919639999962,
+        "iqr_ms": 55.57105199999944,
+        "p95_ms": 395.2326266000032,
+        "min_ms": 185.173252999995,
+        "max_ms": 532.4735040000021
+      },
+      "mode_b_preprocess_and_inference": {
+        "n_runs": 100,
+        "mean_ms": 198.5349951499997,
+        "sample_sd_ms": 21.4282874724737,
+        "median_ms": 191.6989524999977,
+        "q25_ms": 189.27069050000256,
+        "q75_ms": 198.90230350000058,
+        "iqr_ms": 9.631612999998026,
+        "p95_ms": 226.668863499993,
+        "min_ms": 173.12009700000885,
+        "max_ms": 310.87946600000294
+      }
+    },
+    {
+      "config_id": "EXP-003-seed42",
+      "display_name": "EXP-003 (EfficientNetB0, seed 42)",
+      "family": "efficientnet",
+      "mode_type": "single_view",
+      "batch_size": 1,
+      "checkpoint_rel": "experiments/EXP-003/runs/seed_42_freeze_2026_11_21/published.keras",
+      "checkpoint_sha256": "94336e6f1d5f4b7347a8dffcfa05d68579b8f531e5f3474df7d917444d9df3e7",
+      "params": {
+        "total": 4214313,
+        "trainable": 1648102,
+        "non_trainable": 2566211,
+        "raw_fp32_weights_mb_decimal": 16.857252
+      },
+      "checkpoint_file": {
+        "size_bytes": 30902887,
+        "size_mb_decimal": 30.902887,
+        "size_mib_binary": 29.47128963470459,
+        "keras_metadata": {
+          "keras_version": "3.10.0",
+          "date_saved": "2026-11-25@18:22:08"
+        },
+        "optimizer_included": true,
+        "optimizer_class": "Adam",
+        "optimizer_h5_datasets": 38,
+        "optimizer_h5_elements": 3296206,
+        "optimizer_h5_raw_bytes": 13184828
+      },
+      "mode_a_forward_only": {
+        "n_runs": 100,
+        "mean_ms": 333.8459876700009,
+        "sample_sd_ms": 26.508494808440435,
+        "median_ms": 326.9549349999963,
+        "q25_ms": 320.7594337500019,
+        "q75_ms": 336.5951177500044,
+        "iqr_ms": 15.835684000002516,
+        "p95_ms": 386.35683109999235,
+        "min_ms": 311.90758500000015,
+        "max_ms": 494.6571900000123
+      },
+      "mode_b_preprocess_and_inference": {
+        "n_runs": 100,
+        "mean_ms": 429.6365849999997,
+        "sample_sd_ms": 91.1301903721841,
+        "median_ms": 414.53406600000164,
+        "q25_ms": 354.0216587499927,
+        "q75_ms": 477.0002145000163,
+        "iqr_ms": 122.97855575002359,
+        "p95_ms": 585.8331320999907,
+        "min_ms": 316.4009649999997,
+        "max_ms": 751.2645259999999
+      }
+    },
+    {
+      "config_id": "EXP-011-seed42",
+      "display_name": "EXP-011 (Final EfficientNetB0, seed 42)",
+      "family": "efficientnet",
+      "mode_type": "single_view",
+      "batch_size": 1,
+      "checkpoint_rel": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras",
+      "checkpoint_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+      "params": {
+        "total": 4214313,
+        "trainable": 164742,
+        "non_trainable": 4049571,
+        "raw_fp32_weights_mb_decimal": 16.857252
+      },
+      "checkpoint_file": {
+        "size_bytes": 19028658,
+        "size_mb_decimal": 19.028658,
+        "size_mib_binary": 18.14714241027832,
+        "keras_metadata": {
+          "keras_version": "3.10.0",
+          "date_saved": "2026-11-27@21:51:11"
+        },
+        "optimizer_included": true,
+        "optimizer_class": "Adam",
+        "optimizer_h5_datasets": 10,
+        "optimizer_h5_elements": 329486,
+        "optimizer_h5_raw_bytes": 1317948
+      },
+      "mode_a_forward_only": {
+        "n_runs": 100,
+        "mean_ms": 369.55013842999875,
+        "sample_sd_ms": 64.0455322037286,
+        "median_ms": 354.73275449999164,
+        "q25_ms": 334.88604375000364,
+        "q75_ms": 374.00233500000013,
+        "iqr_ms": 39.11629124999649,
+        "p95_ms": 487.83125984998884,
+        "min_ms": 314.538940999995,
+        "max_ms": 684.3274780000002
+      },
+      "mode_b_preprocess_and_inference": {
+        "n_runs": 100,
+        "mean_ms": 345.3068501699988,
+        "sample_sd_ms": 65.51929544941574,
+        "median_ms": 324.9951385000003,
+        "q25_ms": 321.3779814999853,
+        "q75_ms": 340.21875775000865,
+        "iqr_ms": 18.84077625002334,
+        "p95_ms": 426.72804575000214,
+        "min_ms": 316.47393400001533,
+        "max_ms": 888.8531839999985
+      }
+    },
+    {
+      "config_id": "EXP-011-seed42-tta",
+      "display_name": "EXP-011 + 5-view TTA (seed 42)",
+      "family": "efficientnet",
+      "mode_type": "five_view_tta",
+      "batch_size": 5,
+      "checkpoint_rel": "experiments/EXP-011-proposed-2026_11_27/weighted/seed_42/best.keras",
+      "checkpoint_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+      "params": {
+        "total": 4214313,
+        "trainable": 164742,
+        "non_trainable": 4049571,
+        "raw_fp32_weights_mb_decimal": 16.857252
+      },
+      "checkpoint_file": {
+        "size_bytes": 19028658,
+        "size_mb_decimal": 19.028658,
+        "size_mib_binary": 18.14714241027832,
+        "keras_metadata": {
+          "keras_version": "3.10.0",
+          "date_saved": "2026-11-27@21:51:11"
+        },
+        "optimizer_included": true,
+        "optimizer_class": "Adam",
+        "optimizer_h5_datasets": 10,
+        "optimizer_h5_elements": 329486,
+        "optimizer_h5_raw_bytes": 1317948
+      },
+      "mode_a_forward_only": {
+        "n_runs": 100,
+        "mean_ms": 876.1193131099986,
+        "sample_sd_ms": 223.9030827194032,
+        "median_ms": 800.2141459999734,
+        "q25_ms": 694.0686505000002,
+        "q75_ms": 1025.873069499994,
+        "iqr_ms": 331.8044189999938,
+        "p95_ms": 1300.3657994500086,
+        "min_ms": 684.1930840000146,
+        "max_ms": 1706.9326590000173
+      },
+      "mode_b_preprocess_and_inference": {
+        "n_runs": 100,
+        "mean_ms": 1520.0355831599968,
+        "sample_sd_ms": 602.5381195490667,
+        "median_ms": 1360.949565999988,
+        "q25_ms": 1168.6196804999868,
+        "q75_ms": 1719.6182967499994,
+        "iqr_ms": 550.9986162500127,
+        "p95_ms": 2575.4843307499837,
+        "min_ms": 953.7474349999684,
+        "max_ms": 4818.592181999975
+      }
+    }
+  ]
+}

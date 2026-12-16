@@ -1,0 +1,14 @@
+{
+  "n_rows": 600,
+  "locked_manifest_sha256": "e2a74475fa5b9fedd1e0e1ae497b693badec977122608f60be9fbe61bd7bc856",
+  "locked_path_order_sha256": "d8052fd56a245ace89aa16edb9a47b313f4edc05978b1b3dd4cb60c0abd32013",
+  "official_trained_final_model": "EXP-011",
+  "official_trained_final_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+  "n_configs": 21,
+  "rembg": {
+    "path": "/Users/erakastrati/.u2net/u2net.onnx",
+    "sha256": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491"
+  },
+  "image_bytes_verified": true,
+  "n_images": 600
+}

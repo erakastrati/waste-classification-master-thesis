@@ -1,0 +1,621 @@
+{
+  "status": "COMPLETED",
+  "completed_utc": "2026-11-27T23:50:35Z",
+  "n_scored": 21,
+  "official_trained_final_model": "EXP-011",
+  "official_trained_final_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+  "held_out_used_for_selection": false,
+  "comments_19_and_28": "partially_unresolved_historical_dataset_replacement",
+  "pending_detector_pairs": 45851,
+  "independence_disclosure": "Wilson intervals and exact McNemar tests assume independent evaluation observations. The qualified Real World Dataset integrity close-out left 45,851 detector pairs pending and did not establish photograph-level independence. Within-test similarity clusters may therefore make the nominal coverage and p-values optimistic. Treat the intervals and tests as confirmatory only under that independence assumption; otherwise they are descriptive paired summaries.",
+  "grant": {
+    "authorization": "HELD_OUT_600_AUTHORIZED",
+    "companion_flag": "HELD_OUT_SCORING_AUTHORIZED",
+    "scope": "locked 21-configuration inference on the 600-image Real World Dataset",
+    "opened_utc": "2026-11-27T22:52:00Z",
+    "training_authorized": false,
+    "fine_tuning_authorized": false,
+    "execution_authorized_exp011": false,
+    "execute_held_out_glob": false,
+    "historical_78_reopen_authorized": false,
+    "table19_edit_authorized": false,
+    "model_selection_on_held_out_authorized": false,
+    "exp012_authorized": false,
+    "locked_manifest_sha256": "e2a74475fa5b9fedd1e0e1ae497b693badec977122608f60be9fbe61bd7bc856",
+    "locked_path_order_sha256": "d8052fd56a245ace89aa16edb9a47b313f4edc05978b1b3dd4cb60c0abd32013",
+    "official_trained_final_model": "EXP-011",
+    "official_trained_final_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+    "n_inference_configurations": 21,
+    "reuse_completed_integrity_audits": true,
+    "new_general_audit_authorized": false,
+    "close_after": "completion_or_failure"
+  },
+  "preflight": {
+    "n_rows": 600,
+    "locked_manifest_sha256": "e2a74475fa5b9fedd1e0e1ae497b693badec977122608f60be9fbe61bd7bc856",
+    "locked_path_order_sha256": "d8052fd56a245ace89aa16edb9a47b313f4edc05978b1b3dd4cb60c0abd32013",
+    "official_trained_final_model": "EXP-011",
+    "official_trained_final_sha256": "cc5400fca71b70534229462d63dd7407a94a5b437fee201c10161ea84154a8e2",
+    "n_configs": 21,
+    "rembg": {
+      "path": "/Users/erakastrati/.u2net/u2net.onnx",
+      "sha256": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491"
+    }
+  },
+  "output_dir": "experiments/final_evaluation_real_world_600_2026_11_27",
+  "audit_dir": "results/retraining_2026/audit/final_evaluation_real_world_600_2026_11_27",
+  "report_md": "results/retraining_2026/audit/final_evaluation_real_world_600_2026_11_27/final_integrity_report.md",
+  "failure": null,
+  "artifact_files": [
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed123/EXP-001-seed123_confusion_matrix.csv",
+      "sha256": "c2063958d9a1cce48b9b15bd4d039020207284353b2c530b3dd348ffbf73a03a",
+      "bytes": 191
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed123/EXP-001-seed123_confusion_matrix_normalized.csv",
+      "sha256": "9f23f55c180e6536db815600c441ef104b48f56fca9cbba0eed99e18c8b28bd7",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed123/EXP-001-seed123_evaluation.json",
+      "sha256": "c9302008027f329d5498f7c4d3473962b06f96ca548f2a12556b9a5caa70f1b8",
+      "bytes": 5258
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed123/EXP-001-seed123_per_class.csv",
+      "sha256": "3df4891c9ac805e276c308ff80f6d1c76f1049fc1e6c77ff04d912d37403b3ce",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed123/EXP-001-seed123_predictions.csv",
+      "sha256": "ebe32cad7171f624337eb33dc0ed76775ba98bf69c32e24106f090d44e6dfae6",
+      "bytes": 85108
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed42/EXP-001-seed42_confusion_matrix.csv",
+      "sha256": "ec783218b3b45f58ad62a45bd6d4489a140145707b9a763a32fe023ecfdff26e",
+      "bytes": 191
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed42/EXP-001-seed42_confusion_matrix_normalized.csv",
+      "sha256": "ac620b500d627af9061595e72b41f54ccebf20d9302eb8d7d3e4d8357781641b",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed42/EXP-001-seed42_evaluation.json",
+      "sha256": "653e1da61f33ee689de1c48193a7f6ef22e9e936c7b3982c371f991d5d479307",
+      "bytes": 5200
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed42/EXP-001-seed42_per_class.csv",
+      "sha256": "8883cfab0acafb25281643debdc0e9ade48b413f55783ddef0726a4a5f78209c",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed42/EXP-001-seed42_predictions.csv",
+      "sha256": "13aeae086a0287fa758da626bd168922909190317aa52cb039c0b5b18d06b481",
+      "bytes": 85004
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed456/EXP-001-seed456_confusion_matrix.csv",
+      "sha256": "82c3bcd959657aa3f4125af0553448f6c936492165fdda9301ef7d775154fb80",
+      "bytes": 190
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed456/EXP-001-seed456_confusion_matrix_normalized.csv",
+      "sha256": "4ee76a02adfd64e57ac9f540079fe682767cbf64a6a8d7de83dec4fa6474f3b2",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed456/EXP-001-seed456_evaluation.json",
+      "sha256": "b299372f172aae05485560bd7d0d14990e1a395d7928d349c6ecf94e7ded4f60",
+      "bytes": 5236
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed456/EXP-001-seed456_per_class.csv",
+      "sha256": "c199c9ddb0dd66a20fc2e73ac578e58c72a282b80c54271c9a8499cf3eafde94",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-001-seed456/EXP-001-seed456_predictions.csv",
+      "sha256": "ef1ac5cb1786a8c009d2ec477f44213a9a78430116dcdd436c9ae4c2b288c1ea",
+      "bytes": 84926
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed123/EXP-002-seed123_confusion_matrix.csv",
+      "sha256": "404c8f47a57da2525f1b96fdda6ddd2e5a85e345a2001bc3c4206b4820474437",
+      "bytes": 188
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed123/EXP-002-seed123_confusion_matrix_normalized.csv",
+      "sha256": "69e3b6c24b012ff430473bfae5bf7e97f9c91d877ef306e6c5be6b05820c34c4",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed123/EXP-002-seed123_evaluation.json",
+      "sha256": "4635d0892630a68465f87d949a24176b2a880e34b3b32230a0df19fc9c312224",
+      "bytes": 5257
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed123/EXP-002-seed123_per_class.csv",
+      "sha256": "61eb04f8fb109038be2a88f177f3aff0f72470ac244c9d96f11402a6919fe2b9",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed123/EXP-002-seed123_predictions.csv",
+      "sha256": "5662ed7fedccb995b4e1be838ad85f535d33bebe80d26dfb949f6313744fcbc4",
+      "bytes": 85396
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed42/EXP-002-seed42_confusion_matrix.csv",
+      "sha256": "2485f335596ac7edab37d7e326df520f60b94016f91f17df77ebc4b2cfae6e98",
+      "bytes": 189
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed42/EXP-002-seed42_confusion_matrix_normalized.csv",
+      "sha256": "24b0c289fa0e91c297581c2a33eef3f33bb6e4da3ade207355934e42b07b5210",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed42/EXP-002-seed42_evaluation.json",
+      "sha256": "d15732d9340e4b1b1f0b26840a52b90641036c75583ecbe0a79d5d0cfb7b815b",
+      "bytes": 5307
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed42/EXP-002-seed42_per_class.csv",
+      "sha256": "95ed385e53899afab3936e1f2cc83244725da762b8c0340bd4c8949d94b88475",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed42/EXP-002-seed42_predictions.csv",
+      "sha256": "2194dca191d030541219a06db9ed053dd1a2b608f3909410b1983e9f89773c80",
+      "bytes": 85220
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed456/EXP-002-seed456_confusion_matrix.csv",
+      "sha256": "ec71c9d975326d98f2efc807f33d71a4d2f191530c9e535c84313e912ba1d8a4",
+      "bytes": 188
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed456/EXP-002-seed456_confusion_matrix_normalized.csv",
+      "sha256": "6536d1a265e6f8b787f71d97b02e9bde254a6c47de57b2d85d663dbcd9d3a8df",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed456/EXP-002-seed456_evaluation.json",
+      "sha256": "b50e6e832ca332b197e2c308b9fae0fee94923ae69dcce914c89149754acec59",
+      "bytes": 5259
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed456/EXP-002-seed456_per_class.csv",
+      "sha256": "b39a108b97848c17cb1c7b339bf2efa3cf06f4cb8820b35fdc25776ef0324364",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-002-seed456/EXP-002-seed456_predictions.csv",
+      "sha256": "4ca1b37d4ffd6cc32cfbc265aa427d324eadb0ff6a8b15f54a43d74f020ad25d",
+      "bytes": 85362
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed123/EXP-003-seed123_confusion_matrix.csv",
+      "sha256": "449072484fbe32a4244365cf2328b2df6b19f4a556ffba7e8719376cbbfcd2c7",
+      "bytes": 187
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed123/EXP-003-seed123_confusion_matrix_normalized.csv",
+      "sha256": "0992c519067fd2aedb26ab3837e04ebba52b774c18607deecac30eab8abd6480",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed123/EXP-003-seed123_evaluation.json",
+      "sha256": "5f06929d3435369c0417a45d5a7e45102312df9910514e7d154bd80ec70e62d1",
+      "bytes": 5319
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed123/EXP-003-seed123_per_class.csv",
+      "sha256": "2b67f565c3164c18a994017d76c7d5cdedc349374a238db01fdd59e0b6470081",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed123/EXP-003-seed123_predictions.csv",
+      "sha256": "6e93d40e388b87ae4086c5288fe9518129ec897f83a5b8ef86d50ca90e725e2b",
+      "bytes": 85342
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed42/EXP-003-seed42_confusion_matrix.csv",
+      "sha256": "c42dfd642bb2f45343c053060c3ed016b2ca033b4ae06bd45d95a22a0d98f027",
+      "bytes": 189
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed42/EXP-003-seed42_confusion_matrix_normalized.csv",
+      "sha256": "e973c87c83cc59daf02ab893295d2bff19debef7477fd8b1ba1b4cd99c2a36b5",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed42/EXP-003-seed42_evaluation.json",
+      "sha256": "ca3edc6df20f10eaf91511686b1d1478461063a61c60268c3800eb420cb33d63",
+      "bytes": 5320
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed42/EXP-003-seed42_per_class.csv",
+      "sha256": "642e8a474493fce2db127a836c3b6fc5167c10eefc224d5c7b8641fe3081ff14",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed42/EXP-003-seed42_predictions.csv",
+      "sha256": "1114363386f9235d9dc1dc6c9d81592677d24670bf2278fb532b3e611d4a4819",
+      "bytes": 85322
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed456/EXP-003-seed456_confusion_matrix.csv",
+      "sha256": "711ff18d00b30f3853fdd447e80ccf7fe54f6687a5342b436ef1fbc4b509fcc8",
+      "bytes": 187
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed456/EXP-003-seed456_confusion_matrix_normalized.csv",
+      "sha256": "c5f465ced54f32329c20aa8c300f56096553ddd027a3cd35589e692b11d2a186",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed456/EXP-003-seed456_evaluation.json",
+      "sha256": "2f53fd28ac5a31fba7ffcbac69138c215cd4a78f05af7f38e811d4900c9b9490",
+      "bytes": 5324
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed456/EXP-003-seed456_per_class.csv",
+      "sha256": "3de7814c264e396d4bf9a66d71b454714966a28c05093dd46241b13d52fb0cbf",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-003-seed456/EXP-003-seed456_predictions.csv",
+      "sha256": "b8633bba7f26957ac87033a0677aa72936994fe51bc53c46f22be1aac110823d",
+      "bytes": 85312
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed123/EXP-004-seed123_confusion_matrix.csv",
+      "sha256": "bf9e5b231a84de6fc88b8476f3a9bd04545cb7e919efa3c9e09a96f359e1e7c7",
+      "bytes": 190
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed123/EXP-004-seed123_confusion_matrix_normalized.csv",
+      "sha256": "20366e1ce4b5c2ea81f8ffcbb53048eb47a8a08a00b5ecce0aefbd8235ff40fe",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed123/EXP-004-seed123_evaluation.json",
+      "sha256": "4971efb3c01d2bc0a45be282bb51f7fe4cd58fc85199663a129bf59c983bb404",
+      "bytes": 5320
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed123/EXP-004-seed123_per_class.csv",
+      "sha256": "8c54a189ccb8b92fdbaad44012b9bf672f050177e52a784eedc892bf1f5919f8",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed123/EXP-004-seed123_predictions.csv",
+      "sha256": "1792ec05ad6bf456624e4d3710b1f5c7cc89536170f157adc0fa54855d544a14",
+      "bytes": 85386
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed42/EXP-004-seed42_confusion_matrix.csv",
+      "sha256": "21d4da07f7c50b0f7aa4843498f248eb50a264e7a1dac3f7c9930841b49fa8ea",
+      "bytes": 187
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed42/EXP-004-seed42_confusion_matrix_normalized.csv",
+      "sha256": "8726fb723fa7d20fdaff0a3aaedede702c2e25ff09245595aa03c54bbef6ce82",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed42/EXP-004-seed42_evaluation.json",
+      "sha256": "4525a6d5a5cd2ef6bbb0a2e4f92519933b7aa5e2cd0b6ab27847feaa58ba0b4f",
+      "bytes": 5317
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed42/EXP-004-seed42_per_class.csv",
+      "sha256": "d6e5ab83aec1a773e5bc92ffb764674566fe3ce8f9740c60fc9d6ffc1d46a53b",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed42/EXP-004-seed42_predictions.csv",
+      "sha256": "47b82adbe6075bdcc676e433fb7871436a16eddfa9be5165790d6957bf7c8bf4",
+      "bytes": 85312
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed456/EXP-004-seed456_confusion_matrix.csv",
+      "sha256": "635ce2373ea3533370148044617452b90c85a5b1f4e72222a0129704a1c81973",
+      "bytes": 188
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed456/EXP-004-seed456_confusion_matrix_normalized.csv",
+      "sha256": "4a84dfe32432829767c1e818f48c03751ec9cc7003c56b8b6313cd2fa94c76fa",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed456/EXP-004-seed456_evaluation.json",
+      "sha256": "0e8a101520a00c831ffe73f185a3b95310aebc7bbf6c064f2eec8f95af6da9ab",
+      "bytes": 5294
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed456/EXP-004-seed456_per_class.csv",
+      "sha256": "3783ab19e99842bfa73331de6294de9f30a32545df5d6c62c7de721bf199b0fd",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-004-seed456/EXP-004-seed456_predictions.csv",
+      "sha256": "83e2841db5ac2e52a93ccee554589641b4746c93c00c8a09c2b15d736b80832a",
+      "bytes": 85332
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-005/EXP-005_confusion_matrix.csv",
+      "sha256": "47a2719cb6d5d692a7e00464d44f5819e1354f66d1379701fec5a58a68816456",
+      "bytes": 186
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-005/EXP-005_confusion_matrix_normalized.csv",
+      "sha256": "3c7b2e2f7980b47d425328f591cdd749ec75fa2c75af025286372a5c1744029f",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-005/EXP-005_evaluation.json",
+      "sha256": "d6d8746729312dc2e79eb36ed261634425a8236b64b06e843393fba2d029900f",
+      "bytes": 5246
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-005/EXP-005_per_class.csv",
+      "sha256": "23a3248a97ee363e713ba7c69299d18150645c9b4c7666bc81aa956266c9a2c2",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-005/EXP-005_predictions.csv",
+      "sha256": "b04937422792b8e09e3a17451294c86646636bcd82e87488df0dda0dc966a498",
+      "bytes": 85360
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-006-rembg/EXP-006-rembg_confusion_matrix.csv",
+      "sha256": "892ec2910a8065d558916544356608cbb07c0eae8ac5a661882ae55eb6f8ac0d",
+      "bytes": 189
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-006-rembg/EXP-006-rembg_confusion_matrix_normalized.csv",
+      "sha256": "d46283901c13b27d010910ebe0a906927e298e728b3093dcdca53895f274e994",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-006-rembg/EXP-006-rembg_evaluation.json",
+      "sha256": "a46482cd63d8871803005b0aeccc10d867183018d8cf035d91a173dcd91bf4c7",
+      "bytes": 5319
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-006-rembg/EXP-006-rembg_per_class.csv",
+      "sha256": "a8fe6b46f226e667026417ce6bc229807799aeaf8dfa7fe52a8a3f6c99e139a1",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-006-rembg/EXP-006-rembg_predictions.csv",
+      "sha256": "58f237881186ad6cbb8a9f9e8d051754b3640d698fcd97d84856b143c0caf15e",
+      "bytes": 85174
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-007/EXP-007_confusion_matrix.csv",
+      "sha256": "66676b987d3a3f7e093c310c9ff2184f09caf23d338e655f363c3bde6b7edcdd",
+      "bytes": 186
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-007/EXP-007_confusion_matrix_normalized.csv",
+      "sha256": "7beafb3d471b87e705f608be951a77eeaca2b3295abcccdbcb7ad8e00be3af02",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-007/EXP-007_evaluation.json",
+      "sha256": "c54eb1b84581db11152bb9164f72190d859c5e9232c5f00e54afdd0de138f20b",
+      "bytes": 5252
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-007/EXP-007_per_class.csv",
+      "sha256": "be9d02568a617b118e2d80aef2cd2d333d526e11f226b109d47b96b938948836",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-007/EXP-007_predictions.csv",
+      "sha256": "6c3140e594ae1df4b2683a0d15245eec2d02644f1d846f12b56bf0a272aaf01e",
+      "bytes": 85374
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-008/EXP-008_confusion_matrix.csv",
+      "sha256": "b5b017a287d378bc954f0b46d5035f01d46674fd7314d0628dc8d2841ab211ab",
+      "bytes": 187
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-008/EXP-008_confusion_matrix_normalized.csv",
+      "sha256": "7718c6d2b42db79368abbacf08b183d8a577855c03e72cc0aa17caf551e125bd",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-008/EXP-008_evaluation.json",
+      "sha256": "c8061f6e22e5446702894ca0ca86d5754a326d9a48f06b398d51a4e94e3b026d",
+      "bytes": 5305
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-008/EXP-008_per_class.csv",
+      "sha256": "e270ba4276b73164351180bb3f6d886a3335b785d8aaf3259c9b872d8299e74a",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-008/EXP-008_predictions.csv",
+      "sha256": "b96e07769c67d53bb1c1becc502a35301da4fc9885ce275b89f9c7dc6762f1db",
+      "bytes": 85322
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-009/EXP-009_confusion_matrix.csv",
+      "sha256": "6997d1599ebb7a04fcd94fd02ce48fa889416ad8043267721082e783a2d1f2de",
+      "bytes": 187
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-009/EXP-009_confusion_matrix_normalized.csv",
+      "sha256": "3d6c790e2ed7626f0af23bb29da82bacb97d30e45dc4bec8fd996786646a9c5f",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-009/EXP-009_evaluation.json",
+      "sha256": "6fad427f047cbbc634dcabd17a58828ee33afdf3a6ee4af8bcc48fee931ff46f",
+      "bytes": 5428
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-009/EXP-009_per_class.csv",
+      "sha256": "d43ec9b7cef47d571d13680e2ba2c7e93fe2428b2d735afe41bfeeffeef1d24e",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-009/EXP-009_predictions.csv",
+      "sha256": "e2ce1198e402a545dddf2e1f8f85954ddf2dc97a503620a8b38fe0a9c37bc264",
+      "bytes": 85318
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_original/EXP-010-ensemble_original_confusion_matrix.csv",
+      "sha256": "7c536bb6e5616530b8278cf8183a9d615c5a521b5c902bcb260bbbe8ff8a922f",
+      "bytes": 186
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_original/EXP-010-ensemble_original_confusion_matrix_normalized.csv",
+      "sha256": "77e3523488e98088e54019aee598bf524a8eb164cec25ce5bcc087dbed94024d",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_original/EXP-010-ensemble_original_evaluation.json",
+      "sha256": "28965f8fb45652a47c3e3626855f6427e0231771c1e534f7b38dbbb56a4e9e90",
+      "bytes": 5274
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_original/EXP-010-ensemble_original_per_class.csv",
+      "sha256": "b7ee657ac598708ea0eeeeeb0b2cef39c9037049cbb51c3a9c74e955f63dff37",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_original/EXP-010-ensemble_original_predictions.csv",
+      "sha256": "bc5f6d345634a1f11e83ea4e553e6de182256004eee1a9cd2009effe734f86f2",
+      "bytes": 85352
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_tta/EXP-010-ensemble_tta_confusion_matrix.csv",
+      "sha256": "06748c5049280d008c3f0efe699c2575bf4b73bb0a79cd28404c3c4aae524a7c",
+      "bytes": 187
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_tta/EXP-010-ensemble_tta_confusion_matrix_normalized.csv",
+      "sha256": "602e5d4095810b3011f5043ef9ac65ebcc5eace266826fd51f9b0a430f91a027",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_tta/EXP-010-ensemble_tta_evaluation.json",
+      "sha256": "49d9897f46516a9fc57792eb8a06032b306b6a02da84d0bd986f44e1341d1ee6",
+      "bytes": 5346
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_tta/EXP-010-ensemble_tta_per_class.csv",
+      "sha256": "2c59e1ebbca7225b4c0a6f6a71d23ff23aa18016dc41ff29991dbc8ba41da4a1",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-010-ensemble_tta/EXP-010-ensemble_tta_predictions.csv",
+      "sha256": "5731eab2291cde7408cad5ef4206dc2e1208d5f8126e0760a7c03e539a4eed61",
+      "bytes": 85340
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011/EXP-011_confusion_matrix.csv",
+      "sha256": "3cdf3db01ffd2521a16898c4a66ed503797df23f7fda0d1737200134783a95c6",
+      "bytes": 185
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011/EXP-011_confusion_matrix_normalized.csv",
+      "sha256": "81aa4a2b3ed8e62d67ac38df52d6795a9b64914de38ffcccb69e2f0848acf1eb",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011/EXP-011_evaluation.json",
+      "sha256": "89f44196cace01d6d16152703cf580771f80f88f5b4564b0d383de3ef633a40a",
+      "bytes": 5275
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011/EXP-011_per_class.csv",
+      "sha256": "e909d1a1aa0c62f21c0792afc3a55046d27fd355a4e1b6bfbba56f68a48a90c8",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011/EXP-011_predictions.csv",
+      "sha256": "1cbee33d6c7e3c083c9b398d56d51b82843c3f4db2381ed61236203ba8d48b5b",
+      "bytes": 85268
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011-tta/EXP-011-tta_confusion_matrix.csv",
+      "sha256": "67586ce23f070fc35f29d100042916423c729b6c3f540bddaa0449719abfabe8",
+      "bytes": 185
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011-tta/EXP-011-tta_confusion_matrix_normalized.csv",
+      "sha256": "7fff67872310b5e3de47d7a1dedb625c54cc6d7803ce38522258364f43a14c69",
+      "bytes": 498
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011-tta/EXP-011-tta_evaluation.json",
+      "sha256": "d314030767b2f745ca34f596c6319de0d1d8e59ad9706f5a4089753d3da9a0c7",
+      "bytes": 5420
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011-tta/EXP-011-tta_per_class.csv",
+      "sha256": "e22122329c8e0b630bf97b51b714dbc35a896cd77a1c2b2730fe2c4f5bbb0d59",
+      "bytes": 468
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/EXP-011-tta/EXP-011-tta_predictions.csv",
+      "sha256": "cbdac1d4ccdb29ab563cc00c50ece4bcd8ac7ed70645c2ff3ef585415fc36c64",
+      "bytes": 85258
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/confidence_intervals.json",
+      "sha256": "464c81d265d085e857710530844a1f1e00a8c26e264d6acdc877dceb2c5760f0",
+      "bytes": 39872
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/environment.json",
+      "sha256": "747ce34a2435b4fbd843fa3d6729d016e72191e483d686841fd0752c5af2e8b9",
+      "bytes": 377
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/mcnemar_holm.json",
+      "sha256": "c5a275101e02f3149978ab33b865ff3dcaba9841c6b23e512502ebc57dcfdb8f",
+      "bytes": 5620
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/multi_seed_aggregates.json",
+      "sha256": "d7da4a4abe25d75d81f62392c2945335f8798de78afd6b0f8e7fc31884ee7714",
+      "bytes": 14426
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/per_class_results.json",
+      "sha256": "283a73f5d99fa564d5d35569b5da9399d12cf3a9e93ad9183a2b108cc65c018a",
+      "bytes": 51445
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/preflight.json",
+      "sha256": "e0980635338cbd7ab63a7d6131bacf4371b54f9e2d81f9ef9187135286124242",
+      "bytes": 583
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/results_table.csv",
+      "sha256": "b7d24233baefc00b142f594f1645ff4460b606d5646119256112d75e23df8209",
+      "bytes": 6308
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/results_table.json",
+      "sha256": "5e541d6754701ef0b3136849607a993809e935be5bea990d5c9d677704ffcd8a",
+      "bytes": 14761
+    },
+    {
+      "path": "experiments/final_evaluation_real_world_600_2026_11_27/status.json",
+      "sha256": "a79a70a0a04246ce268040739dd76495d37efba05d476aea83cd4286e4916320",
+      "bytes": 617
+    }
+  ]
+}

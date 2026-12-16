@@ -1,0 +1,10 @@
+{
+  "authorization": "HELD_OUT_600_AUTHORIZED",
+  "closed_utc": "2026-11-27T23:50:35Z",
+  "status": "COMPLETED",
+  "training_authorized": false,
+  "held_out_scoring_authorized": false,
+  "held_out_600_authorized": false,
+  "n_scored": 21,
+  "output_dir": "/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/experiments/final_evaluation_real_world_600_2026_11_27"
+}

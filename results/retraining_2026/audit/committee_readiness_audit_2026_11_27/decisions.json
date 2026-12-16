@@ -1,0 +1,55 @@
+{
+  "record_type": "committee_requirements_and_experiment_readiness_audit",
+  "date": "2026-11-27",
+  "recorded_at": "2026-11-27T19:40:41.989029+00:00",
+  "read_only": true,
+  "held_out_600_reopened": false,
+  "training_initiated": false,
+  "exp011_frozen": false,
+  "table19_modified": false,
+  "experiment_status_promoted": false,
+  "sources": {
+    "committee_comments": "/Users/erakastrati/Desktop/Punim_Diplome_Master_Era_Kastrati_Reviewed.docx",
+    "n_comments": 35,
+    "protocol": "docs/research_integrity_protocol.md",
+    "verification_json": "results/retraining_2026/audit/committee_readiness_audit_2026_11_27/verification.json"
+  },
+  "sha_ambiguity_resolved": {
+    "e2bdff0b8cfce21423c9be0522d8c62e2a3fcc70d29f74a85ddfe442ebbd8513": {
+      "role": "EXP-007-proposed weighted seed_42 checkpoint; parent of EXP-008",
+      "path": "experiments/EXP-007-proposed-2026_11_26/weighted/seed_42/best.keras"
+    },
+    "93d3317978b5732cedf4757125fd092fcc89182c99b5a682155299ac23127ae4": {
+      "role": "EXP-008-proposed weighted seed_42 checkpoint; intended parent of EXP-011",
+      "path": "experiments/EXP-008-proposed-2026_11_26/weighted/seed_42/best.keras"
+    }
+  },
+  "decisions": {
+    "this_read_only_audit": "GO",
+    "held_out_qualified_closeout_preserved": "GO",
+    "exp001_004_frozen_split_records": "GO",
+    "exp005_007_008_proposed_as_official_thesis_chain": "NEEDS VERIFICATION",
+    "exp005_007_008_retraining_required_if_current_maps_kept": "NO-GO",
+    "exp011_freeze": "NO-GO",
+    "exp011_training": "NO-GO",
+    "contaminated_exp011_reuse": "NO-GO",
+    "comment10_mapping_closed": "NO-GO",
+    "held_out_600_scoring": "NO-GO",
+    "table19_edit": "NO-GO",
+    "promote_proposed_checkpoints": "NO-GO"
+  },
+  "exp011_freeze_readiness": "NO-GO",
+  "next_action": {
+    "action": "author Comment 10 mapping decision: keep quality-excluded TACO 3652 / Household 5657 / Garbage 5213, or adopt comment10_corrected TACO 2827 / Household 4750",
+    "decision": "NEEDS VERIFICATION",
+    "implement_now": false,
+    "await_author_approval": true
+  },
+  "retraining_impact": {
+    "from_held_out_closeout": "none",
+    "exp001_004": "not required",
+    "exp005_007_008_proposed": "not required if current maps are accepted; required if comment10_corrected 2827/4750 is adopted",
+    "exp011": "a clean run is required; contaminated run is invalid",
+    "exp012": "not required as a parent; 492-split rerun only if the committee requires it"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "combined training count",
+      "ok": true,
+      "detail": 5668
+    },
+    {
+      "name": "validation count",
+      "ok": true,
+      "detail": 492
+    },
+    {
+      "name": "label alignment",
+      "ok": true,
+      "detail": "aligned"
+    },
+    {
+      "name": "batch steps",
+      "ok": true,
+      "detail": "train 178 validation 16"
+    },
+    {
+      "name": "files present",
+      "ok": true,
+      "detail": 6160
+    },
+    {
+      "name": "confirmed leak exclusions",
+      "ok": true,
+      "detail": {
+        "validation_leakage_excluded": 434,
+        "exact_validation_copies": 432,
+        "perceptual_validation_copies": 2,
+        "training_redundancy_excluded": 1776,
+        "exclusion_lists_overlap": 0,
+        "validation_bytes_remaining": 0
+      }
+    },
+    {
+      "name": "parent compatibility",
+      "ok": true,
+      "detail": {
+        "path": "experiments/EXP-004/runs/seed_42_freeze_2026_11_21/published.keras",
+        "sha256": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926",
+        "phase": 1,
+        "global_epoch": 7,
+        "input_shape": [
+          224,
+          224,
+          3
+        ],
+        "output_units": 6,
+        "dense_layers": [
+          "dense_12",
+          "dense_13"
+        ],
+        "trainable_parameters": 164742,
+        "batch_norm_layers": 49,
+        "batch_norm_trainable": 0,
+        "augmentation": {
+          "random_flip": "horizontal",
+          "random_rotation_factor": [
+            -0.15,
+            0.15
+          ],
+          "random_zoom_height_factor": 0.15,
+          "random_contrast_factor": [
+            0,
+            0.2
+          ]
+        },
+        "compiled": false
+      }
+    },
+    {
+      "name": "historical package preserved",
+      "ok": true,
+      "detail": "src/exp005/protocol.py still names the old TACO set, validation hash, and parent"
+    },
+    {
+      "name": "three seed checkpoints preserved",
+      "ok": true,
+      "detail": {
+        "seed_42": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926",
+        "seed_123": "79a63b8fa317530998d0e7e01e4806fcf0d48fcc73f6c010ecdda468417d98d2",
+        "seed_456": "8a9e7390eaabb5d36fce321bc534d4242069df03d4da839895915b4dd67a388b"
+      }
+    },
+    {
+      "name": "proposed run directory absent",
+      "ok": true,
+      "detail": "/Users/erakastrati/Desktop/WasteClassification/waste-classification-master-thesis/experiments/EXP-005-proposed-2026_11_26"
+    },
+    {
+      "name": "frozen manifest and file integrity",
+      "ok": true,
+      "detail": "c28dce98b40b405ea0c86420884bc06ceefb44926dbc184658f3821808fb2e6c"
+    },
+    {
+      "name": "parent checkpoint hash",
+      "ok": true,
+      "detail": "1520ad909e42024c00dfd6d2ee64c1ec83a40bf88f13f778be4c8924fd959926"
+    },
+    {
+      "name": "class weights verified",
+      "ok": true,
+      "detail": [
+        {
+          "index": 0,
+          "class": "cardboard",
+          "count": 595,
+          "numerator": 5668,
+          "denominator": 3570,
+          "weight": 1.5876750700280111
+        },
+        {
+          "index": 1,
+          "class": "glass",
+          "count": 566,
+          "numerator": 5668,
+          "denominator": 3396,
+          "weight": 1.6690223792697292
+        },
+        {
+          "index": 2,
+          "class": "metal",
+          "count": 789,
+          "numerator": 5668,
+          "denominator": 4734,
+          "weight": 1.1972961554710604
+        },
+        {
+          "index": 3,
+          "class": "paper",
+          "count": 677,
+          "numerator": 5668,
+          "denominator": 4062,
+          "weight": 1.395371738060069
+        },
+        {
+          "index": 4,
+          "class": "plastic",
+          "count": 2405,
+          "numerator": 5668,
+          "denominator": 14430,
+          "weight": 0.3927927927927928
+        },
+        {
+          "index": 5,
+          "class": "trash",
+          "count": 636,
+          "numerator": 5668,
+          "denominator": 3816,
+          "weight": 1.4853249475890986
+        }
+      ]
+    },
+    {
+      "name": "execution and downstream blocked",
+      "ok": true,
+      "detail": "No training or downstream activation authorized"
+    }
+  ]
+}

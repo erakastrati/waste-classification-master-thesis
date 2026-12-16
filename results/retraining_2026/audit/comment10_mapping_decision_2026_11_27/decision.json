@@ -1,0 +1,74 @@
+{
+  "record_type": "comment10_mapping_decision",
+  "date": "2026-11-27",
+  "recorded_at": "2026-11-27T20:00:05.592452+00:00",
+  "protocol": "docs/research_integrity_protocol.md",
+  "author_authorization": {
+    "retain_trained_mapping": true,
+    "trained_policy": "comment10_category_policy_2026_11_26",
+    "include_taco_quality_18": true,
+    "include_household_label_conflicts_and_exact_duplicates": true,
+    "adopt_comment10_corrected_as_final_design": false,
+    "preserve_comment10_corrected_as_historical_evidence": true,
+    "retrain_exp005_007_008_for_class_mapping": false,
+    "freeze_exp011": false,
+    "train_exp011": false,
+    "score_held_out_600": false,
+    "edit_table19": false,
+    "promote_checkpoints": false
+  },
+  "committee_comment_10": {
+    "seq": 10,
+    "word_id": "119",
+    "source": "/Users/erakastrati/Desktop/Punim_Diplome_Master_Era_Kastrati_Reviewed.docx",
+    "extraction": "results/retraining_2026/audit/committee_readiness_audit_2026_11_27/committee_comments_extracted.json"
+  },
+  "approved_mapping": {
+    "rule": "material_based_external_mapping",
+    "not_trashnet_residual_rule": true,
+    "semantic_limitation_disclosed": true,
+    "taco_trained_sum": 3652,
+    "household_trained_sum": 5657,
+    "garbage_trained_sum": 5213,
+    "exp011_class_counts": {
+      "cardboard": 2061,
+      "glass": 2615,
+      "metal": 2219,
+      "paper": 2416,
+      "plastic": 6189,
+      "trash": 1038
+    },
+    "exp011_class_weights": {
+      "cardboard": 1.3373766779880316,
+      "glass": 1.0540471637985978,
+      "metal": 1.242151119122728,
+      "paper": 1.1408664459161149,
+      "plastic": 0.4453600473959175,
+      "trash": 2.655427103403982
+    },
+    "class_weight_formula": "N / (6 * n_c)",
+    "biological_paths_in_16538": 0
+  },
+  "decisions": {
+    "mapping_for_experimental_design": "GO",
+    "comment10_corrected_as_final_design": "NO-GO",
+    "retrain_exp005_007_008_for_mapping": "NO-GO",
+    "official_acceptance_exp005_007_008": "NEEDS VERIFICATION",
+    "exp011_freeze": "NO-GO",
+    "exp011_training": "NO-GO",
+    "held_out_600_scoring": "NO-GO",
+    "table19_edit": "NO-GO",
+    "promote_checkpoints": "NO-GO",
+    "repeat_35_comment_audit": "NO-GO",
+    "reopen_heldout_gates": "NO-GO"
+  },
+  "restrictions_observed": {
+    "retrained": false,
+    "froze_membership": false,
+    "promoted_checkpoints": false,
+    "scored_600": false,
+    "reopened_access_gates": false,
+    "edited_table19": false,
+    "wrote_into_exp005_run_directory": false
+  }
+}

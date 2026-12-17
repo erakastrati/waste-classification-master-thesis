@@ -29,6 +29,7 @@ A versioned, cite-from-files compilation of completed experiments EXP-001–012 
 | `tables/` | Exact CSVs |
 | `figures/` | Publication PNG/PDF figures |
 | `build_figures.py` | Regenerator (reads artifacts only) |
+| `plot_fig23_accuracy_val_vs_rwd_horizontal.py` | Additive fig23 horizontal accuracy chart for Section 5.11 / Table 19 (does not overwrite fig01–fig22) |
 
 Interactive companion: open the canvas beside chat after it is created in this session.
 
